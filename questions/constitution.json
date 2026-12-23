@@ -1,0 +1,1722 @@
+[
+  {
+    "slug": "constitution-0001",
+    "topic": "constitution",
+    "skill": "constitution-principles",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under Article II of the 1987 Constitution, where does sovereignty reside?",
+    "stimulus": null,
+    "solution": "Article II, Section 1 says: “Sovereignty resides in the people and all government authority emanates from them.” Officials only use power that comes from the people.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article II, Section 1"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "In the people",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 1 says that sovereignty resides in the people and that all government authority comes from them."
+      },
+      {
+        "body": "In the President",
+        "visual": null,
+        "correct": false,
+        "rationale": "The President holds executive power, but that power comes from the people."
+      },
+      {
+        "body": "In the Congress",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Congress holds legislative power, but it is not where sovereignty resides."
+      },
+      {
+        "body": "In the Supreme Court",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Supreme Court holds judicial power. Its authority also comes from the people."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0002",
+    "topic": "constitution",
+    "skill": "constitution-principles",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Complete this phrase from the Preamble of the 1987 Constitution: “under the rule of law and a regime of truth, justice, freedom, love, equality, and **___**.”",
+    "stimulus": null,
+    "solution": "The Preamble ends its list of values this way: “a regime of truth, justice, freedom, love, equality, and peace.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Preamble"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "prosperity",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article II, Section 9 mentions the prosperity of the nation, but this phrase in the Preamble does not."
+      },
+      {
+        "body": "unity",
+        "visual": null,
+        "correct": false,
+        "rationale": "National unity appears in Article II, Section 22, not in this list."
+      },
+      {
+        "body": "progress",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article II, Section 17 mentions social progress, but the word is not in this list."
+      },
+      {
+        "body": "peace",
+        "visual": null,
+        "correct": true,
+        "rationale": "The Preamble names six values here, and peace is the last one."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0003",
+    "topic": "constitution",
+    "skill": "constitution-principles",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A general announces that his troops will stop following civilian officials because the officials are “too slow.” Which principle in Article II does this go against most directly?",
+    "stimulus": null,
+    "solution": "Article II, Section 3 says: “Civilian authority is, at all times, supreme over the military.” The words “at all times” leave no exception for officials who seem slow.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article II, Section 3"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The State pursues an independent foreign policy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7 is about relations with other states. This situation is inside the Philippine government."
+      },
+      {
+        "body": "Civilian authority is supreme over the military",
+        "visual": null,
+        "correct": true,
+        "rationale": "Troops who refuse to follow civilian officials place the military above civilian authority. Section 3 forbids this at all times."
+      },
+      {
+        "body": "The Philippines renounces war as an instrument of national policy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 is about war as a national policy. The general is not calling for a war."
+      },
+      {
+        "body": "The State ensures the autonomy of local governments",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 25 protects local governments. It does not settle who leads the military."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0004",
+    "topic": "constitution",
+    "skill": "constitution-principles",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Article II, what may citizens be required to give when the Government calls on the people to defend the State?",
+    "stimulus": null,
+    "solution": "Article II, Section 4 says that “all citizens may be required, under conditions provided by law,” to give service in defense of the State. The service it names includes both military and civil service.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article II, Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Military service only, on orders of the Armed Forces",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 also allows civil service, and the conditions come from law."
+      },
+      {
+        "body": "Military or civil service, under conditions provided by law",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4 names both military and civil service, and says that the law sets the conditions."
+      },
+      {
+        "body": "Civil service only, because military service is always voluntary",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 says that military service may also be required."
+      },
+      {
+        "body": "A special defense tax, in place of any kind of service",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 speaks of service. It does not mention a tax that replaces it."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0005",
+    "topic": "constitution",
+    "skill": "constitution-principles",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An agency head says, “The State has no policy of telling the public about its transactions, even those involving public interest.” Which policy in Article II shows most directly that this is wrong?",
+    "stimulus": null,
+    "solution": "Article II, Section 28 says: “Subject to reasonable conditions prescribed by law, the State adopts and implements a policy of full public disclosure of all its transactions involving public interest.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article II, Section 28"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The policy on equal access to public service",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 26 is about opportunities to serve in government, not about disclosing transactions."
+      },
+      {
+        "body": "The policy of encouraging private enterprise",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 is about the private sector and investments. It does not deal with disclosure."
+      },
+      {
+        "body": "The policy of promoting social justice",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 promotes social justice in national development. It does not speak of disclosing transactions."
+      },
+      {
+        "body": "The policy of full public disclosure",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 28 covers all State transactions involving public interest, subject to reasonable conditions set by law."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0006",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The police want to search a house for stolen goods. Under the Bill of Rights, who must personally determine whether there is probable cause to issue the search warrant?",
+    "stimulus": null,
+    "solution": "Article III, Section 2 requires “probable cause to be determined personally by the judge after examination under oath or affirmation of the complainant and the witnesses he may produce.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The judge",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 2 gives this duty to the judge, who must do it personally after examining the complainant and witnesses."
+      },
+      {
+        "body": "The prosecutor",
+        "visual": null,
+        "correct": false,
+        "rationale": "A prosecutor handles criminal cases, but Section 2 does not let a prosecutor decide probable cause for a warrant."
+      },
+      {
+        "body": "The chief of police",
+        "visual": null,
+        "correct": false,
+        "rationale": "The police may ask for a warrant. They cannot decide for themselves that it should be issued."
+      },
+      {
+        "body": "The city mayor",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 gives a mayor no part in issuing a search warrant."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0007",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": "half-true-no",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "During questioning about a robbery, a suspect tells the police aloud, “I don’t need a lawyer.” He signs nothing, and no lawyer is present. Under the Bill of Rights, did he validly give up his right to counsel?",
+    "stimulus": null,
+    "solution": "Article III, Section 12(1) says that these rights “cannot be waived except in writing and in the presence of counsel.” Both conditions are missing here.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 12(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because the right to counsel can never be waived for any reason",
+        "visual": null,
+        "correct": false,
+        "rationale": "The result is right but the reason is wrong. Section 12(1) allows a waiver in writing and in the presence of counsel."
+      },
+      {
+        "body": "Yes, because he spoke freely and nobody forced him to say it",
+        "visual": null,
+        "correct": false,
+        "rationale": "A free statement is not enough. Section 12(1) also requires writing and the presence of counsel."
+      },
+      {
+        "body": "No, because a waiver must be in writing and made in the presence of counsel",
+        "visual": null,
+        "correct": true,
+        "rationale": "He signed nothing and no lawyer was there, so neither condition in Section 12(1) was met."
+      },
+      {
+        "body": "Yes, because the police officers can testify that they heard it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Witnesses do not replace the written waiver and the presence of counsel."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0008",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Officers take letters from a home during an unreasonable search that violates the Bill of Rights. How does the Constitution treat these letters as evidence?",
+    "stimulus": null,
+    "solution": "Article III, Section 3(2) says: “Any evidence obtained in violation of this or the preceding section shall be inadmissible for any purpose in any proceeding.” The preceding section is the one on unreasonable searches.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 3(2), in relation to Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "They cannot be admitted in criminal cases but can be in civil cases",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(2) says “in any proceeding,” so it is not limited to criminal cases."
+      },
+      {
+        "body": "They can be admitted if they clearly prove that a crime was committed",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule looks at how the evidence was obtained, not at how strong it is."
+      },
+      {
+        "body": "They cannot be admitted for any purpose in any proceeding",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(2) uses these broad words, so there is no exception for a certain purpose or kind of case."
+      },
+      {
+        "body": "They can be admitted if a judge issues a warrant after the search",
+        "visual": null,
+        "correct": false,
+        "rationale": "A later warrant does not change the fact that the search violated Section 2."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0009",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Residents gather quietly outside the city hall and hand over a letter asking officials to fix their flooded streets. Which right in the Bill of Rights are they using?",
+    "stimulus": null,
+    "solution": "Article III, Section 4 protects “the right of the people peaceably to assemble and petition the government for redress of grievances.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The right to assemble peaceably and petition the government",
+        "visual": null,
+        "correct": true,
+        "rationale": "They met peacefully and asked the government to act on a problem. Section 4 protects exactly this."
+      },
+      {
+        "body": "The right against being a witness against oneself",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 protects a person from being forced to give evidence against himself or herself."
+      },
+      {
+        "body": "The right to free access to the courts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11 is about courts and quasi-judicial bodies. The residents went to city officials."
+      },
+      {
+        "body": "The right to a speedy disposition of cases",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 16 is about pending cases. The residents have a request, not a case."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0010",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A lender warns Mang Tonyo, “You will go to jail just because you cannot pay your loan.” What does the Bill of Rights say?",
+    "stimulus": null,
+    "solution": "Article III, Section 20 says: “No person shall be imprisoned for debt or non-payment of a poll tax.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 20"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A person may be imprisoned if the debt is large",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 sets no amount above which a debtor may be jailed."
+      },
+      {
+        "body": "A person may be imprisoned if the debt is long overdue",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 has no time limit after which a debtor may be jailed."
+      },
+      {
+        "body": "A person may be imprisoned unless the family pays the debt",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 does not make freedom depend on payment by relatives."
+      },
+      {
+        "body": "No person shall be imprisoned for debt",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 20 says this directly. Being unable to pay a loan is not, by itself, a ground for prison."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0011",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Under the Bill of Rights, which person may be denied bail before conviction?",
+    "stimulus": null,
+    "solution": "Article III, Section 13 gives bail before conviction to all persons “except those charged with offenses punishable by reclusion perpetua when evidence of guilt is strong.” Both parts of the exception must be present.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "One charged with an offense punishable by reclusion perpetua, even when evidence of guilt is weak",
+        "visual": null,
+        "correct": false,
+        "rationale": "The penalty alone is not enough. Section 13 also requires strong evidence of guilt."
+      },
+      {
+        "body": "One charged with an offense punishable by reclusion perpetua, when evidence of guilt is strong",
+        "visual": null,
+        "correct": true,
+        "rationale": "This matches both parts of the exception: the penalty and the strength of the evidence."
+      },
+      {
+        "body": "One charged with any offense at all, as long as the evidence of guilt is strong",
+        "visual": null,
+        "correct": false,
+        "rationale": "Strong evidence alone is not enough. The offense must also be punishable by reclusion perpetua."
+      },
+      {
+        "body": "One charged with any offense while the privilege of the writ of habeas corpus is suspended",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13 says that the right to bail is not impaired even when the privilege of the writ is suspended."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0012",
+    "topic": "constitution",
+    "skill": "constitution-rights",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The government will take part of Aling Nena’s private lot to build a public road. What does the Bill of Rights entitle her to receive?",
+    "stimulus": null,
+    "solution": "Article III, Section 9 says: “Private property shall not be taken for public use without just compensation.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article III, Section 9"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A lifetime tax exemption",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not promise an exemption from taxes."
+      },
+      {
+        "body": "Just compensation",
+        "visual": null,
+        "correct": true,
+        "rationale": "A public road is a public use, so Section 9 requires just compensation for the part that is taken."
+      },
+      {
+        "body": "A position in government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 speaks of compensation for the property, not of a job."
+      },
+      {
+        "body": "A share of the road’s income",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not make the owner a partner in the public project."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0013",
+    "topic": "constitution",
+    "skill": "constitution-citizenship",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Under Article V, how long must a citizen have lived in the Philippines and in the place where he or she will vote, immediately before the election?",
+    "stimulus": null,
+    "solution": "Article V, Section 1 requires residence “in the Philippines for at least one year and in the place wherein they propose to vote for at least six months immediately preceding the election.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article V, Section 1"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "At least six months in the Philippines and one year in the place of voting",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the two periods."
+      },
+      {
+        "body": "At least two years in the Philippines and one year in the place of voting",
+        "visual": null,
+        "correct": false,
+        "rationale": "Two years is the residence rule for a Senator, and one year in the district is for a district representative."
+      },
+      {
+        "body": "At least one year in the Philippines and one year in the place of voting",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first period is right, but only six months is required in the place of voting."
+      },
+      {
+        "body": "At least one year in the Philippines and six months in the place of voting",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are the two periods in Section 1. The longer one is for the country."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0014",
+    "topic": "constitution",
+    "skill": "constitution-citizenship",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A lawmaker proposes that citizens must pass a reading test before they can vote. What does Article V say about this kind of rule?",
+    "stimulus": null,
+    "solution": "Article V, Section 1 says: “No literacy, property, or other substantive requirement shall be imposed on the exercise of suffrage.” A reading test is a literacy requirement.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article V, Section 1"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is not allowed, because no literacy requirement may be imposed",
+        "visual": null,
+        "correct": true,
+        "rationale": "A reading test is a literacy requirement, and Section 1 bans it."
+      },
+      {
+        "body": "It is allowed, because the Congress may add any requirement by law",
+        "visual": null,
+        "correct": false,
+        "rationale": "A law may disqualify some persons, but Section 1 does not let it impose a literacy requirement."
+      },
+      {
+        "body": "It is allowed, because voters must be able to read their ballots",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 even asks for a procedure so that illiterates can vote without the help of others."
+      },
+      {
+        "body": "It is not allowed, because only owners of property may be tested",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 1 also bans property requirements, so owning property makes no difference."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0015",
+    "topic": "constitution",
+    "skill": "constitution-citizenship",
+    "trap": "old-election-rule",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Hana was born in Japan in 2010. Her mother was a Filipino citizen at that time, and her father was Japanese. Under Article IV, what is Hana’s status?",
+    "stimulus": null,
+    "solution": "Article IV, Section 1(2) covers “those whose fathers or mothers are citizens of the Philippines.” One Filipino parent is enough. Since she is a citizen from birth without having to do anything, she is natural-born under Section 2.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IV, Section 1(2) and Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She is Filipino only if she elects it upon reaching the age of majority",
+        "visual": null,
+        "correct": false,
+        "rationale": "That rule is for persons born before January 17, 1973, of Filipino mothers. Hana was born in 2010."
+      },
+      {
+        "body": "She is Filipino only if she goes through naturalization",
+        "visual": null,
+        "correct": false,
+        "rationale": "Naturalization is for persons who are not already citizens. Hana is a citizen through her mother."
+      },
+      {
+        "body": "She is a natural-born Filipino citizen",
+        "visual": null,
+        "correct": true,
+        "rationale": "Her mother is Filipino, so she is a citizen from birth. She does not need to do anything to acquire that citizenship."
+      },
+      {
+        "body": "She is not Filipino, because she was born in another country",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article IV looks at the citizenship of the parents here, not at the place of birth."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0016",
+    "topic": "constitution",
+    "skill": "constitution-citizenship",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Liza, a Filipino citizen, marries a Canadian. She has done nothing that the law treats as giving up her citizenship. What happens to her Philippine citizenship under Article IV?",
+    "stimulus": null,
+    "solution": "Article IV, Section 4 says that citizens who marry aliens “shall retain their citizenship.” The only exception is an act or omission that the law treats as renouncing it.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IV, Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She loses it on the day of the wedding",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 says the opposite: citizens who marry aliens retain their citizenship."
+      },
+      {
+        "body": "She loses it once she lives in Canada",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not say that living in the spouse’s country ends citizenship."
+      },
+      {
+        "body": "She keeps it",
+        "visual": null,
+        "correct": true,
+        "rationale": "Marriage to a foreigner does not end citizenship, and she has done nothing that counts as renouncing it."
+      },
+      {
+        "body": "She keeps it only if her husband becomes a Filipino",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not depend on the citizenship of the spouse."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0017",
+    "topic": "constitution",
+    "skill": "constitution-congress",
+    "trap": "present-not-all",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Suppose the House has 300 Members and the Senate has 24. The President vetoes a bill. On the day of each vote, 240 Representatives and 21 Senators are present. At least how many votes are needed in the House and in the Senate for the bill to become law despite the veto?",
+    "stimulus": null,
+    "solution": "Article VI, Section 27(1) requires two-thirds of **all** the Members of each House, not just of those present. Two-thirds of 300 is 200, and two-thirds of 24 is 16.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VI, Section 27(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "200 in the House and 16 in the Senate",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are two-thirds of 300 and two-thirds of 24, counting all the Members."
+      },
+      {
+        "body": "160 in the House and 14 in the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are two-thirds of the Members present. The Constitution counts all the Members."
+      },
+      {
+        "body": "151 in the House and 13 in the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are majorities of all the Members. A veto needs two-thirds to be overridden."
+      },
+      {
+        "body": "225 in the House and 18 in the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are three-fourths of all the Members, which is more than the Constitution asks for here."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0018",
+    "topic": "constitution",
+    "skill": "constitution-congress",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Article VI, which of these bills must originate exclusively in the House of Representatives?",
+    "stimulus": null,
+    "solution": "Article VI, Section 24 lists “appropriation, revenue or tariff bills, bills authorizing increase of the public debt, bills of local application, and private bills.” The Senate may still propose or concur with amendments.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VI, Section 24"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A bill creating a new crime for the whole country",
+        "visual": null,
+        "correct": false,
+        "rationale": "A national criminal law is not in the list, so it may begin in either House."
+      },
+      {
+        "body": "A bill setting safety rules for products nationwide",
+        "visual": null,
+        "correct": false,
+        "rationale": "A national consumer protection bill is not in the list in Section 24."
+      },
+      {
+        "body": "A bill stating the qualifications of lower court judges",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Congress sets these qualifications, but Section 24 does not make such a bill start in the House."
+      },
+      {
+        "body": "A bill authorizing an increase of the public debt",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is one of the kinds of bills named in Section 24."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0019",
+    "topic": "constitution",
+    "skill": "constitution-congress",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Four natural-born citizens will have these ages on election day. Who is old enough to be a Senator but still too young to be President?",
+    "stimulus": null,
+    "solution": "Article VI, Section 3 sets the minimum age for a Senator at 35. Article VII, Section 2 sets the minimum age for the President at 40. The person must be at least 35 but below 40.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VI, Section 3; Article VII, Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ben, who is 34",
+        "visual": null,
+        "correct": false,
+        "rationale": "He is one year short of the minimum age for a Senator."
+      },
+      {
+        "body": "Ana, who is 38",
+        "visual": null,
+        "correct": true,
+        "rationale": "She has passed 35, the minimum for a Senator, but has not reached 40, the minimum for President."
+      },
+      {
+        "body": "Carla, who is 40",
+        "visual": null,
+        "correct": false,
+        "rationale": "She has reached the minimum age for both offices, because the rule is “at least forty.”"
+      },
+      {
+        "body": "Dino, who is 26",
+        "visual": null,
+        "correct": false,
+        "rationale": "He is old enough for the House of Representatives, where the minimum is 25, but not for the Senate."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0020",
+    "topic": "constitution",
+    "skill": "constitution-congress",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The fiscal year ends, but the Congress has not passed the general appropriations bill for the next year. Under Article VI, what happens in the meantime?",
+    "stimulus": null,
+    "solution": "Article VI, Section 25(7) says that the general appropriations law for the preceding fiscal year “shall be deemed reenacted” and stays in force until the Congress passes the new bill.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VI, Section 25(7)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The budget proposed by the President takes effect as law",
+        "visual": null,
+        "correct": false,
+        "rationale": "The President submits a budget, but a proposal does not become law just because the Congress is late."
+      },
+      {
+        "body": "The appropriations law of the preceding year is deemed reenacted",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 25(7) keeps the old law in force until the new bill is passed."
+      },
+      {
+        "body": "Government offices stop spending until a new law is passed",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 25(7) prevents this gap by keeping the earlier law in force."
+      },
+      {
+        "body": "The Commission on Audit sets a temporary budget for all offices",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Commission on Audit examines accounts. It has no power to set the national budget."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0021",
+    "topic": "constitution",
+    "skill": "constitution-president",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under Article VII, how long is the President’s term, and may the President be re-elected?",
+    "stimulus": null,
+    "solution": "Article VII, Section 4 gives the President “a term of six years” and adds: “The President shall not be eligible for any reelection.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VII, Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Six years, with one re-election",
+        "visual": null,
+        "correct": false,
+        "rationale": "The length is right, but Section 4 does not allow any re-election of the President."
+      },
+      {
+        "body": "Four years, with one re-election",
+        "visual": null,
+        "correct": false,
+        "rationale": "Neither part matches Section 4. The term is six years and re-election is barred."
+      },
+      {
+        "body": "Three years, with two re-elections",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the pattern for Members of the House, who may serve three consecutive three-year terms."
+      },
+      {
+        "body": "Six years, with no re-election",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4 sets a six-year term and bars any re-election."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0022",
+    "topic": "constitution",
+    "skill": "constitution-president",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A President resigns with two years left in the term. Under Article VII, what is the position of the Vice-President?",
+    "stimulus": null,
+    "solution": "Article VII, Section 8 says that in case of the death, permanent disability, removal or resignation of the President, “the Vice-President shall become the President to serve the unexpired term.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VII, Section 8"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Becomes President for the two years left",
+        "visual": null,
+        "correct": true,
+        "rationale": "The Vice-President becomes the President, not just an acting one, and serves the unexpired term."
+      },
+      {
+        "body": "Becomes President for a new term of six years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 gives only the unexpired term, which is two years here."
+      },
+      {
+        "body": "Acts as President until a special election is held",
+        "visual": null,
+        "correct": false,
+        "rationale": "An election follows when both offices are vacant. Here, the Vice-President is still in office."
+      },
+      {
+        "body": "Acts as President until the Congress chooses another",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 does not ask the Congress to choose when there is a Vice-President who can take over."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0023",
+    "topic": "constitution",
+    "skill": "constitution-president",
+    "trap": "martial-law-myth",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The President validly places a province under martial law because of a rebellion. Which statement about its effects is correct under Article VII?",
+    "stimulus": null,
+    "solution": "Article VII, Section 18 says that a state of martial law does not suspend the Constitution or supplant the civil courts or legislative assemblies, “nor automatically suspend the privilege of the writ.” Suspending the privilege is a separate act.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VII, Section 18"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It suspends the operation of the Constitution in the province",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 says that martial law does not suspend the operation of the Constitution."
+      },
+      {
+        "body": "It gives military courts power over civilians even if civil courts are working",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 does not allow this where civil courts are able to function."
+      },
+      {
+        "body": "It does not automatically suspend the privilege of the writ of habeas corpus",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 18 says this directly. Martial law and the suspension of the privilege are two separate acts."
+      },
+      {
+        "body": "It allows the military to replace the local legislative assembly",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 says that martial law does not supplant the functioning of legislative assemblies."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0024",
+    "topic": "constitution",
+    "skill": "constitution-president",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The President signs a treaty with another country. Under Article VII, whose concurrence is needed for the treaty to be valid and effective?",
+    "stimulus": null,
+    "solution": "Article VII, Section 21 says: “No treaty or international agreement shall be valid and effective unless concurred in by at least two-thirds of all the Members of the Senate.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VII, Section 21"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "At least two-thirds of all the Members of the House",
+        "visual": null,
+        "correct": false,
+        "rationale": "The fraction is right, but Section 21 names the Senate, not the House."
+      },
+      {
+        "body": "A majority of all the Members of the Congress",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the vote needed for an amnesty under Section 19, not for a treaty."
+      },
+      {
+        "body": "At least two-thirds of all the Members of the Senate",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 21 gives this role to the Senate alone and counts all its Members."
+      },
+      {
+        "body": "A majority of the Senators who are present",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 21 asks for two-thirds and counts all the Members, not only those present."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0025",
+    "topic": "constitution",
+    "skill": "constitution-courts",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under Article VIII, how many Members make up the Supreme Court, counting the Chief Justice?",
+    "stimulus": null,
+    "solution": "Article VIII, Section 4(1) says that the Supreme Court is composed of “a Chief Justice and fourteen Associate Justices.” That makes 1 + 14 = 15 Members.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VIII, Section 4(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "15",
+        "visual": null,
+        "correct": true,
+        "rationale": "One Chief Justice and fourteen Associate Justices make 15."
+      },
+      {
+        "body": "14",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts only the Associate Justices and leaves out the Chief Justice."
+      },
+      {
+        "body": "9",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nine is the number of Members of each Electoral Tribunal in the Congress."
+      },
+      {
+        "body": "7",
+        "visual": null,
+        "correct": false,
+        "rationale": "Seven is one of the sizes of a division of the Court, not of the whole Court."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0026",
+    "topic": "constitution",
+    "skill": "constitution-courts",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The President chooses a new Supreme Court Justice from the list of the Judicial and Bar Council. Under Article VIII, who must confirm the appointment?",
+    "stimulus": null,
+    "solution": "Article VIII, Section 9 says that Members of the Supreme Court are appointed by the President from a list of at least three nominees for every vacancy, and adds: “Such appointments need no confirmation.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VIII, Section 9"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Commission on Appointments",
+        "visual": null,
+        "correct": false,
+        "rationale": "This body acts on others, such as heads of executive departments, but not on Justices."
+      },
+      {
+        "body": "The Senate, by a two-thirds vote",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Senate votes this way on treaties. It does not confirm Justices."
+      },
+      {
+        "body": "The other Justices, by a majority vote",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not give the sitting Justices a vote on the appointment."
+      },
+      {
+        "body": "No one, because it needs no confirmation",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 9 says that these appointments need no confirmation."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0027",
+    "topic": "constitution",
+    "skill": "constitution-courts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A Justice joins the Supreme Court on her 62nd birthday. If she stays healthy, keeps good behavior and does not resign, for how many years at most may she serve under Article VIII?",
+    "stimulus": null,
+    "solution": "Article VIII, Section 11 says that Members of the Supreme Court hold office during good behavior until “the age of seventy years,” unless they become incapacitated before that. So 70 − 62 = 8 years.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article VIII, Section 11"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes retirement at 65, but Section 11 says seventy."
+      },
+      {
+        "body": "8 years",
+        "visual": null,
+        "correct": true,
+        "rationale": "She may serve until she turns 70, and 70 − 62 = 8."
+      },
+      {
+        "body": "7 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Seven years is the term in the Constitutional Commissions. Justices have an age limit, not a fixed term."
+      },
+      {
+        "body": "13 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes retirement at 75, but Section 11 says seventy."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0028",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": "look-alike-name",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which of these is **not** one of the Constitutional Commissions named in Article IX of the 1987 Constitution?",
+    "stimulus": null,
+    "solution": "Article IX-A, Section 1 names three: “the Civil Service Commission, the Commission on Elections, and the Commission on Audit.” The Commission on Human Rights is an independent office created by Article XIII, Section 17.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-A, Section 1; Article XIII, Section 17"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article IX-A, Section 1 names it as a Constitutional Commission."
+      },
+      {
+        "body": "Commission on Human Rights",
+        "visual": null,
+        "correct": true,
+        "rationale": "The Constitution creates this office in Article XIII. It is not in the list of three in Article IX."
+      },
+      {
+        "body": "Commission on Elections",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article IX-A, Section 1 names it as a Constitutional Commission."
+      },
+      {
+        "body": "Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article IX-A, Section 1 names it as a Constitutional Commission."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0029",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Article IX-B says that merit and fitness for civil service posts shall be determined, as far as practicable, by competitive examination. Which kind of position does it expressly except from this examination rule?",
+    "stimulus": null,
+    "solution": "Article IX-B, Section 2(2) excepts “positions which are policy-determining, primarily confidential, or highly technical” from the rule on competitive examination.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-B, Section 2(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A newly created position",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(2) does not except a position because it is new."
+      },
+      {
+        "body": "A regular clerical position",
+        "visual": null,
+        "correct": false,
+        "rationale": "Clerical work is not among the three exceptions."
+      },
+      {
+        "body": "A position in a regional office",
+        "visual": null,
+        "correct": false,
+        "rationale": "The exceptions depend on the nature of the position, not on where the office is."
+      },
+      {
+        "body": "A primarily confidential position",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is one of the three exceptions, together with policy-determining and highly technical positions."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0030",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Article IX-B says that the civil service covers some corporations. Which corporation does it expressly include?",
+    "stimulus": null,
+    "solution": "Article IX-B, Section 2(1) says that the civil service embraces all branches and agencies of the Government, “including government-owned or controlled corporations with original charters.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-B, Section 2(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A government-owned corporation with an original charter",
+        "visual": null,
+        "correct": true,
+        "rationale": "It meets both parts of the phrase in Section 2(1): government-owned and with an original charter."
+      },
+      {
+        "body": "A private corporation that sells supplies to the government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Selling to the government does not make a corporation government-owned or controlled."
+      },
+      {
+        "body": "A private corporation that holds a government franchise",
+        "visual": null,
+        "correct": false,
+        "rationale": "A franchise is a permission to operate. It does not make the corporation part of the government."
+      },
+      {
+        "body": "A foreign-owned corporation that pays taxes to the government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Paying taxes does not make a corporation government-owned or controlled."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0031",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Mr. Reyes ran for governor and lost. Under Article IX-B, for how long after that election is he barred from being appointed to any office in the Government?",
+    "stimulus": null,
+    "solution": "Article IX-B, Section 6 says that no candidate who has lost in any election shall, “within one year after such election, be appointed to any office in the Government.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-B, Section 6"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Six months",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is shorter than the period in Section 6."
+      },
+      {
+        "body": "Two years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is longer than the period in Section 6."
+      },
+      {
+        "body": "One year",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 6 bars the appointment of a losing candidate within one year after the election."
+      },
+      {
+        "body": "Three years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Three years is the term of a governor, not the length of the ban on a losing candidate."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0032",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A civil service employee joins a candidate’s house-to-house campaign on weekends to ask people for votes. How does Article IX-B treat this?",
+    "stimulus": null,
+    "solution": "Article IX-B, Section 2(4) says: “No officer or employee in the civil service shall engage, directly or indirectly, in any electioneering or partisan political campaign.” It makes no exception for days off.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-B, Section 2(4)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is allowed, because it is done outside office hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(4) has no exception for weekends or time after work."
+      },
+      {
+        "body": "It is allowed, because only officers are covered by the ban",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(4) says “no officer or employee,” so employees are covered too."
+      },
+      {
+        "body": "It is prohibited, because employees may not join a partisan campaign",
+        "visual": null,
+        "correct": true,
+        "rationale": "Asking people to vote for a candidate is electioneering, and Section 2(4) forbids it."
+      },
+      {
+        "body": "It is prohibited only if the employee is paid by the candidate",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(4) does not depend on payment. Unpaid campaigning is also covered."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0033",
+    "topic": "constitution",
+    "skill": "constitution-commissions",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which body does Article IX give the power and duty to examine and settle all accounts of the Government’s revenue, spending and property?",
+    "stimulus": null,
+    "solution": "Article IX-D, Section 2(1) gives the Commission on Audit “the power, authority, and duty to examine, audit, and settle all accounts” on government revenue, receipts, expenditures and property.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article IX-D, Section 2(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Commission on Audit",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 2(1) of Article IX-D gives it this power and duty."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the central personnel agency of the Government. It deals with employees, not accounts."
+      },
+      {
+        "body": "The Commission on Elections",
+        "visual": null,
+        "correct": false,
+        "rationale": "This body enforces the laws on elections, plebiscites and similar votes."
+      },
+      {
+        "body": "The Commission on Appointments",
+        "visual": null,
+        "correct": false,
+        "rationale": "This body acts on certain appointments made by the President. It is under Article VI."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0034",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Under Article XI, when must a public officer or employee submit a sworn declaration of assets, liabilities and net worth?",
+    "stimulus": null,
+    "solution": "Article XI, Section 17 says that a public officer or employee shall submit it “upon assumption of office and as often thereafter as may be required by law.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XI, Section 17"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Upon assuming office, and never again after that",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 also requires later declarations as often as the law says."
+      },
+      {
+        "body": "Upon leaving office, and at no time before that",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 requires the first one upon assumption of office, not at the end."
+      },
+      {
+        "body": "Upon being charged with graft, and only for that case",
+        "visual": null,
+        "correct": false,
+        "rationale": "The duty does not depend on a complaint or a case."
+      },
+      {
+        "body": "Upon assuming office, and as often afterward as the law requires",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 17 states both parts: at the start of service and again as the law requires."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0035",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Article XI, which of these officials may be removed from office by impeachment?",
+    "stimulus": null,
+    "solution": "Article XI, Section 2 lists the President, the Vice-President, Members of the Supreme Court, Members of the Constitutional Commissions, and the Ombudsman. The Commission on Audit is a Constitutional Commission.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XI, Section 2; Article IX-A, Section 1"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A Member of the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "Senators are not in the list. Under Article VI, the Senate itself may expel a Member by a two-thirds vote."
+      },
+      {
+        "body": "A Member of the Commission on Audit",
+        "visual": null,
+        "correct": true,
+        "rationale": "Members of the Constitutional Commissions are in the list, and the Commission on Audit is one of these commissions."
+      },
+      {
+        "body": "A Secretary of a department",
+        "visual": null,
+        "correct": false,
+        "rationale": "Cabinet Secretaries are not in the list. Other officers are removed as provided by law."
+      },
+      {
+        "body": "A governor of a province",
+        "visual": null,
+        "correct": false,
+        "rationale": "Governors are not in the list. Other officers are removed as provided by law, not by impeachment."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0036",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The Senate convicts an official in an impeachment trial for bribery. Which statement about the result is correct under Article XI?",
+    "stimulus": null,
+    "solution": "Article XI, Section 3(7) limits the judgment to removal from office and disqualification from holding any office under the Republic, “but the party convicted shall nevertheless be liable and subject to prosecution, trial, and punishment according to law.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XI, Section 3(7)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The official is removed and can no longer be prosecuted in court",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(7) says the opposite. The convicted party remains subject to prosecution."
+      },
+      {
+        "body": "The official is removed and may still be prosecuted in court",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(7) allows removal and disqualification, and it keeps the official open to a case under the law."
+      },
+      {
+        "body": "The official is removed and sent to prison by the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "The judgment cannot go beyond removal and disqualification. Prison may come only from a court case."
+      },
+      {
+        "body": "The official is fined by the Senate but may stay in office",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(7) does not include a fine, and conviction leads to removal."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0037",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A new law divides one province into two and follows the criteria in the local government code. What else does Article X require before the division can take effect?",
+    "stimulus": null,
+    "solution": "Article X, Section 10 makes the division of a province “subject to approval by a majority of the votes cast in a plebiscite in the political units directly affected.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article X, Section 10"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A majority of the votes cast in a plebiscite held in the whole country",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 limits the plebiscite to the political units directly affected."
+      },
+      {
+        "body": "A majority of all the governors, voting in a national assembly",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 gives the decision to voters, not to governors."
+      },
+      {
+        "body": "A majority of all the Members of the board of the province",
+        "visual": null,
+        "correct": false,
+        "rationale": "A vote of the provincial board does not replace the plebiscite required by Section 10."
+      },
+      {
+        "body": "A majority of the votes cast in a plebiscite in the units directly affected",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 10 asks the people in the political units directly affected to approve the change."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0038",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": "resignation-resets",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A mayor wins three terms in a row and resigns one month before the third term ends. She says she may serve the very next term because her service was interrupted. Is she correct under Article X?",
+    "stimulus": null,
+    "solution": "Article X, Section 8 sets a limit of three consecutive terms for elective local officials, except barangay officials. It adds that voluntary renunciation “shall not be considered as an interruption in the continuity of his service.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article X, Section 8"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because resigning by choice does not interrupt her service",
+        "visual": null,
+        "correct": true,
+        "rationale": "Her third term still counts as a full term, so the next one would be a fourth consecutive term."
+      },
+      {
+        "body": "No, because a mayor may serve only two terms in a row",
+        "visual": null,
+        "correct": false,
+        "rationale": "The conclusion is right but the reason is wrong. Section 8 allows three consecutive terms."
+      },
+      {
+        "body": "Yes, because she did not finish the last month of the term",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 says that giving up the office does not break the continuity, whatever the length of time."
+      },
+      {
+        "body": "Yes, because term limits apply only to national officials",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 sets a term limit for elective local officials, including mayors."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0039",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": "initiative-mix-up",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Under Article XVII, what share of registered voters must sign a petition for the people to propose an amendment to the Constitution directly through initiative?",
+    "stimulus": null,
+    "solution": "Article XVII, Section 2 requires “at least twelve per centum of the total number of registered voters, of which every legislative district must be represented by at least three per centum of the registered voters therein.”",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XVII, Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "At least 10% of all registered voters, with at least 3% in every legislative district",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are the figures in Article VI, Section 32 for initiative on laws, not on the Constitution."
+      },
+      {
+        "body": "At least 3% of all registered voters, with at least 12% in every legislative district",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the two figures."
+      },
+      {
+        "body": "At least 12% of all registered voters, with at least 3% in every legislative district",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both figures match Section 2."
+      },
+      {
+        "body": "At least 20% of all registered voters, with at least 10% in every legislative district",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both figures are higher than what Section 2 requires."
+      }
+    ]
+  },
+  {
+    "slug": "constitution-0040",
+    "topic": "constitution",
+    "skill": "constitution-accountability",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The Congress, by the required vote, proposes an amendment to the 1987 Constitution. Under Article XVII, what makes the amendment valid?",
+    "stimulus": null,
+    "solution": "Article XVII, Section 4 says that the amendment “shall be valid when ratified by a majority of the votes cast in a plebiscite.” The people have the final say.",
+    "source": {
+      "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XVII, Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Approval and signature by the President of the Philippines",
+        "visual": null,
+        "correct": false,
+        "rationale": "The President signs ordinary bills. Section 4 gives the President no such role in amendments."
+      },
+      {
+        "body": "A ruling by the Supreme Court that the amendment is wise",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not require a court ruling to make an amendment valid."
+      },
+      {
+        "body": "Ratification by a majority of the votes cast in a plebiscite",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4 makes the approval of the voters the step that gives the amendment its force."
+      },
+      {
+        "body": "Approval by a majority of all the provincial boards",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 calls for a vote of the people, not of provincial boards."
+      }
+    ]
+  }
+]

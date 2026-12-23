@@ -1141,7 +1141,7 @@
     "stimulus": null,
     "solution": "“Take exception to” is a fixed phrase that means “object to.” Here “exception” does not mean something left out of a rule. The word “to” is a key clue.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "issue",
@@ -1159,7 +1159,7 @@
         "body": "complaint",
         "visual": null,
         "correct": false,
-        "rationale": "The idea is close, but people “make” or “file” a complaint. They do not “take” one to something."
+        "rationale": "The idea is close, but “took complaint to the harsh tone” is not a standard phrase. We would say that they “made a complaint about” the tone."
       },
       {
         "body": "exception",

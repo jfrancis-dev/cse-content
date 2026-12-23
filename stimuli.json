@@ -193,5 +193,366 @@
         "Self-testing has one drawback that keeps people from using it: it feels worse. Learners stumble, leave blanks, and decide that the method is failing. In fact, that struggle is part of what makes it work. Comfort is a poor judge of progress."
       ]
     }
+  },
+  {
+    "id": "dot-and-bars-falling",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at top right, 4 bars. Second figure: dot at top left, 3 bars. Third figure: dot at bottom left, 2 bars.",
+      "figures": [
+        {
+          "dot": "top-right",
+          "bars": 4
+        },
+        {
+          "dot": "top-left",
+          "bars": 3
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-two-cycles",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at bottom right, 2 bars. Second figure: dot at bottom left, 4 bars. Third figure: dot at top left, 2 bars. Fourth figure: dot at top right, 4 bars.",
+      "figures": [
+        {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 4
+        },
+        {
+          "dot": "top-left",
+          "bars": 2
+        },
+        {
+          "dot": "top-right",
+          "bars": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-paired-moves",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at top left, 1 bar. Second figure: dot at top left, 2 bars. Third figure: dot at top right, 3 bars. Fourth figure: dot at top right, 1 bar. Fifth figure: dot at bottom right, 2 bars.",
+      "figures": [
+        {
+          "dot": "top-left",
+          "bars": 1
+        },
+        {
+          "dot": "top-left",
+          "bars": 2
+        },
+        {
+          "dot": "top-right",
+          "bars": 3
+        },
+        {
+          "dot": "top-right",
+          "bars": 1
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "water-meter-readings",
+    "kind": "table",
+    "data": {
+      "caption": "Water meter readings of one household, taken at the end of each month. The meter shows all the water used since it was installed. Practice data, not real figures.",
+      "columns": [
+        "Date",
+        "Reading (cubic meters)"
+      ],
+      "rows": [
+        [
+          "31 January",
+          1240
+        ],
+        [
+          "28 February",
+          1268
+        ],
+        [
+          "31 March",
+          1304
+        ],
+        [
+          "30 April",
+          1336
+        ],
+        [
+          "31 May",
+          1381
+        ],
+        [
+          "30 June",
+          1417
+        ]
+      ]
+    }
+  },
+  {
+    "id": "clinic-patients-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Patients seen at a community clinic in one week. Practice data, not real figures.",
+      "xLabel": "Day",
+      "yLabel": "Number of patients",
+      "unit": "patients",
+      "labels": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "series": [
+        {
+          "name": "Morning",
+          "values": [
+            45,
+            30,
+            35,
+            40,
+            50
+          ]
+        },
+        {
+          "name": "Afternoon",
+          "values": [
+            25,
+            35,
+            25,
+            45,
+            20
+          ]
+        }
+      ],
+      "alt": "Bar chart with two bars for each day. Monday: morning 45, afternoon 25. Tuesday: morning 30, afternoon 35. Wednesday: morning 35, afternoon 25. Thursday: morning 40, afternoon 45. Friday: morning 50, afternoon 20."
+    }
+  },
+  {
+    "id": "seminar-budget-pie",
+    "kind": "chart",
+    "data": {
+      "type": "pie",
+      "caption": "How an office will divide its ₱240,000 seminar budget. Practice data, not real figures.",
+      "xLabel": "Budget item",
+      "yLabel": "Share of the budget",
+      "unit": "%",
+      "labels": [
+        "Meals",
+        "Speakers",
+        "Materials",
+        "Venue",
+        "Transport"
+      ],
+      "series": [
+        {
+          "name": "Share of the budget",
+          "values": [
+            30,
+            25,
+            20,
+            15,
+            10
+          ]
+        }
+      ],
+      "alt": "Pie chart of a ₱240,000 budget. Meals: 30%. Speakers: 25%. Materials: 20%. Venue: 15%. Transport: 10%."
+    }
+  },
+  {
+    "id": "stall-sales-line",
+    "kind": "chart",
+    "data": {
+      "type": "line",
+      "caption": "Monthly sales of two food stalls, in thousand pesos. Practice data, not real figures.",
+      "xLabel": "Month",
+      "yLabel": "Sales (thousand pesos)",
+      "unit": "thousand pesos",
+      "labels": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June"
+      ],
+      "series": [
+        {
+          "name": "Rice stall",
+          "values": [
+            40,
+            50,
+            45,
+            60,
+            75,
+            90
+          ]
+        },
+        {
+          "name": "Noodle stall",
+          "values": [
+            80,
+            75,
+            75,
+            70,
+            60,
+            60
+          ]
+        }
+      ],
+      "alt": "Line chart with two lines, in thousand pesos. January: rice stall 40, noodle stall 80. February: rice stall 50, noodle stall 75. March: rice stall 45, noodle stall 75. April: rice stall 60, noodle stall 70. May: rice stall 75, noodle stall 60. June: rice stall 90, noodle stall 60."
+    }
+  },
+  {
+    "id": "skills-test-centers",
+    "kind": "table",
+    "data": {
+      "caption": "Results of one skills test at four training centers. Practice data, not real figures.",
+      "columns": [
+        "Center",
+        "Took the test",
+        "Passed"
+      ],
+      "rows": [
+        [
+          "North",
+          50,
+          40
+        ],
+        [
+          "South",
+          200,
+          110
+        ],
+        [
+          "East",
+          120,
+          90
+        ],
+        [
+          "West",
+          80,
+          48
+        ]
+      ]
+    }
+  },
+  {
+    "id": "employee-transport",
+    "kind": "table",
+    "data": {
+      "caption": "Main way of going to work of the 240 employees of one company. Each employee gave one answer. Practice data, not real figures.",
+      "columns": [
+        "Main way",
+        "Day shift",
+        "Night shift"
+      ],
+      "rows": [
+        [
+          "Jeepney",
+          60,
+          15
+        ],
+        [
+          "Motorcycle",
+          45,
+          30
+        ],
+        [
+          "Company shuttle",
+          30,
+          36
+        ],
+        [
+          "Walking",
+          15,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "coop-members-change-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Change in a cooperative’s number of members during each year, as a percent of the number at the end of the year before. It had 2,000 members at the end of 2021. Practice data, not real figures.",
+      "xLabel": "Year",
+      "yLabel": "Change from the year before (%)",
+      "unit": "%",
+      "labels": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Change in members",
+          "values": [
+            20,
+            10,
+            -25,
+            10
+          ]
+        }
+      ],
+      "alt": "Bar chart of yearly percent change in members. 2022: up 20%. 2023: up 10%. 2024: down 25%. 2025: up 10%. The bar for 2024 points down, below zero."
+    }
+  },
+  {
+    "id": "parcel-delivery-days",
+    "kind": "table",
+    "data": {
+      "caption": "Number of days that 40 parcels took to arrive. Practice data, not real figures.",
+      "columns": [
+        "Days to arrive",
+        "Number of parcels"
+      ],
+      "rows": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ]
+    }
   }
 ]

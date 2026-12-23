@@ -630,35 +630,35 @@
     "trap": "adjective-adverb",
     "difficulty": 2,
     "language": "en",
-    "stem": "The new machine prints **quiet** and **uses** less paper **than** the old one. Which bold part has an error? If there is none, choose “No error.”",
+    "stem": "The new form is **surprising** easy to fill out, so **most** applicants **finish** it without help. Which bold part has an error? If there is none, choose “No error.”",
     "stimulus": null,
-    "solution": "A word that describes how an action is done must be an adverb. The machine prints “quietly.”",
+    "solution": "A word that describes an adjective must be an adverb. Here the word tells how easy the form is, so it should be “surprisingly easy.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
-        "body": "quiet",
+        "body": "surprising",
         "visual": null,
         "correct": true,
-        "rationale": "The word describes the verb “prints,” so it should be the adverb “quietly.”"
+        "rationale": "The word describes the adjective “easy,” so it should be the adverb “surprisingly.”"
       },
       {
-        "body": "uses",
+        "body": "most",
         "visual": null,
         "correct": false,
-        "rationale": "“Machine” is singular, so “uses” is correct."
+        "rationale": "“Most” correctly comes before the plural noun “applicants.” It means “the majority of.”"
       },
       {
-        "body": "than",
+        "body": "finish",
         "visual": null,
         "correct": false,
-        "rationale": "“Than” correctly completes the comparison that begins with “less.”"
+        "rationale": "“Applicants” is plural, so the plural verb “finish” is correct."
       },
       {
         "body": "No error",
         "visual": null,
         "correct": false,
-        "rationale": "An adjective is used where an adverb is needed."
+        "rationale": "There is an error: an adjective is used where an adverb is needed."
       }
     ]
   },
@@ -751,7 +751,7 @@
     "stimulus": null,
     "solution": "The first “as” needs a second “as” to complete the comparison: “not nearly as crowded on weekdays as the morning bus.” “Than” follows a comparative form, such as “more crowded” or “less crowded.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "nearly",

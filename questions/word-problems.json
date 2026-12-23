@@ -1,0 +1,1562 @@
+[
+  {
+    "slug": "word-problems-0001",
+    "topic": "word-problems",
+    "skill": "problems-number",
+    "trap": "stops-before-change",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Liza buys 3 notebooks at ₱38 each and 4 ballpens at ₱12 each. She pays with a ₱500 bill. How much change should she get?",
+    "stimulus": null,
+    "solution": "Find the total cost first: 3 × 38 + 4 × 12 = 114 + 48 = 162. Then subtract it from the money she paid: 500 − 162 = 338. Her change is ₱338.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱150",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies all 7 items by the sum of the two prices: 7 × 50 = 350, and 500 − 350 = 150. Each price goes only with its own item."
+      },
+      {
+        "body": "₱338",
+        "visual": null,
+        "correct": true,
+        "rationale": "The items cost ₱162 in all, and 500 − 162 = 338."
+      },
+      {
+        "body": "₱386",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away only the notebooks: 500 − 114 = 386. The ballpens must be paid for too."
+      },
+      {
+        "body": "₱162",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total cost of the items, 114 + 48 = 162. The change is what is left of the ₱500."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0002",
+    "topic": "word-problems",
+    "skill": "problems-number",
+    "trap": "consecutive-even",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The sum of three consecutive even numbers is 114. What is the largest of the three numbers?",
+    "stimulus": null,
+    "solution": "The middle number is the average of the three: 114 ÷ 3 = 38. Consecutive even numbers are 2 apart, so the numbers are 36, 38 and 40. Check: 36 + 38 + 40 = 114.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "40",
+        "visual": null,
+        "correct": true,
+        "rationale": "The numbers are 36, 38 and 40, and the largest is 40."
+      },
+      {
+        "body": "38",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the middle number, 114 ÷ 3 = 38. The question asks for the largest."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the smallest of the three numbers, 38 − 2 = 36. The question asks for the largest."
+      },
+      {
+        "body": "39",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses consecutive whole numbers, 37 + 38 + 39 = 114. The numbers must be even, so they are 2 apart."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0003",
+    "topic": "word-problems",
+    "skill": "problems-number",
+    "trap": "two-kinds-of-coins",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A box contains 50 coins. Each coin is either a ₱5 coin or a ₱10 coin, and the total value is ₱370. How many ₱10 coins are in the box?",
+    "stimulus": null,
+    "solution": "Suppose all 50 coins were ₱5 coins. Their value would be 50 × 5 = 250, which is short by 370 − 250 = 120. Changing one ₱5 coin to a ₱10 coin adds ₱5, so 120 ÷ 5 = 24 coins must be ₱10 coins. Check: 24 × 10 + 26 × 5 = 370.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides the ₱120 shortage by 10: 120 ÷ 10 = 12. Each change from a ₱5 coin to a ₱10 coin adds only ₱5."
+      },
+      {
+        "body": "37",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the whole amount as ₱10 coins: 370 ÷ 10 = 37. The box also has ₱5 coins."
+      },
+      {
+        "body": "24",
+        "visual": null,
+        "correct": true,
+        "rationale": "24 × 10 + 26 × 5 = 370, and 24 + 26 = 50 coins."
+      },
+      {
+        "body": "26",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of ₱5 coins, 50 − 24 = 26."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0004",
+    "topic": "word-problems",
+    "skill": "problems-number",
+    "trap": "reversed-digits",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The digits of a two-digit number add up to 12. When the digits are reversed, the new number is 18 more than the original number. What is the original number?",
+    "stimulus": null,
+    "solution": "Let the original number be 10a + b, where a is the tens digit and b is the ones digit. The reversed number is 10b + a. The change is (10b + a) − (10a + b) = 9(b − a) = 18, so b − a = 2. Two digits that add up to 12 and differ by 2 are 5 and 7. The reversed number is larger, so the original has the smaller digit first: 57. Check: 75 − 57 = 18.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the first condition, 4 + 8 = 12. Reversing the digits adds 84 − 48 = 36, not 18."
+      },
+      {
+        "body": "75",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the reversed number. Starting from 75, reversing the digits gives 57, which is 18 less, not 18 more."
+      },
+      {
+        "body": "35",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the second condition, 53 − 35 = 18. Its digits add up to 3 + 5 = 8, not 12."
+      },
+      {
+        "body": "57",
+        "visual": null,
+        "correct": true,
+        "rationale": "5 + 7 = 12, and 75 − 57 = 18, so both conditions are met."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0005",
+    "topic": "word-problems",
+    "skill": "problems-number",
+    "trap": "fraction-of-remainder",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ana spent 1/3 of her allowance on food. She then spent 1/4 of the remaining money on fare. She had ₱600 left. How much was her allowance?",
+    "stimulus": null,
+    "solution": "After food, 2/3 of the allowance remained. She spent 1/4 of that, so she kept 3/4 of it: 3/4 × 2/3 = 1/2 of the allowance. Half of the allowance is ₱600, so the allowance was 600 × 2 = 1,200, or ₱1,200.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱800",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works back only to the money left after food: 600 ÷ 3/4 = 800. The food money must still be added back."
+      },
+      {
+        "body": "₱1,440",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes both fractions from the whole allowance: 1/3 + 1/4 = 7/12, so 5/12 is left, and 600 ÷ 5/12 = 1,440. The 1/4 is only of the remaining money."
+      },
+      {
+        "body": "₱900",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out the fare. It treats ₱600 as the 2/3 left after food: 600 ÷ 2/3 = 900."
+      },
+      {
+        "body": "₱1,200",
+        "visual": null,
+        "correct": true,
+        "rationale": "Food took ₱400 and left ₱800. Fare took 1/4 of ₱800, or ₱200, which left ₱600."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0006",
+    "topic": "word-problems",
+    "skill": "problems-age",
+    "trap": "parts-of-a-sum",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Rico is 3 times as old as his daughter. The sum of their ages is 48 years. How old is Rico?",
+    "stimulus": null,
+    "solution": "Let the daughter’s age be 1 part and Rico’s age be 3 parts, for 4 parts in all. One part is 48 ÷ 4 = 12 years, so Rico is 3 × 12 = 36 years old. Check: 36 + 12 = 48.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "12 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the daughter’s age, 48 ÷ 4 = 12."
+      },
+      {
+        "body": "32 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 48 ÷ 3 = 16 as the daughter’s age and gives Rico the rest: 48 − 16 = 32. But 32 is only 2 times 16."
+      },
+      {
+        "body": "36 years old",
+        "visual": null,
+        "correct": true,
+        "rationale": "36 is 3 times 12, and 36 + 12 = 48."
+      },
+      {
+        "body": "16 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides the sum by 3: 48 ÷ 3 = 16. The sum is made of 4 equal parts, not 3."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0007",
+    "topic": "word-problems",
+    "skill": "problems-age",
+    "trap": "future-and-past",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In 6 years, Nena will be twice as old as she was 5 years ago. How old is Nena now?",
+    "stimulus": null,
+    "solution": "Let x be her age now. In 6 years she will be x + 6, and 5 years ago she was x − 5. So x + 6 = 2(x − 5), which becomes x + 6 = 2x − 10, and x = 16. Check: she will be 16 + 6 = 22, and she was 16 − 5 = 11. Twice 11 is 22.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16 years old",
+        "visual": null,
+        "correct": true,
+        "rationale": "In 6 years she will be 22, and 5 years ago she was 11. Twice 11 is 22."
+      },
+      {
+        "body": "22 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is her age in 6 years, 16 + 6 = 22. The question asks for her age now."
+      },
+      {
+        "body": "6 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles her age now instead of her age 5 years ago: x + 6 = 2x gives x = 6."
+      },
+      {
+        "body": "11 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes from x + 6 = 2x − 5, where the 5 was not doubled. The whole age 5 years ago must be multiplied by 2."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0008",
+    "topic": "word-problems",
+    "skill": "problems-age",
+    "trap": "both-people-age",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mang Ben is 42 years old and his son is 12 years old. In how many years will Mang Ben be exactly 3 times as old as his son?",
+    "stimulus": null,
+    "solution": "In x years, they will be 42 + x and 12 + x. So 42 + x = 3(12 + x), which becomes 42 + x = 36 + 3x. Then 2x = 6 and x = 3. Check: Mang Ben will be 45, his son will be 15, and 3 × 15 = 45.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 years",
+        "visual": null,
+        "correct": true,
+        "rationale": "Mang Ben will be 45 and his son will be 15, and 3 × 15 = 45."
+      },
+      {
+        "body": "15 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the son’s age at that time, 12 + 3 = 15, not the number of years."
+      },
+      {
+        "body": "6 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds 3 × 12 = 36 and takes 42 − 36 = 6 as the answer. That 6 equals 2 times the number of years, so it must still be divided by 2."
+      },
+      {
+        "body": "2 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This keeps Mang Ben at 42. His son would need to be 42 ÷ 3 = 14, and 14 − 12 = 2. But Mang Ben also grows older."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0009",
+    "topic": "word-problems",
+    "skill": "problems-age",
+    "trap": "shift-both-ages",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Carla is 8 years older than Dino. Four years ago, Carla was twice as old as Dino was then. How old is Carla now?",
+    "stimulus": null,
+    "solution": "The difference between their ages is always 8 years. Four years ago Carla was twice as old as Dino, so that difference was equal to Dino’s age then: Dino was 8 and Carla was 16. Now Carla is 16 + 4 = 20. Check: Dino is now 12, and 20 − 12 = 8.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is Carla’s age four years ago, 20 − 4 = 16. The 4 years must be added back."
+      },
+      {
+        "body": "12 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is Dino’s age now, 20 − 8 = 12."
+      },
+      {
+        "body": "24 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares Carla’s age now with Dino’s age four years ago: 24 is twice 12. Both ages must be taken four years ago."
+      },
+      {
+        "body": "20 years old",
+        "visual": null,
+        "correct": true,
+        "rationale": "Four years ago she was 16 and Dino was 8. Now she is 20 and he is 12."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0010",
+    "topic": "word-problems",
+    "skill": "problems-age",
+    "trap": "ratio-changes",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The ages of Aling Rosa and her niece are in the ratio 5 : 2. In 8 years, Aling Rosa will be exactly twice as old as her niece. How old is the niece now?",
+    "stimulus": null,
+    "solution": "Let the ages now be 5k and 2k. In 8 years, 5k + 8 = 2(2k + 8), which becomes 5k + 8 = 4k + 16, so k = 8. The niece is 2 × 8 = 16 years old and Aling Rosa is 5 × 8 = 40. Check: in 8 years they will be 24 and 48.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "24 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the niece’s age in 8 years, 16 + 8 = 24. The question asks for her age now."
+      },
+      {
+        "body": "8 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the value of one part of the ratio. The niece’s age is 2 parts, 2 × 8 = 16."
+      },
+      {
+        "body": "16 years old",
+        "visual": null,
+        "correct": true,
+        "rationale": "The ages now are 40 and 16, in the ratio 5 : 2. In 8 years they will be 48 and 24."
+      },
+      {
+        "body": "40 years old",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is Aling Rosa’s age now, 5 × 8 = 40."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0011",
+    "topic": "word-problems",
+    "skill": "problems-ratio",
+    "trap": "scale-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A cook uses 450 grams of rice for 6 people. Using the same amount per person, how many grams of rice does she need for 10 people?",
+    "stimulus": null,
+    "solution": "Find the amount for one person: 450 ÷ 6 = 75 grams. For 10 people, she needs 75 × 10 = 750 grams.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "750 grams",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each person gets 75 grams, and 75 × 10 = 750."
+      },
+      {
+        "body": "300 grams",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts only the 4 additional people: 75 × 4 = 300. The rice for the first 6 people is also needed."
+      },
+      {
+        "body": "454 grams",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 1 gram for each additional person: 450 + 4 = 454. Each person needs 75 grams."
+      },
+      {
+        "body": "270 grams",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the ratio upside down: 450 × 6/10 = 270. More people need more rice, not less."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0012",
+    "topic": "word-problems",
+    "skill": "problems-ratio",
+    "trap": "smallest-share",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Three siblings share a ₱7,200 repair bill in the ratio 3 : 4 : 5. How much does the sibling with the smallest share pay?",
+    "stimulus": null,
+    "solution": "The ratio has 3 + 4 + 5 = 12 equal parts. One part is 7,200 ÷ 12 = 600, or ₱600. The smallest share is 3 parts: 3 × 600 = 1,800, or ₱1,800.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱3,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the largest share, 5 × 600 = 3,000."
+      },
+      {
+        "body": "₱1,800",
+        "visual": null,
+        "correct": true,
+        "rationale": "The smallest share is 3 of the 12 parts, and 3 × 600 = 1,800."
+      },
+      {
+        "body": "₱600",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the value of one part, 7,200 ÷ 12 = 600. The smallest share is 3 parts."
+      },
+      {
+        "body": "₱2,400",
+        "visual": null,
+        "correct": false,
+        "rationale": "This splits the bill equally: 7,200 ÷ 3 = 2,400. The shares follow the ratio, so they are not equal."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0013",
+    "topic": "word-problems",
+    "skill": "problems-ratio",
+    "trap": "difference-not-total",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "At a seminar, the ratio of men to women is 5 : 3. There are 24 more men than women. How many men and women are there in all?",
+    "stimulus": null,
+    "solution": "The men are 5 parts and the women are 3 parts, so the difference is 5 − 3 = 2 parts. One part is 24 ÷ 2 = 12 people. In all, there are 8 parts: 8 × 12 = 96 people. Check: 60 − 36 = 24.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "96",
+        "visual": null,
+        "correct": true,
+        "rationale": "There are 60 men and 36 women. 60 − 36 = 24, and 60 + 36 = 96."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of women only, 3 × 12 = 36."
+      },
+      {
+        "body": "64",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 24 as the number of women, or 3 parts: 24 ÷ 3 = 8, and 8 × 8 = 64. The 24 is the difference, which is 2 parts."
+      },
+      {
+        "body": "60",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of men only, 5 × 12 = 60."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0014",
+    "topic": "word-problems",
+    "skill": "problems-ratio",
+    "trap": "inverse-as-direct",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Twelve workers can finish a job in 15 days. If all workers work at the same steady rate, how many days will 20 workers need for the same job?",
+    "stimulus": null,
+    "solution": "The job needs 12 × 15 = 180 worker-days, and this amount does not change. With 20 workers, it takes 180 ÷ 20 = 9 days. More workers means fewer days.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "7 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away one day for each of the 8 additional workers: 15 − 8 = 7. The days change by a ratio, not by the same number."
+      },
+      {
+        "body": "6 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by the share of additional workers: 15 × 8/20 = 6. The correct multiplier is 12/20."
+      },
+      {
+        "body": "9 days",
+        "visual": null,
+        "correct": true,
+        "rationale": "The job needs 180 worker-days, and 180 ÷ 20 = 9."
+      },
+      {
+        "body": "25 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses direct proportion: 15 × 20/12 = 25. More workers should need fewer days, not more."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0015",
+    "topic": "word-problems",
+    "skill": "problems-ratio",
+    "trap": "ratio-after-adding",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In an office, the ratio of red folders to blue folders was 3 : 5. After 12 red folders were added, the ratio of red to blue became 3 : 4. No other folders were added or removed. How many blue folders are there?",
+    "stimulus": null,
+    "solution": "Let there be 3k red and 5k blue folders at first. After adding 12 red folders, (3k + 12) : 5k = 3 : 4. Cross-multiply: 4(3k + 12) = 3(5k), so 12k + 48 = 15k and k = 16. There are 5 × 16 = 80 blue folders. Check: 48 + 12 = 60 red folders, and 60 : 80 is 3 : 4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "60",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of red folders after the 12 were added, 48 + 12 = 60."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of red folders before the 12 were added, 3 × 16 = 48."
+      },
+      {
+        "body": "128",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total number of folders at first, 48 + 80 = 128. The question asks only for the blue ones."
+      },
+      {
+        "body": "80",
+        "visual": null,
+        "correct": true,
+        "rationale": "The red folders went from 48 to 60. 48 : 80 is 3 : 5, and 60 : 80 is 3 : 4."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0016",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "discount-vs-price-paid",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A bag has an original price of ₱1,250. It is sold at a discount of 20% of the original price. How much does a customer pay for the bag, with no other charges?",
+    "stimulus": null,
+    "solution": "The discount is 0.20 × 1,250 = 250. The customer pays 1,250 − 250 = 1,000, or ₱1,000.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱250",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the discount itself, 0.20 × 1,250 = 250. It must be taken away from the price."
+      },
+      {
+        "body": "₱1,230",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away 20 pesos instead of 20 percent: 1,250 − 20 = 1,230."
+      },
+      {
+        "body": "₱1,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "The customer pays 80% of the price: 0.80 × 1,250 = 1,000."
+      },
+      {
+        "body": "₱1,500",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the discount to the price: 1,250 + 250 = 1,500. A discount makes the price lower."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0017",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "amount-owed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A borrower takes a loan of ₱15,000 at 4% simple interest per year. He makes no payments until the end of 3 years. How much must he pay in all at that time to clear the loan?",
+    "stimulus": null,
+    "solution": "Simple interest is principal × rate × time: 15,000 × 0.04 × 3 = 1,800. The borrower returns the loan plus the interest: 15,000 + 1,800 = 16,800, or ₱16,800.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱15,600",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the interest for only one year: 15,000 + 600 = 15,600. The loan lasts 3 years."
+      },
+      {
+        "body": "₱1,800",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only the interest, 15,000 × 0.04 × 3 = 1,800. The amount borrowed must also be returned."
+      },
+      {
+        "body": "₱33,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes 4% as 0.4: 15,000 × 0.4 × 3 = 18,000, and 15,000 + 18,000 = 33,000. The correct decimal is 0.04."
+      },
+      {
+        "body": "₱16,800",
+        "visual": null,
+        "correct": true,
+        "rationale": "The interest for 3 years is ₱1,800, and 15,000 + 1,800 = 16,800."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0018",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "adding-discounts",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An electric fan has an original price of ₱2,000. A store takes 20% off the original price, and then takes 10% off the reduced price. What is the final price?",
+    "stimulus": null,
+    "solution": "After the first discount, the price is 0.80 × 2,000 = 1,600. The second discount is taken from ₱1,600, not from ₱2,000: 0.90 × 1,600 = 1,440. The final price is ₱1,440.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱560",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total discount, 400 + 160 = 560, not the final price."
+      },
+      {
+        "body": "₱1,400",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the discounts and takes 30% off the original price: 0.70 × 2,000 = 1,400. The 10% applies only to the reduced price."
+      },
+      {
+        "body": "₱1,440",
+        "visual": null,
+        "correct": true,
+        "rationale": "The price drops to ₱1,600, and then 10% of ₱1,600 is taken off: 1,600 − 160 = 1,440."
+      },
+      {
+        "body": "₱1,760",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the second 10% instead of taking it away: 1,600 + 160 = 1,760."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0019",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "percent-of-wrong-base",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "After a discount of 15% of the original price, a pair of shoes costs ₱680. What was the original price?",
+    "stimulus": null,
+    "solution": "The sale price is 100% − 15% = 85% of the original price. So the original price is 680 ÷ 0.85 = 800, or ₱800. Check: 0.15 × 800 = 120, and 800 − 120 = 680.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱578",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes another 15% off the sale price: 0.85 × 680 = 578. The original price must be higher than ₱680."
+      },
+      {
+        "body": "₱800",
+        "visual": null,
+        "correct": true,
+        "rationale": "15% of ₱800 is ₱120, and 800 − 120 = 680."
+      },
+      {
+        "body": "₱782",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 15% of the sale price: 1.15 × 680 = 782. The 15% was taken from the original price, not from ₱680."
+      },
+      {
+        "body": "₱695",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 15 pesos instead of undoing a 15 percent discount: 680 + 15 = 695."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0020",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "spoiled-goods",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A vendor buys 50 kg of mangoes at ₱84 per kg. Of these, 8 kg spoil and cannot be sold. She sells all the rest at one price per kg and has no other expenses. What price per kg gives her a profit equal to 25% of what she paid for all the mangoes?",
+    "stimulus": null,
+    "solution": "She paid 50 × 84 = 4,200. Her profit should be 0.25 × 4,200 = 1,050, so her sales must total 4,200 + 1,050 = 5,250. She can sell only 50 − 8 = 42 kg. The price per kg is 5,250 ÷ 42 = 125, or ₱125.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱100",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only recovers her cost: 4,200 ÷ 42 = 100. It leaves out the 25% profit."
+      },
+      {
+        "body": "₱125",
+        "visual": null,
+        "correct": true,
+        "rationale": "Selling 42 kg at ₱125 brings in ₱5,250. That is ₱1,050 more than she paid, or 25% of ₱4,200."
+      },
+      {
+        "body": "₱105",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 25% to the buying price per kg: 1.25 × 84 = 105. It ignores the 8 kg that cannot be sold."
+      },
+      {
+        "body": "₱25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only the profit per kg, 1,050 ÷ 42 = 25. The price must also cover what she paid."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0021",
+    "topic": "word-problems",
+    "skill": "problems-percent",
+    "trap": "percents-of-different-groups",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a group of 500 examinees, 60% are women and the rest are men. If 30% of the women and 40% of the men passed, how many examinees passed in all?",
+    "stimulus": null,
+    "solution": "There are 0.60 × 500 = 300 women and 500 − 300 = 200 men. The women who passed number 0.30 × 300 = 90, and the men who passed number 0.40 × 200 = 80. In all, 90 + 80 = 170 passed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "350",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the rates and takes 70% of everyone: 0.70 × 500 = 350. Each rate applies only to its own group."
+      },
+      {
+        "body": "175",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the average of the two rates, 35%, for everyone: 0.35 × 500 = 175. The two groups are not the same size."
+      },
+      {
+        "body": "170",
+        "visual": null,
+        "correct": true,
+        "rationale": "90 women and 80 men passed, and 90 + 80 = 170."
+      },
+      {
+        "body": "180",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the two rates: 0.40 × 300 = 120 and 0.30 × 200 = 60, and 120 + 60 = 180."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0022",
+    "topic": "word-problems",
+    "skill": "problems-work",
+    "trap": "adding-times",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Printer A can finish a print job in 3 hours. Printer B can finish the same job in 6 hours. If both print parts of the job at the same time, each at its own steady rate, how many hours will the job take?",
+    "stimulus": null,
+    "solution": "In 1 hour, Printer A does 1/3 of the job and Printer B does 1/6. Together they do 1/3 + 1/6 = 1/2 of the job in 1 hour, so the whole job takes 2 hours.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4.5 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This averages the two times: 9 ÷ 2 = 4.5. The job must take less than the 3 hours Printer A needs alone."
+      },
+      {
+        "body": "2 hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "In 2 hours, Printer A does 2/3 of the job and Printer B does 1/3, which makes the whole job."
+      },
+      {
+        "body": "3 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the times: 6 − 3 = 3. It is also the time for Printer A alone, so Printer B’s help is not counted."
+      },
+      {
+        "body": "9 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the two times: 3 + 6 = 9. Two printers together must take less time than Printer A alone."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0023",
+    "topic": "word-problems",
+    "skill": "problems-work",
+    "trap": "one-worker-leaves",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ana can encode a set of records alone in 10 hours, and Ben can do it alone in 15 hours. They work together at these steady rates for 3 hours, and then Ben leaves. How many more hours does Ana need to finish the records alone?",
+    "stimulus": null,
+    "solution": "In 1 hour they do 1/10 + 1/15 = 1/6 of the work together. In 3 hours they do 3 × 1/6 = 1/2 of it, so 1/2 is left. Ana does 1/10 each hour, so she needs 1/2 ÷ 1/10 = 5 more hours.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "Half of the work is left after 3 hours, and Ana needs half of her 10 hours to do it."
+      },
+      {
+        "body": "3 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the time if Ben had stayed: 1/2 ÷ 1/6 = 3. Ana works alone after he leaves."
+      },
+      {
+        "body": "7 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only takes the 3 hours from Ana’s time alone: 10 − 3 = 7. It ignores the work that Ben did."
+      },
+      {
+        "body": "8 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total time from the start, 3 + 5 = 8. The question asks only for the time after Ben leaves."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0024",
+    "topic": "word-problems",
+    "skill": "problems-work",
+    "trap": "drain-works-against",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A pipe can fill an empty tank in 4 hours. A drain can empty the full tank in 12 hours. The tank is empty, and both the pipe and the drain are opened at the same time. If both work at steady rates, how many hours will it take to fill the tank?",
+    "stimulus": null,
+    "solution": "Each hour, the pipe fills 1/4 of the tank and the drain empties 1/12 of it. The tank gains 1/4 − 1/12 = 1/6 each hour, so it is full after 6 hours.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "8 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the times: 12 − 4 = 8. The hourly rates must be subtracted, not the hours."
+      },
+      {
+        "body": "6 hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "The tank gains 1/6 of its volume each hour, so it takes 6 hours to fill."
+      },
+      {
+        "body": "3 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the rates: 1/4 + 1/12 = 1/3 of the tank each hour. The drain takes water out, so its rate must be subtracted."
+      },
+      {
+        "body": "16 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the times: 4 + 12 = 16. Times for a pipe and a drain cannot simply be added."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0025",
+    "topic": "word-problems",
+    "skill": "problems-work",
+    "trap": "finding-one-rate",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Jun and Lito together can paint a classroom in 6 days. Jun alone can paint it in 10 days. If each works at his own steady rate, how many days will Lito need to paint it alone?",
+    "stimulus": null,
+    "solution": "Together they paint 1/6 of the classroom each day, and Jun alone paints 1/10. Lito paints the rest: 1/6 − 1/10 = 1/15 of the classroom each day. So he needs 15 days alone.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the times: 10 − 6 = 4. Lito alone must take longer than the 6 days that both need together."
+      },
+      {
+        "body": "16 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the times: 10 + 6 = 16. The daily rates must be compared, not the days."
+      },
+      {
+        "body": "15 days",
+        "visual": null,
+        "correct": true,
+        "rationale": "Lito paints 1/15 each day. Check: 1/10 + 1/15 = 1/6."
+      },
+      {
+        "body": "3.75 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the rates: 1/6 + 1/10 = 4/15, and 15 ÷ 4 = 3.75. Jun’s rate must be subtracted from the rate of both."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0026",
+    "topic": "word-problems",
+    "skill": "problems-work",
+    "trap": "two-changes",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Eight workers, each working 6 hours a day, can build a wall in 12 days. If every worker works at the same steady hourly rate, how many days will 9 workers need to build the same wall if each works 8 hours a day?",
+    "stimulus": null,
+    "solution": "The wall needs 8 × 6 × 12 = 576 worker-hours. Nine workers at 8 hours a day give 9 × 8 = 72 worker-hours each day. The wall takes 576 ÷ 72 = 8 days.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "10 2/3 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adjusts only for the number of workers: 12 × 8/9 = 10 2/3. The longer hours must be counted too."
+      },
+      {
+        "body": "9 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adjusts only for the longer hours: 12 × 6/8 = 9. The additional worker must be counted too."
+      },
+      {
+        "body": "18 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns both ratios upside down: 12 × 9/8 × 8/6 = 18. More workers and longer hours should need fewer days."
+      },
+      {
+        "body": "8 days",
+        "visual": null,
+        "correct": true,
+        "rationale": "The wall needs 576 worker-hours, and 576 ÷ 72 = 8."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0027",
+    "topic": "word-problems",
+    "skill": "problems-motion",
+    "trap": "minutes-as-decimal",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A bus travels 135 km in 2 hours and 15 minutes at a steady speed. What is its speed in kilometers per hour?",
+    "stimulus": null,
+    "solution": "Change the time to hours: 15 minutes is 15/60 = 0.25 hour, so the time is 2.25 hours. Speed is distance divided by time: 135 ÷ 2.25 = 60 kilometers per hour.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "45 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rounds the time up to 3 hours: 135 ÷ 3 = 45. The exact time is 2.25 hours."
+      },
+      {
+        "body": "60 km/h",
+        "visual": null,
+        "correct": true,
+        "rationale": "135 ÷ 2.25 = 60. Check: 2 hours at 60 km/h is 120 km, and 15 minutes adds 15 km."
+      },
+      {
+        "body": "54 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 15 minutes as half an hour: 135 ÷ 2.5 = 54. Fifteen minutes is one-fourth of an hour."
+      },
+      {
+        "body": "67.5 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the 15 minutes: 135 ÷ 2 = 67.5."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0028",
+    "topic": "word-problems",
+    "skill": "problems-motion",
+    "trap": "closing-speed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Two towns are 300 km apart by road. At the same time, a car leaves each town and drives toward the other on that road. One car goes at a steady 50 km/h and the other at a steady 70 km/h. After how many hours will they meet?",
+    "stimulus": null,
+    "solution": "The cars move toward each other, so the distance between them shrinks by 50 + 70 = 120 km each hour. They meet after 300 ÷ 120 = 2.5 hours. Check: 125 + 175 = 300 km.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides by the average speed: 300 ÷ 60 = 5. Both cars close the gap, so their speeds must be added."
+      },
+      {
+        "body": "6 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the slower car: 300 ÷ 50 = 6. The other car also covers part of the road."
+      },
+      {
+        "body": "2.5 hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "In 2.5 hours the cars cover 125 km and 175 km, which add up to 300 km."
+      },
+      {
+        "body": "15 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides by the difference of the speeds: 300 ÷ 20 = 15. That is for one car chasing another in the same direction."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0029",
+    "topic": "word-problems",
+    "skill": "problems-motion",
+    "trap": "head-start",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A jeepney leaves a terminal at 7:00 a.m. and travels at a steady 40 km/h. A car leaves the same terminal at 8:00 a.m. and follows the same route at a steady 60 km/h. At what time will the car catch up with the jeepney?",
+    "stimulus": null,
+    "solution": "By 8:00 a.m. the jeepney is 40 km ahead. The car gains 60 − 40 = 20 km each hour, so it needs 40 ÷ 20 = 2 hours. Two hours after 8:00 a.m. is 10:00 a.m. Check: both will have traveled 120 km.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "8:40 a.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is when the car covers the first 40 km: 40/60 = 2/3 hour, or 40 minutes. The jeepney has moved ahead by then."
+      },
+      {
+        "body": "9:00 a.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds the correct 2 hours but counts from 7:00 a.m. The car starts at 8:00 a.m."
+      },
+      {
+        "body": "10:00 a.m.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The jeepney travels 40 × 3 = 120 km and the car travels 60 × 2 = 120 km by then."
+      },
+      {
+        "body": "8:24 a.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the speeds: 40 ÷ 100 = 0.4 hour, or 24 minutes. Both go in the same direction, so the speeds must be subtracted."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0030",
+    "topic": "word-problems",
+    "skill": "problems-motion",
+    "trap": "average-of-speeds",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Marco drives 120 km to a province at a steady 40 km/h. He returns by the same road at a steady 60 km/h. What is his average speed for the whole drive, not counting the time he stays in the province?",
+    "stimulus": null,
+    "solution": "Average speed is total distance divided by total time. Going takes 120 ÷ 40 = 3 hours and returning takes 120 ÷ 60 = 2 hours. The average speed is 240 ÷ 5 = 48 km/h.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "50 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This averages the two speeds: 100 ÷ 2 = 50. He spends more time at the slower speed, so the average is less than 50."
+      },
+      {
+        "body": "24 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the distance for only one way: 120 ÷ 5 = 24. The 5 hours cover both ways, or 240 km."
+      },
+      {
+        "body": "40 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts 3 hours for each way: 240 ÷ 6 = 40. The return trip takes only 2 hours."
+      },
+      {
+        "body": "48 km/h",
+        "visual": null,
+        "correct": true,
+        "rationale": "He covers 240 km in 5 hours, and 240 ÷ 5 = 48."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0031",
+    "topic": "word-problems",
+    "skill": "problems-motion",
+    "trap": "current-helps-and-slows",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A boat travels 48 km downstream in 3 hours and returns 48 km upstream in 4 hours. The boat’s speed in still water and the speed of the current stay the same. What is the boat’s speed in still water?",
+    "stimulus": null,
+    "solution": "Going downstream, the boat moves at 48 ÷ 3 = 16 km/h, which is its own speed plus the current. Going upstream, it moves at 48 ÷ 4 = 12 km/h, which is its own speed minus the current. Its own speed is halfway between them: (16 + 12) ÷ 2 = 14 km/h. The current is 2 km/h.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "14 km/h",
+        "visual": null,
+        "correct": true,
+        "rationale": "With a current of 2 km/h, the boat goes 16 km/h downstream and 12 km/h upstream."
+      },
+      {
+        "body": "2 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the speed of the current, (16 − 12) ÷ 2 = 2."
+      },
+      {
+        "body": "16 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the speed downstream, 48 ÷ 3 = 16. The current adds to the boat’s own speed there."
+      },
+      {
+        "body": "28 km/h",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the two speeds, 16 + 12 = 28, but does not divide by 2."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0032",
+    "topic": "word-problems",
+    "skill": "problems-average",
+    "trap": "missing-score",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The average of Joy’s five test scores is 84. Four of the scores are 78, 85, 90 and 81. What is the fifth score?",
+    "stimulus": null,
+    "solution": "The five scores must total 5 × 84 = 420. The four known scores total 78 + 85 + 90 + 81 = 334. The fifth score is 420 − 334 = 86.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "84.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 84 as the average of only two numbers, 83.5 and the fifth score: 2 × 84 − 83.5 = 84.5. The 83.5 stands for four scores."
+      },
+      {
+        "body": "83.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the average of the four known scores, 334 ÷ 4 = 83.5."
+      },
+      {
+        "body": "84",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the average. The fifth score would be 84 only if the other four also averaged 84, but they average 83.5."
+      },
+      {
+        "body": "86",
+        "visual": null,
+        "correct": true,
+        "rationale": "The five scores then total 420, and 420 ÷ 5 = 84."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0033",
+    "topic": "word-problems",
+    "skill": "problems-average",
+    "trap": "unequal-groups",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a training course, 20 employees in Group A had an average score of 82, and 30 employees in Group B had an average score of 87. What is the average score of all 50 employees?",
+    "stimulus": null,
+    "solution": "Find the total points of each group: 20 × 82 = 1,640 and 30 × 87 = 2,610. The total is 1,640 + 2,610 = 4,250. Divide by all 50 employees: 4,250 ÷ 50 = 85.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "85",
+        "visual": null,
+        "correct": true,
+        "rationale": "The groups have 4,250 points in all, and 4,250 ÷ 50 = 85."
+      },
+      {
+        "body": "84.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This averages the two group averages: 169 ÷ 2 = 84.5. Group B is larger, so its average must count more."
+      },
+      {
+        "body": "84",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the group sizes: 30 × 82 + 20 × 87 = 4,200, and 4,200 ÷ 50 = 84."
+      },
+      {
+        "body": "87",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the average of the larger group for everyone. The scores of Group A pull the average below 87."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0034",
+    "topic": "word-problems",
+    "skill": "problems-average",
+    "trap": "item-removed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The average weight of 6 boxes is 15 kg. When one box is removed, the average weight of the remaining 5 boxes is 14 kg. What is the weight of the box that was removed?",
+    "stimulus": null,
+    "solution": "The 6 boxes weigh 6 × 15 = 90 kg in all. The remaining 5 boxes weigh 5 × 14 = 70 kg. The removed box weighs 90 − 70 = 20 kg.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16 kg",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the change in the average to the first average: 15 + 1 = 16. The change of 1 kg applies to every remaining box."
+      },
+      {
+        "body": "20 kg",
+        "visual": null,
+        "correct": true,
+        "rationale": "The total weight fell from 90 kg to 70 kg, and 90 − 70 = 20."
+      },
+      {
+        "body": "1 kg",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only the change in the average, 15 − 14 = 1. The totals must be compared."
+      },
+      {
+        "body": "6 kg",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses 6 boxes for both totals: 90 − 84 = 6. Only 5 boxes have the average of 14 kg."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0035",
+    "topic": "word-problems",
+    "skill": "problems-average",
+    "trap": "target-average",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "After 8 quizzes, Paolo’s average score is 76. What must be his average on the next 4 quizzes so that his average for all 12 quizzes is exactly 80?",
+    "stimulus": null,
+    "solution": "For an average of 80 on 12 quizzes, he needs 12 × 80 = 960 points. He already has 8 × 76 = 608 points. He needs 960 − 608 = 352 points from 4 quizzes, and 352 ÷ 4 = 88.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "88",
+        "visual": null,
+        "correct": true,
+        "rationale": "4 × 88 = 352 more points brings his total to 608 + 352 = 960, and 960 ÷ 12 = 80."
+      },
+      {
+        "body": "92",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides the 12 × 4 = 48 points gained over 76 by 4 to get 12, but adds it to 80: 80 + 12 = 92. The 12 must be added to 76."
+      },
+      {
+        "body": "84",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds the number whose average with 76 is 80: (76 + 84) ÷ 2 = 80. The 76 covers 8 quizzes but the new average covers only 4."
+      },
+      {
+        "body": "80",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the target for all 12 quizzes. Averaging 80 on the last 4 would not make up for the lower scores before."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0036",
+    "topic": "word-problems",
+    "skill": "problems-average",
+    "trap": "correcting-a-score",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The average of 10 scores was computed as 72. Later, the clerk found that one score of 58 had been wrongly entered as 85. The other scores were correct. What is the correct average?",
+    "stimulus": null,
+    "solution": "The wrong total was 10 × 72 = 720. It was too high by 85 − 58 = 27, so the correct total is 720 − 27 = 693. The correct average is 693 ÷ 10 = 69.3.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "45",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the whole error from the average: 72 − 27 = 45. The 27 points must be spread over 10 scores."
+      },
+      {
+        "body": "74.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the error instead of taking it away: 72 + 2.7 = 74.7. The score entered was too high, so the average must go down."
+      },
+      {
+        "body": "69",
+        "visual": null,
+        "correct": false,
+        "rationale": "This spreads the error over only the 9 other scores: 27 ÷ 9 = 3, and 72 − 3 = 69. All 10 scores count in the average."
+      },
+      {
+        "body": "69.3",
+        "visual": null,
+        "correct": true,
+        "rationale": "The total drops by 27 points, so the average drops by 2.7: 72 − 2.7 = 69.3."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0037",
+    "topic": "word-problems",
+    "skill": "problems-mixture",
+    "trap": "price-of-a-blend",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A store mixes 5 kg of coffee costing ₱400 per kg with 3 kg of coffee costing ₱480 per kg. What is the cost per kg of the mixture?",
+    "stimulus": null,
+    "solution": "The total cost is 5 × 400 + 3 × 480 = 2,000 + 1,440 = 3,440. The mixture weighs 5 + 3 = 8 kg. The cost per kg is 3,440 ÷ 8 = 430, or ₱430.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱430",
+        "visual": null,
+        "correct": true,
+        "rationale": "The mixture costs ₱3,440 for 8 kg, and 3,440 ÷ 8 = 430."
+      },
+      {
+        "body": "₱440",
+        "visual": null,
+        "correct": false,
+        "rationale": "This averages the two prices: 880 ÷ 2 = 440. There is more of the cheaper coffee, so the cost must be closer to ₱400."
+      },
+      {
+        "body": "₱448",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 3/5 of the ₱80 price difference to ₱400: 400 + 3/5 × 80 = 448. The costlier coffee is 3/8 of the mixture, not 3/5."
+      },
+      {
+        "body": "₱450",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the weights: 3 × 400 + 5 × 480 = 3,600, and 3,600 ÷ 8 = 450."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0038",
+    "topic": "word-problems",
+    "skill": "problems-mixture",
+    "trap": "adding-water",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A janitor has 12 liters of a cleaning solution that is 30% concentrate and 70% water by volume. How many liters of water must he add to make a solution that is 20% concentrate? Assume that volumes simply add up when mixed.",
+    "stimulus": null,
+    "solution": "The solution has 0.30 × 12 = 3.6 liters of concentrate, and adding water does not change this. If 3.6 liters is 20% of the new solution, the new volume is 3.6 ÷ 0.20 = 18 liters. He must add 18 − 12 = 6 liters of water.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "At 20%, 12 liters would hold only 0.20 × 12 = 2.4 liters of concentrate, so there is 3.6 − 2.4 = 1.2 liters extra. This divides that extra by 30% instead of 20%: 1.2 ÷ 0.30 = 4. The new solution must be 20% concentrate."
+      },
+      {
+        "body": "6 liters",
+        "visual": null,
+        "correct": true,
+        "rationale": "The new volume is 18 liters, and 3.6 ÷ 18 = 0.20, or 20% concentrate."
+      },
+      {
+        "body": "1.2 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the 10% difference and multiplies it by the first volume: 0.10 × 12 = 1.2. The new percent is based on the new, larger volume."
+      },
+      {
+        "body": "18 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total volume of the new solution, 3.6 ÷ 0.20 = 18, not the water added."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0039",
+    "topic": "word-problems",
+    "skill": "problems-mixture",
+    "trap": "two-strengths",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "One fruit drink is 20% juice and another is 50% juice, both by volume. How many liters of the 50% drink are needed to make 30 liters of a mixture that is 40% juice? Only these two drinks are used, and volumes simply add up when mixed.",
+    "stimulus": null,
+    "solution": "Let x be the liters of the 50% drink, so 30 − x is the liters of the 20% drink. The juice must total 0.40 × 30 = 12 liters: 0.50x + 0.20(30 − x) = 12. This becomes 0.30x + 6 = 12, so x = 20. Check: 0.50 × 20 + 0.20 × 10 = 12.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses equal amounts, 30 ÷ 2 = 15. Equal amounts would give 35% juice, not 40%."
+      },
+      {
+        "body": "12 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the amount of juice in the mixture, 0.40 × 30 = 12, not the amount of the 50% drink."
+      },
+      {
+        "body": "10 liters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the amount of the 20% drink, 30 − 20 = 10."
+      },
+      {
+        "body": "20 liters",
+        "visual": null,
+        "correct": true,
+        "rationale": "20 liters of the 50% drink has 10 liters of juice, and 10 liters of the 20% drink has 2 liters. That is 12 liters of juice in 30 liters."
+      }
+    ]
+  },
+  {
+    "slug": "word-problems-0040",
+    "topic": "word-problems",
+    "skill": "problems-mixture",
+    "trap": "drain-and-replace",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A 40-liter tank is full of a well-mixed solution that is 25% concentrate and 75% water by volume. A worker drains 8 liters of the solution and refills the tank to 40 liters with pure water. What percent of the new solution is concentrate?",
+    "stimulus": null,
+    "solution": "At first there are 0.25 × 40 = 10 liters of concentrate. The 8 liters drained is also 25% concentrate, so 0.25 × 8 = 2 liters of it are removed, and 10 − 2 = 8 liters remain. The tank again holds 40 liters, so the concentrate is 8/40 = 0.20, or 20%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16 2/3%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides the 8 liters of concentrate left by 48 liters, as if no solution had been drained: 8/48 = 1/6, or 16 2/3%. The tank holds only 40 liters."
+      },
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": true,
+        "rationale": "There are 8 liters of concentrate left in 40 liters, and 8 ÷ 40 = 0.20."
+      },
+      {
+        "body": "5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds that 8/40 = 20% was drained and subtracts: 25 − 20 = 5. The tank loses 20% of its concentrate, not 20 percentage points."
+      },
+      {
+        "body": "17%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the 8 liters from the percent: 25 − 8 = 17. Liters and percent cannot be subtracted from each other."
+      }
+    ]
+  }
+]

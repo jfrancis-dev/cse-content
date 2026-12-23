@@ -123,35 +123,35 @@
     "trap": "misread-only",
     "difficulty": 3,
     "language": "en",
-    "stem": "“Only employees with an ID may enter the building.” Marco entered the building. Therefore:",
+    "stem": "This morning, only people who had an ID with them got into a government building. Marco got into that building this morning. Which conclusion is correct?",
     "stimulus": null,
-    "solution": "“Only A may do B” means “anyone who does B is A.” Read “only” as pointing to the requirement.",
+    "solution": "“Only people with A did B” means “everyone who did B had A.” It does not mean “everyone with A did B.” Marco got in, so he had an ID with him.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
-        "body": "Everyone with an ID entered the building",
+        "body": "Everyone who had an ID with them this morning got into the building",
         "visual": null,
         "correct": false,
-        "rationale": "“Only” sets a requirement for entering. It doesn’t say everyone with an ID actually went in."
+        "rationale": "This reads “only” backwards. Some people with an ID may not have gone to the building at all."
       },
       {
-        "body": "Marco is a manager",
+        "body": "Marco works in the building",
         "visual": null,
         "correct": false,
-        "rationale": "Job titles are never mentioned."
+        "rationale": "The facts mention people with an ID, not workers. Marco could be a visitor."
       },
       {
-        "body": "Marco has an ID",
+        "body": "Marco had an ID with him this morning",
         "visual": null,
         "correct": true,
-        "rationale": "“Only those with an ID may enter” means entering requires an ID. Marco entered, so he has one."
+        "rationale": "Nobody without an ID got in. Marco got in, so he had an ID with him."
       },
       {
-        "body": "It cannot be determined",
+        "body": "Nothing can be concluded about whether Marco had an ID",
         "visual": null,
         "correct": false,
-        "rationale": "It can be: the rule makes an ID necessary to enter, and Marco entered."
+        "rationale": "It can be concluded: only people with an ID got in, and Marco was one of those who got in."
       }
     ]
   },
@@ -320,6 +320,1290 @@
         },
         "correct": false,
         "rationale": "Four bars is right, but the dot stayed at bottom right. It moves every step."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0009",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "reversed-all",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "No contract in a file is handwritten. Every permit in the same file is handwritten. Which statement about the file **must** be true?",
+    "stimulus": null,
+    "solution": "Handwritten documents and contracts are completely separate groups. All the permits sit inside the handwritten group, so permits and contracts are separate too.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Every handwritten document is a permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This flips the second statement. The file could also hold a handwritten letter that is not a permit."
+      },
+      {
+        "body": "Some contracts are permits",
+        "visual": null,
+        "correct": false,
+        "rationale": "This contradicts the facts. Such a document would have to be handwritten and not handwritten."
+      },
+      {
+        "body": "No permit is a contract",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every permit is handwritten, and nothing handwritten is a contract. So a permit can never be a contract."
+      },
+      {
+        "body": "Every document that is not handwritten is a contract",
+        "visual": null,
+        "correct": false,
+        "rationale": "The file could hold a typed letter. The facts only say that contracts are not handwritten."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0010",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "some-becomes-all",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Some of the vendors at a market are farmers. No farmer at the market sells imported fruit. Which statement about the market **must** be true?",
+    "stimulus": null,
+    "solution": "Follow the vendors who are farmers. The second fact applies to them, so there are vendors who do not sell imported fruit. The facts say nothing about vendors who are not farmers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Some vendors do not sell imported fruit",
+        "visual": null,
+        "correct": true,
+        "rationale": "At least one vendor is a farmer, and no farmer sells imported fruit. So at least one vendor does not sell it."
+      },
+      {
+        "body": "No vendor sells imported fruit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes too far. A vendor who is not a farmer might sell imported fruit."
+      },
+      {
+        "body": "Some vendors sell imported fruit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Possible, but not forced. It could be that nobody at the market sells imported fruit."
+      },
+      {
+        "body": "Some farmers are not vendors",
+        "visual": null,
+        "correct": false,
+        "rationale": "Possible, but not forced. Every farmer at the market could also be a vendor."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0011",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "shared-group",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Every intern in an office speaks Ilocano. Some of the Ilocano speakers in the office work in the records section. Which statement is supported by these facts?",
+    "stimulus": null,
+    "solution": "Two groups can both overlap with a third group without touching each other. The Ilocano speakers in the records section may include interns or may not, so test both cases before you conclude.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "At least one intern works in the records section",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Ilocano speakers in that section could all be regular employees who are not interns."
+      },
+      {
+        "body": "No intern works in the records section",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing keeps interns out. One of the Ilocano speakers in that section could be an intern."
+      },
+      {
+        "body": "Everyone in the records section speaks Ilocano",
+        "visual": null,
+        "correct": false,
+        "rationale": "The facts say some Ilocano speakers work there. They do not say that everyone who works there speaks Ilocano."
+      },
+      {
+        "body": "It is not certain whether any intern works in the records section",
+        "visual": null,
+        "correct": true,
+        "rationale": "The Ilocano speakers in the records section could be interns, or they could all be other employees. Both cases fit the facts."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0012",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "half-the-chain",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a library, every book on the Grade 7 reading list is a novel, and every novel has a blue label. The library book “Old Bridge” has no blue label. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Work backward along the chain: reading list → novel → blue label. With no blue label, the book is not a novel. Since it is not a novel, it is not on the reading list.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is a novel, but it is not on the list",
+        "visual": null,
+        "correct": false,
+        "rationale": "If it were a novel, it would have a blue label. It has none."
+      },
+      {
+        "body": "It is not a novel, and it is not on the list",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every novel has a blue label, so this book is not a novel. Every book on the list is a novel, so it is not on the list either."
+      },
+      {
+        "body": "It is on the list, but it is not a novel",
+        "visual": null,
+        "correct": false,
+        "rationale": "Every book on the list is a novel, so this cannot happen."
+      },
+      {
+        "body": "It is not a novel, but it could still be on the list",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first half is right, but the list holds only novels. A book that is not a novel cannot be on it."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0013",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "possible-vs-impossible",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a training course, everyone who finished Module 1 also finished Module 2. Nobody who finished Module 3 finished Module 2. Which statement **cannot** be true?",
+    "stimulus": null,
+    "solution": "Try to build a case for each statement. Three of them can happen without breaking a rule. The person in the remaining one would need to have finished Module 2 and not finished it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Someone finished Module 2 but not Module 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true. The first rule covers people who finished Module 1. It does not say that Module 2 finishers also did Module 1."
+      },
+      {
+        "body": "Someone finished none of the three modules",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true. Neither rule says that a person must finish any module."
+      },
+      {
+        "body": "Everyone who finished Module 2 also finished Module 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true. The facts do not require it, but it breaks neither rule."
+      },
+      {
+        "body": "Someone finished both Module 1 and Module 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "Finishing Module 1 means Module 2 was finished too, but nobody with Module 3 finished Module 2. No such person can exist."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0014",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "missing-existence",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "At a seminar, no participant who arrived late received a certificate. Which added fact is enough to prove that at least one participant did **not** receive a certificate?",
+    "stimulus": null,
+    "solution": "“No late participant received one” does not say that anyone was late. To prove that a person without a certificate exists, you need a fact that puts someone in the late group.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Some participants arrived on time",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says nothing certain about certificates. Everyone may have been on time and received one."
+      },
+      {
+        "body": "Every participant who arrived on time received a certificate",
+        "visual": null,
+        "correct": false,
+        "rationale": "If nobody was late, then everyone received a certificate. This does not prove that anyone went without one."
+      },
+      {
+        "body": "At least one participant arrived late",
+        "visual": null,
+        "correct": true,
+        "rationale": "That participant was late, and no late participant received a certificate. So at least one participant did not receive one."
+      },
+      {
+        "body": "No participant arrived late",
+        "visual": null,
+        "correct": false,
+        "rationale": "Then the rule about late participants covers nobody, and everyone could have received a certificate."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0015",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "missed-reverse-step",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Every time the river rose above the red mark last month, the barangay siren sounded. On 12 June, a day in that month, the siren did not sound at all. Which statement about 12 June **must** be true?",
+    "stimulus": null,
+    "solution": "From “if P then Q” and “not Q,” you may conclude “not P.” Every rise above the mark brought the siren, so no siren means the river did not rise above the mark.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "No rain fell in the barangay",
+        "visual": null,
+        "correct": false,
+        "rationale": "Rain is never mentioned. It could have rained without the river rising above the mark."
+      },
+      {
+        "body": "The river did not rise above the red mark",
+        "visual": null,
+        "correct": true,
+        "rationale": "If it had risen above the mark, the siren would have sounded. The siren did not sound, so the river did not rise above it."
+      },
+      {
+        "body": "The river rose above the red mark, but the siren was broken",
+        "visual": null,
+        "correct": false,
+        "rationale": "The facts say the siren sounded every time the river rose above the mark, so this did not happen."
+      },
+      {
+        "body": "It cannot be determined whether the river rose above the red mark",
+        "visual": null,
+        "correct": false,
+        "rationale": "It can be determined. A rise above the mark always came with the siren, and there was no siren."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0016",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "affirming-consequent",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "On every day last week that Aling Rosa sold bibingka, she opened her stall before 6:00 a.m. On Wednesday of that week, she opened before 6:00 a.m. What can be concluded about that Wednesday?",
+    "stimulus": null,
+    "solution": "The fact runs one way: bibingka day → early opening. An early opening may have another reason, so it does not prove that she sold bibingka. This trap is called affirming the consequent.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The facts do not show whether she sold bibingka",
+        "visual": null,
+        "correct": true,
+        "rationale": "Bibingka days always had an early opening, but an early opening could also happen on a day without bibingka."
+      },
+      {
+        "body": "She sold bibingka",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the fact backward. She may have opened early for some other reason."
+      },
+      {
+        "body": "She did not sell bibingka",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing rules it out. An early opening fits a bibingka day perfectly well."
+      },
+      {
+        "body": "She sold bibingka, but she had none left by 6:00 a.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The facts do not show that she sold any, and they never mention when it ran out."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0017",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "half-the-chain",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "These facts are about last Monday. If Karen was on duty, then Lito was on duty. If Lito was on duty, then Mara was not on duty. Mara was on duty. Who among Karen and Lito was on duty?",
+    "stimulus": null,
+    "solution": "Start with the certain fact and work backward. Mara on duty → Lito not on duty → Karen not on duty. Each step uses “not Q, so not P.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Lito only",
+        "visual": null,
+        "correct": false,
+        "rationale": "If Lito was on duty, Mara was not. But Mara was on duty."
+      },
+      {
+        "body": "Karen only",
+        "visual": null,
+        "correct": false,
+        "rationale": "If Karen was on duty, Lito had to be on duty as well. She could not be on duty without him."
+      },
+      {
+        "body": "Neither Karen nor Lito",
+        "visual": null,
+        "correct": true,
+        "rationale": "Lito on duty would mean Mara was off, but she was on duty. So Lito was off. Karen on duty would mean Lito was on, so she was off too."
+      },
+      {
+        "body": "Lito was not on duty, but Karen’s case cannot be determined",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops one step early. Since Lito was off, the first fact shows that Karen was off too."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0018",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "reversed-condition",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“If a form in yesterday’s batch was unsigned, it was returned.” Which statement about the batch says exactly the same thing?",
+    "stimulus": null,
+    "solution": "“If P then Q” always has the same meaning as “if not Q then not P.” Switch the two parts **and** make both opposite. Doing only one of these changes the meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "If a form was not returned, it was signed",
+        "visual": null,
+        "correct": true,
+        "rationale": "This switches the parts and makes both opposite. In both sentences, the one case ruled out is an unsigned form that was not returned."
+      },
+      {
+        "body": "If a form was returned, it was unsigned",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only switches the parts. A signed form could have been returned for another reason, such as a wrong date."
+      },
+      {
+        "body": "If a form was not returned, it was unsigned",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the parts but makes only one of them opposite. The original says every unsigned form was returned, so a form that was not returned cannot be unsigned."
+      },
+      {
+        "body": "Every form was returned, whether it was signed or not",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes too far. The original says only that the unsigned forms were returned. It says nothing about the signed ones."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0019",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "reversed-all",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Every person who boarded a ferry one morning had a ticket. Ana and Ben were both waiting at the pier that morning. Ana had a ticket, but Ben did not. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "“Every person who boarded had a ticket” does not mean that everyone who had a ticket boarded. It does mean that anyone without a ticket did not board.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ana boarded the ferry",
+        "visual": null,
+        "correct": false,
+        "rationale": "Everyone who boarded had a ticket, but having a ticket does not prove that Ana boarded. Ana could have stayed at the pier."
+      },
+      {
+        "body": "Ana did not board the ferry",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing shows this. Ana had a ticket, so she could have boarded."
+      },
+      {
+        "body": "Everyone who had a ticket boarded the ferry",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the first fact backward. Some people with tickets could have stayed at the pier."
+      },
+      {
+        "body": "Ben did not board the ferry",
+        "visual": null,
+        "correct": true,
+        "rationale": "Everyone who boarded had a ticket. Ben had no ticket, so Ben did not board."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0020",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "or-means-one",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "On Saturday, at least one of two clerks, Gina and Hector, reported for work. If Gina reported, the counter opened. If Hector reported, the counter opened. Which statement about Saturday **must** be true?",
+    "stimulus": null,
+    "solution": "Test the three possible cases: only Gina, only Hector, or both. A statement must be true only if it holds in all three.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Exactly one of the clerks reported",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At least one” leaves room for both of them to report."
+      },
+      {
+        "body": "The counter opened",
+        "visual": null,
+        "correct": true,
+        "rationale": "At least one clerk reported, and either one reporting means that the counter opened. It holds in every case."
+      },
+      {
+        "body": "Gina reported",
+        "visual": null,
+        "correct": false,
+        "rationale": "Hector could have been the only one who reported."
+      },
+      {
+        "body": "If the counter opened, both clerks reported",
+        "visual": null,
+        "correct": false,
+        "rationale": "The counter would also open if just one of them reported."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0021",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "checks-the-wrong-case",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A clerk claims, “If an envelope in this set is red, it contains a receipt.” There are four envelopes:\n\n**Envelope 1** is red. Its contents are unknown.\n\n**Envelope 2** is blue. Its contents are unknown.\n\n**Envelope 3** contains a receipt. Its color is unknown.\n\n**Envelope 4** contains no receipt. Its color is unknown.\n\nWhich envelopes must be checked, and no others, to find out for certain whether the claim is true?",
+    "stimulus": null,
+    "solution": "Only one thing can make the claim false: a red envelope with no receipt. Check just the envelopes that could turn out to be that.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Envelope 1 only",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misses Envelope 4. It has no receipt, so if it is red, the claim is false."
+      },
+      {
+        "body": "Envelopes 1 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "Envelope 3 has a receipt, so it fits the claim whatever its color is. Envelope 4 is the one that could break it."
+      },
+      {
+        "body": "Envelopes 1, 2 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "Envelope 2 does not need checking. It is blue, and the claim is only about red envelopes."
+      },
+      {
+        "body": "Envelopes 1 and 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "Envelope 1 might have no receipt, and Envelope 4 might be red. Either one would make the claim false. Envelopes 2 and 3 cannot."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0022",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "moves-one-letter-only",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which pair of letters comes next?\n\n**AZ, BY, CX, ___**",
+    "stimulus": null,
+    "solution": "Follow the first letters and the second letters separately. The first letters go forward (A, B, C), and the second letters go backward (Z, Y, X).",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "DY",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the second letter went forward from X to Y. It has been moving backward."
+      },
+      {
+        "body": "DX",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the second letter stayed at X. It moves back one letter each time."
+      },
+      {
+        "body": "DW",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first letter moves forward from C to D. The second letter moves back from X to W."
+      },
+      {
+        "body": "EW",
+        "visual": null,
+        "correct": false,
+        "rationale": "The second letter is right, but the first letter skipped D."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0023",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "two-mixed-series",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What letter comes next?\n\n**A, M, C, N, E, O, ___**",
+    "stimulus": null,
+    "solution": "The letters jump up and down, which often means that two series are mixed. Read every other letter: A, C, E, ___ and M, N, O. The blank belongs to the first series.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "P",
+        "visual": null,
+        "correct": false,
+        "rationale": "P continues M, N, O, but the next turn belongs to the series A, C, E."
+      },
+      {
+        "body": "G",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first, third and fifth letters are A, C and E. They skip one letter each time, so G is next."
+      },
+      {
+        "body": "F",
+        "visual": null,
+        "correct": false,
+        "rationale": "F comes right after E. The series A, C, E skips one letter each time."
+      },
+      {
+        "body": "Q",
+        "visual": null,
+        "correct": false,
+        "rationale": "Q skips one letter after O. That uses the step of the first series on a letter from the second."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0024",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "overlapping-groups",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which group of letters comes next?\n\n**ABD, DEG, GHJ, ___**",
+    "stimulus": null,
+    "solution": "Look inside each group, and then look at how one group leads to the next. Inside each group, the steps are +1 and +2. Each group starts with the last letter of the group before it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "JKM",
+        "visual": null,
+        "correct": true,
+        "rationale": "GHJ ends in J, so the next group starts with J. Then J + 1 is K, and K + 2 is M."
+      },
+      {
+        "body": "JKL",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first two letters are right, but the last step is +2, not +1. After K, skip L and use M."
+      },
+      {
+        "body": "KLN",
+        "visual": null,
+        "correct": false,
+        "rationale": "The steps inside the group are right, but the group must start with J, the last letter of GHJ."
+      },
+      {
+        "body": "JLM",
+        "visual": null,
+        "correct": false,
+        "rationale": "The steps are in the wrong order. Each group goes +1 and then +2, not +2 and then +1."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0025",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "ignores-letter-after-blank",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Find the missing letter.\n\n**C, D, G, ___, S**",
+    "stimulus": null,
+    "solution": "Change the letters to numbers (A = 1, B = 2, and so on): 3, 4, 7, ___, 19. The gaps are 1, 3, 5 and 7. So the missing number is 7 + 5 = 12, which is L, and 12 + 7 = 19, which is S.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "K",
+        "visual": null,
+        "correct": false,
+        "rationale": "K comes from adding the two numbers before it: 4 + 7 = 11. That rule then gives 7 + 11 = 18, which is R, but the series has S."
+      },
+      {
+        "body": "J",
+        "visual": null,
+        "correct": false,
+        "rationale": "J repeats the gap of 3. The gaps grow by 2 each time, so the next one is 5."
+      },
+      {
+        "body": "L",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gaps grow by 2 each time: +1, +3, +5, +7. G + 5 is L, and L + 7 is S."
+      },
+      {
+        "body": "M",
+        "visual": null,
+        "correct": false,
+        "rationale": "M is halfway between G and S, but that makes the gaps 1, 3, 6 and 6. They do not follow one steady rule."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0026",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In a code, **BOAT** is written as **DQCV**. Using the same rule, how is **LAMP** written?",
+    "stimulus": null,
+    "solution": "Compare one letter at a time: B → D, O → Q, A → C, T → V. Each letter moves 2 places forward in the alphabet.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "NCOR",
+        "visual": null,
+        "correct": true,
+        "rationale": "Moving 2 places forward, L → N, A → C, M → O and P → R."
+      },
+      {
+        "body": "MBNQ",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves each letter only 1 place forward. In the example, B becomes D, which is 2 places."
+      },
+      {
+        "body": "JYKN",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves each letter 2 places backward. The code moves forward."
+      },
+      {
+        "body": "NCOQ",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first three letters are right, but P moved only 1 place. Two places after P is R."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0027",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "encodes-instead-of-decoding",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a code, **RICE** is written as **SJDF**. Using the same rule, which word is written as **GJTI**?",
+    "stimulus": null,
+    "solution": "RICE → SJDF moves each letter 1 place forward. You are given the code and need the word, so go the other way: move each letter 1 place back.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "HKUJ",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves each letter forward again, which puts the code into code. To find the word, move back."
+      },
+      {
+        "body": "FIST",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first three letters are right, but the code ends in I. One place before I is H, not T."
+      },
+      {
+        "body": "DISH",
+        "visual": null,
+        "correct": false,
+        "rationale": "The last three letters are right, but one place before G is F, not D."
+      },
+      {
+        "body": "FISH",
+        "visual": null,
+        "correct": true,
+        "rationale": "Moving 1 place back, G → F, J → I, T → S and I → H."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0028",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "shift-instead-of-mirror",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a code, **DESK** is written as **WVHP**. Using the same rule, how is **FILE** written?",
+    "stimulus": null,
+    "solution": "The letters do not all move the same number of places, so look for a mirror. A pairs with Z, B with Y, C with X, and so on. The position numbers of each pair add up to 27: D (4) and W (23), E (5) and V (22).",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "VORU",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are the right partners, but in reverse order. In the example, the code for D stays first."
+      },
+      {
+        "body": "UROV",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each letter trades with its partner from the other end of the alphabet: F ↔ U, I ↔ R, L ↔ O and E ↔ V."
+      },
+      {
+        "body": "YBEX",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves every letter 19 places forward, which works for D → W but not for E → V."
+      },
+      {
+        "body": "UROW",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first three letters are right, but E pairs with V, as the code for DESK shows. W is the partner of D."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0029",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "same-shift-for-all",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a code, **CARD** is written as **DCUH**. Using the same rule, how is **MILK** written?",
+    "stimulus": null,
+    "solution": "Count the move for each position: C → D is 1, A → C is 2, R → U is 3 and D → H is 4. The move grows by 1 with each letter.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "NJML",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves every letter 1 place forward. Only the first letter moves 1 place."
+      },
+      {
+        "body": "QLNL",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the moves in reverse: 4, 3, 2, 1. The first letter moves 1 place, as C → D shows."
+      },
+      {
+        "body": "NKON",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first three letters are right, but the last letter moves 4 places. K + 4 is O, not N."
+      },
+      {
+        "body": "NKOO",
+        "visual": null,
+        "correct": true,
+        "rationale": "M + 1 is N, I + 2 is K, L + 3 is O and K + 4 is O."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0030",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "stops-at-shared-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a code, each word always has the same code word, and different words have different code words. The code words may be in any order.\n\n“bring fresh water” is **mi ta so**\n\n“water is life” is **ru so le**\n\n“fresh fish is here” is **po ru ta ne**\n\nWhat is the code word for “life”?",
+    "stimulus": null,
+    "solution": "Find the words that two sentences share. “Water” is in the first two, and so is “so.” “Is” is in the last two, and so is “ru.” In “water is life,” that leaves “le” for “life.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "so",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So” is in the first and second sentences. The word they share is “water.”"
+      },
+      {
+        "body": "ru",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Ru” is in the second and third sentences. The word they share is “is.”"
+      },
+      {
+        "body": "le",
+        "visual": null,
+        "correct": true,
+        "rationale": "In the second sentence, “so” is “water” and “ru” is “is.” The only code word left is “le.”"
+      },
+      {
+        "body": "ta",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Ta” is not in the code for “water is life.” It is in the first and third sentences, which share “fresh.”"
+      }
+    ]
+  },
+  {
+    "slug": "logic-0031",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "counts-from-wrong-end",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Ana is taller than Bea. Carlo is taller than Ana. Dino is shorter than Bea. Who is the **second shortest** of the four?",
+    "stimulus": null,
+    "solution": "Put all four in one line from tallest to shortest: Carlo, Ana, Bea, Dino. Then count from the short end.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ana",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ana is the second tallest. The question counts from the short end."
+      },
+      {
+        "body": "Bea",
+        "visual": null,
+        "correct": true,
+        "rationale": "From shortest to tallest, the order is Dino, Bea, Ana, Carlo. Bea is second."
+      },
+      {
+        "body": "Dino",
+        "visual": null,
+        "correct": false,
+        "rationale": "Dino is the shortest. Bea is taller than he is."
+      },
+      {
+        "body": "Carlo",
+        "visual": null,
+        "correct": false,
+        "rationale": "Carlo is the tallest. He is taller than Ana, and Ana is taller than the other two."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0032",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "guessing-an-open-place",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Five runners finished a race with no ties. Uly finished before Ramon. Ramon finished before Sol and before Vic. Sol finished before Tina. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Write what is fixed: Uly, Ramon, and then the other three. Sol is ahead of Tina, but Vic may be third, fourth or fifth. Only the first two places are certain.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ramon finished second",
+        "visual": null,
+        "correct": true,
+        "rationale": "Uly finished before him, and Sol, Vic and Tina all finished after him. Exactly one runner was ahead of him."
+      },
+      {
+        "body": "Sol finished third",
+        "visual": null,
+        "correct": false,
+        "rationale": "Vic could have finished third, with Sol fourth."
+      },
+      {
+        "body": "Tina finished fifth",
+        "visual": null,
+        "correct": false,
+        "rationale": "Tina finished after Sol, but Vic could have finished after Tina."
+      },
+      {
+        "body": "Vic finished after Sol",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both finished after Ramon, but nothing compares the two. Vic could have finished before Sol."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0033",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "opposite-vs-beside",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Six people sit in six evenly spaced seats around a round table, one in each seat. Jun sits directly opposite Kiko. Lea sits beside Jun. Mia sits directly opposite Lea. Nilo sits beside Kiko. Omar takes the last seat. Who sits beside **both** Jun and Mia?",
+    "stimulus": null,
+    "solution": "Draw six seats in a circle and number them 1 to 6. Put Jun in seat 1, Kiko in 4, Lea in 2 and Mia in 5. Seats 3 and 6 are left. Nilo must be in 3 to be beside Kiko, so Omar is in 6. Putting Lea on the other side of Jun gives the mirror image and the same answer.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nilo",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nilo sits between Lea and Kiko. He is directly opposite Omar."
+      },
+      {
+        "body": "Lea",
+        "visual": null,
+        "correct": false,
+        "rationale": "Lea is beside Jun, but she is directly opposite Mia."
+      },
+      {
+        "body": "Omar",
+        "visual": null,
+        "correct": true,
+        "rationale": "Jun is in seat 1 and Mia is in seat 5. Omar is in seat 6, between them."
+      },
+      {
+        "body": "Kiko",
+        "visual": null,
+        "correct": false,
+        "rationale": "Kiko is beside Mia, but he is directly opposite Jun."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0034",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "ignores-later-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An office will hold four training sessions, one each day from Monday to Thursday: Budget, Ethics, Filing and Safety. Budget is on the day right after Filing. Safety is not on Monday or Thursday. Ethics is on an earlier day than Safety. Which session is on **Wednesday**?",
+    "stimulus": null,
+    "solution": "Safety is on Tuesday or Wednesday. If it were on Wednesday, Ethics would take Monday or Tuesday, and Filing and Budget could not be on two days in a row. So Safety is on Tuesday, Ethics is on Monday, and Filing and Budget fill Wednesday and Thursday.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Filing",
+        "visual": null,
+        "correct": true,
+        "rationale": "The only order that works is Ethics, Safety, Filing, Budget. Filing is on Wednesday."
+      },
+      {
+        "body": "Safety",
+        "visual": null,
+        "correct": false,
+        "rationale": "With Safety on Wednesday and Ethics before it, Filing and Budget would not be on days in a row."
+      },
+      {
+        "body": "Budget",
+        "visual": null,
+        "correct": false,
+        "rationale": "Filing would then be on Tuesday. Safety could not be on Monday or Thursday, so it would have no day left."
+      },
+      {
+        "body": "Ethics",
+        "visual": null,
+        "correct": false,
+        "rationale": "Safety would then have to be on Thursday to come after Ethics, but it is not on Thursday."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0035",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "right-person-wrong-place",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Nora, Owen and Pia have different jobs: one is a clerk, one is a driver and one is a nurse. Each comes from a different province: Aklan, Bohol or Cavite.\n\nThe driver is from Bohol. Pia is not the driver, and she is not from Cavite. Owen is not from Bohol, and he is not the clerk.\n\nWho is the clerk, and where is the clerk from?",
+    "stimulus": null,
+    "solution": "Make a small table. Pia is not the driver, so she is not from Bohol. She is not from Cavite either, so she is from Aklan. Owen is not from Bohol, so he is from Cavite. That leaves Bohol and the driver’s job for Nora. Owen is not the clerk, so he is the nurse and Pia is the clerk.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Pia, from Bohol",
+        "visual": null,
+        "correct": false,
+        "rationale": "The clerk is Pia, but the person from Bohol is the driver, and she is not the driver."
+      },
+      {
+        "body": "Nora, from Bohol",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nora is from Bohol, but that makes her the driver, not the clerk."
+      },
+      {
+        "body": "Owen, from Cavite",
+        "visual": null,
+        "correct": false,
+        "rationale": "Owen is from Cavite, but the clues say that he is not the clerk."
+      },
+      {
+        "body": "Pia, from Aklan",
+        "visual": null,
+        "correct": true,
+        "rationale": "Nora is the driver and Owen is the nurse, so Pia is the clerk. She is not from Bohol or Cavite, so she is from Aklan."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0036",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "possible-vs-impossible",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A building has five floors, numbered 1 to 5 from the bottom. Each floor has one office: Audit, Cashier, Legal, Records or Training. Legal is on the floor just above Records. Records is on a higher floor than Cashier. Audit is not on the first or fifth floor. Which statement **cannot** be true?",
+    "stimulus": null,
+    "solution": "Records and Legal move together, with Cashier somewhere below them. Test each option by trying to fill all five floors. If one full arrangement works, the statement can be true.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Cashier is on the third floor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true: Training 1, Audit 2, Cashier 3, Records 4, Legal 5."
+      },
+      {
+        "body": "Training is on the fourth floor",
+        "visual": null,
+        "correct": true,
+        "rationale": "Legal and Records would then need floors 3 and 2, with Cashier on 1. Only floor 5 would be left for Audit, which is not allowed."
+      },
+      {
+        "body": "Audit is on the second floor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true: Cashier 1, Audit 2, Records 3, Legal 4, Training 5."
+      },
+      {
+        "body": "Records is on the second floor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This can be true: Cashier 1, Records 2, Legal 3, Audit 4, Training 5."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0037",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "counts-one-twice",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "People are standing in one straight line at a payment counter. Paulo is 8th from the front and 15th from the back. How many people are in the line?",
+    "stimulus": null,
+    "solution": "Add the two positions, and then subtract 1 because Paulo is counted from both ends.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "23",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 8 + 15, which counts Paulo twice."
+      },
+      {
+        "body": "21",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the 7 people ahead and the 14 behind, but leaves out Paulo."
+      },
+      {
+        "body": "24",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 1 to 8 + 15. Paulo is already counted twice, so subtract 1 instead."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": true,
+        "rationale": "There are 7 people ahead of Paulo and 14 behind him. With Paulo, that is 7 + 14 + 1 = 22."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0038",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "wrong-direction",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-falling",
+    "solution": "Follow the dot and the bars separately. The dot goes top right, top left, bottom left, so it moves counterclockwise. The bars go 4, 3, 2, so one is removed each time.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dot at top left, 1 bar",
+        "visual": {
+          "dot": "top-left",
+          "bars": 1
+        },
+        "correct": false,
+        "rationale": "One bar is right, but the dot went back up to top left. Counterclockwise from bottom left is bottom right."
+      },
+      {
+        "body": "Dot at bottom right, 3 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 3
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but the bars went up from 2 to 3. They have been going down."
+      },
+      {
+        "body": "Dot at bottom right, 1 bar",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 1
+        },
+        "correct": true,
+        "rationale": "Counterclockwise from bottom left is bottom right. One bar fewer than 2 is 1."
+      },
+      {
+        "body": "Dot at bottom left, 1 bar",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 1
+        },
+        "correct": false,
+        "rationale": "One bar is right, but the dot stayed at bottom left. It moves to a new corner every time."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0039",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "one-feature-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-two-cycles",
+    "solution": "Follow the dot and the bars separately. The dot moves one corner clockwise each time. The bars take turns: 2, 4, 2, 4. The dot has now used all four corners, so it returns to where it started.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dot at bottom right, 4 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but the bars stayed at 4. They change every time: 2, 4, 2, 4."
+      },
+      {
+        "body": "Dot at bottom right, 2 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        "correct": true,
+        "rationale": "Clockwise from top right is bottom right. After 4 bars, the number goes back to 2."
+      },
+      {
+        "body": "Dot at top left, 2 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but the dot moved back to top left. It has been going clockwise, so bottom right is next."
+      },
+      {
+        "body": "Dot at bottom left, 2 bars",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but the dot jumped across to bottom left. It moves only one corner each time."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0040",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "moves-every-time",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-paired-moves",
+    "solution": "Follow the dot and the bars separately. The dot stays in each corner for two figures and then moves clockwise. The bars repeat 1, 2, 3. The two patterns have different lengths, so check each one by itself.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dot at bottom right, 3 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 3
+        },
+        "correct": true,
+        "rationale": "The dot has been at bottom right only once, so it stays for a second figure. The bars go 1, 2, 3, 1, 2, so 3 is next."
+      },
+      {
+        "body": "Dot at bottom left, 3 bars",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 3
+        },
+        "correct": false,
+        "rationale": "Three bars is right, but the dot moved too soon. It stays in each corner for two figures."
+      },
+      {
+        "body": "Dot at bottom right, 1 bar",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 1
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but 1 skips a step. The bars repeat 1, 2, 3, so 3 comes after 2."
+      },
+      {
+        "body": "Dot at bottom left, 1 bar",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 1
+        },
+        "correct": false,
+        "rationale": "Both parts are one step too early. The dot stays at bottom right once more, and the bars go to 3 before 1."
       }
     ]
   }

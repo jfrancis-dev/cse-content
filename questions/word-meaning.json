@@ -1451,15 +1451,15 @@
     "language": "en",
     "stem": "Which word expresses the **strongest** dislike?",
     "stimulus": null,
-    "solution": "Arrange the words by strength. Distaste, disapproval and displeasure can all be mild. Loathing is intense hatred or disgust.",
+    "solution": "Arrange the words by strength. Disapproval and displeasure can both be mild, and reluctance is only unwillingness. Loathing is intense hatred or disgust.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
-        "body": "Distaste",
+        "body": "Reluctance",
         "visual": null,
         "correct": false,
-        "rationale": "This is a mild feeling of dislike."
+        "rationale": "This means not being willing or eager to do something. A person can be reluctant without any strong dislike."
       },
       {
         "body": "Loathing",
@@ -1556,6 +1556,2346 @@
         "visual": null,
         "correct": false,
         "rationale": "This describes a gentle, quiet voice, not a refusal to answer."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0041",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "related-idea",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The records officer is **meticulous**. She checks every date twice and has never misfiled a folder. What does **meticulous** mean?",
+    "stimulus": null,
+    "solution": "The second sentence shows what the word means. Someone who checks every date twice and never misfiles a folder pays close attention to small things.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Quick to finish every task",
+        "visual": null,
+        "correct": false,
+        "rationale": "Checking everything twice takes more time, not less. The sentence says nothing about speed."
+      },
+      {
+        "body": "Very careful about details",
+        "visual": null,
+        "correct": true,
+        "rationale": "Checking every date twice shows close attention to small things."
+      },
+      {
+        "body": "Strict with other workers",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence is about how she handles records, not how she treats people."
+      },
+      {
+        "body": "Proud of her own work",
+        "visual": null,
+        "correct": false,
+        "rationale": "She may be proud, but the clue describes her careful checking, not her feelings."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0042",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "topic-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The savings account had been **dormant** for five years: no deposits, no withdrawals, not even a balance inquiry. What does **dormant** mean?",
+    "stimulus": null,
+    "solution": "The words after the colon explain the word. An account with no deposits, withdrawals or inquiries is one that nobody is using.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nearly empty",
+        "visual": null,
+        "correct": false,
+        "rationale": "The clue is about the lack of activity. An unused account can still hold a lot of money."
+      },
+      {
+        "body": "Jointly owned",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing in the sentence tells how many people own the account."
+      },
+      {
+        "body": "Well protected",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence says the account was not used. It does not say how safe it was."
+      },
+      {
+        "body": "Left unused",
+        "visual": null,
+        "correct": true,
+        "rationale": "No one had used the account in any way for five years."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0043",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "partial-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The date of the team-building trip is still **tentative**. It may change once the director confirms her schedule. What does **tentative** mean?",
+    "stimulus": null,
+    "solution": "The second sentence gives the clue. A date that may still change has not been settled.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Not yet final",
+        "visual": null,
+        "correct": true,
+        "rationale": "The date may still change, so it has not been settled."
+      },
+      {
+        "body": "Kept secret",
+        "visual": null,
+        "correct": false,
+        "rationale": "People can know a date that may still change. Nothing says the date is being hidden."
+      },
+      {
+        "body": "Long overdue",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence does not say that the trip should have happened earlier."
+      },
+      {
+        "body": "Agreed on by all",
+        "visual": null,
+        "correct": false,
+        "rationale": "The director has not confirmed her schedule, so the date is not yet agreed on."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0044",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "related-idea",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Years of dumping garbage in the canal **exacerbated** the flooding. Water that used to reach people’s ankles now reached their knees. What does **exacerbated** mean?",
+    "stimulus": null,
+    "solution": "Compare the water before and after. It rose from the ankles to the knees, so the dumping made an existing problem more serious.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Started",
+        "visual": null,
+        "correct": false,
+        "rationale": "Water already reached people’s ankles before, so the dumping did not begin the problem."
+      },
+      {
+        "body": "Controlled",
+        "visual": null,
+        "correct": false,
+        "rationale": "Controlled flooding would not rise from the ankles to the knees."
+      },
+      {
+        "body": "Made worse",
+        "visual": null,
+        "correct": true,
+        "rationale": "The flooding was already there, and it became deeper."
+      },
+      {
+        "body": "Made known",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence describes deeper water, not people learning about the flooding."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0045",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "related-idea",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **COURTEOUS**?",
+    "stimulus": null,
+    "solution": "A courteous person shows good manners and thinks of others. “Polite” has the same meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Honest",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means truthful. A person can tell the truth without good manners."
+      },
+      {
+        "body": "Cheerful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means happy and bright. A person can be in a good mood without being well-mannered."
+      },
+      {
+        "body": "Polite",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both words describe a person who shows good manners and respect."
+      },
+      {
+        "body": "Rude",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. A rude person shows bad manners."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0046",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "look-alike-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **OBSOLETE**, as in “an obsolete machine”?",
+    "stimulus": null,
+    "solution": "Something obsolete is no longer used because something newer has taken its place. “Outdated” is the closest word.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Outdated",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both words describe something that newer things have replaced."
+      },
+      {
+        "body": "Broken",
+        "visual": null,
+        "correct": false,
+        "rationale": "An obsolete machine may still work. It is simply no longer the kind people use."
+      },
+      {
+        "body": "Absolute",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks like “obsolete,” but it means complete or without limits."
+      },
+      {
+        "body": "Modern",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. A modern machine is up to date."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0047",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "related-idea",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **AUGMENT**, as in “to augment the family income”?",
+    "stimulus": null,
+    "solution": "To augment something is to add to it so that it becomes larger. “Increase” has the same meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Manage",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means to handle or control. Managing an income does not make it larger."
+      },
+      {
+        "body": "Dispute",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means to argue about something. “Augment” looks like “argument,” but it does not mean this."
+      },
+      {
+        "body": "Reduce",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. It means to make smaller."
+      },
+      {
+        "body": "Increase",
+        "visual": null,
+        "correct": true,
+        "rationale": "To augment an income is to make it larger."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0048",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "look-alike-word",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **TACITURN**, as in “a taciturn guard”?",
+    "stimulus": null,
+    "solution": "A taciturn person is not inclined to talk. In describing a person, “quiet” is the closest word.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Tactful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks a little like “taciturn,” but it means careful not to offend people."
+      },
+      {
+        "body": "Quiet",
+        "visual": null,
+        "correct": true,
+        "rationale": "A taciturn person says little by nature, and so does a quiet person."
+      },
+      {
+        "body": "Alert",
+        "visual": null,
+        "correct": false,
+        "rationale": "A guard should be alert, but “taciturn” is about how little a person talks."
+      },
+      {
+        "body": "Talkative",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. A talkative person speaks a lot."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0049",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **FRAGILE**, as in “a fragile box”?",
+    "stimulus": null,
+    "solution": "Something fragile breaks easily. The opposite is something strong and hard to break: “sturdy.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Delicate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is close in meaning to “fragile,” not its opposite."
+      },
+      {
+        "body": "Heavy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about weight. A heavy box can still break easily."
+      },
+      {
+        "body": "Empty",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about what is inside the box, not how strong the box is."
+      },
+      {
+        "body": "Sturdy",
+        "visual": null,
+        "correct": true,
+        "rationale": "A sturdy box is strong, while a fragile one breaks easily."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0050",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **CONSPICUOUS**, as in “a conspicuous sign”?",
+    "stimulus": null,
+    "solution": "Something conspicuous is easy to see or notice. The opposite is something people do not notice: “unnoticeable.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Eye-catching",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is close in meaning to “conspicuous,” not its opposite."
+      },
+      {
+        "body": "Unnoticeable",
+        "visual": null,
+        "correct": true,
+        "rationale": "A conspicuous sign catches the eye, while an unnoticeable one does not."
+      },
+      {
+        "body": "Misleading",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means giving a wrong idea. A misleading sign can still be easy to see."
+      },
+      {
+        "body": "Temporary",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how long the sign stays up, not how easily people see it."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0051",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "not-quite-opposite",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **LENIENT**, as in “a lenient supervisor”?",
+    "stimulus": null,
+    "solution": "A lenient person is not severe about rules and mistakes. The opposite is “strict.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Strict",
+        "visual": null,
+        "correct": true,
+        "rationale": "A strict supervisor enforces the rules firmly, while a lenient one lets many things pass."
+      },
+      {
+        "body": "Unfair",
+        "visual": null,
+        "correct": false,
+        "rationale": "A strict supervisor can be fair, and a lenient one can be unfair. This is not the opposite."
+      },
+      {
+        "body": "Merciful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is close in meaning to “lenient,” not its opposite."
+      },
+      {
+        "body": "Inexperienced",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how long a person has done the job, not how firm the person is."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0052",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **DISPARAGE**, as in “to disparage a colleague”?",
+    "stimulus": null,
+    "solution": "To disparage someone is to speak of that person as having little worth. The opposite is to speak well of the person: “praise.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Belittle",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is close in meaning to “disparage,” not its opposite."
+      },
+      {
+        "body": "Ignore",
+        "visual": null,
+        "correct": false,
+        "rationale": "To ignore is to pay no attention. It is not the reverse of speaking badly of someone."
+      },
+      {
+        "body": "Praise",
+        "visual": null,
+        "correct": true,
+        "rationale": "To praise a colleague is to speak well of that person, the reverse of disparaging."
+      },
+      {
+        "body": "Imitate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means to copy what someone does. It does not involve speaking well or badly of anyone."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0053",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "same-word-new-sense",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The office does not **charge** a fee for this form.” In which sentence does **charge** have the same meaning?",
+    "stimulus": null,
+    "solution": "In the given sentence, “charge” means to ask for payment. Look for the sentence that is also about asking for money.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Please **charge** your phone before the field trip.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “charge” means to fill a battery with electricity."
+      },
+      {
+        "body": "Some stores **charge** extra for delivery.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Here “charge” also means to ask for payment."
+      },
+      {
+        "body": "The police will **charge** the driver with reckless driving.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “charge” means to accuse someone formally of a crime."
+      },
+      {
+        "body": "The bull may **charge** at anyone who comes near.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “charge” means to rush forward and attack."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0054",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "same-word-new-sense",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The city will **issue** new IDs to senior citizens in March.” In which sentence does **issue** have the same meaning?",
+    "stimulus": null,
+    "solution": "In the given sentence, “issue” means to give out something officially. Look for another sentence where something is officially given out.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Traffic is a serious **issue** in our town.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “issue” is a noun that means a problem."
+      },
+      {
+        "body": "Her photo appeared in the June **issue** of the magazine.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “issue” is a noun that means one edition of a magazine."
+      },
+      {
+        "body": "The school will **issue** report cards on Friday.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Here “issue” also means to give out something officially."
+      },
+      {
+        "body": "Thick smoke began to **issue** from the old engine.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “issue” means to flow or come out."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0055",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "common-sense-of-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The council **sanctioned** the use of the covered court as an evacuation center, so families moved in that night.” What does **sanctioned** mean in this sentence?",
+    "stimulus": null,
+    "solution": "“Sanction” can mean to approve or to punish. Families moved in because of the council’s action, so here it means the council gave permission.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Approved",
+        "visual": null,
+        "correct": true,
+        "rationale": "Families could move in because the council gave its permission."
+      },
+      {
+        "body": "Punished",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Sanction” can mean this, but a council does not punish the use of a building by letting families move in."
+      },
+      {
+        "body": "Discussed",
+        "visual": null,
+        "correct": false,
+        "rationale": "Talking about the idea would not be enough to let families move in that night."
+      },
+      {
+        "body": "Restricted",
+        "visual": null,
+        "correct": false,
+        "rationale": "A limit on using the court would not explain why families moved in."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0056",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "common-sense-of-word",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“The manager **tempered** her criticism with a few words of praise.” What does **tempered** mean in this sentence?",
+    "stimulus": null,
+    "solution": "“Temper” can refer to anger or to hardening metal, but neither fits here. Words of praise make criticism easier to accept, so “tempered” means made less harsh.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Hardened",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Temper” can mean to harden metal by heating it, but praise does not make criticism harder."
+      },
+      {
+        "body": "Repeated",
+        "visual": null,
+        "correct": false,
+        "rationale": "Adding praise is not the same as saying the criticism again."
+      },
+      {
+        "body": "Angered",
+        "visual": null,
+        "correct": false,
+        "rationale": "A “temper” can mean anger, but the verb does not mean to make someone angry, and criticism cannot feel anger."
+      },
+      {
+        "body": "Softened",
+        "visual": null,
+        "correct": true,
+        "rationale": "The words of praise made the criticism less harsh."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0057",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "suffix-confusion",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What does the suffix **-less** mean in **harmless**, **careless** and **homeless**?",
+    "stimulus": null,
+    "solution": "Put the meaning into each word. Harmless means without harm, careless means without care, and homeless means without a home.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Without",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each word describes something that lacks what the first part names."
+      },
+      {
+        "body": "Full of",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the meaning of “-ful,” as in “careful.”"
+      },
+      {
+        "body": "Able to be",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the meaning of “-able,” as in “washable.”"
+      },
+      {
+        "body": "Smaller than",
+        "visual": null,
+        "correct": false,
+        "rationale": "The word “less” can suggest a smaller amount, but as a suffix it means “without.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0058",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "related-idea",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The root **chron** means “time.” How are the events in a **chronological** list arranged?",
+    "stimulus": null,
+    "solution": "The root points to time. A chronological list follows time, from what happened first to what happened last.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "By where they happened",
+        "visual": null,
+        "correct": false,
+        "rationale": "This order follows place, but the root means “time.”"
+      },
+      {
+        "body": "By how important they are",
+        "visual": null,
+        "correct": false,
+        "rationale": "This order follows importance, which has nothing to do with the root."
+      },
+      {
+        "body": "By when they happened",
+        "visual": null,
+        "correct": true,
+        "rationale": "The root “chron” tells you that the order follows time."
+      },
+      {
+        "body": "By the letters of the alphabet",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is alphabetical order. The root “chron” does not refer to letters."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0059",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "prefix-confusion",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The prefix **ante-** means “before.” What is an **antedated** check?",
+    "stimulus": null,
+    "solution": "Join the prefix to “dated.” An antedated check carries a date that comes before the day it was really written.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "One dated later than the day it was written",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a postdated check. The prefix “post-” means “after.”"
+      },
+      {
+        "body": "One dated earlier than the day it was written",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Ante-” means “before,” so the date on the check comes before the real one."
+      },
+      {
+        "body": "One with no date written on it",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Ante-” means “before,” not “without.” An antedated check has a date."
+      },
+      {
+        "body": "One made to stop the use of false dates",
+        "visual": null,
+        "correct": false,
+        "rationale": "This confuses “ante-” with “anti-,” which means “against.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0060",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "related-idea",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The word part **omni-** means “all,” and **vor** means “to eat.” What does an **omnivorous** animal eat?",
+    "stimulus": null,
+    "solution": "Put the parts together: “all” and “eat.” An omnivorous animal is not limited to one kind of food. It eats plants and animals.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Only plants and fruits",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes a herbivorous animal. “Only” does not fit “omni-.”"
+      },
+      {
+        "body": "Only the meat of others",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes a carnivorous animal. “Only” does not fit “omni-.”"
+      },
+      {
+        "body": "Mostly small insects",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes an insectivorous animal. “Omni-” does not refer to insects."
+      },
+      {
+        "body": "Both plants and animals",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Omni-” means “all,” so the animal is not limited to one kind of food."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0061",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "verb-or-noun",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The lawyer gave us good ____ about the land title.",
+    "stimulus": null,
+    "solution": "The blank needs a noun that names what the lawyer gave. “Advice” is the noun, and “advise” is the verb.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "advise",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a verb, as in “to advise a client.” The blank needs a noun."
+      },
+      {
+        "body": "advice",
+        "visual": null,
+        "correct": true,
+        "rationale": "This noun means a helpful opinion about what to do."
+      },
+      {
+        "body": "adviser",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a person who gives guidance, not the guidance itself."
+      },
+      {
+        "body": "advised",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a past form of the verb. The blank needs a noun."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0062",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "sound-alike",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Not even the host’s best joke could ____ a smile from the tired audience.",
+    "stimulus": null,
+    "solution": "The blank needs a verb that means to draw out a response. That verb is “elicit.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "illicit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This sounds almost the same, but it is an adjective that means unlawful."
+      },
+      {
+        "body": "explicit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is an adjective that means clear and exact. The blank needs a verb."
+      },
+      {
+        "body": "elicit",
+        "visual": null,
+        "correct": true,
+        "rationale": "This verb means to draw out a response, such as a smile."
+      },
+      {
+        "body": "implicit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is an adjective that means suggested but not said. The blank needs a verb."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0063",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "look-alike-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence uses **precede** or **proceed** correctly?",
+    "stimulus": null,
+    "solution": "To precede is to come before. To proceed is to go forward or continue. Test each sentence with these meanings.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A short prayer will **precede** the meeting.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The prayer comes before the meeting, so “precede” is correct."
+      },
+      {
+        "body": "After checking in, please **precede** to Gate 4.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Passengers go forward to the gate, so the word should be “proceed.”"
+      },
+      {
+        "body": "The work cannot **precede** until the permit arrives.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The work cannot continue, so the word should be “proceed.”"
+      },
+      {
+        "body": "A brass band will **proceed** the mayor into the hall.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The band enters before the mayor, so the word should be “precede.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0064",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "sound-alike",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The senators voted to ____ their colleague, a formal way of saying that they strongly disapproved of his conduct.",
+    "stimulus": null,
+    "solution": "The sentence describes a formal statement of strong disapproval. The verb for this is “censure.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "censor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means to remove or block parts of a book, film or message, not to criticize a person’s conduct."
+      },
+      {
+        "body": "sensor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a device that detects something, such as heat or movement. It is not a verb."
+      },
+      {
+        "body": "census",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is an official count of people. It does not express disapproval."
+      },
+      {
+        "body": "censure",
+        "visual": null,
+        "correct": true,
+        "rationale": "This verb means to express strong disapproval formally."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0065",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "literal-reading",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The accounting staff were **burning the midnight oil** all week to finish the report before the audit. What were they doing?",
+    "stimulus": null,
+    "solution": "The expression comes from the days of oil lamps. People who burned oil at midnight were still working, so it means working late into the night.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Wasting office supplies",
+        "visual": null,
+        "correct": false,
+        "rationale": "The expression is not about using up real oil or other supplies."
+      },
+      {
+        "body": "Working late into the night",
+        "visual": null,
+        "correct": true,
+        "rationale": "They stayed up late to finish the report on time."
+      },
+      {
+        "body": "Destroying old records",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Burning” is not meant literally here. The staff were finishing a report."
+      },
+      {
+        "body": "Rushing through the work",
+        "visual": null,
+        "correct": false,
+        "rationale": "The expression is about working late, not about working carelessly or fast."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0066",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "literal-reading",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The memo mentions only ‘changes,’ but if you **read between the lines**, some offices may close.” What does it mean to **read between the lines**?",
+    "stimulus": null,
+    "solution": "The memo does not say that offices may close. The speaker found that meaning even though it was not written, which is what the expression means.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "To read each line slowly and carefully",
+        "visual": null,
+        "correct": false,
+        "rationale": "Careful reading may help, but the expression is about what the lines do not say."
+      },
+      {
+        "body": "To look for mistakes in what was written",
+        "visual": null,
+        "correct": false,
+        "rationale": "The speaker is not correcting the memo. The speaker is explaining what it suggests."
+      },
+      {
+        "body": "To find a meaning that is not directly stated",
+        "visual": null,
+        "correct": true,
+        "rationale": "The memo does not mention closing, but the speaker sees it as the hidden message."
+      },
+      {
+        "body": "To skip the parts that are not important",
+        "visual": null,
+        "correct": false,
+        "rationale": "The speaker is looking for more meaning, not leaving parts out."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0067",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "partial-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Working from home is **a double-edged sword**,” the supervisor said. What does she mean?",
+    "stimulus": null,
+    "solution": "A sword with two sharp edges can cut the enemy and also the person who holds it. The expression describes something that can both help and harm.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is twice as useful as before.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Double” does not mean twice the benefit here. The expression includes a harmful side."
+      },
+      {
+        "body": "It is too dangerous to allow.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes only the bad side. The expression also includes a good side."
+      },
+      {
+        "body": "It makes workers fight each other.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A sword is a weapon, but the expression is not about people fighting."
+      },
+      {
+        "body": "It has both good and bad effects.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Like a sword that cuts both ways, it can help and also cause problems."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0068",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "degree",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which word expresses the **mildest** fear?",
+    "stimulus": null,
+    "solution": "Put the words in order of strength. Unease is a slight feeling of worry, while the other three name strong fear.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Unease",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is a slight feeling of worry or discomfort."
+      },
+      {
+        "body": "Terror",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is extreme fear, the strongest kind."
+      },
+      {
+        "body": "Panic",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is sudden, strong fear that stops people from thinking clearly."
+      },
+      {
+        "body": "Dread",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is great fear of something that is going to happen."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0069",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "positive-negative",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "All of these words can describe a clever person. Which one suggests that the person is also **dishonest**?",
+    "stimulus": null,
+    "solution": "All four words can go with cleverness, but only “sly” adds the idea of tricking people or hiding what one is doing.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Bright",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a positive word for someone who learns and thinks quickly."
+      },
+      {
+        "body": "Resourceful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a positive word for someone who finds good ways to solve problems."
+      },
+      {
+        "body": "Sly",
+        "visual": null,
+        "correct": true,
+        "rationale": "This suggests cleverness used to trick people or hide something."
+      },
+      {
+        "body": "Witty",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes someone who is clever and funny with words. It does not suggest dishonesty."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0070",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "positive-negative",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A writer wants to **praise** a retired teacher who still enjoys simple things. Which word best completes the sentence? “She looked at the fireflies with ____ wonder.”",
+    "stimulus": null,
+    "solution": "All four words are connected with being young, but only “childlike” is used to praise good qualities of a child, such as innocence and trust.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "childish",
+        "visual": null,
+        "correct": false,
+        "rationale": "This usually criticizes an adult for silly or immature behavior."
+      },
+      {
+        "body": "childlike",
+        "visual": null,
+        "correct": true,
+        "rationale": "This word points to the good qualities of a child, such as innocence and delight."
+      },
+      {
+        "body": "immature",
+        "visual": null,
+        "correct": false,
+        "rationale": "This criticizes a person for not acting like an adult."
+      },
+      {
+        "body": "juvenile",
+        "visual": null,
+        "correct": false,
+        "rationale": "When used about an adult’s behavior, this suggests that it is silly or immature."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0071",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "partial-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The landlord was **adamant**. Three times the tenants asked for lower rent, and three times he gave the same firm no. What does **adamant** mean?",
+    "stimulus": null,
+    "solution": "The clue is the same firm answer, given three times. Someone who is adamant will not change a decision or an opinion.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Unsure about what to say",
+        "visual": null,
+        "correct": false,
+        "rationale": "A firm no, repeated three times, shows that he was very sure."
+      },
+      {
+        "body": "Unhappy to have visitors",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence is about his answer on the rent, not about how he felt about visitors."
+      },
+      {
+        "body": "Unwilling to change his mind",
+        "visual": null,
+        "correct": true,
+        "rationale": "He gave the same firm no each time, so nothing could move him."
+      },
+      {
+        "body": "Unable to pay his debts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing in the sentence is about debts. He is the one who receives the rent."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0072",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "partial-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Water service in the barangay was **sporadic**: an hour on Monday, nothing until Thursday, then a few minutes on Sunday. What does **sporadic** mean?",
+    "stimulus": null,
+    "solution": "Look at the pattern after the colon. The water came at different times and for different lengths, with gaps between, so the word means “happening at irregular times.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Coming at irregular times",
+        "visual": null,
+        "correct": true,
+        "rationale": "The days and the lengths of service follow no regular pattern."
+      },
+      {
+        "body": "Coming at the same hour daily",
+        "visual": null,
+        "correct": false,
+        "rationale": "There was no water at all on some days, so the service was not daily."
+      },
+      {
+        "body": "Costing more than it should",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence gives times, not prices."
+      },
+      {
+        "body": "Improving a little each week",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence covers only one week and shows no improvement."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0073",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "literal-reading",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "After the job posting went viral, the HR office was **inundated** with applications. Folders covered every desk and filled the hallway. What does **inundated** mean here?",
+    "stimulus": null,
+    "solution": "“Inundate” can mean “to cover with water,” but here it is used figuratively. Folders on every desk and in the hallway show that far too many applications came at once.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Covered by rising floodwater",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the literal sense of the word, but the office was filled with applications, not water."
+      },
+      {
+        "body": "Blamed for a very long delay",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence does not say that anyone complained about the office."
+      },
+      {
+        "body": "Praised for its quick service",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence tells how many applications came, not how well the office worked."
+      },
+      {
+        "body": "Given too many to handle easily",
+        "visual": null,
+        "correct": true,
+        "rationale": "The folders covered the desks and even filled the hallway, so the office was swamped."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0074",
+    "topic": "word-meaning",
+    "skill": "meaning-context",
+    "trap": "related-idea",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The new milk tea stall’s popularity proved **ephemeral**: long lines in June, a few customers in July and an empty counter by August. What does **ephemeral** mean?",
+    "stimulus": null,
+    "solution": "Follow the months. The crowd was gone in about two months, so the popularity did not last. “Ephemeral” means “lasting only a short time.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Based on a false claim",
+        "visual": null,
+        "correct": false,
+        "rationale": "The stall really was popular in June. Nothing says that anyone lied about it."
+      },
+      {
+        "body": "Lasting only a short time",
+        "visual": null,
+        "correct": true,
+        "rationale": "The long lines of June were gone by August."
+      },
+      {
+        "body": "Spreading to other towns",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number of customers fell. Nothing says that the stall became known elsewhere."
+      },
+      {
+        "body": "Earned through hard work",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence does not say how the stall became popular."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0075",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "look-alike-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **VIGILANT**, as in “a vigilant lifeguard”?",
+    "stimulus": null,
+    "solution": "“Vigilant” means “alert for danger or trouble.” A vigilant lifeguard keeps watching the swimmers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Violent",
+        "visual": null,
+        "correct": false,
+        "rationale": "This word only looks and sounds a little like “vigilant.” It means “using force to hurt or damage.”"
+      },
+      {
+        "body": "Athletic",
+        "visual": null,
+        "correct": false,
+        "rationale": "A lifeguard may well be athletic, but “vigilant” is about staying alert, not about physical strength."
+      },
+      {
+        "body": "Friendly",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes a kind and pleasant manner, not alertness."
+      },
+      {
+        "body": "Watchful",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both words describe someone who stays alert for danger."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0076",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "look-alike-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **ARDUOUS**, as in “an arduous climb”?",
+    "stimulus": null,
+    "solution": "“Arduous” means “needing great effort.” Don’t confuse it with “ardent,” which means “passionate or eager.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Difficult",
+        "visual": null,
+        "correct": true,
+        "rationale": "An arduous climb takes great effort, so it is difficult."
+      },
+      {
+        "body": "Eager",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is close to “ardent,” a word that looks like “arduous” but has a different meaning."
+      },
+      {
+        "body": "Scenic",
+        "visual": null,
+        "correct": false,
+        "rationale": "A climb may have beautiful views, but “arduous” is about the effort it takes."
+      },
+      {
+        "body": "Gradual",
+        "visual": null,
+        "correct": false,
+        "rationale": "A gradual climb rises slowly, which often makes it easier, not harder."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0077",
+    "topic": "word-meaning",
+    "skill": "meaning-synonym",
+    "trap": "related-idea",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which word is closest in meaning to **PLACATE**, as in “to placate an angry customer”?",
+    "stimulus": null,
+    "solution": "“Placate” means “to make someone less angry,” often by giving something that the person wants. “Appease” has the same meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Replace",
+        "visual": null,
+        "correct": false,
+        "rationale": "This word only looks a little like “placate.” It means “to put someone or something in the place of another.”"
+      },
+      {
+        "body": "Confront",
+        "visual": null,
+        "correct": false,
+        "rationale": "To confront is to face someone directly, often in an unfriendly way. That could make the customer angrier."
+      },
+      {
+        "body": "Appease",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both words mean “to calm someone’s anger,” often by giving in a little."
+      },
+      {
+        "body": "Ignore",
+        "visual": null,
+        "correct": false,
+        "rationale": "To ignore is to pay no attention. To placate, a person must do something to calm the customer."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0078",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **VACANT**, as in “a vacant room”?",
+    "stimulus": null,
+    "solution": "A vacant room has no one using it. The opposite is a room that someone is using, or an occupied room.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Empty",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has nearly the same meaning as “vacant.” The question asks for the opposite."
+      },
+      {
+        "body": "Occupied",
+        "visual": null,
+        "correct": true,
+        "rationale": "An occupied room is in use, while a vacant room is not."
+      },
+      {
+        "body": "Spacious",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about the size of a room. A spacious room can be vacant or in use."
+      },
+      {
+        "body": "Locked",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about the door. A locked room can be vacant or in use."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0079",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **LETHARGIC**, as in “a lethargic worker”?",
+    "stimulus": null,
+    "solution": "“Lethargic” means “having little energy; slow and inactive.” The opposite is “energetic.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sluggish",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has nearly the same meaning as “lethargic.” The question asks for the opposite."
+      },
+      {
+        "body": "Truthful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about honesty. A truthful worker can be active or slow."
+      },
+      {
+        "body": "Skillful",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about ability. A skillful worker can still feel slow and tired."
+      },
+      {
+        "body": "Energetic",
+        "visual": null,
+        "correct": true,
+        "rationale": "An energetic worker is lively and active, while a lethargic one has little energy."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0080",
+    "topic": "word-meaning",
+    "skill": "meaning-antonym",
+    "trap": "synonym-for-antonym",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which word is most nearly **opposite** in meaning to **EXONERATE**, as in “to exonerate an employee after an inquiry”?",
+    "stimulus": null,
+    "solution": "“Exonerate” means “to free from blame.” The opposite is to say that the person is at fault, or to blame.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Blame",
+        "visual": null,
+        "correct": true,
+        "rationale": "To blame is to hold someone at fault, while to exonerate is to clear someone of fault."
+      },
+      {
+        "body": "Acquit",
+        "visual": null,
+        "correct": false,
+        "rationale": "To acquit is to find someone not guilty, which is close to “exonerate.” The question asks for the opposite."
+      },
+      {
+        "body": "Interview",
+        "visual": null,
+        "correct": false,
+        "rationale": "An inquiry may include interviews, but an interview does not decide who is at fault."
+      },
+      {
+        "body": "Promote",
+        "visual": null,
+        "correct": false,
+        "rationale": "To promote is to move someone to a higher position. It is not about fault."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0081",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "same-word-new-sense",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The new dress code does not **apply** to delivery riders.” In which sentence does **apply** have the same meaning?",
+    "stimulus": null,
+    "solution": "In the given sentence, “apply” means “to concern or be meant for someone or something.” Look for the sentence that tells where or to whom a rule applies.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "She plans to **apply** for a job at the city library.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “apply” means “to make a formal request.”"
+      },
+      {
+        "body": "Please **apply** a thin coat of paint to the gate.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “apply” means “to put or spread on a surface.”"
+      },
+      {
+        "body": "The same rules **apply** in every branch office.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Here, “apply” also means “to concern or be meant for.” The rules cover every branch."
+      },
+      {
+        "body": "Students who **apply** themselves often get good grades.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “apply” means “to work hard at something.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0082",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "same-word-new-sense",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Drivers must **observe** the speed limit near schools.” In which sentence does **observe** have the same meaning?",
+    "stimulus": null,
+    "solution": "To observe a speed limit is to obey it. Look for the sentence in which people obey a rule, not one in which they watch or say something.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nurses must **observe** the patient closely for an hour.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “observe” means “to watch carefully.” The nurses are looking for changes in the patient."
+      },
+      {
+        "body": "All guests must **observe** the rules of the museum.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Here, “observe” also means “to obey or follow.”"
+      },
+      {
+        "body": "Parents may **observe** the class from the back row.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “observe” means “to watch without taking part.”"
+      },
+      {
+        "body": "May I **observe** that we are already an hour late?",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here, “observe” means “to make a remark.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0083",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "common-sense-of-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The clerk reminded Mr. Cruz of his **outstanding** balance of ₱3,200.” What does **outstanding** mean in this sentence?",
+    "stimulus": null,
+    "solution": "“Outstanding” often means “excellent,” but with a balance, bill or debt it means “not yet paid.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Not yet paid",
+        "visual": null,
+        "correct": true,
+        "rationale": "A clerk reminds a customer about a balance because it still has to be paid."
+      },
+      {
+        "body": "Very good",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the most common sense of the word, as in “an outstanding student,” but it does not fit an amount that is owed."
+      },
+      {
+        "body": "Easily seen",
+        "visual": null,
+        "correct": false,
+        "rationale": "The word can mean “noticeable,” but the clerk’s reminder is about money that is owed."
+      },
+      {
+        "body": "Badly added",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Outstanding” never means “wrongly computed,” and the sentence mentions no mistake."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0084",
+    "topic": "word-meaning",
+    "skill": "meaning-multiple",
+    "trap": "common-sense-of-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Sharing one password can **compromise** the security of the whole system.” What does **compromise** mean in this sentence?",
+    "stimulus": null,
+    "solution": "“Compromise” often means “to settle by giving up something.” Here nothing is being settled. Sharing a password makes the system easier to attack, so the word means “to expose to danger.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Settle by giving way",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a common sense of the word, but there are no two sides trying to reach an agreement here."
+      },
+      {
+        "body": "Promise to protect",
+        "visual": null,
+        "correct": false,
+        "rationale": "The word contains “promise,” but that is not its meaning, and sharing a password does not protect a system."
+      },
+      {
+        "body": "Test for weak points",
+        "visual": null,
+        "correct": false,
+        "rationale": "A security team may do this on purpose, but “compromise” does not mean “to test.”"
+      },
+      {
+        "body": "Expose to danger",
+        "visual": null,
+        "correct": true,
+        "rationale": "A shared password can reach the wrong person, so the system becomes less safe."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0085",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "prefix-confusion",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What does the prefix **sub-** mean in **submarine**, **subway** and **subsoil**?",
+    "stimulus": null,
+    "solution": "Find what the three words share. A submarine travels under the sea, a subway runs under the streets, and subsoil lies under the top layer of soil.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Across",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the meaning of “trans-,” as in “transatlantic.”"
+      },
+      {
+        "body": "Under",
+        "visual": null,
+        "correct": true,
+        "rationale": "All three words name something found or used below something else."
+      },
+      {
+        "body": "Against",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the meaning of “anti-,” as in “antiwar.”"
+      },
+      {
+        "body": "After",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the meaning of “post-,” as in “postwar.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0086",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "look-alike-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The root **aud** means “to hear.” Which word does **not** come from this root?",
+    "stimulus": null,
+    "solution": "Test each meaning. Three of the words are connected with hearing. “Audacity” means “boldness” and comes from a different Latin word that means “to dare.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Audience",
+        "visual": null,
+        "correct": false,
+        "rationale": "An audience is a group that listens to or watches a performance. The word comes from the root for hearing."
+      },
+      {
+        "body": "Audible",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “able to be heard,” so it comes from the root for hearing."
+      },
+      {
+        "body": "Audacity",
+        "visual": null,
+        "correct": true,
+        "rationale": "This means “boldness.” It comes from a Latin word for “to dare,” not from the root for hearing."
+      },
+      {
+        "body": "Auditorium",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a hall where an audience gathers to listen or watch. The word comes from the root for hearing."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0087",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "prefix-confusion",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The prefix **bi-** means “two,” and the root **enn** means “year.” How often is a **biennial** trade fair held?",
+    "stimulus": null,
+    "solution": "Put the parts together: “two” and “year.” A biennial event happens every two years. An event held twice a year is “biannual” or “semiannual.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Two times each year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is “semiannual” or, usually, “biannual,” a word that is easily confused with “biennial.”"
+      },
+      {
+        "body": "Once every two months",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses “two” correctly, but the root “enn” means “year,” not “month.”"
+      },
+      {
+        "body": "Two times each month",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses “two” correctly, but the root “enn” means “year,” not “month.”"
+      },
+      {
+        "body": "Once every two years",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Biennial” joins “two” and “year,” and it describes something that happens every second year."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0088",
+    "topic": "word-meaning",
+    "skill": "meaning-roots",
+    "trap": "related-idea",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The word part **auto-** means “self,” and **nom** means “law” or “rule.” What is an **autonomous** region?",
+    "stimulus": null,
+    "solution": "Put the parts together: “self” and “rule.” An autonomous region governs itself, at least in many of its own affairs.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "One that governs itself",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Self” and “rule” together give “self-governing.”"
+      },
+      {
+        "body": "One that has no laws",
+        "visual": null,
+        "correct": false,
+        "rationale": "The part “nom” means “law,” and nothing in the word means “without.”"
+      },
+      {
+        "body": "One ruled by outsiders",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. “Auto-” shows that the rule comes from the region itself."
+      },
+      {
+        "body": "One with many vehicles",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Auto” can be short for “automobile,” but in this word it means “self.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0089",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "sound-alike",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The visitors left ____ umbrellas beside the door.",
+    "stimulus": null,
+    "solution": "The blank needs a word that shows who owns the umbrellas and that can come before a noun. That word is “their.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "there",
+        "visual": null,
+        "correct": false,
+        "rationale": "This usually refers to a place, as in “Put it there.” It does not show who owns something."
+      },
+      {
+        "body": "they’re",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is short for “they are.” “The visitors left they are umbrellas” makes no sense."
+      },
+      {
+        "body": "their",
+        "visual": null,
+        "correct": true,
+        "rationale": "This shows that the umbrellas belong to the visitors."
+      },
+      {
+        "body": "theirs",
+        "visual": null,
+        "correct": false,
+        "rationale": "This shows ownership, but it stands alone, as in “The umbrellas are theirs.” It cannot come before a noun."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0090",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "look-alike-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The doctor’s handwriting was so ____ that the pharmacist had to call and ask what it said.",
+    "stimulus": null,
+    "solution": "The pharmacist could not read the note. The word for writing that cannot be read is “illegible.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "legible",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “clear enough to read.” The pharmacist would not have needed to call."
+      },
+      {
+        "body": "illegible",
+        "visual": null,
+        "correct": true,
+        "rationale": "This means “impossible or very hard to read,” which is why the pharmacist had to call."
+      },
+      {
+        "body": "eligible",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “qualified,” as in “eligible for a loan.” It does not describe handwriting."
+      },
+      {
+        "body": "ineligible",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “not qualified.” It looks like “illegible,” but it does not describe handwriting."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0091",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "sound-alike",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence uses **allusion** or **illusion** correctly?",
+    "stimulus": null,
+    "solution": "An allusion is an indirect reference to something. An illusion is something that seems real but is not.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The large mirror gives an **allusion** of space in the room.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The room only seems bigger, so the correct word is “illusion.”"
+      },
+      {
+        "body": "The water on the hot road was only an **allusion**.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The water seemed real but was not there, so the correct word is “illusion.”"
+      },
+      {
+        "body": "His joke was an **illusion** to last year’s office party.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The joke refers indirectly to the party, so the correct word is “allusion.”"
+      },
+      {
+        "body": "Her speech made a brief **allusion** to a well-known poem.",
+        "visual": null,
+        "correct": true,
+        "rationale": "An allusion is an indirect reference, and a speech can refer to a poem in this way."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0092",
+    "topic": "word-meaning",
+    "skill": "meaning-confused",
+    "trap": "look-alike-word",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The treasurer is ____ to risk, so she keeps the cooperative’s money in an ordinary savings account.",
+    "stimulus": null,
+    "solution": "The sentence describes how a person feels about risk. “Averse” means “having a strong dislike of something” and is followed by “to.” “Adverse” means “harmful or unfavorable” and usually describes conditions or effects.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "averse",
+        "visual": null,
+        "correct": true,
+        "rationale": "This means “strongly unwilling or opposed,” which explains why she chose an ordinary savings account."
+      },
+      {
+        "body": "adverse",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “harmful or unfavorable,” as in “adverse weather.” It is not the usual word for a person’s dislike."
+      },
+      {
+        "body": "inverse",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “opposite in order or effect.” It does not describe a person’s feelings."
+      },
+      {
+        "body": "diverse",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “varied,” as in “a diverse group.” It does not describe a person’s feelings."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0093",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "literal-reading",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Our cousin in Batanes comes to Manila only **once in a blue moon**. How often does he come?",
+    "stimulus": null,
+    "solution": "This idiom is not really about the moon. Something that happens once in a blue moon happens very rarely.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Every month",
+        "visual": null,
+        "correct": false,
+        "rationale": "The moon has a monthly cycle, but the idiom does not mean “monthly.”"
+      },
+      {
+        "body": "Very rarely",
+        "visual": null,
+        "correct": true,
+        "rationale": "The idiom means “almost never,” and “only” supports this meaning."
+      },
+      {
+        "body": "Always at night",
+        "visual": null,
+        "correct": false,
+        "rationale": "The idiom tells how often something happens, not the time of day."
+      },
+      {
+        "body": "Quite regularly",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is nearly the opposite. The idiom describes something that seldom happens."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0094",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "literal-reading",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The staff planned a surprise party for their supervisor, but Ben **let the cat out of the bag**. What did Ben do?",
+    "stimulus": null,
+    "solution": "The clue is the surprise party. To let the cat out of the bag is to reveal a secret, often by mistake.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "He set an animal free",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the words literally. The sentence is about a surprise, not a real cat."
+      },
+      {
+        "body": "He forgot to buy a gift",
+        "visual": null,
+        "correct": false,
+        "rationale": "A gift would fit a party, but the idiom is about making a secret known."
+      },
+      {
+        "body": "He revealed the secret",
+        "visual": null,
+        "correct": true,
+        "rationale": "The party was meant to be a surprise, and the idiom means that he let others know about it."
+      },
+      {
+        "body": "He refused to join them",
+        "visual": null,
+        "correct": false,
+        "rationale": "The idiom does not mean that he stayed away from the party."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0095",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "near-meaning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Two councilors support the plan and two oppose it, but the fifth is still **sitting on the fence**. What does this say about the fifth councilor?",
+    "stimulus": null,
+    "solution": "A fence stands between two sides. A person who sits on the fence has not chosen either one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "She has not taken a side",
+        "visual": null,
+        "correct": true,
+        "rationale": "The other four have chosen a side, but she has not."
+      },
+      {
+        "body": "She is against the plan",
+        "visual": null,
+        "correct": false,
+        "rationale": "That would put her with the two who oppose it. The idiom means that she has not chosen."
+      },
+      {
+        "body": "She has left the meeting",
+        "visual": null,
+        "correct": false,
+        "rationale": "The idiom is about not making a choice, not about being absent."
+      },
+      {
+        "body": "She changed sides twice",
+        "visual": null,
+        "correct": false,
+        "rationale": "A person who sits on the fence has not chosen a side at all."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0096",
+    "topic": "word-meaning",
+    "skill": "meaning-idiom",
+    "trap": "near-meaning",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "When the governor asked why the report was late, every office **passed the buck**. What did the offices do?",
+    "stimulus": null,
+    "solution": "In this idiom, “the buck” stands for responsibility, not money. To pass the buck is to make someone else take the responsibility or blame.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "They offered to pay a fine",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Buck” can mean “dollar,” but in this idiom it stands for responsibility."
+      },
+      {
+        "body": "They admitted their mistake",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the opposite. Offices that pass the buck do not accept responsibility."
+      },
+      {
+        "body": "They sent the report at once",
+        "visual": null,
+        "correct": false,
+        "rationale": "The idiom is about avoiding blame, not about sending a document."
+      },
+      {
+        "body": "They put the blame on others",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each office tried to make another one answer for the delay."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0097",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "positive-negative",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "All of these words can name a smell. Which one has a clearly **negative** meaning?",
+    "stimulus": null,
+    "solution": "Think of what each word usually describes. Flowers have a fragrance and coffee has an aroma, but rotting garbage has a stench.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Fragrance",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “a sweet or pleasant smell,” so it is positive."
+      },
+      {
+        "body": "Aroma",
+        "visual": null,
+        "correct": false,
+        "rationale": "This usually names a pleasant smell, such as that of food or coffee."
+      },
+      {
+        "body": "Stench",
+        "visual": null,
+        "correct": true,
+        "rationale": "This means “a strong and very unpleasant smell.”"
+      },
+      {
+        "body": "Scent",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is neutral or pleasant, as in “the scent of sampaguita.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0098",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "degree",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which word expresses the **strongest** emotional pain?",
+    "stimulus": null,
+    "solution": "Arrange the words by strength. Disappointment, regret and sadness can be mild, but anguish is always severe suffering.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Anguish",
+        "visual": null,
+        "correct": true,
+        "rationale": "This means “very great pain or suffering of the mind or body.”"
+      },
+      {
+        "body": "Sadness",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a general word for unhappiness, and it can be slight or deep."
+      },
+      {
+        "body": "Disappointment",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the feeling when something hoped for does not happen. It is often mild."
+      },
+      {
+        "body": "Regret",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a feeling of being sorry about something. It can be quite mild, as in “We regret the delay.”"
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0099",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "positive-negative",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A shop owner wants an old wooden cabinet to sound **valuable**. Which word best completes the sign? “For sale: ____ narra cabinet.”",
+    "stimulus": null,
+    "solution": "All four words can describe something that is not new, but only “antique” suggests that age adds to its value.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Outdated",
+        "visual": null,
+        "correct": false,
+        "rationale": "This suggests that the cabinet is no longer in style or useful."
+      },
+      {
+        "body": "Antique",
+        "visual": null,
+        "correct": true,
+        "rationale": "This suggests that the cabinet is old in a way that collectors value."
+      },
+      {
+        "body": "Worn-out",
+        "visual": null,
+        "correct": false,
+        "rationale": "This suggests that the cabinet is damaged from long use."
+      },
+      {
+        "body": "Secondhand",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says only that someone else owned the cabinet before. It does not suggest value."
+      }
+    ]
+  },
+  {
+    "slug": "word-meaning-0100",
+    "topic": "word-meaning",
+    "skill": "meaning-connotation",
+    "trap": "positive-negative",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A company is going to dismiss fifty workers to save money. Which word names this action most **directly**, without trying to make it sound better?",
+    "stimulus": null,
+    "solution": "Three of the words are soft business terms that hide the loss of jobs. “Layoffs” says plainly that workers will be dismissed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Rightsizing",
+        "visual": null,
+        "correct": false,
+        "rationale": "This suggests that the company is only moving to a better size. It softens the fact that people lose their jobs."
+      },
+      {
+        "body": "Restructuring",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “changing how a company is organized.” It does not say that anyone will lose a job."
+      },
+      {
+        "body": "Realignment",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means “arranging things in a new way.” It does not say that anyone will lose a job."
+      },
+      {
+        "body": "Layoffs",
+        "visual": null,
+        "correct": true,
+        "rationale": "This plainly means that workers are being dismissed, often because the company needs to cut costs."
       }
     ]
   }

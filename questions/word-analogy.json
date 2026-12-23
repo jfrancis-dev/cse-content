@@ -10,7 +10,7 @@
     "stimulus": null,
     "solution": "Say it as a sentence first: “A chapter is one section of a novel.” Only stanza : poem fits that sentence.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "stanza : poem",
@@ -25,10 +25,10 @@
         "rationale": "An author writes a book. That is creator to work, not part to whole."
       },
       {
-        "body": "title : cover",
+        "body": "bookmark : page",
         "visual": null,
         "correct": false,
-        "rationale": "A title is printed on a cover. It is not one of the sections that make up the cover."
+        "rationale": "A bookmark is placed at a page to mark it. That is marker to thing marked, not part to whole."
       },
       {
         "body": "reader : story",
@@ -49,7 +49,7 @@
     "stimulus": null,
     "solution": "Sentence: “A thermometer is used to measure temperature.” Put each pair into that exact sentence and keep the one that still makes sense.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "clock : alarm",
@@ -88,7 +88,7 @@
     "stimulus": null,
     "solution": "Ignite and extinguish are opposite actions. Look for two verbs where one undoes the other.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "begin : start",
@@ -112,7 +112,7 @@
         "body": "light : lamp",
         "visual": null,
         "correct": false,
-        "rationale": "A lamp gives light. That is object to what it produces, not two opposite actions."
+        "rationale": "A lamp gives light. That is a product and its source, not two opposite actions."
       }
     ]
   },
@@ -127,7 +127,7 @@
     "stimulus": null,
     "solution": "Make the sentence specific: “A carpenter makes things out of wood.” Pilot : airplane fits a vague sentence like “works with,” so tighten it until only one option fits.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "doctor : hospital",
@@ -166,7 +166,7 @@
     "stimulus": null,
     "solution": "Degree pairs show the same thing at low and high intensity. Check that the second word is a stronger version of the first, not an opposite or a synonym.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "tired : exhausted",
@@ -181,7 +181,7 @@
         "rationale": "These are opposite feelings, not mild and strong versions of one feeling."
       },
       {
-        "body": "angry : mad",
+        "body": "scared : afraid",
         "visual": null,
         "correct": false,
         "rationale": "These mean about the same thing. There is no step up in intensity."
@@ -203,15 +203,15 @@
     "language": "en",
     "stem": "**NEGLIGENCE : ACCIDENT** :: ____",
     "stimulus": null,
-    "solution": "Cause-and-effect questions are mostly about direction. Say “negligence causes accidents,” then check that the first word of your answer causes the second.",
+    "solution": "Cause-and-effect questions are mostly about direction. Say “negligence can cause an accident,” then check that the first word of your answer can cause the second.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
-        "body": "reward : effort",
+        "body": "damage : typhoon",
         "visual": null,
         "correct": false,
-        "rationale": "Effort leads to a reward, so this pair runs effect to cause, which is backwards."
+        "rationale": "A typhoon causes damage, so this pair runs effect to cause, which is backwards."
       },
       {
         "body": "honest : truthful",
@@ -244,13 +244,13 @@
     "stimulus": null,
     "solution": "Check the order. ARCHIPELAGO comes first, so the pair runs group to member. A pair like star : galaxy is the right relationship backwards, a classic trap.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "island : ocean",
         "visual": null,
         "correct": false,
-        "rationale": "An island is located in an ocean. That is object to location."
+        "rationale": "An island can be found in an ocean. That is object to location."
       },
       {
         "body": "star : galaxy",
@@ -283,7 +283,7 @@
     "stimulus": null,
     "solution": "When the two words share a meaning, look for another pair that shares a meaning. Be wary of options that reuse a word from the question; they are often traps.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "brave : cowardly",
@@ -308,6 +308,1254 @@
         "visual": null,
         "correct": false,
         "rationale": "A rich person has a lot of money. That is a “has” relationship."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0009",
+    "topic": "word-analogy",
+    "skill": "analogy-part-whole",
+    "trap": "reversed-order",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**PETAL : FLOWER** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A petal is a part of a flower.” The part comes first, so the answer must also name the part first and the whole second.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "branch : leaf",
+        "visual": null,
+        "correct": false,
+        "rationale": "A leaf grows on a branch, so the smaller part comes second here. The order is reversed."
+      },
+      {
+        "body": "finger : hand",
+        "visual": null,
+        "correct": true,
+        "rationale": "A finger is a part of a hand, just as a petal is a part of a flower. Part first, whole second."
+      },
+      {
+        "body": "bee : hive",
+        "visual": null,
+        "correct": false,
+        "rationale": "A bee lives in a hive. That is animal to home, not part to whole."
+      },
+      {
+        "body": "gardener : soil",
+        "visual": null,
+        "correct": false,
+        "rationale": "A gardener works with soil. That is worker to material."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0010",
+    "topic": "word-analogy",
+    "skill": "analogy-part-whole",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**ROOF : HOUSE :: LID : ____**",
+    "stimulus": null,
+    "solution": "Sentence: “A roof is the part that covers the top of a house.” Then ask what a lid covers the top of.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "jar",
+        "visual": null,
+        "correct": true,
+        "rationale": "A lid covers the top of a jar, just as a roof covers the top of a house."
+      },
+      {
+        "body": "handle",
+        "visual": null,
+        "correct": false,
+        "rationale": "A handle may be attached to a lid so that you can lift it. The lid does not cover the top of a handle."
+      },
+      {
+        "body": "kitchen",
+        "visual": null,
+        "correct": false,
+        "rationale": "A kitchen is a room where lids are often kept. A lid does not cover the top of a kitchen."
+      },
+      {
+        "body": "cover",
+        "visual": null,
+        "correct": false,
+        "rationale": "Cover is another word for lid. The pair needs the thing being covered, not a synonym."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0011",
+    "topic": "word-analogy",
+    "skill": "analogy-part-whole",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**SYLLABLE : WORD** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “Syllables are joined one after another to form a word.” Check both the relationship and the order: the small unit must come first.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "sentence : clause",
+        "visual": null,
+        "correct": false,
+        "rationale": "A clause is a part of a sentence, so this pair runs whole to part. The order is reversed."
+      },
+      {
+        "body": "speaker : language",
+        "visual": null,
+        "correct": false,
+        "rationale": "A speaker uses a language. That is user to thing used."
+      },
+      {
+        "body": "letter : envelope",
+        "visual": null,
+        "correct": false,
+        "rationale": "A letter is placed inside an envelope. That is contents to container, and letters do not form an envelope."
+      },
+      {
+        "body": "link : chain",
+        "visual": null,
+        "correct": true,
+        "rationale": "Links are joined one after another to form a chain, as syllables form a word. Unit first, whole second."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0012",
+    "topic": "word-analogy",
+    "skill": "analogy-part-whole",
+    "trap": "odd-one-out",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Three of these pairs have the same relationship as **BICYCLE : PEDAL**. Which pair does **not**?",
+    "stimulus": null,
+    "solution": "Sentence: “A bicycle has a pedal as one of its parts.” Test every pair in that sentence. The one that fails is the answer.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "piano : key",
+        "visual": null,
+        "correct": false,
+        "rationale": "A piano has keys as some of its parts, so this pair matches bicycle : pedal."
+      },
+      {
+        "body": "shirt : sleeve",
+        "visual": null,
+        "correct": false,
+        "rationale": "A sleeve is a part of a shirt, so this pair matches bicycle : pedal."
+      },
+      {
+        "body": "umbrella : handle",
+        "visual": null,
+        "correct": false,
+        "rationale": "A handle is a part of an umbrella, so this pair matches bicycle : pedal."
+      },
+      {
+        "body": "shoe : sock",
+        "visual": null,
+        "correct": true,
+        "rationale": "A sock is worn inside a shoe, but it is a separate item and not a part of the shoe. This pair does not match."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0013",
+    "topic": "word-analogy",
+    "skill": "analogy-function",
+    "trap": "loose-relation",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**UMBRELLA : RAIN** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “An umbrella protects a person from rain.” A loose sentence such as “is used with” lets in wrong pairs, so say exactly what the object does.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "bucket : water",
+        "visual": null,
+        "correct": false,
+        "rationale": "A bucket holds or carries water. It does not protect a person from it."
+      },
+      {
+        "body": "raincoat : closet",
+        "visual": null,
+        "correct": false,
+        "rationale": "A closet is where a raincoat may be kept. That is object to storage place."
+      },
+      {
+        "body": "sunglasses : glare",
+        "visual": null,
+        "correct": true,
+        "rationale": "Sunglasses protect a person’s eyes from glare, just as an umbrella protects a person from rain."
+      },
+      {
+        "body": "fan : electricity",
+        "visual": null,
+        "correct": false,
+        "rationale": "An electric fan needs electricity to run. That is machine to power source."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0014",
+    "topic": "word-analogy",
+    "skill": "analogy-function",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**SIEVE : SEPARATE :: CHISEL : ____**",
+    "stimulus": null,
+    "solution": "Sentence: “A sieve is a tool used to separate things.” The missing word must be the action that a chisel is made for.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fasten",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fastening joins things together, which is the work of nails or screws. A chisel cuts material away."
+      },
+      {
+        "body": "carve",
+        "visual": null,
+        "correct": true,
+        "rationale": "A chisel is a tool used to carve wood or stone, just as a sieve is a tool used to separate."
+      },
+      {
+        "body": "measure",
+        "visual": null,
+        "correct": false,
+        "rationale": "Measuring is the job of a ruler or tape measure, not of a chisel."
+      },
+      {
+        "body": "sculptor",
+        "visual": null,
+        "correct": false,
+        "rationale": "A sculptor is a person who may use a chisel. The pair needs the action of the tool, not its user."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0015",
+    "topic": "word-analogy",
+    "skill": "analogy-function",
+    "trap": "loose-relation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**RECEIPT : PAYMENT** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A receipt is a document that proves a payment took place.” The first word must be the proof, and the second must be the event it proves.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "birth certificate : birth",
+        "visual": null,
+        "correct": true,
+        "rationale": "A birth certificate is a document that proves a birth took place, as a receipt proves a payment."
+      },
+      {
+        "body": "application form : job",
+        "visual": null,
+        "correct": false,
+        "rationale": "An application form is used to ask for a job. It does not prove that the person got one."
+      },
+      {
+        "body": "cash register : coins",
+        "visual": null,
+        "correct": false,
+        "rationale": "A cash register stores coins. That is container to contents, and a register is not a document."
+      },
+      {
+        "body": "office address : envelope",
+        "visual": null,
+        "correct": false,
+        "rationale": "An address is written on an envelope. That is information to the place where it is written."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0016",
+    "topic": "word-analogy",
+    "skill": "analogy-function",
+    "trap": "opposite-effect",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**SILENCER : NOISE** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A silencer is a device that reduces noise.” Look for a device that lowers the thing named second, not one that makes or increases it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "brake : speed",
+        "visual": null,
+        "correct": true,
+        "rationale": "A brake is a device that reduces speed, just as a silencer reduces noise."
+      },
+      {
+        "body": "engine : motion",
+        "visual": null,
+        "correct": false,
+        "rationale": "An engine produces motion. A silencer reduces noise, so the effect is the opposite."
+      },
+      {
+        "body": "siren : warning",
+        "visual": null,
+        "correct": false,
+        "rationale": "A siren gives a warning. It does not reduce one."
+      },
+      {
+        "body": "microphone : voice",
+        "visual": null,
+        "correct": false,
+        "rationale": "A microphone picks up a voice so that it can be recorded or made louder. It does not reduce it."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0017",
+    "topic": "word-analogy",
+    "skill": "analogy-opposite",
+    "trap": "double-meaning",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**EXPAND : CONTRACT** :: ____",
+    "stimulus": null,
+    "solution": "Here contract is a verb that means to become smaller, not a written agreement. To expand is to become larger, so the two verbs are opposites.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "sign : document",
+        "visual": null,
+        "correct": false,
+        "rationale": "This pair tempts you to read contract as an agreement. Signing is something done to a document, not the opposite of it."
+      },
+      {
+        "body": "stretch : extend",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both verbs mean to make something longer. They are similar in meaning, not opposite."
+      },
+      {
+        "body": "enlarge : photo",
+        "visual": null,
+        "correct": false,
+        "rationale": "A photo is something you can enlarge. That is action to object."
+      },
+      {
+        "body": "deposit : withdraw",
+        "visual": null,
+        "correct": true,
+        "rationale": "To deposit money is to put it in, and to withdraw it is to take it out. These are opposite actions."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0018",
+    "topic": "word-analogy",
+    "skill": "analogy-opposite",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**HUMBLE : ARROGANT :: GENEROUS : ____**",
+    "stimulus": null,
+    "solution": "A humble person is the opposite of an arrogant one. Find the word that is the opposite of generous.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "helpful",
+        "visual": null,
+        "correct": false,
+        "rationale": "Helpful is close to generous in feeling. It is not the opposite."
+      },
+      {
+        "body": "wealthy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Wealthy tells how much money a person has, not whether the person is willing to share it."
+      },
+      {
+        "body": "stingy",
+        "visual": null,
+        "correct": true,
+        "rationale": "A stingy person is unwilling to give or share, which is the opposite of generous."
+      },
+      {
+        "body": "grateful",
+        "visual": null,
+        "correct": false,
+        "rationale": "Grateful describes how someone feels after receiving something. It is not the opposite of generous."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0019",
+    "topic": "word-analogy",
+    "skill": "analogy-opposite",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**VAGUE : PRECISE** :: ____",
+    "stimulus": null,
+    "solution": "Vague means not clear or exact, and precise means exact. The answer must be two adjectives with opposite meanings.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "weary : tired",
+        "visual": null,
+        "correct": false,
+        "rationale": "Weary and tired mean about the same thing. They are synonyms, not opposites."
+      },
+      {
+        "body": "reluctant : eager",
+        "visual": null,
+        "correct": true,
+        "rationale": "Reluctant means unwilling, and eager means very willing. They are opposites, like vague and precise."
+      },
+      {
+        "body": "warm : scorching",
+        "visual": null,
+        "correct": false,
+        "rationale": "Scorching is a much stronger degree of warm. The words point in the same direction."
+      },
+      {
+        "body": "doubtful : question",
+        "visual": null,
+        "correct": false,
+        "rationale": "A doubtful person may ask a question. One word is a quality and the other is a thing that may follow from it, so they are not opposites."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0020",
+    "topic": "word-analogy",
+    "skill": "analogy-opposite",
+    "trap": "synonym-trap",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**TIMID : BOLD :: ____ : RIGID**",
+    "stimulus": null,
+    "solution": "Timid and bold are opposites. Rigid means stiff or unable to bend, so the missing word must mean able to bend.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "stiff",
+        "visual": null,
+        "correct": false,
+        "rationale": "Stiff has almost the same meaning as rigid. The pair needs an opposite."
+      },
+      {
+        "body": "flexible",
+        "visual": null,
+        "correct": true,
+        "rationale": "Flexible means able to bend or change easily, which is the opposite of rigid."
+      },
+      {
+        "body": "strict",
+        "visual": null,
+        "correct": false,
+        "rationale": "Rigid can describe rules that are strict, so this word is close in meaning and not opposite."
+      },
+      {
+        "body": "fragile",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fragile means easily broken. A rigid object can also be fragile, as glass is, so they are not opposites."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0021",
+    "topic": "word-analogy",
+    "skill": "analogy-synonym",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**ASSIST : HELP** :: ____",
+    "stimulus": null,
+    "solution": "To assist someone is to help that person, so the two verbs share a meaning. Look for another pair of verbs with the same meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "purchase : buy",
+        "visual": null,
+        "correct": true,
+        "rationale": "To purchase something is to buy it. The two verbs mean the same thing, like assist and help."
+      },
+      {
+        "body": "lend : borrow",
+        "visual": null,
+        "correct": false,
+        "rationale": "The lender gives and the borrower receives. These are two opposite sides of one exchange."
+      },
+      {
+        "body": "teach : learn",
+        "visual": null,
+        "correct": false,
+        "rationale": "A teacher teaches and a student learns. The actions go together but are not the same."
+      },
+      {
+        "body": "cook : eat",
+        "visual": null,
+        "correct": false,
+        "rationale": "Food is cooked first and eaten later. That is a sequence of actions."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0022",
+    "topic": "word-analogy",
+    "skill": "analogy-synonym",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**DILIGENT : HARDWORKING :: PUNCTUAL : ____**",
+    "stimulus": null,
+    "solution": "Diligent and hardworking share a meaning. Punctual means arriving or doing something at the right time, so find the word with that meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "tardy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Tardy means late. It is the opposite of punctual."
+      },
+      {
+        "body": "polite",
+        "visual": null,
+        "correct": false,
+        "rationale": "Polite means having good manners. Being on time may be good manners, but the words do not mean the same thing."
+      },
+      {
+        "body": "patient",
+        "visual": null,
+        "correct": false,
+        "rationale": "Patient means able to wait calmly. It describes someone who waits, not someone who is on time."
+      },
+      {
+        "body": "prompt",
+        "visual": null,
+        "correct": true,
+        "rationale": "Prompt means done or arriving on time and without delay, which matches punctual."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0023",
+    "topic": "word-analogy",
+    "skill": "analogy-synonym",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**CANDID : FRANK** :: ____",
+    "stimulus": null,
+    "solution": "Candid and frank both mean open and honest in speech. The answer must be two adjectives that share a meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "confident : timid",
+        "visual": null,
+        "correct": false,
+        "rationale": "A confident person is sure of himself or herself, while a timid person is shy or fearful. These are closer to opposites."
+      },
+      {
+        "body": "damp : soaked",
+        "visual": null,
+        "correct": false,
+        "rationale": "Damp means slightly wet and soaked means completely wet. That is a difference in degree."
+      },
+      {
+        "body": "obstinate : stubborn",
+        "visual": null,
+        "correct": true,
+        "rationale": "Obstinate and stubborn both mean refusing to change one’s mind. They are synonyms, like candid and frank."
+      },
+      {
+        "body": "curious : question",
+        "visual": null,
+        "correct": false,
+        "rationale": "A curious person often asks a question. That is a quality and something it leads to, not two words with one meaning."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0024",
+    "topic": "word-analogy",
+    "skill": "analogy-synonym",
+    "trap": "look-alike-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**CONCISE : BRIEF :: VERBOSE : ____**",
+    "stimulus": null,
+    "solution": "Concise and brief both describe something said in few words. Verbose means using more words than needed, so find the word that shares that meaning.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "terse",
+        "visual": null,
+        "correct": false,
+        "rationale": "Terse means using very few words. It is close to concise, so it is the opposite of verbose."
+      },
+      {
+        "body": "spoken",
+        "visual": null,
+        "correct": false,
+        "rationale": "Spoken is linked to verbal, a word that only looks like verbose. A verbose text can be written."
+      },
+      {
+        "body": "wordy",
+        "visual": null,
+        "correct": true,
+        "rationale": "Wordy means using too many words, which is what verbose means."
+      },
+      {
+        "body": "fluent",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fluent means able to speak or write easily and smoothly. A fluent person need not use too many words."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0025",
+    "topic": "word-analogy",
+    "skill": "analogy-worker",
+    "trap": "loose-relation",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**DENTIST : TEETH** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A dentist is a health worker who treats problems of the teeth.” The second word must be the body part that the first person treats.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "surgeon : scalpel",
+        "visual": null,
+        "correct": false,
+        "rationale": "A scalpel is a tool that a surgeon uses. That is worker to tool."
+      },
+      {
+        "body": "cardiologist : heart",
+        "visual": null,
+        "correct": true,
+        "rationale": "A cardiologist is a doctor who treats problems of the heart, as a dentist treats problems of the teeth."
+      },
+      {
+        "body": "nurse : clinic",
+        "visual": null,
+        "correct": false,
+        "rationale": "A clinic is a place where a nurse may work. That is worker to workplace."
+      },
+      {
+        "body": "barber : haircut",
+        "visual": null,
+        "correct": false,
+        "rationale": "A haircut is the service that a barber gives. It is not a body part that the barber treats."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0026",
+    "topic": "word-analogy",
+    "skill": "analogy-worker",
+    "trap": "loose-relation",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**FARMER : PLOW :: MASON : ____**",
+    "stimulus": null,
+    "solution": "Sentence: “A farmer uses a plow as a tool.” A mason builds with brick, stone or concrete blocks, so find a tool that a mason uses.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "trowel",
+        "visual": null,
+        "correct": true,
+        "rationale": "A trowel is the hand tool a mason uses to spread mortar, just as a plow is a tool a farmer uses."
+      },
+      {
+        "body": "cement",
+        "visual": null,
+        "correct": false,
+        "rationale": "Cement is a material that goes into the mason’s mortar. It is not a tool."
+      },
+      {
+        "body": "wall",
+        "visual": null,
+        "correct": false,
+        "rationale": "A wall is something a mason builds. That is the product, not the tool."
+      },
+      {
+        "body": "construction site",
+        "visual": null,
+        "correct": false,
+        "rationale": "A construction site is where a mason works. That is the workplace, not the tool."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0027",
+    "topic": "word-analogy",
+    "skill": "analogy-worker",
+    "trap": "loose-relation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**BAKER : BREAD** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A baker makes bread.” Make sure that the first person actually makes the second thing, and does not only use it or bring it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "waiter : meal",
+        "visual": null,
+        "correct": false,
+        "rationale": "A waiter brings a meal to the table, but the cook makes it."
+      },
+      {
+        "body": "butcher : cleaver",
+        "visual": null,
+        "correct": false,
+        "rationale": "A cleaver is a heavy knife that a butcher uses. That is worker to tool."
+      },
+      {
+        "body": "fisher : boat",
+        "visual": null,
+        "correct": false,
+        "rationale": "A boat is what a fisher uses to reach the fish. A fisher’s job is not to make boats."
+      },
+      {
+        "body": "potter : vase",
+        "visual": null,
+        "correct": true,
+        "rationale": "A potter makes a vase, just as a baker makes bread. Worker to product."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0028",
+    "topic": "word-analogy",
+    "skill": "analogy-worker",
+    "trap": "loose-relation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**ARCHITECT : BLUEPRINT** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “An architect prepares a blueprint, a plan that other people follow to produce the final work.” Make sure that the first person prepares the second thing, and does not only use it, sign it or work on it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "sculptor : marble",
+        "visual": null,
+        "correct": false,
+        "rationale": "Marble is a material that a sculptor carves. That is worker to material, not a person and the plan that he or she prepares."
+      },
+      {
+        "body": "actor : script",
+        "visual": null,
+        "correct": false,
+        "rationale": "An actor follows a script that a writer prepared. The actor is the user of the plan, not its maker."
+      },
+      {
+        "body": "tenant : contract",
+        "visual": null,
+        "correct": false,
+        "rationale": "A tenant signs a contract and agrees to its terms. It is not a plan that the tenant prepares for others to carry out."
+      },
+      {
+        "body": "composer : score",
+        "visual": null,
+        "correct": true,
+        "rationale": "A composer writes a score, and musicians follow it to produce the music. This matches an architect’s blueprint, which builders follow."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0029",
+    "topic": "word-analogy",
+    "skill": "analogy-degree",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**DRIZZLE : DOWNPOUR** :: ____",
+    "stimulus": null,
+    "solution": "A drizzle is light rain and a downpour is heavy rain. The answer must name the same kind of thing twice, from weak to strong.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fog : mist",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fog is thicker than mist, so this pair goes from strong to weak. The order is reversed."
+      },
+      {
+        "body": "flood : rain",
+        "visual": null,
+        "correct": false,
+        "rationale": "Heavy rain can cause a flood. That is effect to cause, not weak to strong."
+      },
+      {
+        "body": "breeze : gale",
+        "visual": null,
+        "correct": true,
+        "rationale": "A breeze is a light wind and a gale is a very strong wind. The pair goes from weak to strong, like drizzle and downpour."
+      },
+      {
+        "body": "cloud : sky",
+        "visual": null,
+        "correct": false,
+        "rationale": "A cloud is found in the sky. That is object to location."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0030",
+    "topic": "word-analogy",
+    "skill": "analogy-degree",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**LIKE : ADORE :: DISLIKE : ____**",
+    "stimulus": null,
+    "solution": "To adore is to like very much. The missing word must mean to dislike very much.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "ignore",
+        "visual": null,
+        "correct": false,
+        "rationale": "To ignore is to pay no attention. It does not mean a stronger feeling of dislike."
+      },
+      {
+        "body": "detest",
+        "visual": null,
+        "correct": true,
+        "rationale": "To detest is to dislike very strongly, just as to adore is to like very strongly."
+      },
+      {
+        "body": "avoid",
+        "visual": null,
+        "correct": false,
+        "rationale": "To avoid is to stay away from something. It may result from dislike, but it is an action and not a stronger form of the feeling."
+      },
+      {
+        "body": "admire",
+        "visual": null,
+        "correct": false,
+        "rationale": "To admire is to respect or think well of someone. It goes in the opposite direction from dislike."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0031",
+    "topic": "word-analogy",
+    "skill": "analogy-degree",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**STARVING : HUNGRY** :: ____",
+    "stimulus": null,
+    "solution": "Starving is an extreme form of hungry. The strong word comes first here, so the answer must also go from strong to mild.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "freezing : cold",
+        "visual": null,
+        "correct": true,
+        "rationale": "Freezing is an extreme form of cold, just as starving is an extreme form of hungry. Strong first, mild second."
+      },
+      {
+        "body": "big : enormous",
+        "visual": null,
+        "correct": false,
+        "rationale": "Enormous is an extreme form of big, but the mild word comes first. The order is reversed."
+      },
+      {
+        "body": "full : empty",
+        "visual": null,
+        "correct": false,
+        "rationale": "Full and empty are opposites, not two degrees of the same quality."
+      },
+      {
+        "body": "thirsty : water",
+        "visual": null,
+        "correct": false,
+        "rationale": "A thirsty person wants water. That is a need and what satisfies it."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0032",
+    "topic": "word-analogy",
+    "skill": "analogy-degree",
+    "trap": "reversed-order",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**SIP : GULP** :: ____",
+    "stimulus": null,
+    "solution": "To sip is to drink in small amounts, and to gulp is to drink fast in large amounts. Look for one kind of action that goes from gentle to forceful.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "nibble : devour",
+        "visual": null,
+        "correct": true,
+        "rationale": "To nibble is to eat in small bites, and to devour is to eat fast and in large amounts. This matches sip and gulp."
+      },
+      {
+        "body": "sprint : jog",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both are ways of running, but sprinting is the faster one. This pair goes from strong to gentle, so the order is reversed."
+      },
+      {
+        "body": "chew : swallow",
+        "visual": null,
+        "correct": false,
+        "rationale": "Food is chewed first and then swallowed. These are two steps in eating, not a gentle and a strong form of one action."
+      },
+      {
+        "body": "drink : thirst",
+        "visual": null,
+        "correct": false,
+        "rationale": "Drinking relieves thirst. That is action to the need it satisfies."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0033",
+    "topic": "word-analogy",
+    "skill": "analogy-cause",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**DROUGHT : FAMINE** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A drought can cause a famine.” The cause comes first, so check that the first word of your answer brings about the second.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "injury : fall",
+        "visual": null,
+        "correct": false,
+        "rationale": "A fall can cause an injury, so the effect comes first here. The order is reversed."
+      },
+      {
+        "body": "scarcity : abundance",
+        "visual": null,
+        "correct": false,
+        "rationale": "Scarcity means having too little, and abundance means having plenty. They are opposites, not cause and effect."
+      },
+      {
+        "body": "desert : sand",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sand is found in many deserts. That is place to what it contains."
+      },
+      {
+        "body": "infection : fever",
+        "visual": null,
+        "correct": true,
+        "rationale": "An infection can cause a fever, just as a drought can cause a famine. Cause first, effect second."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0034",
+    "topic": "word-analogy",
+    "skill": "analogy-cause",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**LAUGHTER : JOKE** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “Laughter is the result of a joke.” This pair starts with the effect, so the answer must also run from effect to cause.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fire : smoke",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fire produces smoke, so the cause comes first. The order is reversed."
+      },
+      {
+        "body": "clown : circus",
+        "visual": null,
+        "correct": false,
+        "rationale": "A clown performs in a circus. That is performer to workplace."
+      },
+      {
+        "body": "tears : grief",
+        "visual": null,
+        "correct": true,
+        "rationale": "Tears are a result of grief, just as laughter is a result of a joke. Effect first, cause second."
+      },
+      {
+        "body": "smile : face",
+        "visual": null,
+        "correct": false,
+        "rationale": "A smile appears on a face. That is an expression and where it is seen."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0035",
+    "topic": "word-analogy",
+    "skill": "analogy-cause",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**EXERCISE : FITNESS :: OVERSPENDING : ____**",
+    "stimulus": null,
+    "solution": "Sentence: “Regular exercise leads to fitness.” Ask what overspending leads to.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "savings",
+        "visual": null,
+        "correct": false,
+        "rationale": "Overspending reduces savings. It does not lead to them."
+      },
+      {
+        "body": "debt",
+        "visual": null,
+        "correct": true,
+        "rationale": "Spending more than you earn leads to debt, just as regular exercise leads to fitness."
+      },
+      {
+        "body": "salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "A salary comes from working. Overspending does not produce it."
+      },
+      {
+        "body": "budget",
+        "visual": null,
+        "correct": false,
+        "rationale": "A budget is a plan that helps prevent overspending. It is not the result of it."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0036",
+    "topic": "word-analogy",
+    "skill": "analogy-cause",
+    "trap": "opposite-effect",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**VACCINATION : DISEASE** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “Vaccination helps prevent disease.” The first word must make the second less likely, so a pair in which one thing causes the other does not fit.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "smoking : cancer",
+        "visual": null,
+        "correct": false,
+        "rationale": "Smoking can cause cancer. Vaccination works the other way because it helps prevent disease."
+      },
+      {
+        "body": "maintenance : breakdown",
+        "visual": null,
+        "correct": true,
+        "rationale": "Regular maintenance helps prevent a breakdown, just as vaccination helps prevent disease."
+      },
+      {
+        "body": "studying : knowledge",
+        "visual": null,
+        "correct": false,
+        "rationale": "Studying increases knowledge. It does not prevent it."
+      },
+      {
+        "body": "medicine : pharmacy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Medicine is sold in a pharmacy. That is product to place."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0037",
+    "topic": "word-analogy",
+    "skill": "analogy-group",
+    "trap": "reversed-order",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**FLEET : SHIPS** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A fleet is a group made up of ships.” The group comes first and its members come second.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "choir : singers",
+        "visual": null,
+        "correct": true,
+        "rationale": "A choir is a group made up of singers, just as a fleet is a group made up of ships."
+      },
+      {
+        "body": "wolves : pack",
+        "visual": null,
+        "correct": false,
+        "rationale": "A pack is a group of wolves, but the members come first here. The order is reversed."
+      },
+      {
+        "body": "captain : crew",
+        "visual": null,
+        "correct": false,
+        "rationale": "A captain leads a crew. That is leader to group, not group to members."
+      },
+      {
+        "body": "orchard : farmers",
+        "visual": null,
+        "correct": false,
+        "rationale": "Farmers may work in an orchard, but an orchard is made up of fruit trees, not farmers."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0038",
+    "topic": "word-analogy",
+    "skill": "analogy-group",
+    "trap": "reversed-order",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**SAMPAGUITA : FLOWER** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A sampaguita is a kind of flower.” The specific example comes first and the larger class comes second.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fruit : mango",
+        "visual": null,
+        "correct": false,
+        "rationale": "A mango is a kind of fruit, but the class comes first here. The order is reversed."
+      },
+      {
+        "body": "petal : rose",
+        "visual": null,
+        "correct": false,
+        "rationale": "A petal is a part of a rose. It is not a kind of rose."
+      },
+      {
+        "body": "carabao : farm",
+        "visual": null,
+        "correct": false,
+        "rationale": "A carabao may work on a farm. That is animal to place."
+      },
+      {
+        "body": "narra : tree",
+        "visual": null,
+        "correct": true,
+        "rationale": "A narra is a kind of tree, just as a sampaguita is a kind of flower. Example first, class second."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0039",
+    "topic": "word-analogy",
+    "skill": "analogy-group",
+    "trap": "part-not-member",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**ATLAS : MAP :: ANTHOLOGY : ____**",
+    "stimulus": null,
+    "solution": "Sentence: “An atlas is a book that collects many maps.” An anthology is a book that collects many literary works, so find the item that is collected.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "preface",
+        "visual": null,
+        "correct": false,
+        "rationale": "A preface may appear once at the front of an anthology. It is a part of the book, not the kind of item that the book collects."
+      },
+      {
+        "body": "editor",
+        "visual": null,
+        "correct": false,
+        "rationale": "An editor chooses the works for an anthology. That is the person who prepares it, not the item collected."
+      },
+      {
+        "body": "poem",
+        "visual": null,
+        "correct": true,
+        "rationale": "An anthology is a book that can collect many poems, just as an atlas collects many maps."
+      },
+      {
+        "body": "bookstore",
+        "visual": null,
+        "correct": false,
+        "rationale": "A bookstore is where an anthology may be sold. That is product to place."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0040",
+    "topic": "word-analogy",
+    "skill": "analogy-group",
+    "trap": "class-not-sibling",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "**VIOLIN : CELLO** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A violin and a cello are two different instruments in the same family, the strings.” Neither one is a part, a type or a group of the other.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "drum : percussion",
+        "visual": null,
+        "correct": false,
+        "rationale": "Percussion is the family that a drum belongs to. That is member to class, not two members of one class."
+      },
+      {
+        "body": "guitar : string",
+        "visual": null,
+        "correct": false,
+        "rationale": "A string is a part of a guitar. That is whole to part."
+      },
+      {
+        "body": "trumpet : trombone",
+        "visual": null,
+        "correct": true,
+        "rationale": "A trumpet and a trombone are two different instruments in the same family, the brass. This matches violin and cello."
+      },
+      {
+        "body": "flute : orchestra",
+        "visual": null,
+        "correct": false,
+        "rationale": "A flute may be played in an orchestra. That is an instrument and the group that uses it."
       }
     ]
   }

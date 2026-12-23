@@ -105,28 +105,28 @@ The owner is away, so don't stop to ask. Give `loop-decider` the session, what h
 - [x] 6. `reading-comprehension`: 0 → 40 (write 40), add skills first
 - [x] 7. `basic-operations`: 0 → 40 (write 40), add skills first
 - [x] 8. `number-sequence`: 0 → 40 (write 40), add skills first
-- [ ] A1. Audit every `checked` question from before this session, one topic at a time. Note finished topics here: `word-meaning`, `sentence-completion`, `error-recognition`, `sentence-structure`, `paragraph-organization`, `reading-comprehension`, `basic-operations`, `number-sequence`, `logic`, `word-analogy` (all draft)
-- [ ] 9. `word-problems`: 0 → 40 (write 40), add skills first
-- [ ] 10. `word-analogy`: 8 → 40 (write 32)
-- [ ] 11. `logic`: 8 → 40 (write 32)
-- [ ] 12. `assumptions`: 7 → 40 (write 33)
-- [ ] 13. `data-interpretation`: 7 → 40 (write 33)
-- [ ] S1. Settle all drafts outside General Information
-- [ ] 14. `constitution`: 0 → 40 (write 40), add skills first, sources required
-- [ ] S2. Settle `constitution` drafts
-- [ ] 15. `ra-6713`: 0 → 40 (write 40), add skills first, sources required
-- [ ] S3. Settle `ra-6713` drafts
-- [ ] 16. `human-rights`: 0 → 40 (write 40), add skills first, sources required
-- [ ] S4. Settle `human-rights` drafts
-- [ ] 17. `environment`: 0 → 40 (write 40), add skills first, sources required
-- [ ] S5. Settle `environment` drafts
+- [x] A1. Audit every `checked` question from before this session, one topic at a time. Note finished topics here: `word-meaning`, `sentence-completion`, `error-recognition`, `sentence-structure`, `paragraph-organization`, `reading-comprehension`, `basic-operations`, `number-sequence`, `logic`, `word-analogy` (all draft), `assumptions` (all draft), `data-interpretation`
+- [x] 9. `word-problems`: 0 → 40 (write 40), add skills first
+- [x] 10. `word-analogy`: 8 → 40 (write 32)
+- [x] 11. `logic`: 8 → 40 (write 32)
+- [x] 12. `assumptions`: 7 → 40 (write 33)
+- [x] 13. `data-interpretation`: 7 → 40 (write 33)
+- [x] S1. Settle all drafts outside General Information
+- [x] 14. `constitution`: 0 → 40 (write 40), add skills first, sources required
+- [x] S2. Settle `constitution` drafts
+- [x] 15. `ra-6713`: 0 → 40 (write 40), add skills first, sources required
+- [x] S3. Settle `ra-6713` drafts
+- [x] 16. `human-rights`: 0 → 40 (write 40), add skills first, sources required
+- [x] S4. Settle `human-rights` drafts
+- [x] 17. `environment`: 0 → 40 (write 40), add skills first, sources required
+- [x] S5. Settle `environment` drafts
 
 ## Phase 2: every topic to 100
 
 Start only when Phase 1 is fully ticked.
 
-- [ ] 18. `word-meaning`: 40 → 70 (write 30)
-- [ ] 19. `word-meaning`: 70 → 100 (write 30)
+- [x] 18. `word-meaning`: 40 → 70 (write 30)
+- [x] 19. `word-meaning`: 70 → 100 (write 30)
 - [ ] 20. `sentence-completion`: 40 → 70 (write 30)
 - [ ] 21. `sentence-completion`: 70 → 100 (write 30)
 - [ ] 22. `error-recognition`: 40 → 70 (write 30)
@@ -169,10 +169,12 @@ Start only when Phase 1 is fully ticked.
 
 Keep this short. Delete lines that are no longer needed.
 
-- `error-recognition-0020`: draft. Replaced with a new "as ... as" question, which passed its review. S1 can set it to `checked`, then audit it.
 - Format: a `passage` in `stimuli.json` has `data` as {title, paragraphs: [text, …]}. The app must show both. Some questions refer to a paragraph by position ("the third paragraph").
-- word-meaning-0038 failed audit: the rationale says distaste is a mild dislike; Oxford Pocket says mild, but Merriam-Webster Learner's calls it a strong feeling. Key (Loathing) not in question. Set to draft.
-- sentence-completion-0030: failed audit. The rationale for "complaint" says people do not "take" a complaint to something, which is false ("take your complaint to the ombudsman" is standard). Key is fine; fix the rationale.
-- error-recognition-0017 failed audit: "prints quiet" is debatable, since Merriam-Webster lists "quiet" as an adverb ("an engine that runs quiet"), so "No error" can be defended.
-- logic-0004 failed audit: "Only employees with an ID may enter" is a permission rule, not a fact that nobody else got in, so "It cannot be determined" is also defensible.
-- assumptions-0004 failed audit: the rationale for "All applicants who passed the written test were hired" says "Only some of them passed the interview". The stem says "some", which does not mean "only some". Key is correct.
+- Format: a `figure_series` in `stimuli.json` can now have 3, 4 or 5 figures (`logic-0040` has 5). The app must show them all.
+- Format: a `chart` in `stimuli.json` has `data` as {type: "bar", "line" or "pie", caption, xLabel, yLabel, unit, labels, series: [{name, values}], alt}. Each series has one value per label. The app must print the value on every bar, point and slice, show a legend when there are 2 series, and draw negative bars below zero (`coop-members-change-bars`).
+- Constitution sources: government copy of the 1987 Constitution: https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf (download with curl, read with `pdftotext -layout`). Second government copy (DBM): https://www.dbm.gov.ph/wp-content/uploads/SPIB-ICIA/6.%201987%20Philippine%20Constitution.pdf. The Official Gazette returns 403.
+- RA 6713 sources: law, Ombudsman copy: https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf; second copy (GPPB): https://www.gppb.gov.ph/wp-content/uploads/2023/06/Republic-Act-No.-6713.pdf; Implementing Rules (DSWD copy): https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf; 2025 SALN rules (CSC MC 14, s. 2025, UP Manila copy): https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf. Download with curl, read with `pdftotext -layout`.
+- Human rights sources: UDHR: https://www.un.org/en/about-us/universal-declaration-of-human-rights; UN Charter: https://www.un.org/en/about-us/un-charter/full-text; ICCPR: https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf; ICESCR: https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf; CRC: https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf; CEDAW: https://www.un.org/womenwatch/daw/cedaw/text/econvention.htm; House of Representatives copies of RA 9745, 10353, 9851, 11188 and 8371: https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf, ra_15/RA10353.pdf, ra_14/RA09851.pdf, ra_17/RA11188.pdf, ra_10/RA08371.pdf (same base; all but RA 8371 are scans with no text layer, so search the text on lawphil.net and confirm it against the scan). Constitution, Article XIII, Sections 17 to 19: see Constitution sources. OHCHR and Senate sites return 403.
+- Human rights: tie any question on free and prior informed consent to Section 3(g) of RA 8371, as `human-rights-0025` does, not to the NCIP guidelines (reported revised in 2026; no official copy found). No law amending RA 9745, 10353, 9851, 11188 or 8371 was found as of December 2026, but no official list of amendments was found to confirm it, so check again.
+- Environment sources: House of Representatives copies: https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf, ra_18/RA11898.pdf, ra_11/RA08749.pdf, ra_12/RA09275.pdf, ra_11/RA09147.pdf, ra_17/RA11038.pdf, ra_14/RA09729.pdf, ra_15/RA10174.pdf, ra_14/RA09512.pdf (same base; RA 9003, 9275 and 9147 have a text layer, the others are scans, so search the text on lawphil.net and confirm it against the scan; the provisions used in `environment-0008` to `0011` (RA 8749) and `0026` (RA 11038) were compared with the scans); DENR copies: https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf, pd1586.pdf and pd1151.pdf (same base); concepts: https://oceanservice.noaa.gov/facts/eutrophication.html, coral_bleach.html and bluecarbon.html (same base), https://www.epa.gov/acidrain/what-acid-rain, https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics, https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy. The Official Gazette, EMB and Senate sites return 403. No law amending these after RA 11898 was found as of December 2026, but there is no official list to confirm it, and changes to RA 9003 (waste-to-energy) have been proposed, so check again.
+- Environment: House Bill 9157 (proposed Waste-to-Energy Act) was reported passed by the House on 20 May 2026 and isn't known to be law. If it or a similar bill becomes law, recheck `environment-0010` first, then `0001` to `0007`. Bills to replace RA 9147 are pending too (`0021` to `0025`).

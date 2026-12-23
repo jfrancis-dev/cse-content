@@ -1,0 +1,1722 @@
+[
+  {
+    "slug": "ra-6713-0001",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which policy of the State is declared in Section 2 of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 2 says: “It is the policy of the State to promote a high standard of ethics in public service.” The rest of the law puts this policy into practice.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To protect public servants from complaints by citizens",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 says the opposite in spirit: public servants must be accountable to the people at all times."
+      },
+      {
+        "body": "To promote a high standard of ethics in public service",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the opening statement of the declaration of policies in Section 2."
+      },
+      {
+        "body": "To raise the salaries of public servants every year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 deals with ethics and accountability. It does not promise yearly raises."
+      },
+      {
+        "body": "To limit public service to career employees",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 has no such limit, and Section 3(b) covers both career and non-career service."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0002",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A municipal employee with a modest salary keeps throwing lavish parties and posting photos of new luxury watches. Which norm of conduct in Section 4 of RA 6713 deals most directly with this behavior?",
+    "stimulus": null,
+    "solution": "Section 4(A)(h), on simple living, says that officials, employees and their families “shall lead modest lives appropriate to their positions and income” and shall not indulge in an extravagant or ostentatious display of wealth.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(h)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": false,
+        "rationale": "This norm is about serving everyone regardless of party. No party matter is involved here."
+      },
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This norm is about loyalty to the country and support for local goods, not about showing off wealth."
+      },
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This norm is about prompt, courteous and adequate service. The problem here is the employee’s lifestyle."
+      },
+      {
+        "body": "Simple living",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(h) forbids an extravagant or ostentatious display of wealth in any form."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0003",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under Section 5(a) of RA 6713, within how many **working days** from receipt must public officials and employees respond to letters sent by the public?",
+    "stimulus": null,
+    "solution": "Section 5(a) says that all public officials and employees shall respond to letters, telegrams or other communications from the public “within fifteen (15) working days from receipt thereof.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 5(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "15",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5(a) gives fifteen working days, counted from receipt."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ten working days appears in Section 8(C)(2), on when filed statements may be copied. It is not the period for replies."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8(A) gives thirty days for filing a first statement of assets. It is not the period for replies."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": false,
+        "rationale": "Forty-five working days is the period for the annual performance report in Section 5(b)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0004",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Lito was appointed to a city board and receives no pay. He says, “I am not a public official under RA 6713 because I am not paid.” What does Section 3(b) show about his claim?",
+    "stimulus": null,
+    "solution": "Section 3(b) defines public officials to include elective and appointive officials and employees, permanent or temporary, “whether or not they receive compensation, regardless of amount.” Lack of pay does not take Lito out of the definition.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is right, because only salaried persons are covered",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(b) does not require a salary."
+      },
+      {
+        "body": "It is right, because only elected board members are covered",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(b) covers both elective and appointive officials."
+      },
+      {
+        "body": "It is wrong, because the definition applies with or without pay",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(b) says “whether or not they receive compensation.”"
+      },
+      {
+        "body": "It is wrong, but only if he later becomes a permanent employee",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(b) covers permanent and temporary officials, so he need not become permanent."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0005",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 3(g) of RA 6713 defines the “family” of a public employee. Which of these relatives of an employee is part of that “family”?",
+    "stimulus": null,
+    "solution": "Section 3(g) limits the family to the spouse and unmarried children under eighteen years of age. The son is unmarried and sixteen, so he fits.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(g)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A 20-year-old unmarried daughter",
+        "visual": null,
+        "correct": false,
+        "rationale": "She is unmarried, but she is not under eighteen."
+      },
+      {
+        "body": "A widowed mother who lives with the employee",
+        "visual": null,
+        "correct": false,
+        "rationale": "Parents are not in the definition in Section 3(g), even if they share the home. She is a “relative” under Section 3(k)."
+      },
+      {
+        "body": "A 15-year-old nephew whom the employee supports",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(g) names the spouse and children. A nephew is a “relative” under Section 3(k), not “family.”"
+      },
+      {
+        "body": "A 16-year-old unmarried son",
+        "visual": null,
+        "correct": true,
+        "rationale": "He is an unmarried child under eighteen, as Section 3(g) requires."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0006",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which norm of conduct in Section 4 of RA 6713 expressly requires service to everyone “regardless of party affiliation or preference”?",
+    "stimulus": null,
+    "solution": "Section 4(A)(d), on political neutrality, says that officials and employees shall provide service to everyone “without unfair discrimination and regardless of party affiliation or preference.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Justness and sincerity",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(c) also forbids discrimination, especially against the poor, but it does not mention party affiliation."
+      },
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": true,
+        "rationale": "These words come from Section 4(A)(d)."
+      },
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(g) puts loyalty to country above loyalty to party. It does not contain this rule on giving service."
+      },
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(b) is about excellence, skill and devotion to duty."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0007",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Under Section 5(b) of RA 6713, when must the head of a government agency render the agency’s annual performance report?",
+    "stimulus": null,
+    "solution": "Section 5(b) requires the report “within forty-five (45) working days from the end of the year.” The report must also be open to the public during regular office hours.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 5(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Within 15 working days from the end of the year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fifteen working days is the period for answering letters in Section 5(a)."
+      },
+      {
+        "body": "Within 30 working days from the end of the year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(b) gives a longer period. Thirty days is used elsewhere, such as for filing a statement after assuming office."
+      },
+      {
+        "body": "Within 45 working days from the end of the year",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the period stated in Section 5(b)."
+      },
+      {
+        "body": "Within 60 working days from the end of the year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(b) gives a shorter period. Sixty days is the period for divestment in Section 9."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0008",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 3(k) of RA 6713 defines “relatives” of a public official or employee. Up to which civil degree of consanguinity or affinity does the definition reach?",
+    "stimulus": null,
+    "solution": "Section 3(k) covers all persons related to the official or employee “within the fourth civil degree of consanguinity or affinity, including bilas, inso and balae.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(k)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Fourth",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(k) states the fourth civil degree, by blood or by marriage."
+      },
+      {
+        "body": "Second",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is too narrow. It would leave out first cousins, for example, who are in the fourth degree."
+      },
+      {
+        "body": "Third",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is one degree short of what Section 3(k) states."
+      },
+      {
+        "body": "Fifth",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes one degree beyond what Section 3(k) states."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0009",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which norm of conduct in Section 4 of RA 6713 tells officials and employees to “put loyalty to country above loyalty to persons or party”?",
+    "stimulus": null,
+    "solution": "Section 4(A)(g), on commitment to democracy, says that officials and employees shall at all times “uphold the Constitution and put loyalty to country above loyalty to persons or party.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(g)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(f) speaks of loyalty to the Republic and the Filipino people, but it does not compare it with loyalty to persons or party."
+      },
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(d) mentions party affiliation, but only as something that must not affect service."
+      },
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(g) contains these words, next to the duty to uphold the Constitution."
+      },
+      {
+        "body": "Commitment to public interest",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(a) places public interest above personal interest. It does not speak of persons or party."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0010",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mrs. Reyes wrote to a government office asking it to correct her record. The full reply was: “We received your letter. Thank you.” Based on Section 5(a) of RA 6713, what must the reply contain that is missing here?",
+    "stimulus": null,
+    "solution": "Section 5(a) says: “The reply must contain the action taken on the request.” A bare thank-you note does not tell Mrs. Reyes what was done about her record.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 5(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The signatures of three officials",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(c) sets three as the usual maximum number of signatories. It does not require three."
+      },
+      {
+        "body": "The action taken on her request",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5(a) expressly requires the reply to contain this."
+      },
+      {
+        "body": "A copy of the office’s performance report",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(b) makes this report open to the public, but it need not be attached to replies."
+      },
+      {
+        "body": "A list of her relatives in government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8(B) requires public officials to disclose their own relatives. It has nothing to do with this reply."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0011",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Mr. Cruz works in an office that approves supply contracts. He secretly owns part of a company whose contract needs that office’s approval. Which prohibited act in Section 7 of RA 6713 does this describe?",
+    "stimulus": null,
+    "solution": "Section 7(a) says that officials and employees shall not, “directly or indirectly, have any financial or material interest in any transaction requiring the approval of their office.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Having a financial or material interest in a transaction",
+        "visual": null,
+        "correct": true,
+        "rationale": "His share in the company gives him an interest in a contract that his own office must approve."
+      },
+      {
+        "body": "Engaging in the unauthorized private practice of a profession",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(2) is about practicing a profession. Mr. Cruz is a part owner, and no practice is mentioned."
+      },
+      {
+        "body": "Recommending a person to a position in a private enterprise",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(3) is about recommending someone for a job. No one was recommended here."
+      },
+      {
+        "body": "Disclosing confidential information to give undue advantage",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(c) needs the use or release of confidential information, which is not mentioned here."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0012",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A public employee recommends a former classmate for a job in a private company. Which added fact would make this a prohibited act under Section 7(b)(3) of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 7(b)(3) forbids recommending any person to a position in a private enterprise “which has a regular or pending official transaction with their office.” The link between the company and the employee’s office is what matters.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b)(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The classmate used to work for a different government agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(3) does not look at the past work of the person recommended."
+      },
+      {
+        "body": "The company is owned by investors from another country",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(3) does not depend on who owns the company."
+      },
+      {
+        "body": "The classmate would earn more than the employee does",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(3) does not mention the salary for the position."
+      },
+      {
+        "body": "The company has a pending transaction with the employee’s office",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the condition stated in Section 7(b)(3)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0013",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Section 7(b) of RA 6713, for how long after resignation or retirement does the ban on working for a private enterprise regulated by one’s former office continue?",
+    "stimulus": null,
+    "solution": "Section 7(b) says that its prohibitions “shall continue to apply for a period of one (1) year after resignation, retirement, or separation from public office.” Private practice of a profession has its own special rule.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b), paragraph after subparagraph (3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Six months",
+        "visual": null,
+        "correct": false,
+        "rationale": "Six months is used in Section 11(a), for the largest fine measured in salary. It is not the length of this ban."
+      },
+      {
+        "body": "One year",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(b) states a period of one year after separation from public office."
+      },
+      {
+        "body": "Two years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b) sets a shorter period."
+      },
+      {
+        "body": "Five years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Five years is the longest imprisonment under Section 11(a). It is not the length of this ban."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0014",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An employee learns, through her work, the route of a planned highway that has not been made public. She tells her cousin so that he can buy land along it cheaply. Which subsection of Section 7 of RA 6713 deals most directly with what she did?",
+    "stimulus": null,
+    "solution": "Section 7(c) forbids using or divulging confidential information known by reason of one’s office and not made available to the public, to further private interests or “give undue advantage to anyone.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Solicitation or acceptance of gifts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(d) is about receiving something of value in connection with one’s duties. She is not said to have asked for or received anything."
+      },
+      {
+        "body": "Outside employment and related activities",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b) is about private work, private practice and job recommendations."
+      },
+      {
+        "body": "Disclosure or misuse of confidential information",
+        "visual": null,
+        "correct": true,
+        "rationale": "She used information known through her office, not yet public, to give her cousin an undue advantage."
+      },
+      {
+        "body": "Financial and material interest",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(a) is about a transaction that needs the approval of one’s office. A private land sale is not said to need that."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0015",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A contractor with a pending permit application gives the permit officer an expensive laptop at Christmas. The officer says that Christmas gifts are always allowed. What does Section 3(d) of RA 6713 show?",
+    "stimulus": null,
+    "solution": "Section 3(d) says that receiving a gift covers accepting one from a person who is not family or a relative, “even on the occasion of a family celebration or national festivity like Christmas,” if its value is neither nominal nor insignificant or it is given in anticipation of a favor.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The officer is right, because gifts at a national festivity are not counted",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(d) says that such gifts are counted if they are not of nominal value or are given for a favor."
+      },
+      {
+        "body": "The officer is right, as long as the contractor asks for nothing in writing",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(d) does not require a written request. The value of the gift is already enough."
+      },
+      {
+        "body": "The officer is wrong, because even relatives may not give gifts at Christmas",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(d) speaks of gifts from persons other than family members or relatives."
+      },
+      {
+        "body": "The officer is wrong, because the season does not excuse a gift of this value",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(d) mentions Christmas by name and still counts a gift that is neither nominal nor insignificant."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0016",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "After the first filing upon assuming office, by what date each year must covered public employees file their Statement of Assets, Liabilities and Net Worth (SALN) under Section 8 of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 8(A) requires filing within thirty days after assumption of office, “on or before April 30, of every year thereafter,” and within thirty days after separation from the service.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(A), on when the documents must be filed"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "April 30",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(A) sets this date for every year after the first filing."
+      },
+      {
+        "body": "January 31",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law does not use this date. It gives employees more time after the year ends."
+      },
+      {
+        "body": "March 31",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a month earlier than the date in Section 8(A)."
+      },
+      {
+        "body": "December 31",
+        "visual": null,
+        "correct": false,
+        "rationale": "The yearly statement describes one’s holdings as of December 31 under the CSC rules, but this is not the filing deadline."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0017",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which of these persons is **exempt** from filing a SALN under Section 8(A) of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 8(A) requires all public officials and employees to file, “except those who serve in an honorary capacity, laborers and casual or temporary workers.” The council member serves in an honorary capacity.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(A), first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A council member who serves in an honorary capacity",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(A) expressly exempts those who serve in an honorary capacity."
+      },
+      {
+        "body": "A police officer with a permanent appointment",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(b) includes police personnel, and Section 8(A) gives them no exemption."
+      },
+      {
+        "body": "A town mayor who is serving a first term",
+        "visual": null,
+        "correct": false,
+        "rationale": "Elective officials are covered, and being in a first term is not an exemption."
+      },
+      {
+        "body": "A permanent clerk who owns no real property",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8(A) does not exempt employees who own little. The clerk still files."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0018",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Under Section 9 of RA 6713, a new official finds a conflict of interest between her post and a private company where she is an officer and stockholder. What periods, counted from her assumption of office, does the law give?",
+    "stimulus": null,
+    "solution": "Section 9 says that the official shall resign from the position in the private business “within thirty (30) days from his assumption of office and/or divest himself of his shareholdings or interest within sixty (60) days from such assumption.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 9, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "60 days to resign from the company, 30 days to divest",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the two periods in Section 9."
+      },
+      {
+        "body": "30 days to resign from the company, 30 days to divest",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first period is right, but Section 9 gives sixty days for divestment."
+      },
+      {
+        "body": "30 days to resign from the company, 60 days to divest",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 9 gives the shorter period for resigning and the longer one for divesting."
+      },
+      {
+        "body": "60 days to resign from the company, 90 days to divest",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both periods are longer than what Section 9 allows."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0019",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which body has the **primary responsibility** for administering and enforcing RA 6713, according to Section 12?",
+    "stimulus": null,
+    "solution": "Section 12 says: “The Civil Service Commission shall have the primary responsibility for the administration and enforcement of this Act.” It also sends cases for prosecution to the proper authorities.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 12, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Office of the Ombudsman",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 tells the Ombudsman to take steps to protect citizens who denounce violations, but it does not give it the primary responsibility."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 names it as the body with primary responsibility."
+      },
+      {
+        "body": "The Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its Chairman is a member of the awards committee in Section 6. Section 12 does not give it this role."
+      },
+      {
+        "body": "The Department of Justice",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 has the Secretary of Justice approve certain review procedures. That is not primary enforcement of the Act."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0020",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Section 4(A)(c) of RA 6713 forbids giving undue favors to relatives, but it makes an exception for certain acts. Which act falls under that exception?",
+    "stimulus": null,
+    "solution": "Section 4(A)(c) makes an exception for “appointments of such relatives to positions considered strictly confidential or as members of their personal staff whose terms are coterminous with theirs.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Placing a relative’s application ahead of earlier applicants",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a favor in giving service. The exception covers only certain appointments."
+      },
+      {
+        "body": "Hiring a relative for a permanent post in the records section",
+        "visual": null,
+        "correct": false,
+        "rationale": "The exception covers strictly confidential posts and coterminous personal staff. This post is neither."
+      },
+      {
+        "body": "Waiving a permit requirement for a relative in urgent need",
+        "visual": null,
+        "correct": false,
+        "rationale": "The exception covers only certain appointments, not the waiver of requirements."
+      },
+      {
+        "body": "Appointing a relative to a strictly confidential position",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(c) names this kind of appointment as an exception."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0021",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A public employee’s son gets married. In the definition of “relatives” in Section 3(k) of RA 6713, which term covers the parents of the son’s wife?",
+    "stimulus": null,
+    "solution": "Section 3(k) of RA 6713 includes “bilas, inso and balae” among relatives. The CSC’s Omnibus Rules on the SALN define balae as “the parent of one’s son or daughter-in-law.”",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule I, Section 5(f), on the term used in Section 3(k) of RA 6713"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Bilas",
+        "visual": null,
+        "correct": false,
+        "rationale": "The CSC rules define bilas as a brother-in-law’s wife or a sister-in-law’s husband."
+      },
+      {
+        "body": "Inso",
+        "visual": null,
+        "correct": false,
+        "rationale": "The CSC rules define inso as the wife of an elder brother or male cousin."
+      },
+      {
+        "body": "Balae",
+        "visual": null,
+        "correct": true,
+        "rationale": "The CSC rules define balae as the parent of one’s son-in-law or daughter-in-law."
+      },
+      {
+        "body": "Ninong",
+        "visual": null,
+        "correct": false,
+        "rationale": "A ninong is a godfather or wedding sponsor. Section 3(k) does not name this term."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0022",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An office form now needs seven signatures before a document is released. Under Section 5(c) of RA 6713, what is the most signatories an official paper should have, as far as practicable?",
+    "stimulus": null,
+    "solution": "Section 5(c) says that official papers and documents “must contain, as far as practicable, not more than three (3) signatories therein.” Seven is well over this limit.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 5(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Three",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5(c) sets three as the limit, as far as practicable."
+      },
+      {
+        "body": "One",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(c) does not limit papers to a single signatory."
+      },
+      {
+        "body": "Two",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stricter than Section 5(c), which allows up to three."
+      },
+      {
+        "body": "Five",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is still above the limit in Section 5(c)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0023",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A city health office receives a written request that only another agency can act on. Under Rule VI of the Implementing Rules of RA 6713, what should the health office do?",
+    "stimulus": null,
+    "solution": "Rule VI, Section 3(b) covers communications outside an office’s jurisdiction. The office must refer the letter to the proper office, and acknowledge it by informing the sender of the action taken and attaching a copy of the referral.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
+      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "locator": "Rule VI, Section 3(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Return it to the writer and explain that the office cannot act on it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(b) requires the office itself to refer the letter. Returning it leaves the work to the writer."
+      },
+      {
+        "body": "Refer it to the proper agency and leave it to that agency to inform the writer",
+        "visual": null,
+        "correct": false,
+        "rationale": "The referral is right, but Section 3(b) also requires the first office to inform the writer."
+      },
+      {
+        "body": "Keep it on file until the writer follows up and then name the proper agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 requires action within fifteen working days, not only after a follow-up."
+      },
+      {
+        "body": "Refer it to the proper agency and send the writer a copy of the referral",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 3(b) requires both the referral and a note to the sender with a copy of it."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0024",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A licensing office is crowded with applicants every morning. Which step do the Implementing Rules of RA 6713 give as an example of how to avoid long queues in such an office?",
+    "stimulus": null,
+    "solution": "Rule VI, Section 2 tells the head of a crowded office to devise a mechanism to avoid long queues, “such as by giving each person a ticket number duly countersigned” that specifies the time and date when the person can be served.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
+      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "locator": "Rule VI, Section 2"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Limiting each employee to a fixed number of applicants every day",
+        "visual": null,
+        "correct": false,
+        "rationale": "Rule VI, Section 2 does not give this example. It speaks of a ticket that states when each person can be served."
+      },
+      {
+        "body": "Giving each person a ticket number that states when he or she will be served",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 2 gives this example. The ticket holder then has the right to prompt service."
+      },
+      {
+        "body": "Closing the doors to new applicants once the waiting area is full",
+        "visual": null,
+        "correct": false,
+        "rationale": "Rule VI, Section 2 does not give this example. Turning people away would also not tell them when they can be served."
+      },
+      {
+        "body": "Asking applicants to send all their papers by mail instead of coming",
+        "visual": null,
+        "correct": false,
+        "rationale": "Rule VI, Section 2 does not give this example. It deals with persons who come to the office for a service."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0025",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A government lawyer retired three months ago and wants to start a private law practice. How does Section 7(b) of RA 6713 apply to her?",
+    "stimulus": null,
+    "solution": "Section 7(b) generally extends its bans for one year after separation, but excepts private practice of a profession. Even so, the professional cannot practice “in connection with any matter before the office he used to be with,” and the one-year ban applies to that.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b), paragraph after subparagraph (3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She may not practice law in any office or court until one year has passed",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b) excepts private practice from the general one-year ban. Only matters before her former office are covered."
+      },
+      {
+        "body": "She may practice on any matter at once, because she has already retired",
+        "visual": null,
+        "correct": false,
+        "rationale": "Retirement does not end every limit. Matters before her former office are still barred for one year."
+      },
+      {
+        "body": "She may handle matters before her former office if she does not charge a fee",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b) makes no exception for free services."
+      },
+      {
+        "body": "She may practice, but not on matters before her former office for one year",
+        "visual": null,
+        "correct": true,
+        "rationale": "This matches both the exception for private practice and its one-year limit on matters before the former office."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0026",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A sanitary inspector wants to work evenings as a paid consultant for a restaurant that his office licenses. Under Section 7(b)(1) of RA 6713, what would allow him to accept the work?",
+    "stimulus": null,
+    "solution": "Section 7(b)(1) forbids accepting employment as a consultant in a private enterprise “regulated, supervised or licensed by their office unless expressly allowed by law.” The only exception it states is express permission by law.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b)(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A written consent from his immediate supervisor",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(1) requires permission by law. A supervisor’s consent is not enough."
+      },
+      {
+        "body": "A schedule that is entirely outside office hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(1) does not depend on the time of the work."
+      },
+      {
+        "body": "A law that expressly allows it",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the only exception stated in Section 7(b)(1)."
+      },
+      {
+        "body": "A promise not to inspect that restaurant himself",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(b)(1) looks at whether his office licenses the business, not only at who inspects it."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0027",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Rule X of the Implementing Rules of RA 6713 lists factors for deciding whether a gift is of “nominal value.” Which factor does it expressly name?",
+    "stimulus": null,
+    "solution": "Rule X, Section 1(f) says that nominal value depends on the circumstances of each case, “taking into account the salary of the official or employee, the frequency or infrequency of the giving, the expectation of benefits, and other similar factors.”",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
+      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "locator": "Rule X, Section 1(f), exception (1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The civil status of the employee who receives the gift",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Rules do not name civil status."
+      },
+      {
+        "body": "The salary of the employee who receives the gift",
+        "visual": null,
+        "correct": true,
+        "rationale": "The Rules name the salary of the official or employee as one factor."
+      },
+      {
+        "body": "The length of service of the employee who receives the gift",
+        "visual": null,
+        "correct": false,
+        "rationale": "Years of service matter for awards in Rule V, not for judging the value of a gift."
+      },
+      {
+        "body": "The number of co-workers who see the gift being given",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Rules do not name the number of witnesses."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0028",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A permit applicant lets a permit officer use his van for free for a month. The officer says that nothing was given to him because he will return the van. How does RA 6713, read with its Implementing Rules, treat this?",
+    "stimulus": null,
+    "solution": "Section 3(e) of RA 6713 says that “loan” covers both simple loan and commodatum. Rule X explains commodatum as delivering something not consumable so that another may use it for a certain time and return it. Section 7(d) forbids accepting a loan from a person in connection with official duties.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
+      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "locator": "Rule X, Section 1(f), definition of loan and commodatum"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "As a loan, because free use of a thing to be returned is included in the term",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is commodatum, which both the law and the Rules include under “loan.”"
+      },
+      {
+        "body": "As no loan at all, because the term is limited to borrowed money",
+        "visual": null,
+        "correct": false,
+        "rationale": "The term also covers commodatum, which involves things that are not consumed."
+      },
+      {
+        "body": "As an allowed favor, because the van will be returned in good condition",
+        "visual": null,
+        "correct": false,
+        "rationale": "Returning the thing is part of what makes it commodatum. It does not make the loan allowed."
+      },
+      {
+        "body": "As an allowed favor, because the officer did not ask for the van",
+        "visual": null,
+        "correct": false,
+        "rationale": "The ban covers accepting as well as soliciting."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0029",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A foreign government offers to pay for a public employee’s study visit, which takes place entirely outside the Philippines and is worth more than nominal value. Besides being appropriate or consistent with the interests of the Philippines, what does Section 7(d) of RA 6713 require before she accepts the travel grant?",
+    "stimulus": null,
+    "solution": "Section 7(d)(iii) allows such travel grants if acceptance is “appropriate or consistent with the interests of the Philippines, and permitted by the head of office, branch or agency to which he belongs.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(d)(iii)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A resolution of approval passed by the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(d) says that the Congress already consents to such grants. It does not ask for a separate Senate resolution."
+      },
+      {
+        "body": "Permission from the head of her office, branch or agency",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(d)(iii) states this condition."
+      },
+      {
+        "body": "Payment of half of the cost from her own salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(d)(iii) does not require the employee to share the cost."
+      },
+      {
+        "body": "A clearance issued by the Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7(d)(iii) does not mention this Commission."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0030",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An employee who has been in government for ten years is filing her annual SALN in April 2026. Under the CSC’s Omnibus Rules on the SALN, as of what date must the statement show her assets and liabilities?",
+    "stimulus": null,
+    "solution": "Rule II, Section 7(b) says that the yearly SALN is filed on or before April 30 and its statements “must be reckoned as of December 31 of the preceding year.” For a filing in April 2026, that is December 31, 2025.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule II, Section 7(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "December 31, 2025",
+        "visual": null,
+        "correct": true,
+        "rationale": "The annual SALN is reckoned as of December 31 of the year before the filing."
+      },
+      {
+        "body": "January 1, 2026",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rules use the last day of the preceding year, not the first day of the filing year."
+      },
+      {
+        "body": "April 30, 2026",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the last day for filing, not the date that the figures describe."
+      },
+      {
+        "body": "The day she signs it",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rules set a fixed date for the annual filing, no matter when the form is signed."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0031",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An employee’s SALN shows real property of ₱1,200,000, personal property of ₱450,000 and total liabilities of ₱380,000. Using the CSC’s definition of net worth, how much is her net worth?",
+    "stimulus": null,
+    "solution": "The rules define net worth as “the sum of all assets (real and personal) less total liabilities.” Assets are ₱1,200,000 + ₱450,000 = ₱1,650,000. Net worth is ₱1,650,000 − ₱380,000 = ₱1,270,000.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule I, Section 5(z)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱1,650,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is total assets only. The liabilities were not subtracted."
+      },
+      {
+        "body": "₱2,030,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the liabilities to the assets instead of subtracting them."
+      },
+      {
+        "body": "₱1,270,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is total assets of ₱1,650,000 less liabilities of ₱380,000."
+      },
+      {
+        "body": "₱820,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the liabilities from the real property only and leaves out the personal property."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0032",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Section 8(C) of RA 6713, how many **working days** after filing must statements be made available for copying or reproduction?",
+    "stimulus": null,
+    "solution": "Section 8(C)(2) says that statements “shall be made available for copying or reproduction after ten (10) working days from the time they are filed as required by law.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(C)(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "15",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fifteen working days is the period for answering letters in Section 5(a)."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8(A) uses thirty days for filing after assumption or separation, not for copying."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": false,
+        "rationale": "Forty-five working days is the period for the performance report in Section 5(b)."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(C)(2) sets ten working days from the time of filing."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0033",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which use of a public official’s SALN is allowed by Section 8(D) of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 8(D) forbids using a statement for any purpose contrary to morals or public policy, or for “any commercial purpose other than by news and communications media for dissemination to the general public.” News reporting to the public is the stated exception.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(D)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A newspaper reports its contents to the general public",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(D)(b) excepts use by news and communications media for the general public."
+      },
+      {
+        "body": "A lending company uses it to find wealthy customers",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a commercial purpose and is not news for the general public."
+      },
+      {
+        "body": "A person uses it to threaten the official for money",
+        "visual": null,
+        "correct": false,
+        "rationale": "This purpose is contrary to morals and public policy, which Section 8(D)(a) forbids."
+      },
+      {
+        "body": "A shop buys copies to build a mailing list for its ads",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a commercial purpose that falls outside the exception for the media."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0034",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "To end a conflict of interest, an employee must divest herself of her shares in a company. Under Section 3(j) of RA 6713, a transfer to which person can count as divestment?",
+    "stimulus": null,
+    "solution": "Section 3(j) says that divestment must be in favor of a person “other than his spouse and relatives as defined in this Act.” The former officemate is neither, so a voluntary, complete and actual transfer to her can count.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(j)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A brother who lives in another province",
+        "visual": null,
+        "correct": false,
+        "rationale": "A brother is a relative within the fourth civil degree, wherever he lives."
+      },
+      {
+        "body": "A husband who works in a private company",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(j) expressly rules out the spouse."
+      },
+      {
+        "body": "A first cousin who has never held public office",
+        "visual": null,
+        "correct": false,
+        "rationale": "A first cousin is a relative in the fourth civil degree, so Section 3(j) rules out this transfer."
+      },
+      {
+        "body": "A former officemate who is not related to her",
+        "visual": null,
+        "correct": true,
+        "rationale": "She is neither the spouse nor a relative, so Section 3(j) does not rule her out."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0035",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "RA 6713 says that a conflict of interest may arise when an official is a “substantial stockholder” of a private corporation. What test does Section 3(f) set for deciding who is a substantial stockholder?",
+    "stimulus": null,
+    "solution": "Section 3(f) defines a substantial stockholder as any person who owns, “directly or indirectly, shares of stock sufficient to elect a director of a corporation.” The term also applies to the parties to a voting trust.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(f)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Owning more than half of all the shares",
+        "visual": null,
+        "correct": false,
+        "rationale": "A majority is not the test. Section 3(f) asks only whether the shares are enough to elect a director."
+      },
+      {
+        "body": "Owning enough shares to elect a director",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(f) uses this test, whether the shares are owned directly or indirectly."
+      },
+      {
+        "body": "Owning shares for longer than one year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(f) does not look at how long the shares have been owned."
+      },
+      {
+        "body": "Owning shares worth more than one’s salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(f) does not compare the value of the shares with a salary."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0036",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 6 of RA 6713 creates a Committee on Awards to Outstanding Public Officials and Employees. Who are its co-chairmen?",
+    "stimulus": null,
+    "solution": "Section 6 names “the Ombudsman and Chairman of the Civil Service Commission as Co-Chairmen.” The Chairman of the Commission on Audit and two government employees appointed by the President are members.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 6, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Chairmen of the Civil Service Commission and the Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first is a co-chairman, but the Chairman of the Commission on Audit is only a member."
+      },
+      {
+        "body": "The Ombudsman and the Chairman of the Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Ombudsman is a co-chairman, but the Chairman of the Commission on Audit is only a member."
+      },
+      {
+        "body": "The Ombudsman and the Chairman of the Civil Service Commission",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 6 names these two officials as co-chairmen."
+      },
+      {
+        "body": "The two government employees appointed by the President",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 6 makes these two employees members, not co-chairmen."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0037",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Section 11(a) of RA 6713, what is the longest imprisonment that a court may impose for a violation of Section 7, 8 or 9 of the Act?",
+    "stimulus": null,
+    "solution": "Section 11(a) says that violations of Sections 7, 8 or 9 are punishable with “imprisonment not exceeding five (5) years, or a fine not exceeding five thousand pesos (P5,000), or both,” and possible disqualification to hold public office.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "One year",
+        "visual": null,
+        "correct": false,
+        "rationale": "One year is the longest suspension that Section 11(a) allows. It is not the limit for imprisonment."
+      },
+      {
+        "body": "Six months",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11(a) mentions six months as the salary basis for the largest fine under its general penalty."
+      },
+      {
+        "body": "Five years",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(a) sets five years as the limit for these violations."
+      },
+      {
+        "body": "Ten years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ten years is how long statements stay available to the public under Section 8(C)(4)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0038",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A private supplier conspires with a public employee to violate RA 6713. According to Section 11(c), what happens to the supplier?",
+    "stimulus": null,
+    "solution": "Section 11(c) says that private individuals who take part in conspiracy with public officials or employees “shall be subject to the same penal liabilities as the public officials or employees and shall be tried jointly with them.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He faces the same penal liabilities but is tried separately from the employee",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first part is right, but Section 11(c) calls for a joint trial."
+      },
+      {
+        "body": "He faces the same penal liabilities and is tried jointly with the employee",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(c) states both the equal liability and the joint trial."
+      },
+      {
+        "body": "He is tried jointly with the employee but faces only half of the penalty",
+        "visual": null,
+        "correct": false,
+        "rationale": "The joint trial is right, but Section 11(c) makes the penal liabilities the same."
+      },
+      {
+        "body": "He faces no penalty under the Act because he holds no public office",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11(c) expressly covers private individuals who take part in the conspiracy."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0039",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An employee’s act violates RA 6713 and is also punishable by a **heavier** penalty under another law. According to Section 11(a) of RA 6713, under which law shall the employee be prosecuted?",
+    "stimulus": null,
+    "solution": "Section 11(a) says: “If the violation is punishable by a heavier penalty under another law, he shall be prosecuted under the latter statute.” The latter statute is the other law, the one with the heavier penalty.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Under RA 6713",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would apply the lighter penalty, contrary to Section 11(a)."
+      },
+      {
+        "body": "Under the law passed first",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11(a) compares the penalties, not the dates of the laws."
+      },
+      {
+        "body": "Under the law the employee chooses",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11(a) gives the employee no such choice."
+      },
+      {
+        "body": "Under the other law",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(a) points to the statute that carries the heavier penalty."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0040",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Residents thank an official as if a public scholarship were his personal favor. He asks his staff to explain that it is a public program with set rules. Which norm in Section 4 of RA 6713 expressly tells officials to discourage this kind of wrong perception?",
+    "stimulus": null,
+    "solution": "Section 4(A)(b), on professionalism, says that officials and employees “shall endeavor to discourage wrong perceptions of their roles as dispensers or peddlers of undue patronage.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": true,
+        "rationale": "The line about dispensers or peddlers of undue patronage is in Section 4(A)(b)."
+      },
+      {
+        "body": "Simple living",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(h) is about modest lives and avoiding a display of wealth."
+      },
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(e) also calls for clear information, but the line on wrong perceptions of patronage is not there."
+      },
+      {
+        "body": "Commitment to public interest",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4(A)(a) is about public over personal interest and careful use of resources. It does not contain this line."
+      }
+    ]
+  }
+]

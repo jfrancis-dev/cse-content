@@ -1,0 +1,1722 @@
+[
+  {
+    "slug": "environment-0001",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under RA 9003, the Ecological Solid Waste Management Act, where must a Materials Recovery Facility be established?",
+    "stimulus": null,
+    "solution": "Section 32 requires a Materials Recovery Facility in every barangay or cluster of barangays. It receives waste for final sorting, composting and recycling.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 32"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "In every province",
+        "visual": null,
+        "correct": false,
+        "rationale": "A province has a solid waste management board, but Section 32 places the facility at a more local level."
+      },
+      {
+        "body": "In every administrative region",
+        "visual": null,
+        "correct": false,
+        "rationale": "RA 9003 does not set the facility by region."
+      },
+      {
+        "body": "In every barangay or cluster of barangays",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are the words of Section 32."
+      },
+      {
+        "body": "In every city that has its own landfill",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 32 does not depend on having a landfill. Leftover waste is only sent to a disposal site after sorting."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0002",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A family sets aside a worn-out car battery for collection. Under RA 9003, which is responsible for collecting this kind of waste?",
+    "stimulus": null,
+    "solution": "Section 3(pp) lists lead-acid batteries among special wastes. Section 10 makes the municipality or city responsible for collecting non-recyclable materials and special wastes.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 10, second paragraph; Section 3(pp)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The municipality or city",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 10 gives it the collection of non-recyclable materials and special wastes, and batteries are special wastes."
+      },
+      {
+        "body": "The barangay",
+        "visual": null,
+        "correct": false,
+        "rationale": "The barangay handles biodegradable, compostable and reusable wastes. A lead-acid battery is a special waste."
+      },
+      {
+        "body": "The provincial solid waste management board",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 does not give waste collection to this board."
+      },
+      {
+        "body": "The National Solid Waste Management Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Commission oversees plans and policies. It does not collect waste from homes."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0003",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Rain passes through a pile of rotting garbage, and a dark, contaminated liquid seeps out at the bottom. What does RA 9003 call this liquid?",
+    "stimulus": null,
+    "solution": "Section 3(q) defines leachate as the liquid produced when waste decomposes and when water percolates through decomposing solid waste.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 3(q)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Septage",
+        "visual": null,
+        "correct": false,
+        "rationale": "Septage is sludge from septic tanks and cesspools, as defined in RA 9275."
+      },
+      {
+        "body": "Effluent",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 9275, effluent is a discharge from known sources, such as wastewater from a factory."
+      },
+      {
+        "body": "Sewage",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sewage is water-borne human or animal waste, as defined in RA 9275."
+      },
+      {
+        "body": "Leachate",
+        "visual": null,
+        "correct": true,
+        "rationale": "This matches Section 3(q): contaminated liquid from decomposing solid waste."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0004",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "After a street cleanup, volunteers set fire to the plastic wrappers they collected in a vacant lot. Which statement is correct under RA 9003?",
+    "stimulus": null,
+    "solution": "Section 48(3) lists the open burning of solid waste among the prohibited acts. It gives no exception for waste that was sorted or for barangay consent.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 48(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is allowed if the wrappers were first separated from other waste.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Separating waste is required, but it does not make open burning lawful."
+      },
+      {
+        "body": "It is prohibited because it is open burning of solid waste.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 48(3) prohibits this act."
+      },
+      {
+        "body": "It is allowed if the barangay captain gives written consent.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 48(3) has no exception based on barangay consent."
+      },
+      {
+        "body": "It is prohibited only if the wrappers held toxic products.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 48(3) covers solid waste in general, not only toxic waste."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0005",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A shampoo maker redesigns its bottle so that each one uses much less plastic. Which term in RA 9003 best describes this step?",
+    "stimulus": null,
+    "solution": "Section 3(nn) defines source reduction as reducing solid waste before it enters the waste stream, through methods such as product design and packaging restrictions.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 3(nn)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Resource recovery",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means collecting or extracting recyclable materials from waste that already exists."
+      },
+      {
+        "body": "Segregation at source",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means sorting different waste materials at the point where they are produced."
+      },
+      {
+        "body": "Source reduction",
+        "visual": null,
+        "correct": true,
+        "rationale": "Changing the product design cuts waste before it is created."
+      },
+      {
+        "body": "Recycling",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means treating used or waste materials so that they can be used again."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0006",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Four businesses each have their own brand, and no other business uses any of these brands. Under RA 9003, as amended by RA 11898, which one **must** carry out an Extended Producer Responsibility program for plastic packaging?",
+    "stimulus": null,
+    "solution": "Section 44-B covers large enterprises that generate plastic packaging waste. Micro, small and medium enterprises are not covered, although the law encourages them to join voluntarily. The exception, for businesses that share a brand and together have assets above the medium-size limit, does not apply here.",
+    "source": {
+      "title": "Republic Act No. 11898, Extended Producer Responsibility Act of 2022, amending RA 9003 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_18/RA11898.pdf",
+      "locator": "Section 6, inserting Section 44-B in RA 9003"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A large beverage company that sells drinks in plastic bottles",
+        "visual": null,
+        "correct": true,
+        "rationale": "It is a large enterprise and it generates plastic packaging waste, so it is covered."
+      },
+      {
+        "body": "A small bakery that wraps its bread in plastic bags",
+        "visual": null,
+        "correct": false,
+        "rationale": "Small enterprises that do not share a brand are not covered, but they may take part voluntarily."
+      },
+      {
+        "body": "A large quarry that sells loose gravel without any packaging",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is large, but it does not generate plastic packaging waste from its product."
+      },
+      {
+        "body": "A medium-sized soap maker that uses plastic sachets",
+        "visual": null,
+        "correct": false,
+        "rationale": "A medium enterprise is not covered by itself. It would be covered only if all the businesses using its brand together had assets above the medium-size limit, but no other business uses its brand."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0007",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 22 of RA 9003 names four labels for solid waste containers. Three are “compostable,” “recyclable” and “non-recyclable.” What is the fourth?",
+    "stimulus": null,
+    "solution": "Section 22(b) says containers shall be marked “compostable,” “non-recyclable,” “recyclable” or “special waste,” or with another classification set by the Commission.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 22(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "“Infectious waste”",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(kk) excludes infectious hospital waste from solid waste, and Section 22(b) does not name this label."
+      },
+      {
+        "body": "“Special waste”",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the remaining label named in Section 22(b)."
+      },
+      {
+        "body": "“Bulky waste”",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22(a) lets bulky waste be placed in a separate area instead of a container."
+      },
+      {
+        "body": "“Agricultural waste”",
+        "visual": null,
+        "correct": false,
+        "rationale": "RA 9003 defines this term, but Section 22(b) does not name it as a label."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0008",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Complete this principle, which the State recognizes in Section 2 of the Philippine Clean Air Act (RA 8749): “Polluters must **___**.”",
+    "stimulus": null,
+    "solution": "Section 2 says that the State recognizes the principle that “polluters must pay.”",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 2, fourth paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "report",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not the word used in Section 2."
+      },
+      {
+        "body": "relocate",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2 does not say that polluters must move elsewhere."
+      },
+      {
+        "body": "register",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not the principle stated in Section 2."
+      },
+      {
+        "body": "pay",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the word used in Section 2."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0009",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "RA 8749, the Philippine Clean Air Act, separates mobile sources of air pollution from stationary sources. Which of these is a mobile source?",
+    "stimulus": null,
+    "solution": "Section 5(m) defines a mobile source as a vehicle propelled by burning fuel and used to carry people or goods. A stationary source is a building or immobile structure, facility or installation.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 5(m) and (x)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A coal-fired power plant",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is an immobile facility, so it is a stationary source."
+      },
+      {
+        "body": "A diesel passenger jeepney",
+        "visual": null,
+        "correct": true,
+        "rationale": "It is a fuel-burning vehicle that carries people."
+      },
+      {
+        "body": "A cement factory kiln",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is a fixed installation, so it is a stationary source."
+      },
+      {
+        "body": "A hospital’s built-in boiler",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is part of a fixed facility, so it is a stationary source."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0010",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A new hospital plans to burn its infectious waste in an incinerator that gives off what the law calls “poisonous and toxic fumes.” How does Section 20 of the Philippine Clean Air Act (RA 8749) treat this plan?",
+    "stimulus": null,
+    "solution": "Section 20 prohibits incineration, which it defines as burning municipal, biomedical and hazardous waste in a process that emits poisonous and toxic fumes. Section 5(t) defines these as fumes beyond internationally accepted standards. Existing biomedical waste incinerators had only three years to be phased out.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 20; Section 5(t)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is allowed because hospital waste is exempt from the ban.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 expressly includes biomedical waste."
+      },
+      {
+        "body": "It is allowed if the hospital sorts its waste first.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sorting waste does not remove the ban on this kind of burning."
+      },
+      {
+        "body": "It is prohibited because biomedical waste is covered by the ban.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 20 bans burning biomedical waste in a process that emits poisonous and toxic fumes."
+      },
+      {
+        "body": "It is prohibited only if the hospital stands in a residential area.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 20 does not limit the ban to residential areas."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0011",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A factory is violating the Philippine Clean Air Act (RA 8749). Under Section 41 of this law, who may file a proper case in court to enforce it?",
+    "stimulus": null,
+    "solution": "Section 41, on citizen suits, lets any citizen file a civil, criminal or administrative action against a violator. A thirty-day notice is required before the suit.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 41"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Any citizen",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 41 uses these words and does not require the person to have suffered damage."
+      },
+      {
+        "body": "Only the owners of damaged property",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 41 does not limit the right to people whose property was harmed."
+      },
+      {
+        "body": "Only the Department of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "A citizen may even file a case against the Department for orders that are inconsistent with the law."
+      },
+      {
+        "body": "Only the city or municipal government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Local governments have duties under the law, but Section 41 is not limited to them."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0012",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "How does ground-level ozone, the main ingredient in smog, usually form?",
+    "stimulus": null,
+    "solution": "Ground-level ozone is not emitted directly. It forms when nitrogen oxides and volatile organic compounds from cars, power plants and other sources react in sunlight.",
+    "source": {
+      "title": "Ground-level Ozone Basics (US Environmental Protection Agency)",
+      "url": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics",
+      "locator": "Main text on how ground-level ozone forms"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Vehicles release it directly from their exhaust pipes.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Vehicles release pollutants that help form ozone, but ozone itself is not emitted directly."
+      },
+      {
+        "body": "Sulfur dioxide mixes with water and oxygen in the air.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This produces sulfuric acid, which is part of acid rain."
+      },
+      {
+        "body": "Carbon dioxide from the air is absorbed by seawater.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the ocean more acidic. It does not form ozone."
+      },
+      {
+        "body": "Nitrogen oxides and volatile organic compounds react in sunlight.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This chemical reaction creates ozone near the ground."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0013",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Heavy rain washes fertilizer from hundreds of farms into a river. Under RA 9275, the Philippine Clean Water Act, what kind of pollution source is this?",
+    "stimulus": null,
+    "solution": "Section 4(z) describes a non-point source as one that cannot be identified as a point source, such as runoff from irrigation or rainwater that picks up pollutants from farms and urban areas.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 4(z) and (aa)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A point source",
+        "visual": null,
+        "correct": false,
+        "rationale": "A point source is identifiable and has a specific point of discharge into a water body."
+      },
+      {
+        "body": "A non-point source",
+        "visual": null,
+        "correct": true,
+        "rationale": "Runoff from many farms has no single point of discharge."
+      },
+      {
+        "body": "A stationary source",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a term in RA 8749 for fixed structures that emit air pollutants."
+      },
+      {
+        "body": "A mobile source",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a term in RA 8749 for fuel-burning vehicles."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0014",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A food factory will send regulated wastewater into a nearby river. Under Section 14 of RA 9275, the Philippine Clean Water Act, what must it get from the DENR?",
+    "stimulus": null,
+    "solution": "Section 14 requires owners or operators of facilities that discharge regulated effluents to secure a permit to discharge. The permit states, among others, the quantity and quality of effluent allowed.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 14"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A discharge permit",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 14 calls this the legal authorization to discharge wastewater."
+      },
+      {
+        "body": "A certificate of conformity",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 8749, this is issued for new vehicles that meet the law’s requirements."
+      },
+      {
+        "body": "A transport permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 9147, this allows a person to move wildlife within the country."
+      },
+      {
+        "body": "A gratuitous permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 9147, this allows wildlife collection for noncommercial scientific or educational work."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0015",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "RA 9275, the Philippine Clean Water Act, covers all water bodies. The control of pollution from which sources does Section 3 say it **primarily** applies to?",
+    "stimulus": null,
+    "solution": "Section 3 says that the Act shall primarily apply to the abatement and control of pollution from land-based sources.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 3"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ships and ferries",
+        "visual": null,
+        "correct": false,
+        "rationale": "Pollution from vessels can still be covered, but Section 3 does not make it the main focus."
+      },
+      {
+        "body": "Offshore oil platforms",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 does not name these as the main focus."
+      },
+      {
+        "body": "Land-based sources",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are the sources named in Section 3."
+      },
+      {
+        "body": "Foreign countries",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 does not refer to pollution from other countries."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0016",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A truck pumps out the sludge that has built up in a home’s septic tank. What does RA 9275, the Philippine Clean Water Act, call this sludge?",
+    "stimulus": null,
+    "solution": "Section 4(ff) defines septage as the sludge produced on individual onsite wastewater disposal systems, principally septic tanks and cesspools.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 4(ff)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sewerage",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sewerage is the system of pipes and facilities that collects, carries and treats sewage."
+      },
+      {
+        "body": "Groundwater",
+        "visual": null,
+        "correct": false,
+        "rationale": "Groundwater is water found beneath the water table in soils and rocks."
+      },
+      {
+        "body": "Leachate",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 9003, leachate is liquid that comes from decomposing solid waste."
+      },
+      {
+        "body": "Septage",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(ff) uses this term for sludge from septic tanks and cesspools."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0017",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Under Section 5 of RA 9275, the Philippine Clean Water Act, who chairs the governing board of a water quality management area?",
+    "stimulus": null,
+    "solution": "Section 5 says that the Department representative shall chair the governing board. In this law, the Department is the Department of Environment and Natural Resources.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 5, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A governor chosen by the member local governments",
+        "visual": null,
+        "correct": false,
+        "rationale": "Governors are represented on the board, but Section 5 gives the chair to someone else."
+      },
+      {
+        "body": "The representative of the Department of Environment and Natural Resources",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5 gives the chair to the Department representative."
+      },
+      {
+        "body": "The representative of the water utility sector",
+        "visual": null,
+        "correct": false,
+        "rationale": "This sector has a representative on the board but does not chair it."
+      },
+      {
+        "body": "The representative of the business sector",
+        "visual": null,
+        "correct": false,
+        "rationale": "This sector has a representative on the board but does not chair it."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0018",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A foreign ship carrying hazardous waste wants to pass through Philippine territory on its way to another country, without unloading anything. What does RA 6969 say about this?",
+    "stimulus": null,
+    "solution": "RA 6969 prohibits the entry of hazardous and nuclear wastes into the Philippines “even in transit” and for whatever purpose.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Sections 2, 4(d) and 13(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is prohibited, even though the waste is only in transit.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Sections 2, 4(d) and 13(d) all cover hazardous waste that is only in transit."
+      },
+      {
+        "body": "It is allowed, because the waste stays on board the ship.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law covers entry even in transit, so unloading is not needed for the ban to apply."
+      },
+      {
+        "body": "It is allowed if the country of origin approved the shipment.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law gives no exception based on approval by the country of origin."
+      },
+      {
+        "body": "It is prohibited only if the waste is also nuclear waste.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law covers both hazardous and nuclear wastes."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0019",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "One objective in Section 4 of RA 6969 is to keep an inventory. What must this inventory list?",
+    "stimulus": null,
+    "solution": "Section 4(a) calls for an inventory of chemicals presently being imported, manufactured or used, with details such as their uses, test data and the names of firms using them.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 4(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Landfills and dumpsites operated by local governments",
+        "visual": null,
+        "correct": false,
+        "rationale": "Solid waste disposal sites are a subject of RA 9003, not of this inventory."
+      },
+      {
+        "body": "Vehicles that fail the emission standards",
+        "visual": null,
+        "correct": false,
+        "rationale": "Vehicle emissions are a subject of RA 8749, not of this inventory."
+      },
+      {
+        "body": "Chemicals being imported, manufactured or used",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is what Section 4(a) requires."
+      },
+      {
+        "body": "Rivers and lakes that receive factory wastewater",
+        "visual": null,
+        "correct": false,
+        "rationale": "Water quality is a subject of RA 9275, not of this inventory."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0020",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": null,
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A hospital imports finished radioisotopes that are ready for use in treating patients. Are these “nuclear wastes” as RA 6969 defines the term?",
+    "stimulus": null,
+    "solution": "Section 5 defines nuclear wastes but leaves out radioisotopes that have reached the final stage of fabrication and are usable for scientific, medical, agricultural, commercial or industrial purposes.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 5, definition of “nuclear wastes” (item k in this copy, item i in some other copies)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, because they give off radiation.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Radioactivity alone is not enough. The definition leaves out finished radioisotopes for uses such as medicine."
+      },
+      {
+        "body": "Yes, because they came from another country.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The definition does not depend on where the material came from."
+      },
+      {
+        "body": "No, because hospitals are exempt from the whole law.",
+        "visual": null,
+        "correct": false,
+        "rationale": "RA 6969 does not exempt hospitals as a group. The reason lies in the definition."
+      },
+      {
+        "body": "No, because finished radioisotopes for medical use are excluded.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The definition of nuclear wastes in Section 5 leaves these out."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0021",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A bird species occurs naturally only in certain forests of Mindoro and nowhere else. Which term in RA 9147, the Wildlife Resources Conservation and Protection Act, fits this species?",
+    "stimulus": null,
+    "solution": "Section 5(i) defines an endemic species as one that is naturally occurring and found only within specific areas in the country.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 5(i)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Exotic species",
+        "visual": null,
+        "correct": false,
+        "rationale": "An exotic species does not naturally occur in the country."
+      },
+      {
+        "body": "Endemic species",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bird is native to, and found only in, a specific area of the country."
+      },
+      {
+        "body": "Critically endangered species",
+        "visual": null,
+        "correct": false,
+        "rationale": "This term is about an extremely high risk of extinction. The question gives only the bird’s range."
+      },
+      {
+        "body": "Economically important species",
+        "visual": null,
+        "correct": false,
+        "rationale": "This term is about value in trade or commercial use, which the question does not mention."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0022",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 5,
+    "language": "en",
+    "stem": "An injured dugong and an injured dolphin are found on a beach in Batangas. Under Section 4 of RA 9147, which department has jurisdiction over each animal?",
+    "stimulus": null,
+    "solution": "Section 4 gives the DENR jurisdiction over the dugong. It gives the Department of Agriculture (DA) jurisdiction over all marine mammals except the dugong, so the dolphin falls under the DA.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The DA has jurisdiction over both animals.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The DA covers marine mammals, but Section 4 makes an exception for the dugong."
+      },
+      {
+        "body": "The DENR has jurisdiction over both animals.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The DENR covers the dugong, but other marine mammals fall under the DA."
+      },
+      {
+        "body": "The DENR has the dugong, and the DA has the dolphin.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4 names the dugong under the DENR and other marine mammals under the DA."
+      },
+      {
+        "body": "The DA has the dugong, and the DENR has the dolphin.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the division in Section 4."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0023",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A licensed breeder wants to bring his legally held parrots from Davao to Cebu. Which permit defined in RA 9147 covers this movement?",
+    "stimulus": null,
+    "solution": "Section 5(v) defines a transport permit as one that authorizes a person to bring wildlife from one place to another within the territorial jurisdiction of the Philippines.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 5(v)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Transport permit",
+        "visual": null,
+        "correct": true,
+        "rationale": "Davao and Cebu are both in the Philippines, so this is the permit that fits."
+      },
+      {
+        "body": "Export permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is for bringing wildlife out of the Philippines to another country."
+      },
+      {
+        "body": "Import permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is for bringing wildlife into the country from abroad."
+      },
+      {
+        "body": "Gratuitous permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is for collecting wildlife for noncommercial scientific or educational work."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0024",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A resort owner wants to release a foreign deer species into a forest that is a protected area under the National Integrated Protected Areas System. What does Section 13 of RA 9147 say about this?",
+    "stimulus": null,
+    "solution": "Section 13 requires clearance before an exotic species is brought into the country. It adds that in no case shall exotic species be introduced into protected areas covered by RA 7586.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is allowed if the DENR Secretary gives a clearance.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Clearance can allow entry into the country, but not introduction into a protected area."
+      },
+      {
+        "body": "It is allowed if the deer are not a threatened species.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13 has no such exception."
+      },
+      {
+        "body": "It is allowed if the owner can afford to care for the deer.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Being able to care for the animals does not lift the ban for protected areas."
+      },
+      {
+        "body": "It is not allowed in any case.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 13 says that in no case shall exotic species be introduced into these protected areas."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0025",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "As a rule, RA 9147 makes killing wildlife illegal. In which situation does Section 27(a) make an exception?",
+    "stimulus": null,
+    "solution": "Section 27(a) lists the exceptions. One of them is when the wildlife is afflicted with an incurable communicable disease.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 27(a)(ii)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The animal keeps eating a farmer’s vegetables.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Damage to crops is not among the exceptions. The danger must be to a person’s life or limb."
+      },
+      {
+        "body": "The animal has an incurable disease that can spread.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 27(a)(ii) lists an incurable communicable disease as an exception."
+      },
+      {
+        "body": "The animal belongs to a species that is not threatened.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule covers wildlife species in general, not only threatened ones."
+      },
+      {
+        "body": "The animal will be sold as food in a local market.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sale for food is not among the exceptions in Section 27(a)."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0026",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The DENR identifies land just outside a protected area. Development there needs special control so that the protected area is not harmed. What does RA 7586, as amended by RA 11038, call this land?",
+    "stimulus": null,
+    "solution": "The amended Section 4(c) defines buffer zones as identified areas outside the boundaries of and immediately adjacent to protected areas that need special development control to avoid or minimize harm.",
+    "source": {
+      "title": "Republic Act No. 11038, Expanded National Integrated Protected Areas System Act of 2018, amending RA 7586 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_17/RA11038.pdf",
+      "locator": "Section 3, amending Section 4(c) of RA 7586"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Strict nature reserve",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a category of protected area kept in an undisturbed state for purposes such as scientific study."
+      },
+      {
+        "body": "Multiple-use zone",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is an area where settlement, farming and livelihood may be allowed under the management plan."
+      },
+      {
+        "body": "Buffer zone",
+        "visual": null,
+        "correct": true,
+        "rationale": "It lies outside but immediately next to the protected area and gives it extra protection."
+      },
+      {
+        "body": "Natural monument",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a relatively small area that protects a nationally significant natural feature."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0027",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under the Climate Change Act (RA 9729), as amended by RA 10174, who is the Chairperson of the Climate Change Commission?",
+    "stimulus": null,
+    "solution": "The Commission is composed of the President of the Philippines, who serves as Chairperson, and three Commissioners appointed by the President.",
+    "source": {
+      "title": "Republic Act No. 10174, amending RA 9729, the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 4, amending Section 5 of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The President of the Philippines",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5 of RA 9729, as amended, names the President as Chairperson."
+      },
+      {
+        "body": "The Vice President of the Philippines",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does not name the Vice President. The Vice Chairperson is one of the three Commissioners."
+      },
+      {
+        "body": "The Secretary of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "This Secretary sits on the advisory board and does not chair the Commission."
+      },
+      {
+        "body": "The Secretary of Science and Technology",
+        "visual": null,
+        "correct": false,
+        "rationale": "This Secretary sits on the advisory board and does not chair the Commission."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0028",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A coastal town raises its roads and plants flood-tolerant rice because it expects stronger floods. Which term in the Climate Change Act (RA 9729), as amended, best describes these actions?",
+    "stimulus": null,
+    "solution": "Adaptation is the adjustment in natural or human systems in response to actual or expected climatic stimuli or their effects, which moderates harm. The town is adjusting to expected floods.",
+    "source": {
+      "title": "Republic Act No. 10174, amending RA 9729, the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 2, amending Section 3(a) of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Mitigation",
+        "visual": null,
+        "correct": false,
+        "rationale": "Mitigation reduces greenhouse gas emissions or enhances their removal. These actions deal with the effects of floods."
+      },
+      {
+        "body": "Climate variability",
+        "visual": null,
+        "correct": false,
+        "rationale": "This refers to variations in the climate itself, not to human action."
+      },
+      {
+        "body": "Climate finance",
+        "visual": null,
+        "correct": false,
+        "rationale": "This refers to resources allocated or used for climate needs, not to the actions themselves."
+      },
+      {
+        "body": "Adaptation",
+        "visual": null,
+        "correct": true,
+        "rationale": "The town is adjusting its roads and crops to limit harm from expected floods."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0029",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which project is an example of climate change **mitigation**, as the Climate Change Act (RA 9729), as amended, defines it?",
+    "stimulus": null,
+    "solution": "Mitigation is human intervention to reduce sources of human-caused emissions and enhance removals of greenhouse gases by sinks. Using sunlight instead of burning diesel cuts emissions.",
+    "source": {
+      "title": "Republic Act No. 10174, amending RA 9729, the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 2, amending Section 3(o) of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Building a sea wall to protect a fishing village",
+        "visual": null,
+        "correct": false,
+        "rationale": "This limits harm from the sea, so it is adaptation."
+      },
+      {
+        "body": "Replacing diesel generators with solar panels",
+        "visual": null,
+        "correct": true,
+        "rationale": "This cuts greenhouse gas emissions at their source."
+      },
+      {
+        "body": "Giving farmers seeds that can survive drought",
+        "visual": null,
+        "correct": false,
+        "rationale": "This helps farmers adjust to climate effects, so it is adaptation."
+      },
+      {
+        "body": "Setting up a flood warning system along a river",
+        "visual": null,
+        "correct": false,
+        "rationale": "This prepares people for climate hazards, so it is adaptation."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0030",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The People’s Survival Fund was created by RA 10174, which amended the Climate Change Act. Which proposal best fits the uses of this fund?",
+    "stimulus": null,
+    "solution": "Section 20 says the fund supports adaptation activities of local governments and communities. Forecasting and early warning systems for climate-related hazards are among the listed uses.",
+    "source": {
+      "title": "Republic Act No. 10174, amending RA 9729, the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 13, inserting Sections 18 to 20 in RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Paying the salaries of new staff of the Climate Change Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 19 says the fund shall not be used for the Commission’s personal services and other operational expenses."
+      },
+      {
+        "body": "Paying a province’s old loan for its capitol building",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not an adaptation activity."
+      },
+      {
+        "body": "Setting up a town’s early warning system for floods",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 20(c) lists forecasting and early warning systems for climate-related hazards."
+      },
+      {
+        "body": "Funding a private company’s advertisements for its products",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not an adaptation activity of a local government or community."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0031",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 14 of the Climate Change Act (RA 9729) names the “frontline agencies” in making and carrying out climate change action plans in their respective areas. Which are these?",
+    "stimulus": null,
+    "solution": "Section 14 says that the LGUs shall be the frontline agencies in the formulation, planning and implementation of climate change action plans in their respective areas.",
+    "source": {
+      "title": "Republic Act No. 9729, Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09729.pdf",
+      "locator": "Section 14, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Local government units",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 14 gives them this role."
+      },
+      {
+        "body": "State universities and colleges",
+        "visual": null,
+        "correct": false,
+        "rationale": "Schools can help with research, but Section 14 does not give them this role."
+      },
+      {
+        "body": "Regional offices of the DENR",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 14 does not name these offices as the frontline agencies."
+      },
+      {
+        "body": "Nongovernment organizations",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law calls for their participation, but Section 14 does not give them this role."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0032",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Under Section 4 of PD 1586, the President may declare certain projects critical. What must a company secure before it starts a project that has been declared critical?",
+    "stimulus": null,
+    "solution": "Section 4 says that no person, partnership or corporation shall undertake or operate a declared environmentally critical project or area without first securing an Environmental Compliance Certificate.",
+    "source": {
+      "title": "Presidential Decree No. 1586, Environmental Impact Statement System (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1586.pdf",
+      "locator": "Section 4"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A Certificate of Public Convenience",
+        "visual": null,
+        "correct": false,
+        "rationale": "PD 1586 does not mention this document."
+      },
+      {
+        "body": "A Certificate of Conformity",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 8749, this is issued for new vehicles that meet the law’s requirements."
+      },
+      {
+        "body": "A Wildlife Collector’s Permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under RA 9147, this allows a person to collect wildlife for commercial purposes."
+      },
+      {
+        "body": "An Environmental Compliance Certificate",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4 requires this before the project may be undertaken or operated."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0033",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 4 of PD 1151, the Philippine Environmental Policy, lists what an environmental impact statement must contain. Which item is on the list?",
+    "stimulus": null,
+    "solution": "The list includes the environmental impact, the adverse effects that cannot be avoided, the alternative to the proposed action, and findings on long-term productivity and the use of non-renewable resources.",
+    "source": {
+      "title": "Presidential Decree No. 1151, Philippine Environmental Policy (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1151.pdf",
+      "locator": "Section 4(a) to (e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The expected yearly profit of the project",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not ask for expected profit."
+      },
+      {
+        "body": "The alternative to the proposed action",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(c) lists this item."
+      },
+      {
+        "body": "The names of the project’s contractors",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not ask for a list of contractors."
+      },
+      {
+        "body": "The number of votes in favor of the project",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 does not ask for a vote."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0034",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "According to PD 1151, the Philippine Environmental Policy, what is the role of each generation toward the environment?",
+    "stimulus": null,
+    "solution": "Section 2(a) speaks of the responsibilities of each generation as trustee and guardian of the environment for succeeding generations.",
+    "source": {
+      "title": "Presidential Decree No. 1151, Philippine Environmental Policy (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1151.pdf",
+      "locator": "Section 2(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Owner and seller of its resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(a) speaks of caring for the environment for others, not of owning and selling it."
+      },
+      {
+        "body": "Judge and regulator of its polluters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not the role described in Section 2(a)."
+      },
+      {
+        "body": "Trustee and guardian for later generations",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 2(a) uses the words “trustee and guardian of the environment for succeeding generations.”"
+      },
+      {
+        "body": "Investor and developer for present needs",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 2(a) looks to succeeding generations, not only to present needs."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0035",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which month does RA 9512 declare as Environmental Awareness Month in the Philippines?",
+    "stimulus": null,
+    "solution": "Section 5 says that the month of November of every year shall be known as Environmental Awareness Month throughout the Philippines.",
+    "source": {
+      "title": "Republic Act No. 9512, on environmental awareness and education (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09512.pdf",
+      "locator": "Section 5"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "November",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the month named in Section 5."
+      },
+      {
+        "body": "April",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does not name April."
+      },
+      {
+        "body": "June",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does not name June."
+      },
+      {
+        "body": "September",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does not name September."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0036",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Too much fertilizer flows into a bay. Algae multiply quickly, oxygen in the water drops, and fish die. What is this process called?",
+    "stimulus": null,
+    "solution": "Eutrophication occurs when water becomes enriched with nutrients, which increases plant and algae growth. It can lead to algal blooms, low-oxygen water and fish kills.",
+    "source": {
+      "title": "What is eutrophication? (NOAA National Ocean Service)",
+      "url": "https://oceanservice.noaa.gov/facts/eutrophication.html",
+      "locator": "Main text on nutrients, algal blooms and low-oxygen waters"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Coral bleaching",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the whitening of corals when they lose the algae in their tissues."
+      },
+      {
+        "body": "Ocean acidification",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a drop in the pH of the ocean. It can follow from the process described, but it is not the name for nutrient enrichment."
+      },
+      {
+        "body": "Desalination",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the removal of salt from water."
+      },
+      {
+        "body": "Eutrophication",
+        "visual": null,
+        "correct": true,
+        "rationale": "Excess nutrients cause algae growth, which leads to low oxygen and fish kills."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0037",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Why do corals turn white when the sea becomes too warm?",
+    "stimulus": null,
+    "solution": "When water is too warm, corals expel the algae living in their tissues and turn completely white. This is called coral bleaching.",
+    "source": {
+      "title": "What is coral bleaching? (NOAA National Ocean Service)",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+      "locator": "Main text on warmer water temperatures"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Salt from the water forms a crust over them.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Bleaching is not caused by a layer of salt."
+      },
+      {
+        "body": "They expel the algae living in their tissues.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Losing these algae makes the coral turn white."
+      },
+      {
+        "body": "They die at once and only the skeleton remains.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A bleached coral is not yet dead. It can survive, although it is under more stress."
+      },
+      {
+        "body": "White algae grow over their surface.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Corals turn white because they lose algae, not because new algae cover them."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0038",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An office wants to deal with its paper waste. Under the waste management hierarchy of the US Environmental Protection Agency, which action is the **most** preferred?",
+    "stimulus": null,
+    "solution": "The hierarchy ranks source reduction and reuse first, then recycling and composting, then energy recovery, and then treatment and disposal. Using less paper prevents waste from being created.",
+    "source": {
+      "title": "Non-Hazardous Materials and Waste Management Hierarchy (US Environmental Protection Agency)",
+      "url": "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+      "locator": "Hierarchy text on source reduction, recycling, energy recovery and disposal"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Printing less so that less paper is used",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is source reduction, the most preferred strategy."
+      },
+      {
+        "body": "Sending used paper to a recycling plant",
+        "visual": null,
+        "correct": false,
+        "rationale": "Recycling is preferred over disposal, but it ranks below source reduction."
+      },
+      {
+        "body": "Burning used paper to produce electricity",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is energy recovery, which ranks below recycling."
+      },
+      {
+        "body": "Bringing used paper to a modern landfill",
+        "visual": null,
+        "correct": false,
+        "rationale": "Disposal is among the least preferred strategies."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0039",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Why are mangrove forests described as a “carbon sink”?",
+    "stimulus": null,
+    "solution": "Mangroves, sea grasses and salt marshes capture and hold carbon, which reduces the impact of greenhouse gases on the atmosphere. Carbon captured by ocean and coastal ecosystems is called blue carbon.",
+    "source": {
+      "title": "What is blue carbon? (NOAA National Ocean Service)",
+      "url": "https://oceanservice.noaa.gov/facts/bluecarbon.html",
+      "locator": "Main text on sea grasses, mangroves and salt marshes"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "They release more carbon than they take in.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A sink does the opposite: it takes in and holds carbon."
+      },
+      {
+        "body": "They keep carbon in seawater from reaching the shore.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The term is about taking carbon in and storing it, not about blocking its movement to the shore."
+      },
+      {
+        "body": "They take in carbon and store it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Mangroves capture carbon and hold it, which is what a sink does."
+      },
+      {
+        "body": "They turn carbon into salt in the soil.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Mangroves hold the carbon. They do not change it into salt."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0040",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which two air pollutants are the main causes of acid rain?",
+    "stimulus": null,
+    "solution": "Acid rain results when sulfur dioxide and nitrogen oxides react with water, oxygen and other chemicals in the air to form sulfuric and nitric acids. Most of these pollutants come from burning fossil fuels.",
+    "source": {
+      "title": "What is Acid Rain? (US Environmental Protection Agency)",
+      "url": "https://www.epa.gov/acidrain/what-acid-rain",
+      "locator": "Main text on the causes of acid rain"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Methane and chlorofluorocarbons",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are greenhouse gases. They are not the main causes of acid rain."
+      },
+      {
+        "body": "Carbon monoxide and lead",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are air pollutants, but they do not form the acids found in acid rain."
+      },
+      {
+        "body": "Ozone and water vapor",
+        "visual": null,
+        "correct": false,
+        "rationale": "Water takes part in the reaction, but these two are not the pollutants that cause acid rain."
+      },
+      {
+        "body": "Sulfur dioxide and nitrogen oxides",
+        "visual": null,
+        "correct": true,
+        "rationale": "They form sulfuric and nitric acids in the air."
+      }
+    ]
+  }
+]

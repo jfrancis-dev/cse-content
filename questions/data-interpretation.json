@@ -271,5 +271,1292 @@
         "rationale": "It went from 200 to 300, which is 1.5 times. Doubling would be 400."
       }
     ]
+  },
+  {
+    "slug": "data-interpretation-0008",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "reading-vs-use",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "How many cubic meters of water did the household use **in May**?",
+    "stimulus": "water-meter-readings",
+    "solution": "The meter does not go back to zero each month, so one month’s use is the reading at the end of that month minus the reading at the end of the month before.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "1,417 − 1,381 = 36 is the use in June, the month after the 31 May reading."
+      },
+      {
+        "body": "32",
+        "visual": null,
+        "correct": false,
+        "rationale": "1,336 − 1,304 = 32 is the use in April."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": true,
+        "rationale": "Reading on 31 May minus reading on 30 April: 1,381 − 1,336 = 45."
+      },
+      {
+        "body": "77",
+        "visual": null,
+        "correct": false,
+        "rationale": "1,381 − 1,304 = 77 covers two months, April and May."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0009",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "counting-readings",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What was the household’s **average monthly water use** for the five months from February to June?",
+    "stimulus": "water-meter-readings",
+    "solution": "The use for the whole period is the last reading minus the 31 January reading. Divide it by the number of months, not by the number of readings: six readings mark off only five months.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "29.5 cubic meters",
+        "visual": null,
+        "correct": false,
+        "rationale": "177 ÷ 6 = 29.5 divides by the six readings. The readings mark off only five months."
+      },
+      {
+        "body": "35.4 cubic meters",
+        "visual": null,
+        "correct": true,
+        "rationale": "Total use is 1,417 − 1,240 = 177. Then 177 ÷ 5 = 35.4."
+      },
+      {
+        "body": "44.25 cubic meters",
+        "visual": null,
+        "correct": false,
+        "rationale": "177 ÷ 4 = 44.25 divides by four months, but February to June is five months."
+      },
+      {
+        "body": "37.25 cubic meters",
+        "visual": null,
+        "correct": false,
+        "rationale": "This starts from the 28 February reading, so it leaves out February: (1,417 − 1,268) ÷ 4 = 37.25."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0010",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "wrong-base",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "By about what percent was the household’s water use in May **higher than its use in April**? Round to the nearest whole percent.",
+    "stimulus": "water-meter-readings",
+    "solution": "First find the use in each month by subtracting readings. Then divide the increase by the earlier month’s use, because April is what May is compared with.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "41%",
+        "visual": null,
+        "correct": true,
+        "rationale": "May: 1,381 − 1,336 = 45. April: 1,336 − 1,304 = 32. The increase is 45 − 32 = 13, and 13 ÷ 32 is about 41%."
+      },
+      {
+        "body": "29%",
+        "visual": null,
+        "correct": false,
+        "rationale": "13 ÷ 45 is about 29%. This divides by the use in May, but the comparison starts from April."
+      },
+      {
+        "body": "13%",
+        "visual": null,
+        "correct": false,
+        "rationale": "The increase is 45 − 32 = 13 cubic meters. That is an amount, not a percent."
+      },
+      {
+        "body": "3%",
+        "visual": null,
+        "correct": false,
+        "rationale": "45 ÷ 1,336 is about 3%. This compares the two meter readings, not the water used in the two months."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0011",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "two-rates",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose water costs ₱25 per cubic meter for the first 30 cubic meters used in a month, and ₱40 for each cubic meter above 30. How much should the household pay for the water it used **in June**?",
+    "stimulus": "water-meter-readings",
+    "solution": "Find the use in June first. Then split it: the first 30 cubic meters at the lower rate, and only the rest at the higher rate.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱900",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 × 25 = 900 charges the lower rate for everything, but 6 cubic meters are above 30."
+      },
+      {
+        "body": "₱1,440",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 × 40 = 1,440 charges the higher rate for everything. It applies only to the part above 30."
+      },
+      {
+        "body": "₱1,350",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the bill for May, when 45 cubic meters were used: 750 + 15 × 40 = 1,350."
+      },
+      {
+        "body": "₱990",
+        "visual": null,
+        "correct": true,
+        "rationale": "June use is 1,417 − 1,381 = 36. The first 30 cost 30 × 25 = 750 and the other 6 cost 6 × 40 = 240. The total is 750 + 240 = 990."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0012",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "tallest-bar",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "On which day did the clinic see the **most patients in all**, morning and afternoon together?",
+    "stimulus": "clinic-patients-bars",
+    "solution": "Add the two bars for each day. The tallest single bar does not always belong to the day with the highest total.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Friday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Friday has the tallest single bar, but its total is only 50 + 20 = 70."
+      },
+      {
+        "body": "Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "45 + 25 = 70, less than Thursday’s 85."
+      },
+      {
+        "body": "Tuesday",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 + 35 = 65, less than Thursday’s 85."
+      },
+      {
+        "body": "Thursday",
+        "visual": null,
+        "correct": true,
+        "rationale": "40 + 45 = 85, the highest total of the five days."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0013",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "part-vs-whole",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "For the whole week, what was the ratio of **morning patients to afternoon patients**, in lowest terms?",
+    "stimulus": "clinic-patients-bars",
+    "solution": "Add each set of bars over the five days, keep the order given in the question, then divide both numbers by their greatest common factor.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3:4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the ratio of afternoon to morning patients. The question names morning first."
+      },
+      {
+        "body": "4:7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares morning patients with all patients, 200 to 350, instead of with afternoon patients."
+      },
+      {
+        "body": "4:3",
+        "visual": null,
+        "correct": true,
+        "rationale": "Morning: 45 + 30 + 35 + 40 + 50 = 200. Afternoon: 25 + 35 + 25 + 45 + 20 = 150. Dividing both by 50 gives 4:3."
+      },
+      {
+        "body": "5:2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the ratio for Friday only, 50 to 20, not for the week."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0014",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "wrong-series",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What was the **average number of afternoon patients per day** for the five days?",
+    "stimulus": "clinic-patients-bars",
+    "solution": "Use only the afternoon bars. Add the five values and divide by 5.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "40",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the average for the mornings: 200 ÷ 5 = 40."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": true,
+        "rationale": "25 + 35 + 25 + 45 + 20 = 150, and 150 ÷ 5 = 30."
+      },
+      {
+        "body": "70",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the average for morning and afternoon together: 350 ÷ 5 = 70."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the middle value when the afternoon numbers are put in order: 20, 25, 25, 35, 45. It is the median, not the average."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0015",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "count-vs-share",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "On which day did afternoon patients make up the **largest share of that day’s patients**?",
+    "stimulus": "clinic-patients-bars",
+    "solution": "A share compares a part with its own whole. For each day, divide the afternoon patients by the total for that same day.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Tuesday",
+        "visual": null,
+        "correct": true,
+        "rationale": "35 ÷ 65 is about 54%, the largest share of the week."
+      },
+      {
+        "body": "Thursday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Thursday had the most afternoon patients in number, but 45 ÷ 85 is about 53%, slightly less than Tuesday’s share."
+      },
+      {
+        "body": "Wednesday",
+        "visual": null,
+        "correct": false,
+        "rationale": "25 ÷ 60 is about 42%."
+      },
+      {
+        "body": "Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "25 ÷ 70 is about 36%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0016",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "percent-as-amount",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "How much of the budget is for **materials**?",
+    "stimulus": "seminar-budget-pie",
+    "solution": "To turn a share into an amount, multiply the percent by the total budget.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱48,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "Materials get 20%, and 0.20 × 240,000 = 48,000."
+      },
+      {
+        "body": "₱20,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads 20% as 20 thousand pesos. The chart shows percents, not amounts."
+      },
+      {
+        "body": "₱60,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the amount for speakers: 0.25 × 240,000 = 60,000."
+      },
+      {
+        "body": "₱72,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the amount for meals: 0.30 × 240,000 = 72,000."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0017",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "reversed-ratio",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The budget for meals is how many **times** the budget for materials?",
+    "stimulus": "seminar-budget-pie",
+    "solution": "Both shares come from the same total, so you can divide the percents directly. The item named after “times” goes in the divisor.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1.2",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 ÷ 25 = 1.2 compares meals with speakers, not with materials."
+      },
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 ÷ 10 = 3 compares meals with transport, not with materials."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 − 20 = 10 is the difference in percentage points. “How many times” needs division."
+      },
+      {
+        "body": "1.5",
+        "visual": null,
+        "correct": true,
+        "rationale": "30 ÷ 20 = 1.5."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0018",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "same-total",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The office moves ₱12,000 from the budget for speakers to the budget for materials. The total budget stays the same. What percent of the budget is now for **materials**?",
+    "stimulus": "seminar-budget-pie",
+    "solution": "Work in pesos. Find the old amount for materials, add the amount moved, then divide by the total, which has not changed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "32%",
+        "visual": null,
+        "correct": false,
+        "rationale": "20 + 12 = 32 adds thousands of pesos to a percent. ₱12,000 is only 5% of the budget."
+      },
+      {
+        "body": "24%",
+        "visual": null,
+        "correct": false,
+        "rationale": "60,000 ÷ 252,000 is about 24%. This adds ₱12,000 to the total, but the money only moved from one item to another."
+      },
+      {
+        "body": "25%",
+        "visual": null,
+        "correct": true,
+        "rationale": "Materials had 0.20 × 240,000 = 48,000. Now they have 48,000 + 12,000 = 60,000, and 60,000 ÷ 240,000 = 25%."
+      },
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the share before the change. The amount for materials went up while the total stayed the same."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0019",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "share-vs-amount",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Suppose the total budget rises by 10%, while the share for meals falls from 30% to 25% of the total. What happens to the **amount** for meals?",
+    "stimulus": "seminar-budget-pie",
+    "solution": "Two things change at once, so find both amounts: the old share of the old total, and the new share of the new total. Then compare them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It falls by ₱12,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the old total for the new share: 0.25 × 240,000 = 60,000, and 72,000 − 60,000 = 12,000. The total also rose by 10%."
+      },
+      {
+        "body": "It falls by ₱6,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "Before: 0.30 × 240,000 = 72,000. After: the total is 1.10 × 240,000 = 264,000, and 0.25 × 264,000 = 66,000. The change is 72,000 − 66,000 = 6,000 down."
+      },
+      {
+        "body": "It rises by ₱7,200",
+        "visual": null,
+        "correct": false,
+        "rationale": "This keeps the old share: 0.30 × 264,000 = 79,200, and 79,200 − 72,000 = 7,200. The share fell to 25%."
+      },
+      {
+        "body": "It falls by ₱3,600",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 5% off the old amount: 0.05 × 72,000 = 3,600. The share fell by 5 percentage points, which is not a 5% cut, and the rise in the total is left out."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0020",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "narrow-gap",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What was the **first month** in which the rice stall sold more than the noodle stall?",
+    "stimulus": "stall-sales-line",
+    "solution": "Compare the two lines month by month from the left. Look for the first month in which the rice stall’s value is the higher one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "April",
+        "visual": null,
+        "correct": false,
+        "rationale": "The gap became smaller, but the rice stall was still behind, 60 thousand against 70 thousand."
+      },
+      {
+        "body": "May",
+        "visual": null,
+        "correct": true,
+        "rationale": "75 thousand pesos against 60 thousand. In every earlier month the noodle stall sold more."
+      },
+      {
+        "body": "June",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rice stall was ahead in June, 90 thousand against 60 thousand, but it was already ahead in May."
+      },
+      {
+        "body": "February",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rice stall’s sales rose in February, but only to 50 thousand. The noodle stall sold 75 thousand."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0021",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "growth-vs-factor",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The rice stall’s sales in June were what **percent higher** than its sales in January?",
+    "stimulus": "stall-sales-line",
+    "solution": "“Percent higher” counts only the increase: (new − old) ÷ old. Dividing new by old gives June as a percent of January, which also includes the original 100%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "125%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The increase is 90 − 40 = 50, and 50 ÷ 40 = 125%."
+      },
+      {
+        "body": "225%",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 ÷ 40 = 225%. June’s sales were 225% **of** January’s, but only 125% higher."
+      },
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 − 40 = 50 is the increase in thousand pesos, not in percent."
+      },
+      {
+        "body": "56%",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 ÷ 90 is about 56%. This divides by the sales in June instead of January."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0022",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "one-line-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Between which two months did the **combined sales** of the two stalls rise the most?",
+    "stimulus": "stall-sales-line",
+    "solution": "Add the two stalls for each month first: 120, 125, 120, 130, 135 and 150 thousand pesos. Then compare the changes from month to month.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "April to May",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rice stall gained 15 thousand, but the noodle stall lost 10 thousand. Combined sales rose by only 135 − 130 = 5."
+      },
+      {
+        "body": "March to April",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rice stall gained 15 thousand, but the noodle stall lost 5 thousand. Combined sales rose by 130 − 120 = 10."
+      },
+      {
+        "body": "January to February",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rice stall gained 10 thousand, but the noodle stall lost 5 thousand. Combined sales rose by 125 − 120 = 5."
+      },
+      {
+        "body": "May to June",
+        "visual": null,
+        "correct": true,
+        "rationale": "Combined sales rose from 135 to 150 thousand pesos: 150 − 135 = 15."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0023",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "averaging-averages",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "How much must the rice stall sell **in July** so that its monthly average from January to July equals the noodle stall’s monthly average from January to June?",
+    "stimulus": "stall-sales-line",
+    "solution": "Turn the target average into a target total. The rice stall’s average will cover seven months, so its total must be seven times the target average.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱60,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "In thousand pesos, 420 − 360 = 60 makes the two totals equal. But the rice stall’s total would be spread over seven months, so its average would be only 60."
+      },
+      {
+        "body": "₱70,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the target average itself. The rice stall’s average so far is only 60 thousand, so July must be well above the target."
+      },
+      {
+        "body": "₱130,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "In thousand pesos, the noodle stall’s average is 420 ÷ 6 = 70. The rice stall needs 7 × 70 = 490 in seven months and already has 360, so it needs 490 − 360 = 130."
+      },
+      {
+        "body": "₱80,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the average so far, 60 thousand, as one month: (60 + 80) ÷ 2 = 70. It stands for six months, not one."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0024",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "count-vs-share",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which center had the **highest passing rate**?",
+    "stimulus": "skills-test-centers",
+    "solution": "Passing rate = number who passed ÷ number who took the test. A big center can have the most passers without having the highest rate.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "South",
+        "visual": null,
+        "correct": false,
+        "rationale": "South had the most passers, 110, but its rate was the lowest: 110 ÷ 200 = 55%."
+      },
+      {
+        "body": "East",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 ÷ 120 = 75%, less than North’s 80%."
+      },
+      {
+        "body": "North",
+        "visual": null,
+        "correct": true,
+        "rationale": "40 ÷ 50 = 80%, the highest of the four."
+      },
+      {
+        "body": "West",
+        "visual": null,
+        "correct": false,
+        "rationale": "48 ÷ 80 = 60%, less than North’s 80%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0025",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "averaging-rates",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What was the passing rate of **all the test takers in the four centers taken together**?",
+    "stimulus": "skills-test-centers",
+    "solution": "Rates from groups of different sizes should not simply be averaged. Add all the passers, add all the test takers, then divide.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "67.5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "(80 + 55 + 75 + 60) ÷ 4 = 67.5 averages the four rates as if the centers were the same size. South, with the lowest rate, had the most test takers."
+      },
+      {
+        "body": "64%",
+        "visual": null,
+        "correct": true,
+        "rationale": "Passed: 40 + 110 + 90 + 48 = 288. Took the test: 50 + 200 + 120 + 80 = 450. Then 288 ÷ 450 = 64%."
+      },
+      {
+        "body": "36%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the rate of those who did not pass: (450 − 288) ÷ 450 = 36%."
+      },
+      {
+        "body": "72%",
+        "visual": null,
+        "correct": false,
+        "rationale": "288 ÷ 4 = 72 is the average number of passers per center, not a rate."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0026",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "part-to-part",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "At which center was the ratio of those who **passed** to those who **did not pass** 3 to 2?",
+    "stimulus": "skills-test-centers",
+    "solution": "The table does not show those who did not pass. Subtract the passers from the test takers first, then form the ratio.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "West",
+        "visual": null,
+        "correct": true,
+        "rationale": "80 − 48 = 32 did not pass, and 48:32 = 3:2."
+      },
+      {
+        "body": "East",
+        "visual": null,
+        "correct": false,
+        "rationale": "120 − 90 = 30 did not pass, and 90:30 = 3:1."
+      },
+      {
+        "body": "North",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 − 40 = 10 did not pass, and 40:10 = 4:1."
+      },
+      {
+        "body": "South",
+        "visual": null,
+        "correct": false,
+        "rationale": "200 − 110 = 90 did not pass, and 110:90 = 11:9."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0027",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "points-as-people",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "With the same number of test takers, how many **more** people in South would have had to pass for its passing rate to equal East’s?",
+    "stimulus": "skills-test-centers",
+    "solution": "Find the target rate, apply it to South’s own number of test takers, then subtract the number who already passed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "20",
+        "visual": null,
+        "correct": false,
+        "rationale": "75 − 55 = 20 is the gap in percentage points, not in people. South had 200 test takers, so each point stands for 2 people."
+      },
+      {
+        "body": "50",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would match North’s 80%, not East’s rate: 0.80 × 200 = 160, and 160 − 110 = 50."
+      },
+      {
+        "body": "150",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total number of passers South would need. It already had 110 of them."
+      },
+      {
+        "body": "40",
+        "visual": null,
+        "correct": true,
+        "rationale": "East’s rate is 90 ÷ 120 = 75%. For South, 0.75 × 200 = 150, and 150 − 110 = 40."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0028",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "wrong-whole",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What percent of the **night-shift employees** use the company shuttle as their main way of going to work?",
+    "stimulus": "employee-transport",
+    "solution": "The words after “percent of” name the whole. Here the whole is the night shift only.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15%",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 ÷ 240 = 15% uses all the employees as the whole, not only the night shift."
+      },
+      {
+        "body": "36%",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 is the number of night-shift employees who use the shuttle, not the percent."
+      },
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the share for the day shift: 30 ÷ 150 = 20%."
+      },
+      {
+        "body": "40%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The night shift has 15 + 30 + 36 + 9 = 90 employees, and 36 ÷ 90 = 40%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0029",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "count-vs-share",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which way of going to work has **fewer users** on the night shift than on the day shift, but makes up a **larger share** of the night shift than of the day shift?",
+    "stimulus": "employee-transport",
+    "solution": "The shifts differ in size: 150 on the day shift and 90 on the night shift. Compare the numbers first, then compare each number’s share of its own shift.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Company shuttle",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its share is larger at night, but so is its number of users, 36 against 30."
+      },
+      {
+        "body": "Jeepney",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has fewer users at night, 15 against 60, but its share is also smaller: 15 ÷ 90 is about 17%, against 60 ÷ 150 = 40%."
+      },
+      {
+        "body": "Motorcycle",
+        "visual": null,
+        "correct": true,
+        "rationale": "Fewer users at night, 30 against 45. But 30 ÷ 90 is about 33%, while 45 ÷ 150 = 30%."
+      },
+      {
+        "body": "Walking",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has fewer users at night, 9 against 15, but its share is the same on both shifts: 9 ÷ 90 = 10% and 15 ÷ 150 = 10%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0030",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "one-column-only",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "On both shifts together, how many employees use **neither a jeepney nor a motorcycle** as their main way of going to work?",
+    "stimulus": "employee-transport",
+    "solution": "“Neither … nor” leaves only the other two rows. Add those rows across both shifts.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "150",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts those who do use a jeepney or a motorcycle: 60 + 15 + 45 + 30 = 150."
+      },
+      {
+        "body": "90",
+        "visual": null,
+        "correct": true,
+        "rationale": "Shuttle: 30 + 36 = 66. Walking: 15 + 9 = 24. Together, 66 + 24 = 90."
+      },
+      {
+        "body": "66",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts only the shuttle users, 30 + 36 = 66, and leaves out those who walk."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": false,
+        "rationale": "This covers only one shift. For the day shift, 30 + 15 = 45."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0031",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "unchecked-option",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which statement is **supported** by the table?",
+    "stimulus": "employee-transport",
+    "solution": "Test each statement with the numbers. Check which group each share or comparison refers to.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "There are 5 day-shift employees for every 3 night-shift employees",
+        "visual": null,
+        "correct": true,
+        "rationale": "The day shift has 60 + 45 + 30 + 15 = 150 and the night shift has 15 + 30 + 36 + 9 = 90. Dividing both by 30 gives 5 to 3."
+      },
+      {
+        "body": "Half of the day-shift employees take a jeepney as their main way",
+        "visual": null,
+        "correct": false,
+        "rationale": "60 ÷ 150 = 40%, which is less than half."
+      },
+      {
+        "body": "More than a third of all the employees use the company shuttle as their main way",
+        "visual": null,
+        "correct": false,
+        "rationale": "The shuttle has 30 + 36 = 66 users, and 66 ÷ 240 = 27.5%. That is less than a third."
+      },
+      {
+        "body": "The jeepney is the most common main way on each shift",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is true for the day shift only. On the night shift, 36 use the shuttle and 15 take a jeepney."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0032",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "highest-rate-vs-highest-level",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "At the end of which year did the cooperative have the **most members**?",
+    "stimulus": "coop-members-change-bars",
+    "solution": "The bars show changes, not numbers of members. As long as a bar is above zero, the number is still going up, even if the bar is shorter than the one before.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2023",
+        "visual": null,
+        "correct": true,
+        "rationale": "2,000 × 1.20 = 2,400 at the end of 2022, then 2,400 × 1.10 = 2,640 at the end of 2023. The drop in 2024 was not fully regained."
+      },
+      {
+        "body": "2022",
+        "visual": null,
+        "correct": false,
+        "rationale": "2022 had the highest percent increase, but the number kept growing in 2023, from 2,400 to 2,640."
+      },
+      {
+        "body": "2024",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number fell by 25% in 2024: 2,640 × 0.75 = 1,980."
+      },
+      {
+        "body": "2025",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number rose in 2025, but only to 1,980 × 1.10 = 2,178, still less than 2,640."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0033",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "adding-percents",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "How many members did the cooperative have at the end of **2024**?",
+    "stimulus": "coop-members-change-bars",
+    "solution": "Each percent applies to the number at the end of the year before, so work year by year. Percent changes with different bases cannot simply be added.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2,100",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the percents, 20 + 10 − 25 = 5, and takes 5% of 2,000: 2,000 × 1.05 = 2,100. Each percent has a different base."
+      },
+      {
+        "body": "1,500",
+        "visual": null,
+        "correct": false,
+        "rationale": "This applies the 25% drop to the 2021 number: 2,000 × 0.75 = 1,500. It skips the growth in 2022 and 2023."
+      },
+      {
+        "body": "2,640",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number at the end of 2023, before the drop."
+      },
+      {
+        "body": "1,980",
+        "visual": null,
+        "correct": true,
+        "rationale": "2,000 × 1.20 = 2,400, then 2,400 × 1.10 = 2,640, then 2,640 × 0.75 = 1,980."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0034",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "wrong-base",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "By how many members did the cooperative **grow during 2023**?",
+    "stimulus": "coop-members-change-bars",
+    "solution": "The 10% for 2023 is a percent of the number at the end of 2022, so find that number first.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "200",
+        "visual": null,
+        "correct": false,
+        "rationale": "0.10 × 2,000 = 200 uses the number at the end of 2021. The base for 2023 is the number at the end of 2022."
+      },
+      {
+        "body": "198",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the growth in 2025, which was also 10% but started from 1,980: 0.10 × 1,980 = 198."
+      },
+      {
+        "body": "240",
+        "visual": null,
+        "correct": true,
+        "rationale": "At the end of 2022 there were 2,000 × 1.20 = 2,400 members, and 0.10 × 2,400 = 240."
+      },
+      {
+        "body": "640",
+        "visual": null,
+        "correct": false,
+        "rationale": "2,640 − 2,000 = 640 is the growth over two years, 2022 and 2023 together."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0035",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "same-percent-same-amount",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which statement is **supported** by the chart?",
+    "stimulus": "coop-members-change-bars",
+    "solution": "Work out the number of members at the end of each year: 2,400, then 2,640, then 1,980, then 2,178. Equal percents give different amounts when the starting numbers differ.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The cooperative gained the same number of members in 2023 and in 2025",
+        "visual": null,
+        "correct": false,
+        "rationale": "The percents are the same, but they apply to different numbers: 0.10 × 2,400 = 240 and 0.10 × 1,980 = 198."
+      },
+      {
+        "body": "The cooperative gained fewer members in 2025 than in 2023",
+        "visual": null,
+        "correct": true,
+        "rationale": "The rate was 10% in both years, but the base was smaller in 2025. The gain was 2,178 − 1,980 = 198 in 2025, against 2,640 − 2,400 = 240 in 2023."
+      },
+      {
+        "body": "At the end of 2025, membership was 15% higher than at the end of 2021",
+        "visual": null,
+        "correct": false,
+        "rationale": "20 + 10 − 25 + 10 = 15 adds percents that have different bases. The real change is 178 ÷ 2,000 = 8.9%."
+      },
+      {
+        "body": "At the end of 2024, membership was still higher than at the end of 2021",
+        "visual": null,
+        "correct": false,
+        "rationale": "There were 1,980 members at the end of 2024, which is 20 fewer than the 2,000 at the end of 2021."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0036",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "ignoring-frequency",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What was the **average (mean) number of days** that a parcel took to arrive?",
+    "stimulus": "parcel-delivery-days",
+    "solution": "Each number of days counts as many times as there are parcels in its row. Multiply across each row, add the products, then divide by the number of parcels.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "(1 + 2 + 3 + 4 + 5) ÷ 5 = 3 treats every row as equal. More parcels arrived in 2 days than in 4 or 5."
+      },
+      {
+        "body": "2.7",
+        "visual": null,
+        "correct": true,
+        "rationale": "1 × 6 + 2 × 14 + 3 × 10 + 4 × 6 + 5 × 4 = 108 days in all, and 108 ÷ 40 = 2.7."
+      },
+      {
+        "body": "8",
+        "visual": null,
+        "correct": false,
+        "rationale": "40 ÷ 5 = 8 is the average number of parcels per row, not the number of days."
+      },
+      {
+        "body": "21.6",
+        "visual": null,
+        "correct": false,
+        "rationale": "108 ÷ 5 = 21.6 divides by the number of rows instead of the number of parcels."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0037",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "median-of-rows",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What was the **median** number of days that the parcels took to arrive?",
+    "stimulus": "parcel-delivery-days",
+    "solution": "With 40 parcels in order, the median is halfway between the 20th and the 21st. Count down the rows to find them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2.5",
+        "visual": null,
+        "correct": true,
+        "rationale": "6 + 14 = 20, so the 20th parcel took 2 days and the 21st took 3 days. The median is (2 + 3) ÷ 2 = 2.5."
+      },
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "3 is the middle row of the table. The median is the middle of the 40 parcels, not of the five rows."
+      },
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "2 days is the most common value, with 14 parcels. That is the mode."
+      },
+      {
+        "body": "2.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "108 ÷ 40 = 2.7 is the mean, not the median."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0038",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "one-row-only",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What percent of the parcels arrived in **2 days or less**?",
+    "stimulus": "parcel-delivery-days",
+    "solution": "“2 days or less” covers two rows. Add them, then divide by the total number of parcels.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "35%",
+        "visual": null,
+        "correct": false,
+        "rationale": "14 ÷ 40 = 35% counts only the parcels that took exactly 2 days."
+      },
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": false,
+        "rationale": "6 + 14 = 20 is the number of parcels, not the percent."
+      },
+      {
+        "body": "75%",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 ÷ 40 = 75% also counts the parcels that took 3 days."
+      },
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": true,
+        "rationale": "6 + 14 = 20 parcels, and 20 ÷ 40 = 50%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0039",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "changing-part-of-group",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose each parcel that took 5 days had taken only 3 days instead. What would the **average (mean) number of days** for the 40 parcels have been?",
+    "stimulus": "parcel-delivery-days",
+    "solution": "The number of parcels does not change; only the total number of days does. Find the new total, then divide by 40.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2.65",
+        "visual": null,
+        "correct": false,
+        "rationale": "(108 − 2) ÷ 40 = 2.65 takes away 2 days for only one parcel. There were 4 of them."
+      },
+      {
+        "body": "2.2",
+        "visual": null,
+        "correct": false,
+        "rationale": "(108 − 20) ÷ 40 = 2.2 drops all the days of the 4 slowest parcels. They would still have taken 3 days each."
+      },
+      {
+        "body": "2.5",
+        "visual": null,
+        "correct": true,
+        "rationale": "The total was 108 days. The 4 parcels would save 4 × 2 = 8 days, so (108 − 8) ÷ 40 = 2.5."
+      },
+      {
+        "body": "0.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "2.7 − 2 = 0.7 takes 2 days off the average, as if every parcel had arrived 2 days sooner."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0040",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "same-percent-vs-same-amount",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "If Computer literacy enrollment grows by the **same percent** from 2025 to 2026 as it did from 2024 to 2025, how many enrollees will it have in 2026?",
+    "stimulus": "training-enrollees",
+    "solution": "Find the percent increase from 2024 to 2025, then apply it to the 2025 number. The same percent of a bigger number is a bigger amount.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "360",
+        "visual": null,
+        "correct": false,
+        "rationale": "300 + 60 = 360 repeats the same increase in number, not the same percent."
+      },
+      {
+        "body": "325",
+        "visual": null,
+        "correct": false,
+        "rationale": "300 + 25 = 325 adds the 25 as enrollees instead of as a percent."
+      },
+      {
+        "body": "375",
+        "visual": null,
+        "correct": true,
+        "rationale": "(300 − 240) ÷ 240 = 25%, and 300 × 1.25 = 375."
+      },
+      {
+        "body": "350",
+        "visual": null,
+        "correct": false,
+        "rationale": "300 + 50 = 350 uses 50, the average yearly gain from 2023 to 2025, instead of the percent growth from 2024 to 2025."
+      }
+    ]
   }
 ]
