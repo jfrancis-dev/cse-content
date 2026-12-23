@@ -1558,5 +1558,2345 @@
         "rationale": "This tells how the ordinance was passed, not what it does instead of banning the bags."
       }
     ]
+  },
+  {
+    "slug": "sentence-completion-0041",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The two office tables are ___: they have the same size, shape and color. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The words after the colon explain the blank. Things with the same size, shape and color are identical.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "expensive",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing in the sentence is about price."
+      },
+      {
+        "body": "wooden",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence does not say what the tables are made of."
+      },
+      {
+        "body": "identical",
+        "visual": null,
+        "correct": true,
+        "rationale": "Identical means exactly alike, which is what “the same size, shape and color” describes."
+      },
+      {
+        "body": "damaged",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing says that the tables are broken or marked."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0042",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "related-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The province opened its own ___, a building where old letters, maps and public records are kept for researchers. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The phrase after the comma defines the blank. A place that keeps old records and documents is an archive.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "archive",
+        "visual": null,
+        "correct": true,
+        "rationale": "An archive keeps old records and documents so that people can study them."
+      },
+      {
+        "body": "armory",
+        "visual": null,
+        "correct": false,
+        "rationale": "An armory is a place where weapons are kept."
+      },
+      {
+        "body": "granary",
+        "visual": null,
+        "correct": false,
+        "rationale": "A granary is a building where grain is stored."
+      },
+      {
+        "body": "infirmary",
+        "visual": null,
+        "correct": false,
+        "rationale": "An infirmary is a place where sick or injured people are cared for."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0043",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "related-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The editor crossed out several ___, such as “advance planning” and “past history,” in which one word repeats what the other already says. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The examples and the last part of the sentence explain the blank. Words that repeat a meaning already given are redundancies.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "contradictions",
+        "visual": null,
+        "correct": false,
+        "rationale": "In a contradiction, the parts oppose each other. Here they say the same thing."
+      },
+      {
+        "body": "exaggerations",
+        "visual": null,
+        "correct": false,
+        "rationale": "An exaggeration makes something seem greater than it is. The examples only repeat an idea."
+      },
+      {
+        "body": "metaphors",
+        "visual": null,
+        "correct": false,
+        "rationale": "A metaphor describes one thing as if it were another. The examples use words in their ordinary sense."
+      },
+      {
+        "body": "redundancies",
+        "visual": null,
+        "correct": true,
+        "rationale": "A redundancy is an unnecessary repetition. Planning is always done in advance, and history is always in the past."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0044",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "opposite-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The customs inspector was ___: no gift, no favor and no amount of money could make him change an honest report. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The part after the colon says that he could not be bribed. A person who cannot be bribed is incorruptible.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "inscrutable",
+        "visual": null,
+        "correct": false,
+        "rationale": "Inscrutable means hard to understand or read. The sentence is about honesty, not about hidden feelings."
+      },
+      {
+        "body": "incorruptible",
+        "visual": null,
+        "correct": true,
+        "rationale": "Incorruptible means too honest to be bribed, which is exactly what the explanation shows."
+      },
+      {
+        "body": "irascible",
+        "visual": null,
+        "correct": false,
+        "rationale": "Irascible means easily angered. Nothing says that he lost his temper."
+      },
+      {
+        "body": "impressionable",
+        "visual": null,
+        "correct": false,
+        "rationale": "Impressionable means easily influenced. This is the opposite of a man whom nothing could sway."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0045",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The old bridge was narrow, but the new one is ___ enough for two trucks to pass side by side. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“But” signals a contrast with “narrow.” Two trucks can pass side by side only if the bridge is wide.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "steep",
+        "visual": null,
+        "correct": false,
+        "rationale": "A steep bridge rises sharply. That does not contrast with “narrow” or make room for two trucks."
+      },
+      {
+        "body": "slippery",
+        "visual": null,
+        "correct": false,
+        "rationale": "A slippery surface makes driving harder. It does not give two trucks room to pass."
+      },
+      {
+        "body": "crooked",
+        "visual": null,
+        "correct": false,
+        "rationale": "Crooked means not straight. It says nothing about the space across the bridge."
+      },
+      {
+        "body": "wide",
+        "visual": null,
+        "correct": true,
+        "rationale": "Wide is the opposite of narrow, and it explains why two trucks can pass side by side."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0046",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The two candidates agreed on almost every issue, but on the new tax their views ___ sharply. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“But” sets the new tax apart from the issues on which they agreed. The blank needs a word that shows a difference.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "diverged",
+        "visual": null,
+        "correct": true,
+        "rationale": "Views that diverge move apart or differ. This gives the contrast with “agreed.”"
+      },
+      {
+        "body": "coincided",
+        "visual": null,
+        "correct": false,
+        "rationale": "Views that coincide are the same. This ignores the contrast that “but” signals."
+      },
+      {
+        "body": "converged",
+        "visual": null,
+        "correct": false,
+        "rationale": "Views that converge come together. This is the opposite of what “but” requires."
+      },
+      {
+        "body": "prevailed",
+        "visual": null,
+        "correct": false,
+        "rationale": "To prevail is to win or be stronger. It does not show a difference between the two candidates, so it gives no contrast with “agreed.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0047",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Neighbors expected the small bakery to close within a year. Instead, it ___, and by December it had opened two more branches. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Instead” shows that the opposite of closing happened. Opening two more branches confirms that the bakery did very well.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "floundered",
+        "visual": null,
+        "correct": false,
+        "rationale": "To flounder is to struggle badly. It looks like “flourished,” but it does not fit a bakery that opened new branches."
+      },
+      {
+        "body": "stagnated",
+        "visual": null,
+        "correct": false,
+        "rationale": "To stagnate is to stop growing. A bakery that added two branches was growing."
+      },
+      {
+        "body": "flourished",
+        "visual": null,
+        "correct": true,
+        "rationale": "To flourish is to grow and do well. This contrasts with closing and fits the two new branches."
+      },
+      {
+        "body": "dwindled",
+        "visual": null,
+        "correct": false,
+        "rationale": "To dwindle is to become smaller. The bakery became bigger."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0048",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "surface-clue",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The lawyer’s manner in court is anything but ___: she interrupts witnesses, raises her voice and pounds the table. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Anything but” means “not at all.” The blank must therefore be the opposite of the behavior described after the colon.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "strident",
+        "visual": null,
+        "correct": false,
+        "rationale": "Strident means loud and harsh. This describes her, but “anything but” needs a word that does not."
+      },
+      {
+        "body": "decorous",
+        "visual": null,
+        "correct": true,
+        "rationale": "Decorous means polite and proper. Her behavior is not that at all, so “anything but decorous” fits."
+      },
+      {
+        "body": "overbearing",
+        "visual": null,
+        "correct": false,
+        "rationale": "Overbearing means forcing one’s will on others. This matches her behavior, so “anything but” makes it wrong."
+      },
+      {
+        "body": "histrionic",
+        "visual": null,
+        "correct": false,
+        "rationale": "Histrionic means too dramatic. Pounding the table is dramatic, so she is not “anything but” histrionic."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0049",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The soup was too ___, so Ben added more water to it. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“So” introduces the result. Ask what problem adding water would solve. Water weakens a taste that is too strong.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "watery",
+        "visual": null,
+        "correct": false,
+        "rationale": "Watery soup already has too much water. Adding more would make the problem worse."
+      },
+      {
+        "body": "salty",
+        "visual": null,
+        "correct": true,
+        "rationale": "Adding water makes salty soup taste less salty, so this gives a good reason for what Ben did."
+      },
+      {
+        "body": "bland",
+        "visual": null,
+        "correct": false,
+        "rationale": "Bland soup has little taste. More water would weaken the taste further."
+      },
+      {
+        "body": "tasty",
+        "visual": null,
+        "correct": false,
+        "rationale": "Good taste is not a problem that needs to be fixed with water."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0050",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Because rice was running low, the relief center had to ___ it: two kilos for each family, and no more. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The cause is a low supply. The part after the colon shows the action: every family gets a fixed, limited amount.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "hoard",
+        "visual": null,
+        "correct": false,
+        "rationale": "To hoard is to store a large supply for oneself. The center was giving rice to families."
+      },
+      {
+        "body": "squander",
+        "visual": null,
+        "correct": false,
+        "rationale": "To squander is to waste. A strict limit of two kilos does the opposite."
+      },
+      {
+        "body": "auction",
+        "visual": null,
+        "correct": false,
+        "rationale": "To auction is to sell to the highest bidder. Here every family gets the same amount."
+      },
+      {
+        "body": "ration",
+        "visual": null,
+        "correct": true,
+        "rationale": "To ration is to limit each person or family to a fixed share. “Two kilos for each family, and no more” shows this."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0051",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "surface-clue",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The manager’s joke about their low pay ___ the workers, and what had begun as a quiet picket turned into an angry march. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "Look at the result: a quiet protest became an angry one. The joke must have made the workers very angry.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "incensed",
+        "visual": null,
+        "correct": true,
+        "rationale": "To incense is to make someone very angry. This explains why the quiet picket became an angry march."
+      },
+      {
+        "body": "mollified",
+        "visual": null,
+        "correct": false,
+        "rationale": "To mollify is to calm someone’s anger. The workers became angrier."
+      },
+      {
+        "body": "entertained",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Joke” may suggest this word, but workers who were entertained would not start an angry march."
+      },
+      {
+        "body": "dispersed",
+        "visual": null,
+        "correct": false,
+        "rationale": "To disperse is to send people off in different directions. The workers marched together."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0052",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The spray killed the wasps that fed on the beetles. With no enemy left, the beetles ___ and stripped the rice fields within a month. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "Follow the chain: no wasps means that fewer beetles are eaten. Their number grows, and the crop is destroyed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "perished",
+        "visual": null,
+        "correct": false,
+        "rationale": "To perish is to die. Dead beetles could not strip the fields."
+      },
+      {
+        "body": "languished",
+        "visual": null,
+        "correct": false,
+        "rationale": "To languish is to become weak. Losing an enemy would help the beetles, and weak insects would not strip the fields."
+      },
+      {
+        "body": "proliferated",
+        "visual": null,
+        "correct": true,
+        "rationale": "To proliferate is to increase quickly in number. This follows from losing an enemy and explains the damage."
+      },
+      {
+        "body": "hibernated",
+        "visual": null,
+        "correct": false,
+        "rationale": "To hibernate is to spend a cold season asleep. Sleeping beetles would not eat the crop."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0053",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "half-right-pair",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The council ___ the first plan because of its high cost, but it later ___ a cheaper version, and work began in June. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "A high cost is a reason to say no. “But” then signals a change: the council said yes to the cheaper version, so work could begin.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "welcomed … passed",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Passed” fits the cheaper version, but a high cost is not a reason to welcome a plan."
+      },
+      {
+        "body": "opposed … blocked",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Opposed” fits the high cost, but work could not have begun on a plan that the council blocked."
+      },
+      {
+        "body": "funded … cancelled",
+        "visual": null,
+        "correct": false,
+        "rationale": "A high cost is not a reason to fund a plan, and work would not begin on a version that was cancelled."
+      },
+      {
+        "body": "rejected … adopted",
+        "visual": null,
+        "correct": true,
+        "rationale": "A high cost is a good reason to reject a plan, and adopting the cheaper version gives the contrast that “but” signals."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0054",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "half-right-pair",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The two biographies tell nearly the same story. Although they ___ on the year of the hero’s birth, they ___ on everything else. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "“Nearly the same story” means that they match on most things. “Although” makes the birth year the one exception.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "agree … differ",
+        "visual": null,
+        "correct": false,
+        "rationale": "The order is reversed. If they differed on everything else, the stories would not be nearly the same."
+      },
+      {
+        "body": "differ … agree",
+        "visual": null,
+        "correct": true,
+        "rationale": "The birth year is the exception, and agreeing on everything else makes the stories nearly the same."
+      },
+      {
+        "body": "clash … disagree",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Clash” fits the exception, but “disagree” gives no contrast and goes against “nearly the same story.”"
+      },
+      {
+        "body": "concur … match",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Match” fits the second blank, but “concur” means agree, so “although” would have no contrast to show."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0055",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "half-right-pair",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The syrup gives some relief, but it is not a ___ for the flu: it merely ___ the cough while the body fights the virus. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "“Some relief” shows that the syrup makes the cough less troublesome. “But” and “merely” show that it does not end the flu itself.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "cure … eases",
+        "visual": null,
+        "correct": true,
+        "rationale": "A cure would end the illness. The syrup does less: it only makes the cough easier to bear."
+      },
+      {
+        "body": "cure … worsens",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Cure” fits, but making the cough worse goes against “gives some relief.”"
+      },
+      {
+        "body": "substitute … calms",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Calms” fits the cough, but a syrup is a medicine. It makes no sense to discuss it as a replacement for an illness."
+      },
+      {
+        "body": "symptom … prolongs",
+        "visual": null,
+        "correct": false,
+        "rationale": "A syrup is not something that could be a sign of illness, and making the cough last longer goes against “gives some relief.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0056",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "reversed-pair",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Admirers call the governor’s silence ___, the restraint of a man who weighs every word; critics call it ___, the silence of a man afraid to offend. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "Each blank is explained by the phrase after it. The first needs a word for wise restraint, and the second needs a word for fear.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "craven … judicious",
+        "visual": null,
+        "correct": false,
+        "rationale": "The order is reversed. Admirers would not call him cowardly, and critics would not praise his judgment."
+      },
+      {
+        "body": "judicious … astute",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Judicious” fits, but “astute” means clever. It is praise, and it does not describe fear."
+      },
+      {
+        "body": "judicious … craven",
+        "visual": null,
+        "correct": true,
+        "rationale": "Judicious means showing good judgment, which fits weighing every word. Craven means cowardly, which fits being afraid to offend."
+      },
+      {
+        "body": "impulsive … timorous",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Timorous” means fearful and fits the critics, but an impulsive man does not weigh every word."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0057",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "You may pay in cash at the counter. ___, you may send the amount through the mobile app. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "The two sentences give two ways to pay. The connector must introduce another choice.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Therefore",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Therefore” introduces a result. Being able to pay by app does not result from being able to pay in cash."
+      },
+      {
+        "body": "Alternatively",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Alternatively” introduces another choice, and the second sentence gives a second way to pay."
+      },
+      {
+        "body": "In short",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In short” introduces a summary. The second sentence adds a new way to pay instead of summing up the first."
+      },
+      {
+        "body": "Meanwhile",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Meanwhile” is for things that happen at the same time. The sentences offer two choices, not two events."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0058",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Employees may work from home on Fridays, ___ they answer all calls during office hours. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "Answering calls is a condition for working from home. The connector must mean “only if.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "whereas",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whereas” compares two different things. Here the second part is a condition for the first."
+      },
+      {
+        "body": "in case",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In case” introduces something that might happen and that we prepare for. Answering calls is a duty here."
+      },
+      {
+        "body": "as though",
+        "visual": null,
+        "correct": false,
+        "rationale": "“As though” introduces a comparison with something that may not be real. The rule gives a real condition."
+      },
+      {
+        "body": "provided that",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Provided that” means “only if.” It introduces the condition that employees must meet."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0059",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Applicants must show a government ID or, ___ that, a birth certificate and a letter from their barangay. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Or” introduces a second choice for people who do not have the first. “Failing that” means “if that is not possible.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "despite",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Despite that” means “even so.” The birth certificate replaces the ID; it is not brought in spite of it."
+      },
+      {
+        "body": "regarding",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Regarding that” means “about that.” It does not introduce a replacement for the ID."
+      },
+      {
+        "body": "failing",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Failing that” means “if that is not possible.” It introduces what to bring when there is no government ID."
+      },
+      {
+        "body": "besides",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Besides that” means “in addition to that.” This clashes with “or,” which offers a choice."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0060",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "wrong-preposition",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Lito is very good ___ fixing old radios. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Good at” is the standard phrase for a skill. It is followed by a noun or an -ing word, such as “fixing.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "at",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Good at” is the standard phrase for something that a person does well."
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Good on” is not the standard phrase for naming a skill."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Good to” can describe kind treatment, as in “good to his neighbors,” but it does not name a skill."
+      },
+      {
+        "body": "from",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Good” does not pair with “from” to name a skill."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0061",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "near-meaning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The audit team has no ___ to the old files, because they are locked in a vault and only the director has the key. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Have access to” is a fixed phrase that means “be able to reach or use.” It works for places, records and services.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "entrance",
+        "visual": null,
+        "correct": false,
+        "rationale": "An entrance is a door or an act of going in. People enter a room, not files."
+      },
+      {
+        "body": "admission",
+        "visual": null,
+        "correct": false,
+        "rationale": "Admission is permission to enter a place, school or event. It is not used for reading files."
+      },
+      {
+        "body": "arrival",
+        "visual": null,
+        "correct": false,
+        "rationale": "Arrival is the act of reaching a place. It does not mean being able to open or use something."
+      },
+      {
+        "body": "access",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Have access to” files means being able to open and use them, which the locked vault prevents."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0062",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "near-meaning",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The plan to reopen the old mine has ___ rise to a fierce debate among the residents. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Give rise to” is a fixed phrase that means “cause.” The plan caused the debate.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "made",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Make” does not pair with “rise to.” We could say that the plan “made people argue.”"
+      },
+      {
+        "body": "given",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Give rise to” means “cause,” so “has given rise to” is the correct form."
+      },
+      {
+        "body": "brought",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Brought about a debate” would be correct, but “brought rise to” is not the standard phrase."
+      },
+      {
+        "body": "taken",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Take” does not pair with “rise to.” The fixed phrase uses “give.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0063",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "wrong-tone",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A notice in a government office reads: “We ___ any inconvenience caused by the repairs and thank you for your patience.” Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The notice apologizes politely to the public. “We regret any inconvenience” is a standard formal way to do this.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "forgive",
+        "visual": null,
+        "correct": false,
+        "rationale": "The office caused the inconvenience, so it is not the one that should forgive."
+      },
+      {
+        "body": "deny",
+        "visual": null,
+        "correct": false,
+        "rationale": "Denying the inconvenience would clash with thanking people for being patient about it."
+      },
+      {
+        "body": "regret",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Regret” is formal and polite, and it accepts that the repairs caused trouble. This suits a public apology."
+      },
+      {
+        "body": "welcome",
+        "visual": null,
+        "correct": false,
+        "rationale": "Welcoming the trouble that the repairs caused to other people would sound rude."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0064",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "positive-negative",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The resort’s rooms are very small. To make this sound attractive, its brochure calls them “___.” Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "All four words can describe a small room. The brochure needs the one that makes smallness sound pleasant.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "cozy",
+        "visual": null,
+        "correct": true,
+        "rationale": "Cozy suggests a small space that is warm and comfortable, so it makes the size sound attractive."
+      },
+      {
+        "body": "cramped",
+        "visual": null,
+        "correct": false,
+        "rationale": "Cramped means uncomfortably small. It would turn guests away."
+      },
+      {
+        "body": "stuffy",
+        "visual": null,
+        "correct": false,
+        "rationale": "A stuffy room lacks fresh air. This is a complaint, not praise."
+      },
+      {
+        "body": "confined",
+        "visual": null,
+        "correct": false,
+        "rationale": "Confined suggests being shut in with no room to move, so it makes the size sound unpleasant."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0065",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "positive-negative",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An accident report should not hint at guilt. It should therefore use the most neutral word: “The driver ___ the scene before the police came.” Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "All four words can say that the driver went away. Only one says it without adding a judgment.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fled",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Fled” suggests running away from danger or blame, so it hints at guilt."
+      },
+      {
+        "body": "left",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Left” states only that the driver went away. It does not suggest a reason or guilt."
+      },
+      {
+        "body": "deserted",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Deserted” suggests that the driver failed in a duty to stay."
+      },
+      {
+        "body": "escaped",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Escaped” suggests that the driver was avoiding being caught."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0066",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "too-strong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The historian was careful not to claim too much. The letters, she wrote, ___ that the general knew of the attack, but they do not settle the question. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Careful not to claim too much” and “do not settle the question” call for a cautious word.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "prove",
+        "visual": null,
+        "correct": false,
+        "rationale": "If the letters proved it, the question would be settled."
+      },
+      {
+        "body": "establish",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Establish” here means show to be true. This is too strong for a question that is not settled."
+      },
+      {
+        "body": "confirm",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Confirm” means show that something is definitely true. This goes against her caution."
+      },
+      {
+        "body": "suggest",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Suggest” means that the letters point toward an idea without proving it. This fits a question that is still open."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0067",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "missing-link",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The elevator is being repaired, so until Friday everyone ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“So” calls for a result of the repair, and “until Friday” calls for something that continues up to that day.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "must use the stairs to go up",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is a natural result of having no elevator, and it can continue until Friday."
+      },
+      {
+        "body": "may ride it to the top floor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes against the clue. People cannot ride an elevator that is under repair."
+      },
+      {
+        "body": "came to work late last Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Last Monday” is in the past, so it does not fit “until Friday.”"
+      },
+      {
+        "body": "knows who built the elevator",
+        "visual": null,
+        "correct": false,
+        "rationale": "Knowing the builder is not a result of the repair."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0068",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "broken-pattern",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Not only did the volunteers clean the river, ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“Not only” is completed by “but” or “but also.” The second part adds something to the first.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "so they planted some trees on its banks",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So” shows a result. It does not complete “not only.”"
+      },
+      {
+        "body": "because they planted trees on its banks",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Because” gives a reason. It leaves “not only” without its second half."
+      },
+      {
+        "body": "but they also planted trees on its banks",
+        "visual": null,
+        "correct": true,
+        "rationale": "“But they also” completes the pattern and adds a second good deed."
+      },
+      {
+        "body": "although they planted trees on its banks",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Although” shows a contrast between the two actions. It does not complete “not only.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0069",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "too-strong",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The scholarship is open only to students whose families earn less than ₱300,000 a year; therefore, ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“Therefore” needs something that must follow from the rule. The rule sets a limit on income and says nothing else.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "every student from a poor family will receive it",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule says who may apply, not that all of them will be chosen."
+      },
+      {
+        "body": "a student with low grades is not allowed to apply",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule is about family income. It does not mention grades."
+      },
+      {
+        "body": "the most talented applicant is sure to be chosen",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule does not say how the winners will be picked."
+      },
+      {
+        "body": "a student whose family earns ₱500,000 cannot get it",
+        "visual": null,
+        "correct": true,
+        "rationale": "₱500,000 is above the limit of ₱300,000 a year, so this follows directly from the rule."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0070",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "broken-pattern",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Had the crew checked the fuel tank before leaving port, ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“Had the crew checked” means “if the crew had checked.” It imagines a different past. The ending gives an imagined past result, so it needs a form such as “would have” or “would not have.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "the boat will not be stopping at sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Will” points to the future. It does not match a condition about the past that did not happen."
+      },
+      {
+        "body": "the boat would not have stopped at sea",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Would not have stopped” correctly gives the imagined result of a past action that did not happen."
+      },
+      {
+        "body": "the boat had not stopped once at sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Had not stopped” states a past fact. An imagined past result needs a form such as “would not have stopped.”"
+      },
+      {
+        "body": "the boat does not stop while at sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "The present tense states a general fact. It cannot be the result of an unreal past condition."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0071",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "related-word",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "At the museum, a ___ leads each group from room to room and explains what every painting shows. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The rest of the sentence tells what this person does: leading visitors and explaining what they see.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "guard",
+        "visual": null,
+        "correct": false,
+        "rationale": "A guard works in a museum too, but the job is to protect the paintings, not to explain them."
+      },
+      {
+        "body": "guide",
+        "visual": null,
+        "correct": true,
+        "rationale": "A guide leads visitors around a place and explains what is in it. This matches both duties in the sentence."
+      },
+      {
+        "body": "cashier",
+        "visual": null,
+        "correct": false,
+        "rationale": "A cashier receives payments. The sentence describes leading and explaining."
+      },
+      {
+        "body": "painter",
+        "visual": null,
+        "correct": false,
+        "rationale": "A painter makes paintings. The sentence is about a person who takes groups through the rooms."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0072",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "related-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The new nurse is ___: she speaks Cebuano, Ilocano and Tagalog, so she can talk with almost every patient. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The part after the colon explains the word. It lists the three languages that the nurse speaks.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "articulate",
+        "visual": null,
+        "correct": false,
+        "rationale": "An articulate person expresses ideas clearly. The clue is the number of languages she speaks, not how well she explains things."
+      },
+      {
+        "body": "persuasive",
+        "visual": null,
+        "correct": false,
+        "rationale": "A persuasive person can change people’s minds. Nothing says that she does this."
+      },
+      {
+        "body": "literate",
+        "visual": null,
+        "correct": false,
+        "rationale": "A literate person can read and write. The sentence is about speaking three languages."
+      },
+      {
+        "body": "multilingual",
+        "visual": null,
+        "correct": true,
+        "rationale": "A multilingual person can use several languages. The three languages after the colon show this."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0073",
+    "topic": "sentence-completion",
+    "skill": "completion-definition",
+    "trap": "related-word",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The witness’s story was ___: it jumped from Tuesday to Sunday and back, mixed up the names of the people in it, and never connected one event to the next. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The details after the colon all show the same problem: the parts of the story do not fit together in any clear order.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "implausible",
+        "visual": null,
+        "correct": false,
+        "rationale": "An implausible story is hard to believe because its events seem unlikely. The details show a lack of order, not unlikely events."
+      },
+      {
+        "body": "incriminating",
+        "visual": null,
+        "correct": false,
+        "rationale": "An incriminating story makes someone look guilty. No detail points to anyone’s guilt."
+      },
+      {
+        "body": "incoherent",
+        "visual": null,
+        "correct": true,
+        "rationale": "An incoherent story has parts that are not clearly connected. Every detail after the colon shows this."
+      },
+      {
+        "body": "inaudible",
+        "visual": null,
+        "correct": false,
+        "rationale": "An inaudible story cannot be heard. The listeners heard this one well enough to notice its jumps and mixed-up names."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0074",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The kitchen was spotless, but the dining room was ___, with crumbs, dirty plates and spilled juice everywhere. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“But” signals a contrast with “spotless,” and the crumbs, plates and spilled juice show what the dining room was like.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "messy",
+        "visual": null,
+        "correct": true,
+        "rationale": "A messy room is dirty or untidy. This contrasts with “spotless” and matches the crumbs and spilled juice."
+      },
+      {
+        "body": "tidy",
+        "visual": null,
+        "correct": false,
+        "rationale": "A tidy room is neat, much like a spotless one. This ignores “but” and the spilled juice."
+      },
+      {
+        "body": "elegant",
+        "visual": null,
+        "correct": false,
+        "rationale": "An elegant room is beautiful and graceful. Crumbs and dirty plates do not show this."
+      },
+      {
+        "body": "chilly",
+        "visual": null,
+        "correct": false,
+        "rationale": "A chilly room is cold. The clues are about dirt, not temperature."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0075",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The general was ruthless in battle, but toward captured soldiers he was remarkably ___, giving them food, blankets and medicine. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“But” calls for a contrast with “ruthless.” The food, blankets and medicine show kindness.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "vindictive",
+        "visual": null,
+        "correct": false,
+        "rationale": "A vindictive person wants revenge. This would continue the idea of “ruthless” and ignore “but.”"
+      },
+      {
+        "body": "indifferent",
+        "visual": null,
+        "correct": false,
+        "rationale": "An indifferent person does not care. A man who gives prisoners food and medicine does care."
+      },
+      {
+        "body": "humane",
+        "visual": null,
+        "correct": true,
+        "rationale": "A humane person shows kindness to those who suffer. This contrasts with “ruthless” and fits the help he gave."
+      },
+      {
+        "body": "courageous",
+        "visual": null,
+        "correct": false,
+        "rationale": "Courage is not a contrast with being ruthless, and giving out blankets does not show it."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0076",
+    "topic": "sentence-completion",
+    "skill": "completion-contrast",
+    "trap": "ignored-contrast",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The governor’s speech was advertised as a bold new program. In reality, it was a ___ of last year’s: every promise in it had been made before, almost word for word. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“In reality” sets the truth against the claim that the program was new. The part after the colon says that the promises were old.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "refutation",
+        "visual": null,
+        "correct": false,
+        "rationale": "A refutation proves something wrong. The speech repeated last year’s promises; it did not argue against them."
+      },
+      {
+        "body": "rehash",
+        "visual": null,
+        "correct": true,
+        "rationale": "A rehash presents old material again with little change. This contrasts with “bold new” and fits promises repeated almost word for word."
+      },
+      {
+        "body": "critique",
+        "visual": null,
+        "correct": false,
+        "rationale": "A critique examines and judges something. The speech only repeated the old promises."
+      },
+      {
+        "body": "expansion",
+        "visual": null,
+        "correct": false,
+        "rationale": "An expansion adds something. Every promise in the speech had been made before, so nothing was added."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0077",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Because the ink on the old receipt had ___, the clerk could no longer read the date. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Because” introduces the cause. The change in the ink must be one that makes writing hard to read.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "dried",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ink normally dries soon after printing or writing. Dry ink can still be read."
+      },
+      {
+        "body": "darkened",
+        "visual": null,
+        "correct": false,
+        "rationale": "Darker ink would make the date easier to read, not harder."
+      },
+      {
+        "body": "sparkled",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ink that sparkled would shine. This does not explain why the date could not be read."
+      },
+      {
+        "body": "faded",
+        "visual": null,
+        "correct": true,
+        "rationale": "Ink that has faded has lost its color, so the writing becomes hard or impossible to read."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0078",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The heirs could not agree on how to use the farm, so for ten years the land lay ___, with no crops, no animals and no buildings on it. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“So” introduces the result of the disagreement. The words after the blank show that nobody was using the land.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "idle",
+        "visual": null,
+        "correct": true,
+        "rationale": "Land that lies idle is not being used. This follows from the disagreement and fits land with no crops or buildings."
+      },
+      {
+        "body": "productive",
+        "visual": null,
+        "correct": false,
+        "rationale": "Productive land gives crops or income. This is the opposite of what the sentence describes."
+      },
+      {
+        "body": "congested",
+        "visual": null,
+        "correct": false,
+        "rationale": "A congested place is too full. This land had nothing on it."
+      },
+      {
+        "body": "flooded",
+        "visual": null,
+        "correct": false,
+        "rationale": "Water could keep land empty, but a disagreement among heirs would not cause a flood."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0079",
+    "topic": "sentence-completion",
+    "skill": "completion-cause",
+    "trap": "reversed-effect",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The toy company’s own memo, which admitted that the doll could catch fire, ___ the parents’ case against it, and within a week the judge had ruled in their favor. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The memo is the cause. The company’s own admission is strong evidence for the parents, and the quick ruling in their favor confirms its effect.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "bolstered",
+        "visual": null,
+        "correct": true,
+        "rationale": "To bolster a case is to strengthen it. An admission by the company does this, and the parents then won."
+      },
+      {
+        "body": "undercut",
+        "visual": null,
+        "correct": false,
+        "rationale": "To undercut a case is to weaken it. The memo helped the parents, who won within a week."
+      },
+      {
+        "body": "forestalled",
+        "visual": null,
+        "correct": false,
+        "rationale": "To forestall something is to prevent or delay it by acting first. The case was not stopped: the judge ruled on it."
+      },
+      {
+        "body": "trivialized",
+        "visual": null,
+        "correct": false,
+        "rationale": "To trivialize a case is to make it seem unimportant. An admission that a doll could catch fire makes it more serious."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0080",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "reversed-pair",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The room was too ___ for all the guests, so the hotel moved the party to a ___ one. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "“Too … for all the guests” gives a problem with space. “So” introduces the solution, a room that does not have this problem.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "large … smaller",
+        "visual": null,
+        "correct": false,
+        "rationale": "This pair is reversed. If the guests needed a change because of space, a smaller room would not help them all fit."
+      },
+      {
+        "body": "packed … fuller",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Packed” could describe the first room, but moving to a fuller room would make the problem worse."
+      },
+      {
+        "body": "small … larger",
+        "visual": null,
+        "correct": true,
+        "rationale": "A small room cannot hold all the guests, and moving to a larger one solves the problem."
+      },
+      {
+        "body": "narrow … tighter",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Narrow” fits the problem, but a tighter room would have even less space."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0081",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "half-right-pair",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The older map is ___ in detail, showing every well and footpath; the newer one is so ___ that it leaves out entire villages. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "Each blank has its own clue. “Showing every well and footpath” means much detail. “Leaves out entire villages” means very little.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "abundant … thorough",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Abundant” fits the older map, but a thorough map would not leave out entire villages."
+      },
+      {
+        "body": "lacking … hazy",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Hazy” could describe the newer map, but a map that shows every well and footpath is not lacking in detail."
+      },
+      {
+        "body": "deficient … exact",
+        "visual": null,
+        "correct": false,
+        "rationale": "Neither word fits. The older map has plenty of detail, and the newer one is missing whole villages."
+      },
+      {
+        "body": "rich … sketchy",
+        "visual": null,
+        "correct": true,
+        "rationale": "A map that shows every well is rich in detail, and one that leaves out villages is sketchy, or missing important parts."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0082",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "reversed-pair",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The two judges were opposites: one was ___ even with first-time offenders, while the other was so ___ that he rarely gave anyone more than a warning. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "“Opposites” calls for two contrasting words. “Even with first-time offenders” suggests little mercy, and “rarely more than a warning” shows a lot of it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "soft-hearted … severe",
+        "visual": null,
+        "correct": false,
+        "rationale": "This pair is reversed. A severe judge would give much more than a warning."
+      },
+      {
+        "body": "harsh … soft-hearted",
+        "visual": null,
+        "correct": true,
+        "rationale": "A harsh judge gives heavy penalties even to first-time offenders. A soft-hearted one often lets people go with a warning."
+      },
+      {
+        "body": "stern … unforgiving",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stern” fits the first judge, but an unforgiving judge would not stop at a warning. The two would not be opposites either."
+      },
+      {
+        "body": "gentle … indulgent",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Indulgent” fits the second judge, but “gentle” means almost the same thing, so the two would not be opposites."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0083",
+    "topic": "sentence-completion",
+    "skill": "completion-double",
+    "trap": "half-right-pair",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The air fryer, which early reviews had ___ as a passing fad, is now ___: almost every kitchen on our street has one. Which pair of words best fills the blanks, in order?",
+    "stimulus": null,
+    "solution": "“A passing fad” is an insult, so the first blank needs a word of disapproval. “Almost every kitchen” explains the second blank.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "derided … ubiquitous",
+        "visual": null,
+        "correct": true,
+        "rationale": "To deride is to mock, which fits calling something a passing fad. “Ubiquitous” means found everywhere, which fits “almost every kitchen.”"
+      },
+      {
+        "body": "mocked … scarce",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mocked” fits the insult, but something scarce is hard to find. Almost every kitchen has this product."
+      },
+      {
+        "body": "acclaimed … commonplace",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Commonplace” fits the second blank, but to acclaim is to praise. Calling something a passing fad is not praise."
+      },
+      {
+        "body": "touted … outmoded",
+        "visual": null,
+        "correct": false,
+        "rationale": "To tout is to praise or promote, which does not fit “a passing fad.” An outmoded product would not be in almost every kitchen."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0084",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Keep stirring the sauce ___ it becomes thick. Then turn off the stove. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The action goes on up to a certain point, and “then” tells what to do next. The blank needs a word that marks that end point.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "since",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Since” gives a reason or a starting time. The sauce becoming thick is the end point of the stirring."
+      },
+      {
+        "body": "although",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Although” introduces a contrast. The sentence tells how long to stir."
+      },
+      {
+        "body": "until",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Until” means “up to the time that.” The stirring stops when the sauce becomes thick."
+      },
+      {
+        "body": "whereas",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whereas” compares two different things. Nothing is being compared here."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0085",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The new ID cards will not be ready until March. ___, employees may keep using their old ones. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "The second sentence tells what employees can do while they wait for the new cards.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Afterward",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Afterward” means “after that.” Once the new cards are ready, there would be no need to keep using the old ones."
+      },
+      {
+        "body": "For instance",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For instance” introduces an example. Using the old cards is not an example of the new cards being late."
+      },
+      {
+        "body": "In particular",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In particular” points to one part of a more general statement. The first sentence makes no general statement about using old cards."
+      },
+      {
+        "body": "In the meantime",
+        "visual": null,
+        "correct": true,
+        "rationale": "“In the meantime” means “during the time before something happens.” Here it is the wait until March."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0086",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The meeting did not end early. ___, it went on until nine at night. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "The first sentence says that something is not true. The second gives the opposite, which is what really happened.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "On the contrary",
+        "visual": null,
+        "correct": true,
+        "rationale": "“On the contrary” can follow a denial and introduce the opposite. The meeting did not end early; it ended very late."
+      },
+      {
+        "body": "Even so",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Even so” means “in spite of that.” Going on until nine is not surprising for a meeting that did not end early."
+      },
+      {
+        "body": "For this reason",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For this reason” introduces a result. Not ending early did not cause the meeting to go on; the two describe the same fact."
+      },
+      {
+        "body": "By comparison",
+        "visual": null,
+        "correct": false,
+        "rationale": "“By comparison” sets one thing beside another. Only one meeting is described."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0087",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The night nurses spoke in whispers ___ they wake the patients in the ward. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "People whisper near sleeping patients to avoid waking them. The blank needs a word that carries this negative meaning, because “they wake the patients” has no “not.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "in order that",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In order that” states a goal. It would mean that the nurses whispered because they wanted to wake the patients."
+      },
+      {
+        "body": "lest",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Lest” means “for fear that” or “so that … not.” The nurses whispered so that they would not wake the patients."
+      },
+      {
+        "body": "now that",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Now that” gives a new situation as a reason. Whispering is meant to prevent waking the patients, not to follow from it."
+      },
+      {
+        "body": "as though",
+        "visual": null,
+        "correct": false,
+        "rationale": "“As though” compares an action with an imagined one. Whispering does not look like an attempt to wake people."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0088",
+    "topic": "sentence-completion",
+    "skill": "completion-transition",
+    "trap": "wrong-connector",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The intern had never written even a one-page memo, ___ a fifty-page report. Which word or phrase best fills the blank?",
+    "stimulus": null,
+    "solution": "The sentence moves from a small task that the intern had never done to a much bigger one. If the first was never done, the second is even less likely.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "instead of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Instead of” introduces something that is replaced. The intern wrote neither one, so nothing was replaced."
+      },
+      {
+        "body": "such as",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Such as” introduces an example. A fifty-page report is not an example of a one-page memo."
+      },
+      {
+        "body": "let alone",
+        "visual": null,
+        "correct": true,
+        "rationale": "After a negative statement, “let alone” means “and even less.” Someone who has never written a memo has surely never written a long report."
+      },
+      {
+        "body": "thanks to",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Thanks to” introduces a cause. A long report is not the reason the intern had never written a memo."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0089",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "wrong-preposition",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Many students are interested ___ joining the tree-planting activity. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Interested” has a fixed partner when it is followed by a noun or an -ing word.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "at",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At” does not pair with “interested.” It follows words such as “surprised.”"
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On” does not pair with “interested,” although we can say “keen on.”"
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Interested to” can come before a base verb, as in “interested to know,” but not before “joining.”"
+      },
+      {
+        "body": "in",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Interested in” is the correct pair before an -ing word such as “joining.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0090",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "wrong-preposition",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The bus driver apologized to the passengers ___ the long delay. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "We apologize **to** a person. A different preposition introduces the thing we are sorry about.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "for",
+        "visual": null,
+        "correct": true,
+        "rationale": "We apologize “for” the thing that went wrong. Here it is the long delay."
+      },
+      {
+        "body": "of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Of” does not introduce the reason for an apology, although we can say “ashamed of.”"
+      },
+      {
+        "body": "with",
+        "visual": null,
+        "correct": false,
+        "rationale": "“With” does not introduce the reason for an apology."
+      },
+      {
+        "body": "at",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At” does not introduce the reason for an apology, although we can say “angry at.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0091",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "wrong-preposition",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Even in summer, Lolo prefers hot coffee ___ cold soda. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "When “prefer” compares two nouns, the thing that is liked less comes after a preposition, not after “than.” Among these choices, only “to” fits this pattern: “prefer one thing to another.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "than",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Than” follows a comparative, as in “likes coffee better than soda.” It is not standard directly after “prefers hot coffee.”"
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Prefer one thing to another” is a standard pattern. Lolo likes hot coffee more than cold soda."
+      },
+      {
+        "body": "from",
+        "visual": null,
+        "correct": false,
+        "rationale": "“From” is used with “different,” not to compare two nouns after “prefer.”"
+      },
+      {
+        "body": "by",
+        "visual": null,
+        "correct": false,
+        "rationale": "“By” does not introduce the thing that is liked less."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0092",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "near-meaning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "From the two sets of footprints in the mud, the police ___ the conclusion that the thief had not been alone. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The police used evidence to decide what was true. English has a fixed verb for this before “conclusion.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "pulled",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Pull” can mean almost the same as “draw” when we move an object, but it is not used with “conclusion.”"
+      },
+      {
+        "body": "dragged",
+        "visual": null,
+        "correct": false,
+        "rationale": "To drag is to pull something heavy along. It does not pair with “conclusion.”"
+      },
+      {
+        "body": "drew",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Draw a conclusion” is the fixed phrase for deciding something from evidence."
+      },
+      {
+        "body": "hauled",
+        "visual": null,
+        "correct": false,
+        "rationale": "To haul is to pull or carry a heavy load. It does not pair with “conclusion.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0093",
+    "topic": "sentence-completion",
+    "skill": "completion-partner",
+    "trap": "near-meaning",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The strike brought the port to a complete ___: for three days, not one ship was loaded or unloaded. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "“Not one ship was loaded or unloaded” means that all work stopped. The word must also fit the pattern “bring something to a ___.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "standstill",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Bring to a standstill” is a fixed phrase that means to make all movement or activity stop."
+      },
+      {
+        "body": "slowdown",
+        "visual": null,
+        "correct": false,
+        "rationale": "In a slowdown, some work goes on at a lower speed. Here no ship was served at all."
+      },
+      {
+        "body": "delay",
+        "visual": null,
+        "correct": false,
+        "rationale": "A strike can cause a delay, but we do not say “bring something to a delay.”"
+      },
+      {
+        "body": "setback",
+        "visual": null,
+        "correct": false,
+        "rationale": "A strike can be a setback, but we do not say “bring something to a setback.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0094",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "wrong-tone",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A job applicant ends a formal letter this way: “I would be ___ for the chance to discuss my application with you.” Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "A formal job letter should sound polite and calm. The word must thank the reader without sounding pushy or needy.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "desperate",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Desperate” sounds needy and too emotional for a formal job letter."
+      },
+      {
+        "body": "impatient",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Impatient” sounds rude. It suggests that the applicant is annoyed at having to wait."
+      },
+      {
+        "body": "starved",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Starved for the chance” is an exaggeration. It is too dramatic for a formal letter."
+      },
+      {
+        "body": "grateful",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Grateful” is polite and respectful. It suits a formal request."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0095",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "positive-negative",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A columnist wants to **criticize** a reporter for asking a singer about her divorce. She should write that the questions were ___. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The columnist wants to show disapproval, so the word must have a negative meaning that fits questions about private life.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "insightful",
+        "visual": null,
+        "correct": false,
+        "rationale": "Insightful questions show deep understanding. This is praise."
+      },
+      {
+        "body": "sincere",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sincere questions are honest. This is praise."
+      },
+      {
+        "body": "intrusive",
+        "visual": null,
+        "correct": true,
+        "rationale": "Intrusive questions enter someone’s private life without being welcome. This is a clear criticism."
+      },
+      {
+        "body": "thorough",
+        "visual": null,
+        "correct": false,
+        "rationale": "Thorough questions cover everything with care. This is praise."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0096",
+    "topic": "sentence-completion",
+    "skill": "completion-tone",
+    "trap": "too-strong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The doctor wanted neither to frighten the family nor to give false comfort. Until the tests were done, she would call the growth only “___,” a word that admits a reason for concern but does not say that it is cancer. Which word best fills the blank?",
+    "stimulus": null,
+    "solution": "The word must stay in the middle. It has to show concern, but it cannot state a result that the tests have not yet given.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "malignant",
+        "visual": null,
+        "correct": false,
+        "rationale": "A malignant growth is cancerous. This claims more than the doctor knows before the tests."
+      },
+      {
+        "body": "suspicious",
+        "visual": null,
+        "correct": true,
+        "rationale": "A suspicious growth gives doctors a reason to check for disease, but the word does not say that disease has been found."
+      },
+      {
+        "body": "benign",
+        "visual": null,
+        "correct": false,
+        "rationale": "A benign growth is not cancerous. This would give the comfort that the doctor cannot yet promise."
+      },
+      {
+        "body": "terminal",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Terminal” describes an illness that will end in death. This is far too strong and would frighten the family."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0097",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "missing-link",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Save your work every few minutes in case ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“In case” introduces something that might happen. The first part tells how to prepare for it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "the power suddenly goes out",
+        "visual": null,
+        "correct": true,
+        "rationale": "A sudden power failure might happen, and saving often protects the work from it."
+      },
+      {
+        "body": "your work was saved yesterday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Work that was saved yesterday is not a possible problem to prepare for."
+      },
+      {
+        "body": "the computer is on the table",
+        "visual": null,
+        "correct": false,
+        "rationale": "Where the computer stands gives no reason to save often."
+      },
+      {
+        "body": "the office has a new manager",
+        "visual": null,
+        "correct": false,
+        "rationale": "Having a new manager has no clear link to saving work every few minutes."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0098",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "broken-pattern",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "No sooner had the wedding guests sat down to eat ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“No sooner” is the first half of a fixed pattern. It means that one event happened right after another, and it needs its own partner word.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "so the lights went out",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So” introduces a result. It does not complete the pattern that “no sooner” begins, and sitting down did not cause the lights to go out."
+      },
+      {
+        "body": "and the lights went out",
+        "visual": null,
+        "correct": false,
+        "rationale": "“And” does not complete the pattern that “no sooner” begins."
+      },
+      {
+        "body": "until the lights went out",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Until” marks an end point. It does not complete the pattern that “no sooner” begins."
+      },
+      {
+        "body": "than the lights went out",
+        "visual": null,
+        "correct": true,
+        "rationale": "“No sooner … than” is the correct pattern. The lights went out just after the guests sat down."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0099",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "ignored-contrast",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Despite having the smallest budget in the region, the town’s health office ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "“Despite” calls for something that we would not expect from an office with so little money.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "could not buy enough vaccines last year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is what we would expect from a very small budget, so there is no contrast."
+      },
+      {
+        "body": "vaccinated the most children last year",
+        "visual": null,
+        "correct": true,
+        "rationale": "Doing the most with the least money is surprising. This gives the contrast that “despite” requires."
+      },
+      {
+        "body": "is located beside the old public market",
+        "visual": null,
+        "correct": false,
+        "rationale": "The location has nothing to do with the budget, so there is no contrast."
+      },
+      {
+        "body": "had less money than the other offices",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only repeats that the budget was the smallest. It gives no contrast."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-completion-0100",
+    "topic": "sentence-completion",
+    "skill": "completion-ending",
+    "trap": "too-strong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The study found that students who sleep longer tend to have higher grades, but it did not look into the reason. By itself, therefore, it ___. Which ending best completes the sentence?",
+    "stimulus": null,
+    "solution": "The study found that two things go together. It did not look for the reason, so a careful ending must not claim one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "proves that longer sleep will raise a student’s grades",
+        "visual": null,
+        "correct": false,
+        "rationale": "This claims a cause. The study found only that long sleep and high grades tend to go together."
+      },
+      {
+        "body": "shows that sleep and grades are not linked in any way",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes against the finding that students who sleep longer tend to have higher grades."
+      },
+      {
+        "body": "cannot show that longer sleep causes higher grades",
+        "visual": null,
+        "correct": true,
+        "rationale": "The study did not look into the reason, so the cause is still unknown. This ending claims no more than the facts allow."
+      },
+      {
+        "body": "means that all students who sleep longer get high grades",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Tend to” describes a general pattern. It does not mean that every student fits it."
+      }
+    ]
   }
 ]

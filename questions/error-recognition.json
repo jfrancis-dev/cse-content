@@ -1558,5 +1558,2345 @@
         "rationale": "The words that are often confused are all used and spelled correctly."
       }
     ]
+  },
+  {
+    "slug": "error-recognition-0041",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "subject-after-verb",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Behind the clinic **stands** three **large** tanks that **hold** rainwater for the dry months. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The subject comes after the verb here. Turn the sentence around to find it: “Three large tanks … stand behind the clinic.” “Tanks” is plural, so the verb must be “stand.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "stands",
+        "visual": null,
+        "correct": true,
+        "rationale": "The subject is the plural “tanks,” not “clinic.” The verb should be “stand.”"
+      },
+      {
+        "body": "large",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Large” is an adjective that correctly describes the tanks."
+      },
+      {
+        "body": "hold",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That” refers to the plural “tanks,” so “hold” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first verb does not agree with “tanks,” the subject that follows it."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0042",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "nearest-noun",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The clerks **work** quickly, but sorting **hundreds** of old files by year still **take** them several **days**. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "The subject of the second verb is the whole action “sorting hundreds of old files by year.” One action is singular, so the verb must be “takes.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "work",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Clerks” is plural, so “work” is correct."
+      },
+      {
+        "body": "hundreds",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Hundreds of” is correct when no exact number is given."
+      },
+      {
+        "body": "take",
+        "visual": null,
+        "correct": true,
+        "rationale": "The subject is the action “sorting,” not “files.” The verb should be “takes.”"
+      },
+      {
+        "body": "days",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Several” is followed by a plural noun, so “days” is correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0043",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "looks-wrong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ten kilometers **is** a long way to walk, so the pupils who **live** in the hills **ride** in a truck to school. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Ten kilometers” is plural in form, but here it means one distance, “a long way.” The singular “is” is therefore correct. “Live” and “ride” both agree with the plural “pupils.” Nothing needs correcting.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Ten kilometers” is treated here as one distance, so the singular “is” is correct."
+      },
+      {
+        "body": "live",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Who” refers to the plural “pupils,” so “live” is correct."
+      },
+      {
+        "body": "ride",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “pupils,” not “hills” or “school,” so the plural “ride” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "All three verbs agree with their subjects, including the single distance “ten kilometers.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0044",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "nearest-noun",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Before the audit **began**, every drawer in the two offices **were checked** by a team that **included** a lawyer. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The subject is “every drawer,” not “offices.” “Every” makes us think of the drawers one at a time, so the verb must be singular: “every drawer in the two offices was checked.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "began",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Began” is the correct simple past form for something that started in the past."
+      },
+      {
+        "body": "were checked",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Every drawer” takes a singular verb. The plural “offices” is not the subject. It should be “was checked.”"
+      },
+      {
+        "body": "included",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Included” is in the past tense, like the rest of the sentence, and is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb after “offices” is plural, but “every” calls for a singular verb."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0045",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "verb-form",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The customer **paid** with a large bill, but the vendor could not **gave** him the right change, so he **waited**. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "After “could” or “could not,” use the base form of the verb: “could not give.” The word “could” already shows that the time is past.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "paid",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Paid” is the correct past form of “pay.”"
+      },
+      {
+        "body": "gave",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Could not” must be followed by the base form “give,” not the past form."
+      },
+      {
+        "body": "waited",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Waited” is the correct past form for what the customer did next."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb after “could not” is in the wrong form."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0046",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "future-after-time-word",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The repair crew **is** ready and **will start** work as soon as the strong winds **will stop**. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "In a time clause about the future, such as one that begins with “as soon as,” use the present tense. The correct ending is “as soon as the strong winds stop.” The main clause keeps “will.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Crew” is one group here and is ready now, so “is” is correct."
+      },
+      {
+        "body": "will start",
+        "visual": null,
+        "correct": false,
+        "rationale": "The main clause tells about the future, so “will start” is correct."
+      },
+      {
+        "body": "will stop",
+        "visual": null,
+        "correct": true,
+        "rationale": "After “as soon as,” a future event is stated in the present tense: “stop.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The clause after “as soon as” should not use “will” for the future event."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0047",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "verb-pattern",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**Because** her stomach still **hurts**, Lita **should** avoid **to eat** spicy food. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“Avoid” is followed by the “-ing” form of a verb, not by “to” and a verb. The correct sentence is “Lita should avoid eating spicy food.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Because",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Because” correctly introduces the reason for the advice."
+      },
+      {
+        "body": "hurts",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stomach” is singular, so “hurts” is correct."
+      },
+      {
+        "body": "should",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Should” correctly gives advice and is followed by the base form “avoid.”"
+      },
+      {
+        "body": "to eat",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Avoid” takes the “-ing” form, so this should be “eating.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0048",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "looks-wrong",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The doctor **recommended** that the patient **stay** in bed until the fever **was** gone. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "After a verb of advice such as “recommend,” the “that” clause can use the base form of the verb for every subject. “That the patient stay” is therefore correct, even though “patient” is singular and “recommended” is past. Nothing needs correcting.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "recommended",
+        "visual": null,
+        "correct": false,
+        "rationale": "The doctor gave the advice in the past, so “recommended” is correct."
+      },
+      {
+        "body": "stay",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stays” or “stayed” may seem right, but the base form “stay” is correct after “recommended that.”"
+      },
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Fever” is singular and the sentence is about the past, so “was” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "The base form “stay” is correct after “recommended that,” and the other verbs are correct too."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0049",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "number-mismatch",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Each machine in the workshop **has** **their** own switch, which **must** be turned off at night. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Their” stands for “each machine,” which is one thing. The pronoun for one thing is “its”: “Each machine … has its own switch.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "has",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Each machine” is singular, so “has” is correct."
+      },
+      {
+        "body": "their",
+        "visual": null,
+        "correct": true,
+        "rationale": "The pronoun refers to one machine at a time, so it should be “its.”"
+      },
+      {
+        "body": "must",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Must” is correctly followed by the base form “be.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The plural pronoun does not match “each machine.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0050",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "nonstandard-form",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The boys **built** the **whole** raft by **theirselves** and **finished** it before lunch. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "The standard form is “themselves.” “Theirselves” is heard in some dialects, but it is not used in standard written English.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "built",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Built” is the correct past form of “build.”"
+      },
+      {
+        "body": "whole",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whole” correctly means “entire.” It should not be confused with “hole.”"
+      },
+      {
+        "body": "theirselves",
+        "visual": null,
+        "correct": true,
+        "rationale": "The standard form is “themselves.”"
+      },
+      {
+        "body": "finished",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Finished” is in the past tense, like “built,” so it is correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0051",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "confused-pair",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "We **thanked** the farmer **who’s** truck **had carried** our chairs to the chapel. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Who’s” is short for “who is” or “who has.” The sentence needs the possessive form “whose,” because the truck belongs to the farmer: “the farmer whose truck had carried our chairs.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "thanked",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Thanked” is the correct past form for the main action."
+      },
+      {
+        "body": "who’s",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Who’s” means “who is” or “who has.” The possessive form is “whose.”"
+      },
+      {
+        "body": "had carried",
+        "visual": null,
+        "correct": false,
+        "rationale": "The truck carried the chairs before we gave thanks, so “had carried” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The word before “truck” should be a possessive, not a short form of “who is.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0052",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "pronoun-before-noun",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The manager **praised** the guards but **gave** **we** drivers a **stern** warning. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "Remove “drivers” to test the pronoun: we say “gave us a warning,” not “gave we a warning.” The drivers receive the warning, so the object form is needed: “gave us drivers a stern warning.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "praised",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Praised” is the correct past form and matches “gave.”"
+      },
+      {
+        "body": "gave",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Gave” is the correct simple past form of “give.”"
+      },
+      {
+        "body": "we",
+        "visual": null,
+        "correct": true,
+        "rationale": "The pronoun is an object of “gave,” so it should be “us.”"
+      },
+      {
+        "body": "stern",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stern” is an adjective that correctly describes the warning."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0053",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "looks-wrong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The old piano still **sounds** **beautiful**, even though it has not been tuned **recently**. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Sounds” links the piano to a word that describes it, so the adjective “beautiful” is correct. “Recently” is an adverb of time that describes the verb “has not been tuned,” so it is correct too. Nothing needs correcting.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "sounds",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Piano” is singular, so “sounds” is correct."
+      },
+      {
+        "body": "beautiful",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Beautifully” may seem right after a verb, but “beautiful” describes the piano, so the adjective is correct."
+      },
+      {
+        "body": "recently",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Recently” describes “has not been tuned,” so the adverb is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "The adjective after “sounds” and the adverb after “tuned” are both correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0054",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "misplaced-phrase",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence has a phrase in the wrong place, so that it seems to describe the wrong person or thing?",
+    "stimulus": null,
+    "solution": "A describing phrase should be close to the word it describes. In the faulty sentence, “with chocolate icing” comes right after “her son,” but the cake is what has the icing. A correct version is “Mila bought a cake with chocolate icing for her son.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The driver in the red cap helped an old woman cross the street.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “In the red cap” is right beside “driver,” the person it describes."
+      },
+      {
+        "body": "Mila bought a cake for her son with chocolate icing.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“With chocolate icing” seems to describe the son instead of the cake."
+      },
+      {
+        "body": "The office needs a table with folding legs for its visitors.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “With folding legs” is right beside “table,” the thing it describes."
+      },
+      {
+        "body": "A student in the front row raised her hand to ask a question.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “In the front row” is right beside “student,” the person it describes."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0055",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "unlike-things",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The walls of the new gym **are** **thicker** than **the old gym**, so the rooms **stay** cool. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "A comparison should match like with like. This sentence compares walls with a whole gym. It should compare walls with walls: “The walls of the new gym are thicker than those of the old gym.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "are",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is the plural “walls,” so “are” is correct."
+      },
+      {
+        "body": "thicker",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Thicker” is the correct form for comparing two sets of walls."
+      },
+      {
+        "body": "the old gym",
+        "visual": null,
+        "correct": true,
+        "rationale": "Walls are being compared with a gym. It should be “those of the old gym.”"
+      },
+      {
+        "body": "stay",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Rooms” is plural, so “stay” is correct. The adjective “cool” correctly follows it."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0056",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "ing-or-ed",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The **whole** class **was** so **exciting** about the trip to the zoo that nobody **slept** well. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "Use the “-ed” form for the person who has the feeling and the “-ing” form for what causes it. The trip was exciting, and the class was excited: “The whole class was so excited about the trip.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "whole",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whole” correctly means “all of” the class."
+      },
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Class” names one group here, so “was” is correct."
+      },
+      {
+        "body": "exciting",
+        "visual": null,
+        "correct": true,
+        "rationale": "The class felt the excitement, so the word should be “excited.”"
+      },
+      {
+        "body": "slept",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Slept” is the correct past form of “sleep.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0057",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "wrong-preposition",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "My cousin **has been** married **with** a nurse **since** 2019. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "In standard English, a person is married “to” a husband or wife: “My cousin has been married to a nurse since 2019.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "has been",
+        "visual": null,
+        "correct": false,
+        "rationale": "The marriage began in 2019 and continues, so “has been” is correct."
+      },
+      {
+        "body": "with",
+        "visual": null,
+        "correct": true,
+        "rationale": "A person is married “to” someone, not “with” someone."
+      },
+      {
+        "body": "since",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Since” is correct before the point in time when something began."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The preposition after “married” is wrong."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0058",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "extra-preposition",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**Despite of** the heavy traffic, the choir **arrived** at the plaza **on** time. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Despite” is used without “of.” The correct opening is “Despite the heavy traffic” or “In spite of the heavy traffic.” The sentence mixes the two.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Despite of",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Despite” does not take “of.” Only “in spite of” does."
+      },
+      {
+        "body": "arrived",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Arrived” is the correct past form and is correctly followed by “at the plaza.”"
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On time” is the correct expression for “not late.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The opening mixes “despite” with “in spite of.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0059",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "since-or-for",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mrs. Lim **has** taught **at** this school **since** twenty years and **still** enjoys it. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“Since” goes with the point when something began, as in “since 2006.” For a length of time, use “for”: “Mrs. Lim has taught at this school for twenty years.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "has",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mrs. Lim” is singular and still teaches there, so “has taught” is correct."
+      },
+      {
+        "body": "at",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At this school” correctly names the place where she teaches."
+      },
+      {
+        "body": "since",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Twenty years” is a length of time, not a starting point. It should be “for.”"
+      },
+      {
+        "body": "still",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Still” is in the correct place before the verb “enjoys.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0060",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "looks-wrong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The new agency is independent **of** the city government, but it sends the mayor a report **on** its work **at** the end of each year. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Independent of” is the standard expression, even though “dependent” is followed by “on.” “A report on” a subject and “at the end of” a period are also correct. Nothing needs correcting.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Independent of” is the standard expression for “not controlled by.”"
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“A report on” means “a report about,” so “on” is correct."
+      },
+      {
+        "body": "at",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At the end of” is the correct expression for the last part of a period."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "All three prepositions are the standard ones for these expressions."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0061",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "clause-in-list",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The new cashier **is known** for her **patience**, her **honesty** and **she works hard**. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "Items in a list should have the same form. “Her patience” and “her honesty” are noun phrases, but the last item is a full clause. A correct version is “for her patience, her honesty and her hard work.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "is known",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Cashier” is singular, so “is known” is correct. “Known for” is the correct expression."
+      },
+      {
+        "body": "patience",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Patience” is a noun and matches “honesty.”"
+      },
+      {
+        "body": "honesty",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Honesty” is a noun and matches “patience.”"
+      },
+      {
+        "body": "she works hard",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is a full clause in a list of noun phrases. It should be “her hard work.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0062",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "paired-words",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The driver **claimed** that he had neither **seen** the red light **nor** **hearing** the siren. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "The words after “neither” and “nor” should have the same form. “Seen” follows “had neither,” so “heard” should follow “nor”: “he had neither seen the red light nor heard the siren.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "claimed",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Claimed” is the correct past form of the main verb."
+      },
+      {
+        "body": "seen",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Seen” is the correct form after “had.”"
+      },
+      {
+        "body": "nor",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Nor” is the correct partner of “neither.”"
+      },
+      {
+        "body": "hearing",
+        "visual": null,
+        "correct": true,
+        "rationale": "This should match “seen” and fit with “had.” The correct form is “heard.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0063",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "mixed-verb-forms",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence joins two parts that do not match in form?",
+    "stimulus": null,
+    "solution": "Parts joined by “and,” “but” or “than” in these sentences should match. In the faulty sentence, “to inspect the dam” is joined to “interviewing the workers.” A correct version is “The purpose of the visit is to inspect the dam and to interview the workers.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The purpose of the visit is to inspect the dam and interviewing the workers.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“To inspect” and “interviewing” have different forms. The second part should be “to interview.”"
+      },
+      {
+        "body": "The lecture on farm loans was long but useful.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “Long” and “useful” are both adjectives."
+      },
+      {
+        "body": "It is easier to borrow money than to pay it back.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “To borrow” and “to pay” have the same form."
+      },
+      {
+        "body": "Mr. Tan left the office early and took the last ferry home.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “Left” and “took” are both simple past verbs."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0064",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "sound-not-letter",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The inspection **lasted** only **a** hour, so the cooks **went** home early. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "Choose “a” or “an” by the sound that follows, not the letter. The “h” in “hour” is silent, so the word begins with a vowel sound: “an hour.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "lasted",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Lasted” is the correct past form for how long something continued."
+      },
+      {
+        "body": "a",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Hour” begins with a vowel sound because the “h” is silent. It should be “an.”"
+      },
+      {
+        "body": "went",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Went” is the correct past form of “go.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The article before “hour” is wrong."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0065",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "missing-article",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Rina’s mother **is** a nurse, her father is **engineer**, and her brother **teaches** math. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "When we say what job one person has, a singular noun such as “engineer” needs an article: “her father is an engineer.” Compare “a nurse” in the first part.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mother” is singular, so “is” is correct."
+      },
+      {
+        "body": "engineer",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Engineer” is a singular noun that can be counted, so it needs an article here: “an engineer.”"
+      },
+      {
+        "body": "teaches",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Brother” is singular, so “teaches” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The father’s job is missing its article."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0066",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "number-before-noun",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The **three-days** seminar **on** first aid **was** free for all barangay health workers. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "When a number and a noun are joined by a hyphen to describe another noun, the noun in the pair normally stays singular: “a three-day seminar.” Without the hyphen, we would say “The seminar lasted three days.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "three-days",
+        "visual": null,
+        "correct": true,
+        "rationale": "In a hyphenated describing word before a noun, “day” stays singular: “three-day.”"
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“A seminar on” a subject is the correct expression."
+      },
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Seminar” is singular, so “was” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The describing word before “seminar” is in the wrong form."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0067",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "looks-wrong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The small hall has **fewer** seats than the main hall, but it uses **less** electricity and does not need as **many** cleaners. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Fewer” and “many” go with things we can count, such as seats and cleaners. “Less” goes with something we do not count, such as electricity. Nothing needs correcting.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "fewer",
+        "visual": null,
+        "correct": false,
+        "rationale": "Seats can be counted, so “fewer” is correct."
+      },
+      {
+        "body": "less",
+        "visual": null,
+        "correct": false,
+        "rationale": "Electricity is not counted one by one, so “less” is correct."
+      },
+      {
+        "body": "many",
+        "visual": null,
+        "correct": false,
+        "rationale": "Cleaners can be counted, so “many” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each quantity word fits the noun that follows it."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0068",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "sound-alike",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Every store on our street **was** closed on Monday **accept** the bakery, which **stayed** open until noon. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Accept” is a verb that means “to receive” or “to agree to.” The sentence needs “except,” which means “but not”: “Every store … was closed on Monday except the bakery.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Every store” takes a singular verb, so “was” is correct."
+      },
+      {
+        "body": "accept",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bakery is being left out of the group, so the word should be “except.”"
+      },
+      {
+        "body": "stayed",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stayed” is the correct past form for what the bakery did."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "A word that sounds like the right one has been used before “the bakery.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0069",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "double-negative",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The hall **was** **so** noisy that we **couldn’t hardly** hear the speaker, **who** had no microphone. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“Hardly” already means “almost not,” so standard English does not use it with “not.” The correct sentence is “we could hardly hear the speaker.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Hall” is singular, so “was” is correct."
+      },
+      {
+        "body": "so",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So … that” correctly shows how strong the noise was and what it caused."
+      },
+      {
+        "body": "couldn’t hardly",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Hardly” should not be combined with “not.” It should be “could hardly.”"
+      },
+      {
+        "body": "who",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Who” is the subject of “had” and refers to a person, so it is correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0070",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "sound-alike",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Many guests **complimented** the designer on the lobby, where the blue curtains **compliment** the pale walls and **make** the room look larger. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Compliment,” with an “i,” means “to praise.” “Complement,” with an “e,” means “to go well with.” The guests praised the designer, so “complimented” is correct. The curtains go well with the walls, so they “complement” them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "complimented",
+        "visual": null,
+        "correct": false,
+        "rationale": "The guests praised the designer, so the spelling with “i” is correct."
+      },
+      {
+        "body": "compliment",
+        "visual": null,
+        "correct": true,
+        "rationale": "The curtains go well with the walls. They do not praise them. The word should be “complement.”"
+      },
+      {
+        "body": "make",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Curtains” is plural, so “make” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The two words that sound alike have different meanings, and only the first is used correctly."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0071",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "subject-after-verb",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**Does** the two branches on Rizal Avenue **stay** open during lunch, **or** do they close at noon? Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "In a question, the helping verb comes before the subject. The subject here is “the two branches,” which is plural, so the question should begin with “Do.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Does",
+        "visual": null,
+        "correct": true,
+        "rationale": "The subject “the two branches” is plural, so the helping verb should be “Do.”"
+      },
+      {
+        "body": "stay",
+        "visual": null,
+        "correct": false,
+        "rationale": "After a form of “do,” the main verb stays in its base form, so “stay” is correct."
+      },
+      {
+        "body": "or",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Or” correctly joins the two choices in the question."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first word does not agree with the plural subject that follows it."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0072",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "added-phrase",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**Whenever** the sea **is** calm, the two fishermen, along with their nephew, **sells** fresh squid near the pier. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The phrase “along with their nephew” is set off by commas and is not part of the subject. The subject is “the two fishermen,” so the verb must be plural: “the two fishermen … sell.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Whenever",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whenever” means “every time that,” which fits a habit."
+      },
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Sea” is singular, so “is” is correct."
+      },
+      {
+        "body": "sells",
+        "visual": null,
+        "correct": true,
+        "rationale": "The subject is the plural “fishermen,” not “nephew.” The verb should be “sell.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The last verb agrees with “nephew,” which is not the subject."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0073",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "plural-looking",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The rescuers **have** returned, and the news about the two missing hikers **are** good, so their families **can** finally rest. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“News” ends in “s,” but it takes a singular verb. The words “about the two missing hikers” only describe the news. The correct form is “the news … is good.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "have",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Rescuers” is plural, so “have” is correct."
+      },
+      {
+        "body": "are",
+        "visual": null,
+        "correct": true,
+        "rationale": "“News” takes a singular verb even though it ends in “s.” The verb should be “is.”"
+      },
+      {
+        "body": "can",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Can” keeps the same form with every subject, so it is correct with “families.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb after “hikers” should be singular because its subject is “news.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0074",
+    "topic": "error-recognition",
+    "skill": "error-agreement",
+    "trap": "looks-wrong",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "More than one guest **has** asked for extra towels, but the two housekeepers **on** duty **are** still cleaning the other rooms. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“More than one” has a plural idea, but when a singular noun such as “guest” follows it, standard English uses a singular verb: “More than one guest has asked.” The other bold parts are also correct.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "has",
+        "visual": null,
+        "correct": false,
+        "rationale": "The singular noun “guest” follows “more than one,” so the singular “has” is correct, even though the meaning is plural."
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On duty” is the standard phrase for people who are at work."
+      },
+      {
+        "body": "are",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “the two housekeepers,” so the plural “are” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every bold part is correct. “Has” may look wrong because more than one person asked, but the verb follows the singular noun “guest.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0075",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "verb-form",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The invitations **for** the wedding **were** all **wrote** by hand, and each one **took** ten minutes to finish. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "After “were,” the passive needs the past participle. The forms are “write, wrote, written,” so the correct phrase is “were all written by hand.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "for",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Invitations for the wedding” is a correct phrase."
+      },
+      {
+        "body": "were",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Invitations” is plural and the action is in the past, so “were” is correct."
+      },
+      {
+        "body": "wrote",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Wrote” is the simple past. The passive needs the past participle “written.”"
+      },
+      {
+        "body": "took",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Took” is the correct simple past of “take.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0076",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "wish-about-now",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The cook **has** only one small stove, and **on** busy days she often **wishes** that she **has** a bigger one. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "After “wish,” the past form shows that something is not true now. The cook does not have a bigger stove, so the sentence should say “she wishes that she had a bigger one.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "has",
+        "visual": null,
+        "correct": false,
+        "rationale": "This part states a present fact, so “has” is correct."
+      },
+      {
+        "body": "on",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On” is the correct preposition before “busy days.”"
+      },
+      {
+        "body": "wishes",
+        "visual": null,
+        "correct": false,
+        "rationale": "The wish is a present habit of one person, so “wishes” is correct."
+      },
+      {
+        "body": "has",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bigger stove is only imagined. After “wishes,” the verb should be “had.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0077",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "verb-pattern",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Because they love her books, the pupils **are** already looking forward **to** **meet** the author next week. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "In “look forward to,” the word “to” is a preposition, so a noun or an “-ing” form follows it: “looking forward to meeting the author.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "are",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Pupils” is plural, so “are” is correct."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "The phrase is “look forward to,” so “to” belongs here."
+      },
+      {
+        "body": "meet",
+        "visual": null,
+        "correct": true,
+        "rationale": "“To” is a preposition in this phrase, so the verb after it should be “meeting.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb form after “looking forward to” is wrong."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0078",
+    "topic": "error-recognition",
+    "skill": "error-tense",
+    "trap": "verb-pattern",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence has an error in verb form?",
+    "stimulus": null,
+    "solution": "When “make” means “force” and is active, the verb after its object has no “to”: “made the visitors leave.” The passive is different: “were made to wait” does need “to.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "The boys were made to wait outside.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. In the passive, “made” is followed by “to”: “were made to wait.”"
+      },
+      {
+        "body": "The coach helped the players stretch before the game.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. After “help” and its object, the verb may be used without “to.”"
+      },
+      {
+        "body": "The guard made the visitors to leave the park.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Made” is active here, so “to” must go: “made the visitors leave the park.”"
+      },
+      {
+        "body": "Her aunt let her use the sewing machine.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. After “let” and its object, the verb has no “to.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0079",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "who-or-whom",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The police officer **thanked** the woman **whom** had returned the lost child **to** his parents. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The pronoun is the subject of “had returned”: she had returned the child. A subject needs “who,” so the correct phrase is “the woman who had returned the lost child.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "thanked",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Thanked” is the correct simple past form."
+      },
+      {
+        "body": "whom",
+        "visual": null,
+        "correct": true,
+        "rationale": "The pronoun is the subject of “had returned,” so it should be “who.” “Whom” is an object form."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Return” someone “to” another person is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The pronoun before “had returned” is in the object form, but it does the work of a subject."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0080",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "extra-pronoun",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The song **that** the choir **sang** **it** at the wedding **was** written by a local teacher. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“That” already stands for “the song” as the object of “sang.” Adding “it” names the same object twice. The correct phrase is “the song that the choir sang at the wedding.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "that",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That” correctly connects “the song” to the words that describe it."
+      },
+      {
+        "body": "sang",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Sang” is the correct simple past of “sing.”"
+      },
+      {
+        "body": "it",
+        "visual": null,
+        "correct": true,
+        "rationale": "“That” is already the object of “sang,” so “it” repeats the object and must be removed."
+      },
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Song” is singular, so “was” is correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0081",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "unclear-reference",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence has a pronoun that could refer to either of two people?",
+    "stimulus": null,
+    "solution": "A pronoun should point clearly to one person or group. In “Carla told Grace that her bus had already left,” “her” could mean Carla’s bus or Grace’s bus. Naming the owner of the bus would make it clear.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Ramon told his sisters that he had found a job.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“He” can only be Ramon, because the other people named are his sisters."
+      },
+      {
+        "body": "The twins told their father that he looked tired.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“He” can only be the father, because the twins would be “they.”"
+      },
+      {
+        "body": "Mrs. Santos told her sons that they could go out.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“They” points to the sons. Mrs. Santos would be “she.”"
+      },
+      {
+        "body": "Carla told Grace that her bus had already left.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Her” could mean Carla or Grace, so the reader cannot tell whose bus left."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0082",
+    "topic": "error-recognition",
+    "skill": "error-pronoun",
+    "trap": "looks-wrong",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The coach chose Nena and **me** for the relay because the other runners **had** not trained as long as **we** had. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Me” is an object of “chose,” and “we” is the subject of the last “had.” Test each one alone: “The coach chose me” and “we had.” Both are correct, and so is “had not trained.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "me",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Me” is an object of “chose.” Remove “Nena and” to check: “The coach chose me.”"
+      },
+      {
+        "body": "had",
+        "visual": null,
+        "correct": false,
+        "rationale": "The training came before the choice, so “had not trained” is correct."
+      },
+      {
+        "body": "we",
+        "visual": null,
+        "correct": false,
+        "rationale": "“We” is the subject of the “had” that follows it, so the subject form is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every bold part is correct. “Nena and me” may look wrong, but object pronouns are needed after “chose.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0083",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "two-or-more",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**Of** the four routes to the airport, the one along the river **is** the **shorter**, but it often floods. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The form “the shorter” compares two things. Four routes are compared here, so the sentence needs the “-est” form: “the shortest.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Of” correctly introduces the group that is being compared."
+      },
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “the one,” so the singular “is” is correct."
+      },
+      {
+        "body": "shorter",
+        "visual": null,
+        "correct": true,
+        "rationale": "Four routes are compared, not two, so the word should be “shortest.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The comparing word has the form for two things, but there are four routes."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0084",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "word-order",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The new ladder is light and **strong**, but it is not **enough long** **to reach** the roof. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "When “enough” describes an adjective, it comes after the adjective. The correct order is “not long enough to reach the roof.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "strong",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Strong” is an adjective that describes the ladder, so it is correct."
+      },
+      {
+        "body": "enough long",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Enough” must follow the adjective it describes: “long enough.”"
+      },
+      {
+        "body": "to reach",
+        "visual": null,
+        "correct": false,
+        "rationale": "“To reach” correctly tells what the length is needed for."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "Two words in the second part of the sentence are in the wrong order."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0085",
+    "topic": "error-recognition",
+    "skill": "error-modifier",
+    "trap": "look-alike-adverb",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The ferry **left** the pier two hours **lately**, so the passengers **reached** the island after dark. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Lately” means “recently.” The adverb that means “after the expected time” is “late,” without “-ly”: “The ferry left the pier two hours late.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "left",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Left” is the correct simple past of “leave.”"
+      },
+      {
+        "body": "lately",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Lately” means “recently.” The sentence needs “late,” which is already an adverb."
+      },
+      {
+        "body": "reached",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Reached” is correct, and it needs no preposition before “the island.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The word after “two hours” does not have the meaning that the sentence needs."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0086",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "wrong-preposition",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The new crane **is** capable **to lift** a loaded bus, **but** it cannot enter narrow streets. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "In standard English, “capable” is followed by “of” and an “-ing” form: “capable of lifting.” The pattern with “to” belongs to “able”: “able to lift.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Crane” is singular, so “is” is correct."
+      },
+      {
+        "body": "to lift",
+        "visual": null,
+        "correct": true,
+        "rationale": "After “capable,” use “of lifting.” “To lift” would fit after “able.”"
+      },
+      {
+        "body": "but",
+        "visual": null,
+        "correct": false,
+        "rationale": "“But” correctly joins a strength and a limit of the crane."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The words after “capable” follow the pattern for “able.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0087",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "missing-preposition",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "On the way home, everyone in the van **listened** the radio because the driver **wanted** news **about** the typhoon. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Listen” needs “to” before the thing that is heard. The correct phrase is “listened to the radio.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "listened",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Listened” cannot take “the radio” directly. It should be “listened to.”"
+      },
+      {
+        "body": "wanted",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Wanted” is a correct simple past form, and it needs no preposition before “news.”"
+      },
+      {
+        "body": "about",
+        "visual": null,
+        "correct": false,
+        "rationale": "“News about” a subject is a correct phrase."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "A preposition is missing before “the radio.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0088",
+    "topic": "error-recognition",
+    "skill": "error-preposition",
+    "trap": "paired-words",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "For a plain suit, the tailor **usually** **needs** between three **to** five days, so please order **early**. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "When “between” gives two limits, “and” joins them: “between three and five days.” “To” would be correct only without “between”: “three to five days.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "usually",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Usually” is an adverb that tells how often, and it is in the correct place before the verb."
+      },
+      {
+        "body": "needs",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Tailor” is singular, so “needs” is correct."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Between” is paired with “and,” so this word should be “and.”"
+      },
+      {
+        "body": "early",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Early” is an adverb here and correctly tells when to order."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0089",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "clause-in-list",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The doctor told Mr. Ramos to eat **less** salt, **to walk** every day and **that he should sleep** **before** ten. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "The list tells what Mr. Ramos was told to do. The first two parts are “to eat” and “to walk,” so the third should be “to sleep.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "less",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Salt” is not counted here, so “less” is correct."
+      },
+      {
+        "body": "to walk",
+        "visual": null,
+        "correct": false,
+        "rationale": "“To walk” matches “to eat.”"
+      },
+      {
+        "body": "that he should sleep",
+        "visual": null,
+        "correct": true,
+        "rationale": "The other two parts begin with “to” and a verb. This one is a clause, so it should be “to sleep.”"
+      },
+      {
+        "body": "before",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Before ten” correctly tells the time."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0090",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "paired-words",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The residents **have** not yet decided **whether** **to repair** the old well or **digging** a new one. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“Whether … or” joins two choices here, and the choices should have the same form: “whether to repair the old well or to dig a new one.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "have",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Residents” is plural, so “have” is correct."
+      },
+      {
+        "body": "whether",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whether” correctly introduces the two choices."
+      },
+      {
+        "body": "to repair",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Decide whether to repair” is a correct pattern, so this choice is in the right form."
+      },
+      {
+        "body": "digging",
+        "visual": null,
+        "correct": true,
+        "rationale": "This choice should match “to repair,” so it should be “to dig.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0091",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "mixed-verb-forms",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence joins two or more parts that do not match in form?",
+    "stimulus": null,
+    "solution": "The last part of a pair should match the first. “Watering” and “to feed” do not match, so the sentence should say “watering his plants and feeding the chickens.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "The shop repairs phones, sells cases and buys old laptops.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “Repairs,” “sells” and “buys” have the same form."
+      },
+      {
+        "body": "Swimming in the river is more dangerous than swimming in the pool.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. Both sides of the comparison begin with “swimming.”"
+      },
+      {
+        "body": "The road signs are easy to read and hard to miss.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct. “Easy to read” and “hard to miss” have the same form."
+      },
+      {
+        "body": "Lolo spends his mornings watering his plants and to feed the chickens.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Watering” is an “-ing” form, but “to feed” is not. It should be “feeding.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0092",
+    "topic": "error-recognition",
+    "skill": "error-parallel",
+    "trap": "looks-wrong",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "During the festival, visitors may sleep **in tents**, **at the school** or **on their boats**. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The three parts do the same job and have the same form: each is a prepositional phrase that tells where visitors may sleep. The prepositions differ because the places differ. The parts do not need to begin with the same preposition.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "in tents",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In tents” is a prepositional phrase that tells where, like the other two parts."
+      },
+      {
+        "body": "at the school",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At the school” is also a prepositional phrase that tells where, so it fits the list."
+      },
+      {
+        "body": "on their boats",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On” is the usual preposition for boats, and the phrase matches the other two parts."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "All three parts are prepositional phrases of place, so the list is balanced even though the prepositions differ."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0093",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "irregular-plural",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The baker **sold** forty **loafs** of bread **before** seven this morning. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Loaf” changes its spelling in the plural: one loaf, forty loaves.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "sold",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Sold” is the correct simple past of “sell.”"
+      },
+      {
+        "body": "loafs",
+        "visual": null,
+        "correct": true,
+        "rationale": "The plural of “loaf” is “loaves.”"
+      },
+      {
+        "body": "before",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Before seven” correctly tells the time."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "One plural noun is spelled as if it only needed an “s.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0094",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "wrong-article",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Mount Apo **is** **a** highest mountain in the Philippines, so **many** hikers dream of climbing it. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "Only one mountain can be the highest in the country, so the phrase needs “the”: “the highest mountain in the Philippines.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mount Apo” is singular, so “is” is correct."
+      },
+      {
+        "body": "a",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Highest” points to one particular mountain, so the article should be “the.”"
+      },
+      {
+        "body": "many",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Hikers” can be counted, so “many” is correct."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The article before “highest” is wrong."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0095",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "every-with-plural",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Before the bus **leaves**, every **passengers** on the list must **show** an ID **to** the guard. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "“Every” looks at the members of a group one at a time, so a singular noun follows it here: “every passenger.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "leaves",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Bus” is singular, and the present tense is correct after “before” for a future event."
+      },
+      {
+        "body": "passengers",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Every” needs the singular noun “passenger” here."
+      },
+      {
+        "body": "show",
+        "visual": null,
+        "correct": false,
+        "rationale": "After “must,” the verb stays in its base form, so “show” is correct."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Show” something “to” someone is correct."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0096",
+    "topic": "error-recognition",
+    "skill": "error-noun",
+    "trap": "apostrophe",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The nurse **whose** mother **is** ill **has asked** for two **week’s** leave. Which bold part has an error?",
+    "stimulus": null,
+    "solution": "The leave lasts two weeks, so the noun is plural. A plural that ends in “s” takes only an apostrophe after the “s”: “two weeks’ leave.” “One week’s leave” would be correct for a single week.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "whose",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whose” correctly shows that the mother is the nurse’s."
+      },
+      {
+        "body": "is",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mother” is singular, so “is” is correct."
+      },
+      {
+        "body": "has asked",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Nurse” is singular, so “has asked” is correct."
+      },
+      {
+        "body": "week’s",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Two” calls for the plural, so the apostrophe must come after the “s”: “weeks’.”"
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0097",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "sound-alike",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The parade **turned** left, moved slowly **passed** the chapel and **stopped** beside the market. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Passed” is a verb form, as in “The parade passed the chapel.” This sentence already has the verb “moved,” so it needs the preposition “past”: “moved slowly past the chapel.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "turned",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Turned” is a correct simple past form."
+      },
+      {
+        "body": "passed",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Moved” is already the verb. The word that shows direction is “past.”"
+      },
+      {
+        "body": "stopped",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stopped” is a correct simple past form, and it matches “turned” and “moved.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "Two words that sound alike have been confused."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0098",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "double-connector",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Although the food stall **was** tiny, **but** it **served** more than a hundred customers a day. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Although” already shows the contrast between the two parts. Adding “but” marks it twice. Remove “but”: “Although the food stall was tiny, it served more than a hundred customers a day.”",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "was",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Stall” is singular and the time is past, so “was” is correct."
+      },
+      {
+        "body": "but",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Although” already joins the two parts, so “but” must be removed."
+      },
+      {
+        "body": "served",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Served” is a correct simple past form."
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "The two parts of the sentence are joined by one connecting word too many."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0099",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "confused-pair",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "I **had** no coat with me, so the librarian **kindly** **borrowed** me hers until Friday. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "The person who gives something for a time lends it. The person who receives it borrows it. The librarian gave the coat, so “lent me hers” is correct.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "had",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Had” is the correct simple past of “have.”"
+      },
+      {
+        "body": "kindly",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Kindly” is an adverb that describes how the librarian acted, so it is correct."
+      },
+      {
+        "body": "borrowed",
+        "visual": null,
+        "correct": true,
+        "rationale": "The librarian gave the coat for a time, so the verb should be “lent.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": false,
+        "rationale": "One verb describes the wrong side of the exchange."
+      }
+    ]
+  },
+  {
+    "slug": "error-recognition-0100",
+    "topic": "error-recognition",
+    "skill": "error-word",
+    "trap": "looks-wrong",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The school’s **principal** refused to hire his own nephew as a matter of **principle**, and the teachers **respected** him for it. Which bold part has an error? If there is none, choose “No error.”",
+    "stimulus": null,
+    "solution": "“Principal” can mean the head of a school. “Principle” means a rule or belief that guides a person’s actions. Each word is used with its correct meaning, and “respected” is a correct past form.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "principal",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Principal” is the correct spelling for the head of a school."
+      },
+      {
+        "body": "principle",
+        "visual": null,
+        "correct": false,
+        "rationale": "“As a matter of principle” means “because of a belief about what is right,” so this spelling is correct."
+      },
+      {
+        "body": "respected",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Respected” matches the past form “refused.”"
+      },
+      {
+        "body": "No error",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every bold part is correct. The two words sound alike, but each has the right spelling for its meaning."
+      }
+    ]
   }
 ]

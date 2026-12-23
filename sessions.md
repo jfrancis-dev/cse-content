@@ -127,9 +127,9 @@ Start only when Phase 1 is fully ticked.
 
 - [x] 18. `word-meaning`: 40 → 70 (write 30)
 - [x] 19. `word-meaning`: 70 → 100 (write 30)
-- [ ] 20. `sentence-completion`: 40 → 70 (write 30)
-- [ ] 21. `sentence-completion`: 70 → 100 (write 30)
-- [ ] 22. `error-recognition`: 40 → 70 (write 30)
+- [x] 20. `sentence-completion`: 40 → 70 (write 30)
+- [x] 21. `sentence-completion`: 70 → 100 (write 30)
+- [x] 22. `error-recognition`: 40 → 70 (write 30)
 - [ ] 23. `error-recognition`: 70 → 100 (write 30)
 - [ ] 24. `sentence-structure`: 40 → 70 (write 30)
 - [ ] 25. `sentence-structure`: 70 → 100 (write 30)
@@ -178,3 +178,4 @@ Keep this short. Delete lines that are no longer needed.
 - Human rights: tie any question on free and prior informed consent to Section 3(g) of RA 8371, as `human-rights-0025` does, not to the NCIP guidelines (reported revised in 2026; no official copy found). No law amending RA 9745, 10353, 9851, 11188 or 8371 was found as of December 2026, but no official list of amendments was found to confirm it, so check again.
 - Environment sources: House of Representatives copies: https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf, ra_18/RA11898.pdf, ra_11/RA08749.pdf, ra_12/RA09275.pdf, ra_11/RA09147.pdf, ra_17/RA11038.pdf, ra_14/RA09729.pdf, ra_15/RA10174.pdf, ra_14/RA09512.pdf (same base; RA 9003, 9275 and 9147 have a text layer, the others are scans, so search the text on lawphil.net and confirm it against the scan; the provisions used in `environment-0008` to `0011` (RA 8749) and `0026` (RA 11038) were compared with the scans); DENR copies: https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf, pd1586.pdf and pd1151.pdf (same base); concepts: https://oceanservice.noaa.gov/facts/eutrophication.html, coral_bleach.html and bluecarbon.html (same base), https://www.epa.gov/acidrain/what-acid-rain, https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics, https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy. The Official Gazette, EMB and Senate sites return 403. No law amending these after RA 11898 was found as of December 2026, but there is no official list to confirm it, and changes to RA 9003 (waste-to-energy) have been proposed, so check again.
 - Environment: House Bill 9157 (proposed Waste-to-Energy Act) was reported passed by the House on 20 May 2026 and isn't known to be law. If it or a similar bill becomes law, recheck `environment-0010` first, then `0001` to `0007`. Bills to replace RA 9147 are pending too (`0021` to `0025`).
+- sentence-completion-0091 failed audit: the solution and the "than" rationale say the thing liked less cannot follow "than" after "prefer", but Merriam-Webster ("than") lists the sense "rather than, usually used only after prefer, preferable, and preferably", so the claim is contradicted and "than" is defensible.
