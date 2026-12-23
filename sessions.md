@@ -57,7 +57,7 @@ If you can't finish, leave the build passing, keep the box unticked, and write t
 ## Phase 1: every topic to 40
 
 - [x] 1. `word-meaning`: 0 → 40 (write 40), add skills first
-- [ ] 2. `sentence-completion`: 0 → 40 (write 40), add skills first
+- [x] 2. `sentence-completion`: 0 → 40 (write 40), add skills first
 - [ ] 3. `error-recognition`: 0 → 40 (write 40), add skills first
 - [ ] 4. `sentence-structure`: 0 → 40 (write 40), add skills first
 - [ ] 5. `paragraph-organization`: 0 → 40 (write 40), add skills first
