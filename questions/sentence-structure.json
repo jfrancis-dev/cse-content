@@ -1558,5 +1558,2345 @@
         "rationale": "These words mix the verb of the “who” clause with the main verb, and the main subject is missing."
       }
     ]
+  },
+  {
+    "slug": "sentence-structure-0041",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "missing-subject",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“Fixed the leaking pipe in the kitchen.” What must be added to make this a complete sentence?",
+    "stimulus": null,
+    "solution": "The words have a verb, “fixed,” but they do not say who did the action. Adding a subject completes the sentence: “The plumber fixed the leaking pipe in the kitchen.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "a verb that tells what was done",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb is already there: “fixed.” What is missing is the one who did the action."
+      },
+      {
+        "body": "an adjective that describes the pipe",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Leaking” already describes the pipe, and another adjective would not supply the missing subject."
+      },
+      {
+        "body": "a subject that tells who did it",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Fixed” has no subject. Adding one, such as “the plumber,” makes the sentence complete."
+      },
+      {
+        "body": "a phrase that tells when it was done",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Fixed the leaking pipe in the kitchen yesterday” still does not say who fixed it."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0042",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "example-list-alone",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The pharmacy sells many things besides medicine. Such as soap, milk and school supplies.” Which revision corrects the error in these lines?",
+    "stimulus": null,
+    "solution": "The words that begin with “such as” only give examples. They have no verb and cannot stand alone, so a comma should attach them to the sentence before them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The pharmacy sells many things besides medicine, such as soap, milk and school supplies.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The comma attaches the examples to a complete sentence, so nothing is left standing alone."
+      },
+      {
+        "body": "The pharmacy sells many things besides medicine; such as soap, milk and school supplies.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The words after this semicolon are only a list of examples. They are not a complete thought."
+      },
+      {
+        "body": "The pharmacy sells many things besides medicine. For example, soap, milk and school supplies.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For example” replaces “such as,” but the second part still has no verb."
+      },
+      {
+        "body": "The pharmacy sells many things besides medicine. Which are soap, milk and school supplies.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The second part is now a “which” clause standing alone, so it is still a fragment."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0043",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "fragment-inside-a-note",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Read this notice: **(1)** The new ferry schedule begins tomorrow. **(2)** Passengers with old tickets may still use them. **(3)** Especially those who paid before the storm canceled two trips. **(4)** Children under three ride free. Which numbered part is **not** a complete sentence?",
+    "stimulus": null,
+    "solution": "Look for a subject with its own main verb. In part 3, “paid” belongs to the “who” clause and “canceled” belongs to the “before” clause, so “those” has no main verb.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "part 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is complete: the subject is “the new ferry schedule” and the verb is “begins.”"
+      },
+      {
+        "body": "part 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is complete: the subject is “passengers with old tickets” and the verb is “may use.”"
+      },
+      {
+        "body": "part 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Paid” and “canceled” are both inside dependent clauses. “Those” has no main verb, so the part cannot stand alone."
+      },
+      {
+        "body": "part 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is complete: the subject is “children under three” and the verb is “ride.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0044",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "long-subject-without-verb",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The reason that the council gave for closing the night market ______.” Which ending makes this a complete sentence?",
+    "stimulus": null,
+    "solution": "“Gave” belongs to the clause “that the council gave,” so the subject “the reason” still needs its own verb. “Was” supplies it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "because of the noise",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a phrase but no verb, so “the reason” still has no main verb."
+      },
+      {
+        "body": "which was the noise",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Was” would belong to the “which” clause. “The reason” would still have no main verb."
+      },
+      {
+        "body": "and moving its vendors",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only makes the long subject longer. The main verb is still missing."
+      },
+      {
+        "body": "was the noise",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Was” is the main verb of “the reason,” so the sentence is now complete."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0045",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "opening-clause-cut-off",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“When the rain stopped the dancers returned to the stage the music started again.” Which revision divides these words correctly?",
+    "stimulus": null,
+    "solution": "“When the rain stopped” depends on “the dancers returned to the stage,” so the two belong together. “The music started again” is a separate complete thought and can be its own sentence.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "When the rain stopped. The dancers returned to the stage, and the music started again.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“When the rain stopped” is a dependent clause, so it cannot stand alone as a sentence."
+      },
+      {
+        "body": "When the rain stopped, the dancers returned to the stage. The music started again.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The “when” clause is attached to a main clause, and the second complete thought has its own sentence."
+      },
+      {
+        "body": "When the rain stopped, the dancers returned to the stage, the music started again.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only a comma joins the last two complete thoughts, so this is a comma splice."
+      },
+      {
+        "body": "When the rain stopped, the dancers returned to the stage the music started again.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing separates “the dancers returned to the stage” from “the music started again,” so the thoughts still run together."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0046",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "semicolon-before-incomplete-part",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The tailor finished the gown on Friday; ______.” Which ending is correct after the semicolon?",
+    "stimulus": null,
+    "solution": "Here the semicolon joins two complete thoughts without a joining word, so the ending must be able to stand alone. “The bride picked it up the next day” can.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "which the bride picked up the next day",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a “which” clause. It cannot stand alone, so a comma is needed, not a semicolon."
+      },
+      {
+        "body": "picked up by the bride the next day",
+        "visual": null,
+        "correct": false,
+        "rationale": "This phrase has no subject and no full verb of its own, so it cannot follow the semicolon."
+      },
+      {
+        "body": "after the bride had paid for it in full",
+        "visual": null,
+        "correct": false,
+        "rationale": "“After” makes this a dependent clause, so it should not be cut off by a semicolon."
+      },
+      {
+        "body": "the bride picked it up the next day",
+        "visual": null,
+        "correct": true,
+        "rationale": "It has a subject, “the bride,” and a verb, “picked up,” and it can stand alone."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0047",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "of-them-or-of-which",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The cooperative bought five boats. Two of them are made of fiberglass.” Which sentence joins these correctly?",
+    "stimulus": null,
+    "solution": "“Two of which are made of fiberglass” is a dependent clause, so a comma can attach it to the first sentence. “Two of them are made of fiberglass” is a complete thought, so a comma alone is not enough.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The cooperative bought five boats, two of which are made of fiberglass.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Two of which” makes the second part a dependent clause, so the comma is correct."
+      },
+      {
+        "body": "The cooperative bought five boats, two of them are made of fiberglass.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Two of them are made of fiberglass” is a complete thought. A comma alone makes a comma splice."
+      },
+      {
+        "body": "The cooperative bought five boats, and two of which are made of fiberglass.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Two of which” already joins the clause to “boats,” so “and” is one connector too many."
+      },
+      {
+        "body": "The cooperative bought five boats two of them are made of fiberglass.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Two complete thoughts are run together with nothing between them."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0048",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "renaming-phrase",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Mount Pulag is the highest peak in Luzon. It is often covered in fog.” Which sentence combines these correctly?",
+    "stimulus": null,
+    "solution": "“The highest peak in Luzon” can be placed between commas to rename Mount Pulag. The sentence then needs just one subject and one main verb: “Mount Pulag … is often covered in fog.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Mount Pulag, is the highest peak in Luzon, is often covered in fog.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A comma separates the subject from its verb, and the two verbs are not properly joined."
+      },
+      {
+        "body": "Mount Pulag, the highest peak in Luzon, is often covered in fog.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The phrase between the commas renames the subject, and “is” is the one main verb."
+      },
+      {
+        "body": "Mount Pulag, the highest peak in Luzon, it is often covered in fog.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“It” repeats the subject “Mount Pulag,” so the sentence has one subject too many."
+      },
+      {
+        "body": "Mount Pulag, the highest peak in Luzon, often covered in fog.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The main verb “is” is missing, so this is a fragment."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0049",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "reversed-cause",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The well dried up. For this reason, the family moved to the coast.” Which sentence combines these correctly without changing the meaning?",
+    "stimulus": null,
+    "solution": "The dry well is the cause, and the move is the result. “Because” must therefore introduce the well, and it must be followed by a clause.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The well dried up because the family moved to the coast.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the cause and the result. It says that the move made the well dry up."
+      },
+      {
+        "body": "Because of the well dried up, the family moved to the coast.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Because of” needs a noun phrase after it, but “the well dried up” is a clause."
+      },
+      {
+        "body": "Because the well dried up, the family moved to the coast.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Because” introduces the cause, and the main clause gives the result."
+      },
+      {
+        "body": "Although the well dried up, the family moved to the coast.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Although” shows a contrast. It no longer says that the dry well was the reason."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0050",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "purpose-as-list-item",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Lola Ising weaves mats. She sells them in the next town. She does this to pay for her grandson’s schooling.” Which sentence combines these correctly without changing the meaning?",
+    "stimulus": null,
+    "solution": "Weaving and selling are the two actions, and paying for the schooling is their purpose. The two verbs are joined by “and,” and the “to” phrase follows them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Lola Ising weaves mats, sells them in the next town and to pay for her grandson’s schooling.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“To pay” is treated as a third action in the list, but it does not match “weaves” and “sells.”"
+      },
+      {
+        "body": "Lola Ising, who weaves mats and sells them in the next town to pay for her grandson’s schooling.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Every verb is inside the “who” clause or the “to” phrase, so “Lola Ising” has no main verb."
+      },
+      {
+        "body": "Lola Ising pays for her grandson’s schooling to weave mats and sell them in the next town.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the meaning: weaving and selling become the purpose of paying for the schooling."
+      },
+      {
+        "body": "Lola Ising weaves mats and sells them in the next town to pay for her grandson’s schooling.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Two matching verbs give the actions, and “to pay” gives their purpose."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0051",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "nor-with-second-negative",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The hotel did not refund the deposit. It did not offer a new date.” Which sentence combines these correctly?",
+    "stimulus": null,
+    "solution": "Here “nor” begins the second clause, so the helping verb “did” comes before the subject: “nor did it offer.” “Nor” is already negative, so “not” is not repeated.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The hotel did not refund the deposit, nor did it offer a new date.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Did” comes before “it” after “nor,” and the negative idea is stated only once in that clause."
+      },
+      {
+        "body": "The hotel did not refund the deposit, nor it offered a new date.",
+        "visual": null,
+        "correct": false,
+        "rationale": "After “nor,” the clause needs the order “did it offer,” not “it offered.”"
+      },
+      {
+        "body": "The hotel did not refund the deposit, nor it did not offer a new date.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Nor” and “not” repeat the negative, and the helping verb should come before “it.”"
+      },
+      {
+        "body": "The hotel neither did not refund the deposit nor offered a new date.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Neither” and “not” cancel each other, so this no longer says that the deposit was not refunded."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0052",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "opening-phrase-wrong-doer",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“______, the kite rose above the coconut trees.” Which opening phrase fits this sentence?",
+    "stimulus": null,
+    "solution": "The opening phrase describes the subject that follows it, “the kite.” A kite can be lifted by the wind, but it cannot hold a string, run or tie on a tail.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Holding the string tightly",
+        "visual": null,
+        "correct": false,
+        "rationale": "A person holds the string. Here the phrase would say that the kite was holding it."
+      },
+      {
+        "body": "Lifted by the strong wind",
+        "visual": null,
+        "correct": true,
+        "rationale": "The wind lifted the kite, so the phrase correctly describes “the kite.”"
+      },
+      {
+        "body": "Running across the field",
+        "visual": null,
+        "correct": false,
+        "rationale": "A person runs with a kite. Here the phrase would say that the kite was running."
+      },
+      {
+        "body": "Having tied on a long tail",
+        "visual": null,
+        "correct": false,
+        "rationale": "A person tied on the tail. Here the phrase would say that the kite did it."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0053",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "position-of-not",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Some rooms in an inn have fans, and the others do not. Which sentence fits these facts and has only one possible meaning?",
+    "stimulus": null,
+    "solution": "Here, putting “not” right before “every” makes the meaning clear. “Not every room” means that some rooms lack fans. “Every room … does not have” can also mean that no room has one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Every room in the inn does not have a fan.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has two possible meanings: that some rooms lack fans, or that all of them do."
+      },
+      {
+        "body": "No room in the inn has a fan.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that all the rooms lack fans, but some of them have one."
+      },
+      {
+        "body": "Not one room in the inn has a fan.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Not one room” means no room at all, but some of the rooms have fans."
+      },
+      {
+        "body": "Not every room in the inn has a fan.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Not” limits “every,” so the sentence says that at least one room lacks a fan, without saying that all of them do."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0054",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "time-phrase-between-two-verbs",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A manager made an announcement. The writer means that the **closing** would happen on Friday, and does not say when the manager spoke. Which sentence shows this clearly?",
+    "stimulus": null,
+    "solution": "“On Friday” must be placed so that it goes only with “would close.” Putting it after “that” keeps it inside the clause about the closing.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The manager said that on Friday the office would close.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“That” begins the clause about the closing, and “on Friday” is inside that clause."
+      },
+      {
+        "body": "The manager said on Friday that the office would close.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On Friday” comes before “that,” so it tells when the manager spoke."
+      },
+      {
+        "body": "The manager said on Friday the office would close.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On Friday” is between the two verbs with no “that,” so it could go with either one."
+      },
+      {
+        "body": "On Friday, the manager said that the office would close.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“On Friday” goes with “said,” so it tells when the manager spoke."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0055",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "phrase-beside-wrong-noun",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“I saw a crocodile riding my bicycle near the river.” The writer was the one on the bicycle. Which revision says this clearly?",
+    "stimulus": null,
+    "solution": "“Riding my bicycle” must be close to the person who was riding. Beginning with “while riding my bicycle” and following it with “I” makes the meaning clear.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Near the river, I saw a crocodile riding my bicycle.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Riding my bicycle” still follows “crocodile,” so the animal seems to be riding."
+      },
+      {
+        "body": "Riding my bicycle near the river, a crocodile appeared.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The opening phrase now describes “a crocodile,” the subject that follows it."
+      },
+      {
+        "body": "While riding my bicycle near the river, I saw a crocodile.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The opening phrase describes “I,” the person who was riding."
+      },
+      {
+        "body": "I saw a crocodile near the river riding my bicycle.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Moving “near the river” does not help. “Riding my bicycle” still seems to describe the crocodile."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0056",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "adjective-with-its-own-phrase",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Our tour guide is friendly, patient and ______.” Which ending keeps the list balanced?",
+    "stimulus": null,
+    "solution": "“Friendly” and “patient” are adjectives that follow “is.” “Fluent” is also an adjective, even though a phrase comes after it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "speaks three languages",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Speaks” is a verb, but the other two items are adjectives."
+      },
+      {
+        "body": "fluent in three languages",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Fluent” is an adjective, so it matches “friendly” and “patient.”"
+      },
+      {
+        "body": "can speak three languages",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Can speak” is a verb phrase, but the other two items are adjectives."
+      },
+      {
+        "body": "she knows three languages",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a full clause with its own subject, while the other items are single adjectives."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0057",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "would-rather-than",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Mang Nardo would rather mend his old net than ______.” Which ending makes the two choices match?",
+    "stimulus": null,
+    "solution": "“Would rather” is followed by the base form “mend.” The choice after “than” should have the same form: “buy.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "buying a new one",
+        "visual": null,
+        "correct": false,
+        "rationale": "The “-ing” form “buying” does not match “mend.”"
+      },
+      {
+        "body": "to buy a new one",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Mend” has no “to” before it here, so “to buy” does not match."
+      },
+      {
+        "body": "he buys a new one",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a full clause with its own subject, so it does not match “mend.”"
+      },
+      {
+        "body": "buy a new one",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Buy” is a base form, so it matches “mend.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0058",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "not-but-pair",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The aim of the short course is not to train experts but ______.” Which ending keeps the sentence balanced?",
+    "stimulus": null,
+    "solution": "“Not” and “but” join two matching parts here. “To train experts” begins with “to” and a verb, so the part after “but” should too.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "giving beginners a good start",
+        "visual": null,
+        "correct": false,
+        "rationale": "The “-ing” form “giving” does not match “to train.”"
+      },
+      {
+        "body": "it gives beginners a good start",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a full clause with its own subject. It does not match the phrase “to train experts.”"
+      },
+      {
+        "body": "to give beginners a good start",
+        "visual": null,
+        "correct": true,
+        "rationale": "“To give” matches “to train.”"
+      },
+      {
+        "body": "that beginners get a good start",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a “that” clause, while the first part is a “to” phrase."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0059",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "partly-fixed-list",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The shed is used for storing rice, to repair tools and it dries fish.” Which revision makes **all** the parts of the list match?",
+    "stimulus": null,
+    "solution": "All three uses can follow the one word “for” in the same “-ing” form: “storing,” “repairing” and “drying.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The shed is used for storing rice, repairing tools and drying fish.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Storing,” “repairing” and “drying” all have the same form after “for.”"
+      },
+      {
+        "body": "The shed is used for storing rice, to repair tools and drying fish.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Drying” now matches “storing,” but “to repair” still does not."
+      },
+      {
+        "body": "The shed is used to store rice, repairing tools and to dry fish.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“To store” and “to dry” match, but “repairing” does not."
+      },
+      {
+        "body": "The shed is used for storing rice, for repairing tools and to dry fish.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first two parts match, but “to dry” does not follow the pattern “for” plus an “-ing” form."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0060",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "question-without-helping-verb",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which question has its words in the correct order?",
+    "stimulus": null,
+    "solution": "In this kind of question, the helping verb “does” comes before the subject, and the main verb comes after it: “does the pharmacy open.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "What time the pharmacy opens?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The helping verb “does” is missing before the subject."
+      },
+      {
+        "body": "What time does the pharmacy open?",
+        "visual": null,
+        "correct": true,
+        "rationale": "The order is correct: “does,” then the subject “the pharmacy,” then “open.”"
+      },
+      {
+        "body": "What time opens the pharmacy?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The main verb “opens” cannot simply move before the subject here. “Does” is needed."
+      },
+      {
+        "body": "What time does open the pharmacy?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject “the pharmacy” should come between “does” and “open.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0061",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "pronoun-in-two-word-verb",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The lights are still on. Please ______ before you go home.” Which words are in the correct order?",
+    "stimulus": null,
+    "solution": "“Turn off” is a two-word verb. When its object is a pronoun such as “them,” the pronoun goes between the two words: “turn them off.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "turn off them",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Turn off the lights” is correct, but the pronoun “them” must come before “off.”"
+      },
+      {
+        "body": "them turn off",
+        "visual": null,
+        "correct": false,
+        "rationale": "The object “them” cannot come before the verb in this request."
+      },
+      {
+        "body": "turn them off",
+        "visual": null,
+        "correct": true,
+        "rationale": "The pronoun “them” is correctly placed between “turn” and “off.”"
+      },
+      {
+        "body": "off turn them",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Off” belongs after the verb and its pronoun, not before them."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0062",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "inversion-in-the-main-clause",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence beginning with “only when” has its words in the correct order?",
+    "stimulus": null,
+    "solution": "“Only when …” at the beginning changes the order in the main clause: “did we notice.” The “when” clause keeps its normal order: “the lights came back.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Only when the lights came back did we notice that the cat was missing.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The “when” clause keeps its normal order, and “did” comes before “we” in the main clause."
+      },
+      {
+        "body": "Only when did the lights come back we noticed that the cat was missing.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The order was changed in the “when” clause. It should change in the main clause instead."
+      },
+      {
+        "body": "Only when did the lights come back did we notice that the cat was missing.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The main clause is correct, but the “when” clause should keep its normal order: “the lights came back.”"
+      },
+      {
+        "body": "Only when the lights came back we noticed that the cat was missing.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The opening “only when” calls for “did” before “we” in the main clause."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0063",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "arrange-a-reported-question",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Arrange these parts to form a correct sentence: **(1)** if the last bus, **(2)** the tourist, **(3)** had already left, **(4)** asked the guard.",
+    "stimulus": null,
+    "solution": "Begin with the subject and its verb: “The tourist asked the guard.” Then give what was asked: “if the last bus had already left.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2 – 4 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives “The tourist asked the guard had already left if the last bus,” which separates “the last bus” from its verb."
+      },
+      {
+        "body": "4 – 2 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives “Asked the guard the tourist if the last bus had already left,” with the verb before its subject."
+      },
+      {
+        "body": "2 – 3 – 4 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives “The tourist had already left asked the guard if the last bus,” which leaves “the last bus” with no verb."
+      },
+      {
+        "body": "2 – 4 – 1 – 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "This gives “The tourist asked the guard if the last bus had already left,” which is correct."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0064",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "preposition-before-clause",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“______ the electricity was out, the family told stories by candlelight.” Which word or phrase completes the sentence correctly?",
+    "stimulus": null,
+    "solution": "“The electricity was out” is a clause with a subject and a verb. It needs a connector that can introduce a clause, such as “while.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "During",
+        "visual": null,
+        "correct": false,
+        "rationale": "“During” needs a noun phrase, as in “during the blackout,” not a clause."
+      },
+      {
+        "body": "While",
+        "visual": null,
+        "correct": true,
+        "rationale": "“While” can introduce the clause “the electricity was out,” and it shows when the stories were told."
+      },
+      {
+        "body": "Because of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Because of” needs a noun phrase, as in “because of the blackout,” not a clause."
+      },
+      {
+        "body": "In spite of",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In spite of” needs a noun phrase or an “-ing” form, not a clause with a subject and “was.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0065",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "not-until-meaning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The gate was not opened until the principal arrived.” Which sentence has the same meaning?",
+    "stimulus": null,
+    "solution": "“Not … until” means that something did not happen before a certain time and then happened. The gate stayed closed, the principal came, and then the gate was opened.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The gate was opened only when the principal arrived.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It says that the gate stayed closed before the arrival and was opened at that time."
+      },
+      {
+        "body": "The gate was already open when the principal arrived.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that the gate was opened before the arrival, which is the opposite."
+      },
+      {
+        "body": "The gate stayed open until the principal arrived.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that the gate was open before the arrival, but it was closed."
+      },
+      {
+        "body": "The gate stayed closed even after the principal arrived.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that the arrival changed nothing, but the gate was opened then."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0066",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "clause-as-subject",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“______ the witness changed her story surprised the lawyers.” Which word completes the sentence correctly?",
+    "stimulus": null,
+    "solution": "The main verb is “surprised,” and its subject is a whole clause. “That” can turn “the witness changed her story” into a clause that works as a subject.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "What",
+        "visual": null,
+        "correct": false,
+        "rationale": "“What” would need a gap in its clause, as in “what the witness said.” Here the clause already has its subject and object."
+      },
+      {
+        "body": "Because",
+        "visual": null,
+        "correct": false,
+        "rationale": "A “because” clause would only give a reason, and “surprised” would have no subject."
+      },
+      {
+        "body": "That",
+        "visual": null,
+        "correct": true,
+        "rationale": "“That the witness changed her story” is a clause that works as the subject of “surprised.”"
+      },
+      {
+        "body": "Although",
+        "visual": null,
+        "correct": false,
+        "rationale": "An “although” clause would only show a contrast, and “surprised” would have no subject."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0067",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "because-after-not",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“Nilo did not resign because he needed the money.” This can mean that he kept his job, or that he resigned for a different reason. Which sentence can mean **only** that he kept his job?",
+    "stimulus": null,
+    "solution": "The problem is that “not” may apply to “resign” or to the “because” clause. Moving the “because” clause to the front takes it away from “not,” so “not” applies only to “resign.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nilo resigned, but not because he needed the money.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says clearly that he resigned, for some other reason."
+      },
+      {
+        "body": "It was not because he needed the money that Nilo resigned.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that he resigned and that money was not the reason."
+      },
+      {
+        "body": "Nilo did not resign simply because he needed the money.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Simply” does not remove the problem. This can still mean that he resigned and had other reasons."
+      },
+      {
+        "body": "Because he needed the money, Nilo did not resign.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The reason comes first, so “not” applies only to “resign.” He stayed because he needed the money."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0068",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "receiver-is-not-the-direct-object",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An **indirect object** names the one to whom something is given. Which word is the indirect object in “The mechanic handed the driver a new key”?",
+    "stimulus": null,
+    "solution": "The mechanic did the handing, and a key was the thing handed. The driver received it, so “driver” is the indirect object.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "mechanic",
+        "visual": null,
+        "correct": false,
+        "rationale": "The mechanic did the action, so this is the subject."
+      },
+      {
+        "body": "driver",
+        "visual": null,
+        "correct": true,
+        "rationale": "The key was handed to the driver, so “driver” is the indirect object."
+      },
+      {
+        "body": "key",
+        "visual": null,
+        "correct": false,
+        "rationale": "The key is the thing that was handed, so this is the direct object."
+      },
+      {
+        "body": "handed",
+        "visual": null,
+        "correct": false,
+        "rationale": "This word tells the action, so it is the verb."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0069",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "two-verbs-one-subject",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A **compound** sentence has two or more main clauses and no dependent clause. Which of these is a compound sentence?",
+    "stimulus": null,
+    "solution": "Look for two parts that each have a subject and a verb and can each stand alone. “The sky turned dark” and “the wind grew strong” both can, and “and” joins them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The sky turned dark and stayed that way all night.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has two verbs, “turned” and “stayed,” but they share one subject, so there is only one main clause."
+      },
+      {
+        "body": "When the sky turned dark, the wind grew strong.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“When the sky turned dark” is a dependent clause, so this sentence is complex."
+      },
+      {
+        "body": "The sky turned dark, and the wind grew strong.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It has two main clauses, each with its own subject and verb, joined by “and.”"
+      },
+      {
+        "body": "The dark sky and the strong wind frightened the goats.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has two subjects joined by “and,” but they share one verb, so there is only one main clause."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0070",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "why-clause-is-not-always-a-reason",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The inspector asked why the alarm was off.” What does the clause “why the alarm was off” do in this sentence?",
+    "stimulus": null,
+    "solution": "Ask “The inspector asked what?” The answer is the whole clause “why the alarm was off,” so the clause is the object of “asked.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It tells what the inspector asked, so it is the object of “asked.”",
+        "visual": null,
+        "correct": true,
+        "rationale": "The clause answers “asked what?” and so works like a noun after the verb."
+      },
+      {
+        "body": "It tells the reason for asking, so it works like an adverb.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sentence does not say why the inspector asked. The clause is the question itself."
+      },
+      {
+        "body": "It tells which inspector is meant, so it works like an adjective.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing in the clause describes the inspector. It is about the alarm."
+      },
+      {
+        "body": "It tells the main idea by itself, so it is the main clause.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has a subject and a verb, but it depends on “asked.” The main clause begins with “The inspector asked.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0071",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "description-alone",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Our guide was Kuya Dan. A retired fisherman from Coron.” Which revision corrects the error in these lines?",
+    "stimulus": null,
+    "solution": "“A retired fisherman from Coron” only describes Kuya Dan. It has no verb and cannot stand alone, so a comma should attach it to the sentence before it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Our guide was Kuya Dan; a retired fisherman from Coron.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The words after this semicolon still have no verb. They are a description, not a complete thought."
+      },
+      {
+        "body": "Our guide was Kuya Dan, a retired fisherman from Coron.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The comma attaches the description to a complete sentence, so nothing is left standing alone."
+      },
+      {
+        "body": "Our guide was Kuya Dan. Who was a retired fisherman from Coron.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The second part is now a “who” clause standing alone, so it is still a fragment."
+      },
+      {
+        "body": "Our guide was Kuya Dan, he was a retired fisherman from Coron.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Each part can now stand alone, but a comma by itself cannot join them. This is a comma splice."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0072",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "that-takes-the-verb",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The boat that carries rice and medicine to the island every week.” Removing **one** word turns this into a complete sentence. Which word is it?",
+    "stimulus": null,
+    "solution": "“That” makes “carries” part of a clause describing the boat, so “the boat” has no main verb. Without “that,” the sentence is complete: “The boat carries rice and medicine to the island every week.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "and",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only breaks the pair “rice and medicine.” “The boat” still has no main verb."
+      },
+      {
+        "body": "to",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves “medicine the island,” which makes no sense, and “the boat” still has no main verb."
+      },
+      {
+        "body": "every",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves “to the island week,” which makes no sense, and “the boat” still has no main verb."
+      },
+      {
+        "body": "that",
+        "visual": null,
+        "correct": true,
+        "rationale": "Without “that,” the word “carries” becomes the main verb of “the boat.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0073",
+    "topic": "sentence-structure",
+    "skill": "structure-fragment",
+    "trap": "to-form-as-main-verb",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The mayor’s plan to widen the road, build a bridge and plant trees along the river.” Why is this **not** a complete sentence?",
+    "stimulus": null,
+    "solution": "The subject is “the mayor’s plan,” but nothing says what the plan does or is. “To widen,” “build” and “plant” only tell what kind of plan it is. Adding a main verb completes it: “The mayor’s plan to widen the road, build a bridge and plant trees along the river begins in June.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It has no main verb, because “to widen,” “build” and “plant” only describe the plan.",
+        "visual": null,
+        "correct": true,
+        "rationale": "These words tell what the plan is for. The subject “plan” still needs a verb of its own."
+      },
+      {
+        "body": "It has no subject, because it does not say who will plant the trees.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The mayor’s plan” is the subject. A sentence can be complete without naming the planters."
+      },
+      {
+        "body": "It has no dependent clause, because no part begins with a word like “when.”",
+        "visual": null,
+        "correct": false,
+        "rationale": "A complete sentence does not need a dependent clause. “The plan failed” has none."
+      },
+      {
+        "body": "Its list is not balanced, because “build” and “plant” do not have “to.”",
+        "visual": null,
+        "correct": false,
+        "rationale": "One “to” can serve the whole list, so the list is balanced. The problem is the missing main verb."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0074",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "splitting-subject-from-verb",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The shop sells fresh bread it opens at six.” Two sentences are run together here. Where should the first one end?",
+    "stimulus": null,
+    "solution": "Find the two complete thoughts: “The shop sells fresh bread” and “It opens at six.” The first one ends after “bread.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "after “shop”",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The shop” alone has no verb, so it is not a complete sentence."
+      },
+      {
+        "body": "after “sells”",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves “Fresh bread it opens at six,” which makes no sense."
+      },
+      {
+        "body": "after “bread”",
+        "visual": null,
+        "correct": true,
+        "rationale": "This gives two complete sentences: “The shop sells fresh bread. It opens at six.”"
+      },
+      {
+        "body": "after “opens”",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves “At six” alone, and the first part is still two thoughts run together."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0075",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "right-form-wrong-meaning",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The store is tiny, it has everything we need.” Which word, added after the comma, corrects the sentence and shows that the second fact is **surprising**?",
+    "stimulus": null,
+    "solution": "A comma needs a joining word to connect two complete thoughts. All four words can do this, but only “yet” shows a surprising contrast between a tiny store and its complete stock.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "so",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So” would mean that the store has everything because it is tiny."
+      },
+      {
+        "body": "yet",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Yet” joins the two thoughts and shows that we would not expect a tiny store to have everything."
+      },
+      {
+        "body": "for",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For” gives a reason. It would mean that the store is tiny because it has everything."
+      },
+      {
+        "body": "or",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Or” gives a choice between two possibilities, but both facts are true."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0076",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "that-is-why-splice",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The cave is slippery, that is why we wear boots.” Which revision is correct?",
+    "stimulus": null,
+    "solution": "“That is why we wear boots” is a complete thought, so it can stand alone. A comma by itself cannot join it to “The cave is slippery,” but a semicolon can.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The cave is slippery, this is why we wear boots.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This is why” works just like “that is why,” so this is still a comma splice."
+      },
+      {
+        "body": "The cave is slippery that is why we wear boots.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Removing the comma runs the two complete thoughts together."
+      },
+      {
+        "body": "The cave is slippery, that is why; we wear boots.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The semicolon is in the wrong place. “That is why” belongs with “we wear boots,” and the comma splice remains."
+      },
+      {
+        "body": "The cave is slippery; that is why we wear boots.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The semicolon correctly joins two complete thoughts."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0077",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "comma-before-explanation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The cook had one rule nobody entered the kitchen in wet shoes.” Which revision is correct?",
+    "stimulus": null,
+    "solution": "Both parts can stand alone, and the second one tells what the rule was. A colon can join a complete statement to the explanation that it introduces.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The cook had one rule: nobody entered the kitchen in wet shoes.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The colon follows a complete statement and introduces the rule itself."
+      },
+      {
+        "body": "The cook had one rule, nobody entered the kitchen in wet shoes.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A comma by itself cannot join two complete thoughts. This is a comma splice."
+      },
+      {
+        "body": "The cook had one rule, which nobody entered the kitchen in wet shoes.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The clause after “which” already has its own subject and object, so “which” has no job in it."
+      },
+      {
+        "body": "The cook had: one rule nobody entered the kitchen in wet shoes.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The colon cuts “had” off from its object, “one rule,” and the two thoughts are still run together."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0078",
+    "topic": "sentence-structure",
+    "skill": "structure-runon",
+    "trap": "two-verbs-are-not-enough",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Each of these sentences has two verbs with two subjects. Which one is a comma splice?",
+    "stimulus": null,
+    "solution": "Check how the two parts are joined. “The scouts woke at dawn” and “the tent was already wet” can each stand alone, and only a comma stands between them. The other sentences use “if,” “where” or “but.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "If the river rises, the scouts will move the tent.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“If” makes the first part a dependent clause, so the comma is correct."
+      },
+      {
+        "body": "The scouts chose a spot by the river, where the ground was soft.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Where” makes the second part a dependent clause that describes the spot, so the comma is correct."
+      },
+      {
+        "body": "The scouts woke at dawn, the tent was already wet.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both parts are complete thoughts, and there is no joining word between them."
+      },
+      {
+        "body": "The river rose in the night, but the tent stayed dry.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The comma comes before “but,” which correctly joins the two complete thoughts."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0079",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "where-plus-there",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The plaza has a stage. The school band performs there every Sunday.” Which sentence combines these correctly?",
+    "stimulus": null,
+    "solution": "“Where” can replace “there” and join the two sentences. Since “where” already means “on that stage,” the word “there” must be dropped.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The plaza has a stage where the school band performs there every Sunday.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Where” and “there” do the same job in this clause, so one of them is extra."
+      },
+      {
+        "body": "The plaza has a stage which the school band performs every Sunday.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The band performs **on** the stage, so “on” is missing."
+      },
+      {
+        "body": "The plaza has a stage, the school band performs there every Sunday.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Two complete thoughts are joined by only a comma. This is a comma splice."
+      },
+      {
+        "body": "The plaza has a stage where the school band performs every Sunday.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Where” joins the clause to “stage” and takes the place of “there.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0080",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "second-main-verb-without-a-link",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The letter was written in 1901. It was found inside a wall. It is now in the museum.” Which sentence combines these correctly without changing the meaning?",
+    "stimulus": null,
+    "solution": "The first two facts can become a phrase that describes the letter: “written in 1901 and found inside a wall.” The main clause then tells where the letter is now.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The letter was written in 1901 and found inside a wall is now in the museum.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Was written” is already the main verb, so “is” has no subject and nothing joins it to the rest."
+      },
+      {
+        "body": "The letter, written in 1901 and found inside a wall, is now in the museum.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The phrase between the commas describes the letter, and “is” is the main verb. All three facts are kept."
+      },
+      {
+        "body": "The letter, which written in 1901 and found inside a wall, is now in the museum.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The clause that begins with “which” needs a full verb, such as “was written.”"
+      },
+      {
+        "body": "The letter, found inside a wall in 1901, was written and is now in the museum.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the meaning. The letter was written in 1901, but the original sentences do not say when it was found."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0081",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "comparison-turned-around",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The mango tree is 12 meters tall. The house is 4 meters tall.” Which sentence combines these facts correctly?",
+    "stimulus": null,
+    "solution": "Twelve is three times four, so the tree is the taller one. The comparison needs “as” on both sides of “tall”: “three times as tall as.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The house is three times as tall as the mango tree.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The form is correct, but the facts are turned around. The tree is the taller one."
+      },
+      {
+        "body": "The mango tree is three times as tall than the house.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Than” does not complete a comparison that begins with “as tall.” The second word must be “as.”"
+      },
+      {
+        "body": "The mango tree is three times as tall as the house.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It uses the full form “as tall as” and matches the facts: 12 is three times 4."
+      },
+      {
+        "body": "The mango tree is as three times tall as the house.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The words are out of order. “Three times” must come before “as tall as.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0082",
+    "topic": "sentence-structure",
+    "skill": "structure-combining",
+    "trap": "missing-first-preposition",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“The members are interested in the project. They are proud of the project.” Which sentence combines these correctly?",
+    "stimulus": null,
+    "solution": "“Interested” needs “in,” and “proud” needs “of.” They need different prepositions, so each one must keep its own when they share one object.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The members are interested in and proud of the project.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Interested in” and “proud of” are both complete, and they share the object “the project.”"
+      },
+      {
+        "body": "The members are interested and proud of the project.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Interested” has lost its preposition, “in.” The word “of” fits only “proud.”"
+      },
+      {
+        "body": "The members are interested in and proud the project.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Proud” has lost its preposition, “of.”"
+      },
+      {
+        "body": "The members are interested in the project and proud of.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Of” has no object. The sentence stops before it says what the members are proud of."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0083",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "possessive-is-not-the-person",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“When only six years old, ______.” The writer means that Pia was six. Which ending completes the sentence correctly?",
+    "stimulus": null,
+    "solution": "The opening words do not name the person who was six, so readers take it to be the subject that comes next. That subject must be “Pia.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Pia’s father taught her chess",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “Pia’s father,” so this seems to say that he was six."
+      },
+      {
+        "body": "Pia’s first contest was held",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “Pia’s first contest.” Her name appears, but the contest was not six years old."
+      },
+      {
+        "body": "Pia won a chess contest",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Pia” comes right after the opening words, so it is clear that she was six."
+      },
+      {
+        "body": "a chess contest was won by Pia",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject is “a chess contest,” so this seems to say that the contest was six years old."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0084",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "position-of-even",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Many people laughed at the clown. The writer wants to show that **the baby** was the most surprising person among them. Which sentence does this clearly?",
+    "stimulus": null,
+    "solution": "“Even” points to the surprising part. To show that the person is the surprise, put it right before “the baby.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The baby even laughed at the clown.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “even” points to “laughed.” It suggests that laughing was the surprising thing the baby did."
+      },
+      {
+        "body": "The baby laughed even at the clown.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “even” points to the clown. It suggests that the clown was the surprising thing to laugh at."
+      },
+      {
+        "body": "The baby laughed at the clown even more.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Even more” tells how much the baby laughed. It does not show that the baby was the surprising person."
+      },
+      {
+        "body": "Even the baby laughed at the clown.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Even” is right before “the baby,” so the baby is the surprising one among those who laughed."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0085",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "one-adjective-two-nouns",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“The company gives free rice to new office workers and drivers.” All the drivers, old and new, get the rice, but only the **new** office workers do. Which revision says this clearly?",
+    "stimulus": null,
+    "solution": "In the original, “new” may describe only “office workers” or both groups. Putting “drivers” first moves it away from “new,” so “new” can describe only the office workers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The company gives free rice to new drivers and office workers.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Here “new” is beside “drivers,” so the old drivers seem to be left out."
+      },
+      {
+        "body": "The company gives free rice to drivers and new office workers.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“New” comes after “drivers” and right before “office workers,” so it limits only the office workers."
+      },
+      {
+        "body": "The company gives free rice to new office workers and new drivers.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is clear, but it is not what is meant. It leaves out the old drivers."
+      },
+      {
+        "body": "The company gives free rice to office workers and drivers who are new.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Who are new” comes right after “drivers,” so it limits the drivers, and the old drivers seem to be left out."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0086",
+    "topic": "sentence-structure",
+    "skill": "structure-modifier",
+    "trap": "phrase-at-the-end",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The boy waved to the tourists.” The boy was wearing a red cap. Where should “in a red cap” be added to show this clearly?",
+    "stimulus": null,
+    "solution": "A describing phrase should be close to the word it describes. “The boy in a red cap waved to the tourists” shows that the boy was wearing the cap.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "right after “boy”",
+        "visual": null,
+        "correct": true,
+        "rationale": "“The boy in a red cap” clearly shows who was wearing the cap."
+      },
+      {
+        "body": "right after “tourists”",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The tourists in a red cap” seems to say that the tourists were wearing the cap."
+      },
+      {
+        "body": "right after “to”",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Waved to in a red cap the tourists” cuts “to” off from “the tourists,” so the word order is wrong."
+      },
+      {
+        "body": "right before “boy”",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The in a red cap boy” is not correct English word order."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0087",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "subject-repeated-in-a-list",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Visitors must sign the logbook, wear a badge and they leave their bags at the desk.” Which word should be removed to make the list balanced?",
+    "stimulus": null,
+    "solution": "After “must,” the list needs three matching verbs: “sign,” “wear” and “leave.” The extra subject “they” breaks the pattern.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "must",
+        "visual": null,
+        "correct": false,
+        "rationale": "“They” would still give the last part its own subject, so the list would still not match."
+      },
+      {
+        "body": "wear",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves “a badge” with no verb of its own, and “they” still breaks the pattern."
+      },
+      {
+        "body": "they",
+        "visual": null,
+        "correct": true,
+        "rationale": "Without “they,” the list is “sign the logbook, wear a badge and leave their bags.”"
+      },
+      {
+        "body": "their",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes only the words about the bags. The last part would still begin with “they leave.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0088",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "mixed-forms-after-one-verb",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence joins parts that match in form?",
+    "stimulus": null,
+    "solution": "Compare the parts that are joined. “Not the storm itself but the flood that follows it” joins two noun phrases. The second is longer, but parts need to match in form, not in length.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The farmer fears not the storm itself but the flood that follows it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“The storm itself” and “the flood that follows it” are both noun phrases."
+      },
+      {
+        "body": "The guide warned us to stay on the trail and against feeding the monkeys.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“To stay” is a “to” form, but “against feeding” is a preposition with an “-ing” word."
+      },
+      {
+        "body": "The vet examined the goat’s teeth, its ears and how it walked.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Teeth” and “ears” are nouns, but “how it walked” is a clause."
+      },
+      {
+        "body": "The old rope was cheap, strong and lasted for many years.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Cheap” and “strong” are adjectives, but “lasted” is a verb."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0089",
+    "topic": "sentence-structure",
+    "skill": "structure-parallel",
+    "trap": "ing-form-after-a-to-form",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“It is one thing to make a promise; it is another ______.” Which ending makes the two halves of the sentence match?",
+    "stimulus": null,
+    "solution": "The first half uses a “to” form, “to make.” The second half should use the same form: “to keep it.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "keeping it",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Keeping” is an “-ing” form, but the first half uses “to make.”"
+      },
+      {
+        "body": "you keep it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a clause with its own subject, but the first half uses “to make.”"
+      },
+      {
+        "body": "the keeping of it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a noun phrase, but the first half uses “to make.”"
+      },
+      {
+        "body": "to keep it",
+        "visual": null,
+        "correct": true,
+        "rationale": "“To make a promise” and “to keep it” have the same form."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0090",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "receiver-before-it",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The baby wants her bottle. Please ______.” Which words are in the correct order?",
+    "stimulus": null,
+    "solution": "When both objects are pronouns, a safe pattern is the thing first, then “to” and the receiver: “give it to her.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "give her to it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This says that the baby should be given to the bottle."
+      },
+      {
+        "body": "give it to her",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bottle, “it,” comes first, and “to her” tells who receives it."
+      },
+      {
+        "body": "give to her it",
+        "visual": null,
+        "correct": false,
+        "rationale": "“It” is the object of “give,” so it should come right after the verb here."
+      },
+      {
+        "body": "it give to her",
+        "visual": null,
+        "correct": false,
+        "rationale": "In a request like this, the verb “give” must come before its object, “it.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0091",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "question-order-in-an-exclamation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The visitors looked up and said, “______!” Which words are in the correct order for this exclamation?",
+    "stimulus": null,
+    "solution": "An exclamation with “what” begins with the noun phrase, then puts the subject before the verb: “What a beautiful ceiling” + “it has.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "What a beautiful ceiling it has",
+        "visual": null,
+        "correct": true,
+        "rationale": "The noun phrase comes first, followed by the subject “it” and the verb “has.”"
+      },
+      {
+        "body": "What a beautiful ceiling has it",
+        "visual": null,
+        "correct": false,
+        "rationale": "The verb comes before the subject here. An exclamation with “what” needs “it has.”"
+      },
+      {
+        "body": "What beautiful a ceiling it has",
+        "visual": null,
+        "correct": false,
+        "rationale": "After “what,” the word “a” comes before the adjective: “what a beautiful ceiling.”"
+      },
+      {
+        "body": "How a beautiful ceiling it has",
+        "visual": null,
+        "correct": false,
+        "rationale": "“How” goes directly with the adjective, as in “How beautiful it is.” Before “a beautiful ceiling,” use “what.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0092",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "if-plus-inversion",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“______ extra towels, please call the front desk.” Which words complete the sentence correctly?",
+    "stimulus": null,
+    "solution": "“If you should need” can be written without “if” by moving “should” before the subject: “should you need.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "You should need",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes a complete statement, so the comma after “towels” would create a comma splice."
+      },
+      {
+        "body": "If should you need",
+        "visual": null,
+        "correct": false,
+        "rationale": "“If” is followed by the subject first: “if you should need.” The order “should you” is used without “if.”"
+      },
+      {
+        "body": "Should need you",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject “you” must come between “should” and “need.”"
+      },
+      {
+        "body": "Should you need",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Should” comes before “you” and takes the place of “if.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0093",
+    "topic": "sentence-structure",
+    "skill": "structure-order",
+    "trap": "clause-beside-the-wrong-verb",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Arrange these parts to form a correct sentence that makes sense: **(1)** the farmer, **(2)** promised to build, **(3)** whose goats, **(4)** a stronger fence, **(5)** had eaten our corn.",
+    "stimulus": null,
+    "solution": "“Whose goats had eaten our corn” tells which farmer is meant, so it follows “the farmer.” The main verb and its object come next: “The farmer whose goats had eaten our corn promised to build a stronger fence.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1 – 3 – 2 – 4 – 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "It reads “The farmer whose goats promised to build a stronger fence had eaten our corn.” Goats cannot make a promise."
+      },
+      {
+        "body": "1 – 2 – 4 – 3 – 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "It reads “The farmer promised to build a stronger fence whose goats had eaten our corn.” The clause now follows “fence,” but a fence does not own goats."
+      },
+      {
+        "body": "1 – 3 – 5 – 2 – 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "It reads “The farmer whose goats had eaten our corn promised to build a stronger fence.”"
+      },
+      {
+        "body": "3 – 5 – 1 – 2 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "It reads “Whose goats had eaten our corn the farmer promised to build a stronger fence.” The clause comes before the noun that it describes."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0094",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "whatever-for-however",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“______ hard Tomas pushed, the old door would not open.” Which word or phrase completes the sentence correctly?",
+    "stimulus": null,
+    "solution": "“However” can mean “no matter how” when it comes right before an adjective or adverb. “However hard Tomas pushed” means “no matter how hard he pushed.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Whatever",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Whatever” means “no matter what.” It does not tell the degree of an adverb such as “hard.”"
+      },
+      {
+        "body": "However",
+        "visual": null,
+        "correct": true,
+        "rationale": "“However hard” means “no matter how hard,” which fits the sentence."
+      },
+      {
+        "body": "Although",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Although” should be followed by the subject here: “Although Tomas pushed hard.”"
+      },
+      {
+        "body": "No matter",
+        "visual": null,
+        "correct": false,
+        "rationale": "“How” is missing. The full phrase is “no matter how hard.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0095",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "missing-preposition-in-the-clause",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The drawer ______ the official seal is kept is always locked.” Which word or phrase completes the sentence correctly?",
+    "stimulus": null,
+    "solution": "The seal is kept **in** the drawer, so the clause needs “in.” The preposition comes before “which”: “in which the official seal is kept.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "which",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In” is missing. The seal is kept in the drawer."
+      },
+      {
+        "body": "in that",
+        "visual": null,
+        "correct": false,
+        "rationale": "When “that” joins a describing clause to a noun, a preposition cannot come right before it."
+      },
+      {
+        "body": "what",
+        "visual": null,
+        "correct": false,
+        "rationale": "“What” cannot join a describing clause to a noun such as “drawer.”"
+      },
+      {
+        "body": "in which",
+        "visual": null,
+        "correct": true,
+        "rationale": "“In which” means “in the drawer,” so the clause is complete."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0096",
+    "topic": "sentence-structure",
+    "skill": "structure-clause",
+    "trap": "correct-form-wrong-link",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The old dog jumped and ran ______ it were a puppy again.” Which words complete the sentence correctly?",
+    "stimulus": null,
+    "solution": "The dog is old, but it moved like a puppy. “As if” can introduce a comparison with something that is not really true.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "as if",
+        "visual": null,
+        "correct": true,
+        "rationale": "“As if” compares the way the dog moved with the way a puppy moves."
+      },
+      {
+        "body": "so that",
+        "visual": null,
+        "correct": false,
+        "rationale": "“So that” gives a purpose or a result. Running cannot turn an old dog into a puppy."
+      },
+      {
+        "body": "in case",
+        "visual": null,
+        "correct": false,
+        "rationale": "“In case” tells about preparing for something that may happen, which makes no sense here."
+      },
+      {
+        "body": "even if",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Even if” would mean that being a puppy might have stopped it from running, which makes no sense."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0097",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "polite-request-as-a-question",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An **imperative** sentence directly tells someone to do something and usually leaves out the subject “you.” Which of these is an imperative sentence?",
+    "stimulus": null,
+    "solution": "Look for a command verb with no stated subject. In “Please leave your slippers at the door,” the subject “you” is understood.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Could you leave your slippers at the door?",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes a polite request, but its form is a question with a stated subject, “you.”"
+      },
+      {
+        "body": "Please leave your slippers at the door.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The verb “leave” gives a direct instruction, and the subject “you” is left out. “Please” only makes it polite."
+      },
+      {
+        "body": "You left your slippers at the door.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a statement of fact with a stated subject, “you.”"
+      },
+      {
+        "body": "The guests should leave their slippers at the door.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives advice, but its form is a statement with a stated subject, “the guests.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0098",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "same-verb-different-job",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A **linking verb** connects the subject to a word that describes it. In which sentence is “grew” a linking verb?",
+    "stimulus": null,
+    "solution": "Try “became” in place of “grew.” “The crowd became restless” keeps the meaning, and “restless” describes the crowd, so “grew” is a linking verb there.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The farmer grew corn.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Corn” is what the farmer raised. It is the object of “grew” and does not describe the farmer."
+      },
+      {
+        "body": "The town grew quickly.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Quickly” tells how the growing happened. It does not describe the town."
+      },
+      {
+        "body": "The crowd grew restless.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Restless” describes the crowd, and “grew” connects the two words."
+      },
+      {
+        "body": "The vines grew along the fence.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Along the fence” tells where the growing happened. “Grew” shows an action here."
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0099",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "shared-subject-counted-twice",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A **compound-complex** sentence has at least two main clauses and at least one dependent clause. Which of these is a compound-complex sentence?",
+    "stimulus": null,
+    "solution": "Count the clauses. “The boys dug for clams” and “their sister watched the boat” are main clauses, and “when the tide went out” is a dependent clause.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "When the tide went out, the boys dug for clams and cooked them right there on the beach.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Dug” and “cooked” share the subject “the boys,” so there is only one main clause. This sentence is complex."
+      },
+      {
+        "body": "The tide went out, the boys dug for clams, and their sister watched the boat.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has three main clauses but no dependent clause. This sentence is compound."
+      },
+      {
+        "body": "The boys, who had waited for the tide to go out, dug for clams near their sister’s boat.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has a dependent clause, which begins with “who,” but only one main clause. This sentence is complex."
+      },
+      {
+        "body": "When the tide went out, the boys dug for clams, and their sister watched the boat.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It has one dependent clause, which begins with “when,” and two main clauses joined by “and.”"
+      }
+    ]
+  },
+  {
+    "slug": "sentence-structure-0100",
+    "topic": "sentence-structure",
+    "skill": "structure-parts",
+    "trap": "ing-phrase-is-not-always-the-subject",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "In which sentence is “selling fish at the pier” the **subject**?",
+    "stimulus": null,
+    "solution": "Ask what goes with the main verb. In “Selling fish at the pier made Aling Nena famous,” the question “What made her famous?” is answered by the whole phrase, so the phrase is the subject.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Selling fish at the pier, Aling Nena met many sailors.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject of “met” is “Aling Nena.” The phrase only describes her."
+      },
+      {
+        "body": "Selling fish at the pier made Aling Nena famous.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The phrase names the activity that “made” her famous, so it works as a noun and is the subject."
+      },
+      {
+        "body": "Selling fish at the pier was a woman named Aling Nena.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The order is reversed. It means “A woman named Aling Nena was selling fish at the pier,” so “a woman” is the subject."
+      },
+      {
+        "body": "Aling Nena met her husband while selling fish at the pier.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The subject of “met” is “Aling Nena.” The phrase follows “while” and tells when they met."
+      }
+    ]
   }
 ]

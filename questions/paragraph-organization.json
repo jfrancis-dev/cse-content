@@ -1558,5 +1558,2345 @@
         "rationale": "This answers the worry about cost before the walkway, the thing that would cost money, is mentioned."
       }
     ]
+  },
+  {
+    "slug": "paragraph-organization-0041",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "object-before-discovery",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Arrange these sentences to tell the story clearly. **(1)** He opened it and found a school ID inside. **(2)** A passenger left a blue wallet on the back seat of a tricycle. **(3)** Using the address on that card, he returned the wallet the same evening. **(4)** The driver noticed it when he swept the vehicle at noon.",
+    "stimulus": null,
+    "solution": "Follow the wallet: it is left behind, noticed, opened, and returned. “He” means the driver, and “that card” means the school ID. The order is 2 – 4 – 1 – 3.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 – 2 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“It” in sentence 4 has no meaning until sentence 2 mentions the wallet."
+      },
+      {
+        "body": "2 – 1 – 4 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“He” in sentence 1 means the driver, who first appears in sentence 4. He must also notice the wallet before he opens it."
+      },
+      {
+        "body": "2 – 4 – 1 – 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "The driver must notice the wallet before he opens it, and he needs the ID inside to find the owner."
+      },
+      {
+        "body": "2 – 4 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That card” in sentence 3 is the school ID, which he finds in sentence 1."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0042",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "result-before-process",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "These sentences explain how bread becomes soft. What is the best order? **(1)** This gas is trapped in the stretchy dough and makes it swell. **(2)** In the oven, the swollen dough sets into light, airy bread. **(3)** Bakers mix yeast, a tiny living fungus, into flour and water. **(4)** As it feeds on sugars in the mixture, the yeast gives off a gas.",
+    "stimulus": null,
+    "solution": "The yeast is mixed in, it gives off a gas, “this gas” makes the dough swell, and “the swollen dough” is baked. The order is 3 – 4 – 1 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 4 – 1 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each step produces what the next one needs: the mixture, the gas, and then the swollen dough."
+      },
+      {
+        "body": "3 – 1 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This gas” in sentence 1 needs sentence 4, where the yeast gives off a gas."
+      },
+      {
+        "body": "3 – 4 – 2 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The swollen dough” in sentence 2 must come after sentence 1, which tells how the dough swells."
+      },
+      {
+        "body": "4 – 3 – 1 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The mixture” in sentence 4 is the yeast, flour and water that sentence 3 puts together."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0043",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "request-too-early",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "These sentences come from a letter to a training office. Which order is clearest? **(1)** The certificate I later received, however, lists only the first day. **(2)** Could you please give me a corrected copy before then? **(3)** I attended the two-day first-aid training that your office held in May. **(4)** She must send that proof to the main office next Monday. **(5)** This gap matters because my supervisor needs proof of both days.",
+    "stimulus": null,
+    "solution": "The training leads to the certificate, then to “this gap,” then to “that proof” and its deadline. “Before then” means before next Monday. The order is 3 – 1 – 5 – 4 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 1 – 5 – 2 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Before then” in sentence 2 needs a coming deadline, and only sentence 4 gives one: next Monday."
+      },
+      {
+        "body": "3 – 5 – 1 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This gap” in sentence 5 is the missing day, which sentence 1 mentions first."
+      },
+      {
+        "body": "3 – 1 – 4 – 5 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“She” and “that proof” in sentence 4 need sentence 5, which mentions the supervisor and the proof she needs."
+      },
+      {
+        "body": "3 – 1 – 5 – 4 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives the background, the error, why the error matters, the deadline, and then the request."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0044",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "comment-before-item",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Put these sentences about job interviews in the best order. **(1)** That freedom can bring out surprising answers, but it makes applicants harder to compare. **(2)** The first, the structured interview, asks every applicant the same questions in the same order. **(3)** To ease this difficulty, some interviewers ask the fixed questions first and leave the last ten minutes open. **(4)** Employers often choose between two kinds of interview. **(5)** The second, the open interview, follows the talk wherever it leads.",
+    "stimulus": null,
+    "solution": "“Two kinds” leads to “the first” and “the second.” “That freedom” describes the open interview, and “this difficulty” is the problem of comparing applicants. The order is 4 – 2 – 5 – 1 – 3.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 – 2 – 1 – 5 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That freedom” in sentence 1 belongs to the open interview, so sentence 5 must come before it."
+      },
+      {
+        "body": "4 – 2 – 5 – 1 – 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "It announces two kinds, describes each one, and then deals with the weak point of the second."
+      },
+      {
+        "body": "4 – 5 – 2 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The second” in sentence 5 cannot come before “the first” in sentence 2. “That freedom” would also follow the wrong kind of interview."
+      },
+      {
+        "body": "4 – 2 – 5 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This difficulty” in sentence 3 is the trouble with comparing applicants, which sentence 1 explains."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0045",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "flashback-order",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "This story does not begin with its earliest event. Which order makes it clear? **(1)** A fire had just destroyed her oven, and she had no savings to buy another. **(2)** On the first morning back, she repaid that help with free pandesal. **(3)** A year earlier, nobody would have expected such a crowd. **(4)** When Aling Rosa reopened her bakery in June, a long line was already waiting at the door. **(5)** Her regular customers then held a raffle and gave her the money for a new one.",
+    "stimulus": null,
+    "solution": "The story opens on the reopening, goes back “a year earlier” to the fire, and returns to the first morning. “Such a crowd,” “a new one” and “that help” fix the links. The order is 4 – 3 – 1 – 5 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 – 3 – 1 – 5 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Such a crowd” points to the long line, the fire explains the year before, and “that help” points to the raffle."
+      },
+      {
+        "body": "1 – 5 – 4 – 3 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "The fire happened first, but sentence 1 says “her” and “she” before sentence 4 names Aling Rosa."
+      },
+      {
+        "body": "4 – 2 – 3 – 1 – 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That help” in sentence 2 means the raffle money, so sentence 5 must come before it."
+      },
+      {
+        "body": "4 – 3 – 5 – 1 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“A new one” in sentence 5 means a new oven, but no oven has been mentioned until sentence 1."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0046",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "name-before-description",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "These sentences explain a kind of wind. In what order should they appear? **(1)** This flow toward the shore is called a sea breeze. **(2)** Cooler air from over the water moves in to take its place. **(3)** On a sunny day, the land along a coast heats up faster than the sea. **(4)** At night, the land cools faster than the sea, and the direction is usually reversed. **(5)** The air above this warm ground is heated too, and it rises.",
+    "stimulus": null,
+    "solution": "The land heats up, the air above it rises, and cooler air moves in. “This flow” names that movement, and the night case reverses it. The order is 3 – 5 – 2 – 1 – 4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 2 – 5 – 1 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Its place” in sentence 2 means the place of the rising air, which sentence 5 describes."
+      },
+      {
+        "body": "3 – 5 – 1 – 2 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This flow toward the shore” in sentence 1 needs sentence 2, where the cooler air moves in from the water."
+      },
+      {
+        "body": "3 – 5 – 2 – 1 – 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "It follows cause and effect through the day, names the wind, and then tells how the night differs."
+      },
+      {
+        "body": "3 – 5 – 2 – 4 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "If sentence 4 came before sentence 1, “This flow toward the shore” would follow the reversed wind of the night."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0047",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "again-without-first-time",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which order makes this argument about office meetings easiest to follow? **(1)** Once that question is settled, the chairs can go away again for quick daily updates. **(2)** The idea is that people with tired legs will soon stop talking. **(3)** A team with a hard question to settle should therefore sit down. **(4)** Tired legs, however, can end a useful argument just as quickly. **(5)** Some offices now hold their meetings standing up.",
+    "stimulus": null,
+    "solution": "The practice leads to “the idea” behind it, then to a weakness (“however”), then to advice (“therefore”). “That question” is the hard one in sentence 3, and the chairs can go away “again” only after the team has sat down. The order is 5 – 2 – 4 – 3 – 1.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 – 2 – 1 – 4 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That question” and “again” in sentence 1 both need sentence 3, where a team with a hard question sits down."
+      },
+      {
+        "body": "5 – 2 – 4 – 3 – 1",
+        "visual": null,
+        "correct": true,
+        "rationale": "The reason, the objection, the advice and its limit each depend on the sentence just before."
+      },
+      {
+        "body": "5 – 4 – 2 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“However” and “just as quickly” in sentence 4 answer the idea about tired legs, so sentence 2 must come first."
+      },
+      {
+        "body": "5 – 2 – 3 – 4 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“However” in sentence 4 should answer the idea in sentence 2. After sentence 3, it would seem to argue against sitting down, but it gives the reason for it."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0048",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "exception-before-rule",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A paragraph begins: “The Earth takes about 365 and a quarter days to go around the sun.” When the sentences below are put in order after it, which one comes **fourth** among them? **(1)** That correction, however, is slightly too large. **(2)** To trim the excess, most years that end in two zeros, such as 1900, do without the added day. **(3)** A calendar of exactly 365 days would therefore slip out of step with the seasons by about one day every four years. **(4)** The exceptions are those that can be divided evenly by 400, such as 2000, which keep it. **(5)** Adding a day every fourth year is meant to close this gap.",
+    "stimulus": null,
+    "solution": "The full order is 3 – 5 – 1 – 2 – 4. The gap leads to the added day, “that correction” is too large, some years trim “the excess,” and “the exceptions” come last. Sentence 2 is fourth.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes second. It closes “this gap,” which sentence 3 describes, and it is “that correction” in sentence 1."
+      },
+      {
+        "body": "Sentence 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes third. “That correction” is the added day in sentence 5, and its extra size is “the excess” in sentence 2."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes last. It gives exceptions to the rule about years that end in two zeros, so sentence 2 must come first."
+      },
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "“The excess” needs sentence 1, and “the exceptions” in sentence 4 needs the rule given here. So it is fourth."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0049",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "there-without-place",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Put the sentences of this announcement in order. **(1)** Those who cannot read the smallest letters will then see a doctor. **(2)** Any glasses that she prescribes will also be free. **(3)** There, each visitor will first read letters from a wall chart. **(4)** A free eye checkup for senior citizens will be held at the covered court on Saturday.",
+    "stimulus": null,
+    "solution": "“There” means the covered court, “the smallest letters” are on the chart, and “she” is the doctor. The order is 4 – 3 – 1 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 4 – 1 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“There” in sentence 3 needs a place, and sentence 4 is the one that names the covered court."
+      },
+      {
+        "body": "4 – 1 – 3 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The smallest letters” in sentence 1 are on the chart, which sentence 3 mentions first."
+      },
+      {
+        "body": "4 – 3 – 1 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives the event and place first, then follows a visitor from the chart to the doctor to the glasses."
+      },
+      {
+        "body": "4 – 3 – 2 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“She” in sentence 2 is the doctor, who does not appear until sentence 1."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0050",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "last-step-as-opener",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which sentence best opens this paragraph? “______ First, read every page, including the small print. Next, ask about any word that you do not understand. Only then should you pick up the pen.”",
+    "stimulus": null,
+    "solution": "The paragraph gives steps, from “First” to “Only then.” The opening must say what the steps are for.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Signing a contract safely takes only three simple steps.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It tells what the steps are for, and the next three sentences give them in order."
+      },
+      {
+        "body": "Finally, keep your own copy of the contract in a safe place.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Finally” marks a last step, so it cannot come before “First.”"
+      },
+      {
+        "body": "A contract is often printed on long sheets of white paper.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how a contract looks. It does not lead to a list of steps."
+      },
+      {
+        "body": "A contract may be written in either English or Filipino.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about language. The steps would then start without any reason."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0051",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "misses-the-contrast",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence best introduces this paragraph? “______ Her food stall has no signboard, and her menu is a piece of cardboard. Still, drivers from three terminals know exactly where to find her. The smell of her hot lugaw does the work of any poster.”",
+    "stimulus": null,
+    "solution": "The paragraph shows that people find the stall although nothing announces it. The opening must name the owner and bring in the idea of advertising.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Aling Bebang closes her stall whenever it rains hard.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It names the owner, but nothing after it is about rain or closing."
+      },
+      {
+        "body": "She has never needed to spend money on a signboard.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It fits the idea, but “She” leaves the reader asking who the owner is, and no later sentence gives a name."
+      },
+      {
+        "body": "Aling Bebang learned to cook from her grandmother.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It names the owner, but the paragraph is about how buyers find her, not how she learned to cook."
+      },
+      {
+        "body": "Aling Bebang has never needed to pay for advertising.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It names the owner and gives the main point. The missing signboard, the loyal drivers and the smell all support it."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0052",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "question-does-not-fit-answer",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "This paragraph opens with a question. Which question fits best? “______ Usually, the answer is no. Rubbing can push the liquid deeper and spread it. Press the spot with a clean, dry cloth instead, so that the cloth soaks up the spill.”",
+    "stimulus": null,
+    "solution": "The answer is “no,” and the next sentence tells what is wrong with rubbing. So the question must ask whether to rub.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Should you press a fresh stain with a clean, dry cloth?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph tells us to press the spot, so the answer to this question would be yes."
+      },
+      {
+        "body": "Should you rub a fresh stain to get it out of a shirt?",
+        "visual": null,
+        "correct": true,
+        "rationale": "“No” answers it, the next sentence gives the reason, and “instead” offers pressing in place of rubbing."
+      },
+      {
+        "body": "What should you do first with a fresh stain on a shirt?",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not a yes-or-no question, so “the answer is no” cannot follow it."
+      },
+      {
+        "body": "Should you throw away a shirt that has a very old stain?",
+        "visual": null,
+        "correct": false,
+        "rationale": "“No” could answer it, but the rest is about rubbing a new spill, not about throwing a shirt away."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0053",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "detail-or-overclaim-as-topic",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which topic sentence best covers this paragraph? “______ In their first month, the two teams fixed motorcycles in separate buildings and hardly spoke. Then they were moved into one workshop, and each began to copy the other’s best methods. By December, both were finishing repairs in half the time.”",
+    "stimulus": null,
+    "solution": "A topic sentence must cover the whole change: apart, then together, then faster. It must not claim more than this one case shows.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Two repair teams worked in separate buildings for their first month.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It repeats one early detail and leaves out the move and the faster repairs."
+      },
+      {
+        "body": "Every company should put all of its workers together in one room.",
+        "visual": null,
+        "correct": false,
+        "rationale": "One case with two teams cannot support a rule for every company."
+      },
+      {
+        "body": "Sharing a workshop helped two repair teams learn and work faster.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It covers the move, the copying of methods and the faster work, and it stays within this one case."
+      },
+      {
+        "body": "Two repair teams raced to see which one could finish work sooner.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The teams copied each other’s methods. Nothing says that they were racing."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0054",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "earlier-event-as-ending",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which sentence best ends this story? “Nanay Ising’s cat ran off during a storm. She put up notices on every corner of the street. Three days later, a boy knocked on her door with a covered basket. ______”",
+    "stimulus": null,
+    "solution": "The story is about a lost cat. The basket makes us wait for one thing: what is inside it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "She lifted the cover, and there was her cat, thin but safe.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It uses the basket and settles the problem that began the story."
+      },
+      {
+        "body": "She decided to write some notices about her missing cat.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She already put up the notices before the boy came, so this goes back in time."
+      },
+      {
+        "body": "The storm grew stronger, and her cat ran out of the door.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the event that began the story three days earlier."
+      },
+      {
+        "body": "The boy’s school was the oldest one in that part of town.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This starts a new subject and leaves us wondering about the basket."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0055",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "price-tag-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence best concludes this paragraph? “Is a low-priced pair of work shoes really cheaper? Suppose that you buy a new pair each time the old one wears out. A ₱600 pair lasts six months, while a ₱1,500 pair lasts two years. ______”",
+    "stimulus": null,
+    "solution": "Two years is four times six months, so you would buy four ₱600 pairs: 4 × ₱600 = ₱2,400. One ₱1,500 pair covers the same time. The difference is ₱900.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Over two years, then, the ₱1,500 shoes cost ₱900 more.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares only the price tags. It forgets that the ₱600 shoes must be bought four times."
+      },
+      {
+        "body": "Over two years, then, both kinds of shoes cost the same.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Four ₱600 pairs cost ₱2,400, not ₱1,500, so the costs are not the same."
+      },
+      {
+        "body": "Every low-priced product, then, is a waste of your money.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph compares two pairs of shoes. It says nothing about every low-priced product."
+      },
+      {
+        "body": "Over two years, then, the ₱600 shoes cost ₱900 more.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Four pairs at ₱600 cost ₱2,400, which is ₱900 more than ₱1,500. This answers the opening question."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0056",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "cause-from-timing",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which conclusion fits this paragraph best? “In March, a canteen moved its fruit from the back shelf to the front counter. It sold more fruit that month than in February. In March, however, the price of fruit also fell by a third. ______”",
+    "stimulus": null,
+    "solution": "Two things changed in the same month: the place and the price. Either one could have raised sales, so the ending must be careful.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The move raised the sales, so every canteen should now copy it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the lower price, which could also explain the higher sales."
+      },
+      {
+        "body": "The move may have helped, but these sales alone cannot prove it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It allows for the move and also for the lower price, which is why the writer used “however.”"
+      },
+      {
+        "body": "The move did nothing, because buyers care only about low prices.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph does not show this. The move could still have had some effect."
+      },
+      {
+        "body": "The move was a mistake, because fruit sales went down in March.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph says that the canteen sold more fruit in March, not less."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0057",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "wrong-purpose-ending",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence best ends this letter to the water office? “The hand pump in our purok has been broken for three weeks. Families now carry pails of water from the next purok. We know that your crew has many repairs to make. ______”",
+    "stimulus": null,
+    "solution": "The letter describes a problem and shows respect for the crew’s work. It should end by asking for what the families need.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Still, we ask that you fix our pump before the dry months begin.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Still” turns from the crew’s busy schedule to the request that the letter has been leading to."
+      },
+      {
+        "body": "Still, we thank you for repairing our pump so well last week.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The letter says that the pump is still broken, so there is no repair to give thanks for."
+      },
+      {
+        "body": "Still, the next purok has a basketball court and a small chapel.",
+        "visual": null,
+        "correct": false,
+        "rationale": "These places have nothing to do with the broken pump, so the letter would end without a request."
+      },
+      {
+        "body": "Still, families in our purok have no trouble getting clean water.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes against the letter, which says that families must carry water from another purok."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0058",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "this-without-reference",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence should come right before this one? “Because of this habit, she has never missed a payment.”",
+    "stimulus": null,
+    "solution": "“This habit” needs an action that is done regularly, and it must explain why the payments are never missed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Last payday, Carla left her umbrella at the payment center.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This happened once. It is not a habit, and it does not explain the payments."
+      },
+      {
+        "body": "This year, Carla’s bills for water and power have gone up.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a change in her bills, not something that she does regularly."
+      },
+      {
+        "body": "Every payday, Carla sets aside the money for her bills first.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It describes something she does every payday, and it explains why the money is always ready."
+      },
+      {
+        "body": "Next year, Carla hopes to begin saving a part of her pay.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a plan that has not started, so it cannot be a habit that already helps her."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0059",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "fits-one-side-only",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence best fills the gap? “The new visitor form has only one page. ______ Even so, most visitors finish it faster than the old three-page form.”",
+    "stimulus": null,
+    "solution": "“Even so” means “in spite of that.” The missing sentence must give a reason to expect the new form to be slow.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It leaves out several questions that visitors used to skip.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a reason for the form to be faster, so “Even so” would make no sense after it."
+      },
+      {
+        "body": "Guards hand it to each visitor who comes to the main gate.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This tells how visitors get the form. It gives no reason to expect it to be slow."
+      },
+      {
+        "body": "Its large, clear letters are easy to read without glasses.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Easy reading would help visitors finish sooner, so “Even so” does not fit after it."
+      },
+      {
+        "body": "Many of its questions, however, call for long written answers.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Long answers take time, so it is a surprise that the form is still faster. That is what “Even so” needs."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0060",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "other-without-first",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In which pair does the second sentence **not** follow clearly from the first?",
+    "stimulus": null,
+    "solution": "Check what each linking word points to. “The other one” needs two things, but the first sentence of that pair gives only one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Two clerks applied for the post. The older one was chosen.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The older one” clearly means one of the two clerks, so this pair is well linked."
+      },
+      {
+        "body": "Mila tasted the soup at noon. The other one needed more salt.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Only one soup is mentioned, so the reader cannot tell what “the other one” is."
+      },
+      {
+        "body": "The road was closed for a parade. This delayed many buses.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This” means the closing of the road, which would delay buses. The pair is well linked."
+      },
+      {
+        "body": "Dina waters her plants at dawn. She does so again at dusk.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“She” is Dina, and “does so” means “waters her plants.” The pair is well linked."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0061",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "inside-before-opening",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Where should this sentence go: “Inside were a dozen letters tied with a blue ribbon.”? **(1)** While cleaning the attic, Jun found a small tin box. **(2)** He carefully lifted its lid. **(3)** The oldest of them was dated 1952. **(4)** His grandmother smiled when he read it to her.",
+    "stimulus": null,
+    "solution": "Jun can see inside only after he lifts the lid in sentence 2. “The oldest of them” in sentence 3 means the letters, so they must come before it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "He opens the box, sees the letters, and then looks at “the oldest of them.”"
+      },
+      {
+        "body": "Between sentences 1 and 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "The lid is still closed at this point, so he cannot yet see what is inside."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Them” in sentence 3 would then have no letters to point to."
+      },
+      {
+        "body": "After sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The letters would appear only after he has already read one of them aloud."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0062",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "example-before-general",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Choose the best place for this sentence: “Not all of these fees are due at the same time.” **(1)** A seller at the public market pays fees for water, electricity and garbage. **(2)** Electricity, for example, is paid every month, while garbage is paid once a year. **(3)** A wise seller marks both due dates on a calendar. **(4)** One who forgets them may have to pay a penalty.",
+    "stimulus": null,
+    "solution": "“These fees” points back to the list in sentence 1. “For example” in sentence 2 then shows that the fees are due at different times.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For example” in sentence 2 would then come before the general point that it is an example of."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "It would separate “them” in sentence 4 from the due dates in sentence 3."
+      },
+      {
+        "body": "Between sentences 1 and 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It follows the list of fees and makes the general point that “for example” supports."
+      },
+      {
+        "body": "After sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph has already explained the due dates and the penalty, so the general point would come too late."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0063",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "reason-after-decision",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "This sentence was left out: “The second way was slower, but it left no scratches.” Where does it belong? **(1)** A small museum owned thirty brass bells that had turned dark. **(2)** The staff tested two ways to clean them. **(3)** One used a rough powder, and the other used a soft cloth and soapy water. **(4)** For this reason, they chose the cloth for all the bells. **(5)** The work took two weeks.",
+    "stimulus": null,
+    "solution": "“The second way” is the cloth and soapy water in sentence 3. The lack of scratches is “this reason” in sentence 4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "The two ways have not been described yet, so the reader cannot tell which one is “the second.”"
+      },
+      {
+        "body": "Between sentences 4 and 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For this reason” in sentence 4 would then have no reason before it."
+      },
+      {
+        "body": "After sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "The reason for the choice would come only after the work is done, and sentence 4 would have no reason to point to."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "The reader knows both ways by then, and “For this reason” comes right after the reason."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0064",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "name-introduced-late",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Where does this sentence fit best: “Few things in our office are older than the wooden stamp on Mr. Abad’s desk.”? **(1)** Its handle is dark from sixty years of use. **(2)** The rubber face has been replaced four times. **(3)** Even so, he turns down the plastic model that a supplier offers him every year. **(4)** The old one, he says, has never run out of battery.",
+    "stimulus": null,
+    "solution": "The sentence introduces both the stamp and Mr. Abad. “Its handle” in sentence 1 already needs the stamp, so the new sentence must open the paragraph.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 1 and 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Its handle” in sentence 1 would come before the stamp has been mentioned."
+      },
+      {
+        "body": "Before sentence 1",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives “its” in sentence 1 and “he” in sentence 3 something to point to."
+      },
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "It would name Mr. Abad in time for “he,” but “its handle” in sentence 1 would still point to nothing."
+      },
+      {
+        "body": "After sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The whole paragraph would talk about “its handle” and “he” before saying what and who they are."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0065",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "same-object-new-topic",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence should be taken out of this paragraph? **(1)** A guitar lasts longer when its owner takes good care of it. **(2)** Wipe the strings with a dry cloth after you play. **(3)** Keep the guitar in its case when you are not using it. **(4)** Learn a song with only three chords before you try a harder one. **(5)** Never leave it in a hot, closed car.",
+    "stimulus": null,
+    "solution": "The paragraph is about taking care of a guitar. Sentence 4 is about learning to play one.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "Wiping the strings is part of taking care of the guitar."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "Keeping the guitar in its case protects it, so it supports the main idea."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives advice on learning songs, which does nothing to make the guitar last longer."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "It warns against a place that can damage the guitar, so it supports the main idea."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0066",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "related-but-not-support",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "One sentence does not support the main idea in sentence 1. Which one is it? **(1)** Last year, our office cut the amount of paper it uses by half. **(2)** Reports that used to be printed are now read on a screen. **(3)** Used sheets are sold to a recycler at the end of each month. **(4)** Drafts that must be printed now use both sides of the sheet. **(5)** A request form that once had five pages now has two.",
+    "stimulus": null,
+    "solution": "The main idea is that the office uses less paper. Sentence 3 tells what happens to paper after it has been used.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "Selling used sheets is good, but it does not lower the number of sheets that the office uses."
+      },
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "Reading reports on a screen means printing fewer pages, so it supports the main idea."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "Using both sides means that each draft needs fewer sheets, so it supports the main idea."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "A form with two pages uses less paper than one with five, so it supports the main idea."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0067",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "same-place-new-topic",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which sentence can be added without leaving the topic of this paragraph? “An office pantry stays pleasant when everyone follows a few rules. Wash your cup as soon as you finish your coffee. Write your name on any food that you leave in the refrigerator. ______”",
+    "stimulus": null,
+    "solution": "The paragraph lists rules for sharing a pantry. The new sentence must be one more rule of that kind.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Our pantry has a window that faces the park.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes the pantry. It is not a rule that people can follow."
+      },
+      {
+        "body": "Wipe the table if you spill something on it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It is one more rule that keeps a shared pantry clean and pleasant."
+      },
+      {
+        "body": "Coffee is grown in several parts of the country.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It shares the word “coffee,” but it is about farming, not about using a pantry."
+      },
+      {
+        "body": "Cook a good breakfast for your family at home.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is advice about life at home, not a rule for an office pantry."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0068",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "time-word-as-break",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "This text needs two paragraphs. Which sentence should begin the second one? **(1)** Our weaving cooperative began in 1998 with twelve members. **(2)** They worked in a garage and sold their mats in the next town. **(3)** Ten years later, they had earned enough to put up their own building. **(4)** Visitors may now tour this building on weekdays. **(5)** Each tour begins at nine and lasts about an hour. **(6)** Groups of more than ten should call a day ahead.",
+    "stimulus": null,
+    "solution": "Sentences 1 to 3 tell the history of the cooperative. Sentences 4 to 6 give information for visitors. The break comes where the topic changes.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“They” are the twelve members in sentence 1, and the sentence continues the history."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Ten years later” moves the time forward, but the topic is still the history of the cooperative."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "The tours are introduced in sentence 4, so starting here would cut that sentence off from its details."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "It turns from the history of the cooperative to the tours, and the sentences after it give details about them."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0069",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "effect-as-cause",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A report on an overflowing water tank has three parts, in this order: What Happened, Why It Happened, and What We Will Do. Which note belongs in the **second** part?",
+    "stimulus": null,
+    "solution": "The second part gives the cause. Look for the note that explains why the water overflowed.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The valve that shuts off the water had cracked.",
+        "visual": null,
+        "correct": true,
+        "rationale": "A cracked valve could not stop the water, so this explains why the tank overflowed."
+      },
+      {
+        "body": "Water from the tank ran down the office stairs.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This tells what happened, so it belongs in the first part."
+      },
+      {
+        "body": "A worker will check the tank on the first of each month.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a future action, so it belongs in the last part."
+      },
+      {
+        "body": "Two computers on the floor below the tank got wet.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a result of the overflow, not its cause. It belongs in the first part."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0070",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "strongest-reason-first",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A clerk will write a memo that states her request first and then gives her reasons, with the most important one **last**. Her readers care most about safety, next about cost, and least about looks. How should she arrange these notes? **(1)** New lamps would make the parking lot look better. **(2)** The old lamps cost twice as much to run as new ones would. **(3)** Three people have tripped there in the dark since June. **(4)** The office should replace the lamps in its parking lot.",
+    "stimulus": null,
+    "solution": "The request is note 4. The reasons then go from least to most important for these readers: looks (1), cost (2), safety (3). The order is 4 – 1 – 2 – 3.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 – 3 – 2 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "The request is in the right place, but the most important reason, safety, comes first instead of last."
+      },
+      {
+        "body": "1 – 2 – 3 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The reasons are in the right order, but the request comes at the end instead of the start."
+      },
+      {
+        "body": "4 – 1 – 2 – 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "It opens with the request and builds from looks, to cost, to safety."
+      },
+      {
+        "body": "4 – 2 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "Safety is last, as it should be, but cost comes before looks, which matters less to these readers."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0071",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "tool-before-it-appears",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Put the sentences of this story in order. **(1)** Standing on its highest step, he finally pulled the kite free. **(2)** Ben’s kite got stuck in a tree behind the chapel. **(3)** The pole was too short, so he ran home to get a ladder. **(4)** He tried to knock it down with a bamboo pole.",
+    "stimulus": null,
+    "solution": "The kite gets stuck, Ben tries the pole, the pole is too short, and the ladder works. “Its highest step” means the highest step of the ladder. The order is 2 – 4 – 3 – 1.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2 – 3 – 4 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The pole” in sentence 3 was too short, so Ben must first try it in sentence 4."
+      },
+      {
+        "body": "2 – 4 – 3 – 1",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each try leads to the next one: first the pole, then the ladder."
+      },
+      {
+        "body": "4 – 2 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“He” and “it” in sentence 4 mean Ben and the kite, which sentence 2 mentions first."
+      },
+      {
+        "body": "2 – 4 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Its highest step” in sentence 1 is part of the ladder, which he gets in sentence 3."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0072",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "solution-before-problem",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "These sentences explain how soap cleans an oily plate. What is the best order? **(1)** Soap solves this problem because each of its tiny particles has two different ends. **(2)** Linked to the water in this way, the oil is carried off when the plate is rinsed. **(3)** Water alone does not wash oil off a plate well, because the two do not mix. **(4)** One end clings to oil, while the other clings to water.",
+    "stimulus": null,
+    "solution": "The problem comes first, then soap as the answer to “this problem,” then what the “two different ends” do, and then the result. The order is 3 – 1 – 4 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 4 – 1 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“One end” in sentence 4 needs sentence 1, which says that each particle of soap has two ends."
+      },
+      {
+        "body": "1 – 3 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This problem” in sentence 1 is that oil and water do not mix, which sentence 3 explains."
+      },
+      {
+        "body": "3 – 1 – 2 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Linked to the water in this way” in sentence 2 needs sentence 4, which tells how the link is made."
+      },
+      {
+        "body": "3 – 1 – 4 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives the problem, the solution, how the solution works, and the result."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0073",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "both-without-two",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "These sentences come from a message to a choir. Which order is clearest? **(1)** Two new songs have been added to the program for that event. **(2)** Our choir will sing at the city hall on 12 December. **(3)** Please take one of each home and learn your part by Friday. **(4)** Printed copies of both are on the piano in the practice room.",
+    "stimulus": null,
+    "solution": "“That event” is the city hall performance, “both” means the two new songs, and “one of each” means one copy of each song. The order is 2 – 1 – 4 – 3.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2 – 1 – 4 – 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives the event, the new songs, where the copies are, and what to do with them."
+      },
+      {
+        "body": "1 – 2 – 4 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That event” in sentence 1 has no meaning until sentence 2 mentions the performance."
+      },
+      {
+        "body": "2 – 4 – 1 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Both” in sentence 4 means the two new songs, which appear first in sentence 1."
+      },
+      {
+        "body": "2 – 1 – 3 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“One of each” in sentence 3 means the printed copies, so sentence 4 must come before it."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0074",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "size-word-without-number",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which order makes this short history of a writing system clear? **(1)** A group that large did not fit under one fingertip, so reading was slow. **(2)** This smaller group became the base of the writing system that now carries his name. **(3)** Louis Braille was a pupil at a school for the blind in Paris when he learned of a code made of raised dots. **(4)** The boy therefore cut the number to six. **(5)** Each group in that code could have as many as twelve dots.",
+    "stimulus": null,
+    "solution": "Braille learns of the code, “that code” uses up to twelve dots, “a group that large” is hard to read, and “therefore” he cuts the number. “This smaller group” has six dots. The order is 3 – 5 – 1 – 4 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 – 1 – 5 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“A group that large” in sentence 1 needs the number twelve, which sentence 5 gives."
+      },
+      {
+        "body": "5 – 3 – 1 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That code” in sentence 5 points back to the code of raised dots in sentence 3."
+      },
+      {
+        "body": "3 – 5 – 1 – 4 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "The number twelve causes the difficulty, the difficulty causes the change, and the change leads to the system."
+      },
+      {
+        "body": "3 – 5 – 4 – 1 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Therefore” in sentence 4 needs the reason in sentence 1. After sentence 4, “a group that large” would also mean six dots, not twelve."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0075",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "middle-steps-mixed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Put these sentences about an insect’s nest in the best order. Which one comes **fourth**? **(1)** When it is tapped on the head, each larva gives off silk. **(2)** To begin, a row of workers grips two leaves and pulls their edges together. **(3)** Moved back and forth across the gap, this silk ties the leaves together. **(4)** Weaver ants make their nests by joining living leaves. **(5)** While these workers hold the edges in place, others bring larvae, or young ants, from another nest.",
+    "stimulus": null,
+    "solution": "The full order is 4 – 2 – 5 – 1 – 3. The workers pull the leaves together, “these workers” hold them while others bring larvae, each larva gives off silk, and “this silk” ties the leaves. Sentence 1 is fourth.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes second. “To begin” marks the first step after the topic is named, and “these workers” in sentence 5 points back to it."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes third. It brings in the larvae, so it must come before the sentence about what each larva gives off."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes last. “This silk” needs sentence 1, where the larva gives off silk."
+      },
+      {
+        "body": "Sentence 1",
+        "visual": null,
+        "correct": true,
+        "rationale": "It needs sentence 5, which explains what larvae are, and it gives the silk that “this silk” in sentence 3 points to. So it is fourth."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0076",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "goal-order-reversed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In what order should these sentences about saving money appear? **(1)** A smaller goal, such as one week of expenses, is therefore a better place to start. **(2)** An emergency fund is money kept for sudden needs, such as a hospital bill. **(3)** That amount can seem impossible to someone who has never saved before. **(4)** Once this first goal is met, the saver can move up step by step to the full three months. **(5)** Many advisers say that it should cover at least three months of expenses.",
+    "stimulus": null,
+    "solution": "“It” is the emergency fund, “that amount” is three months of expenses, “therefore” answers the difficulty, and “this first goal” is one week. The order is 2 – 5 – 3 – 1 – 4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2 – 1 – 3 – 5 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“A smaller goal” and “therefore” in sentence 1 need the large amount in sentence 5 and the difficulty in sentence 3."
+      },
+      {
+        "body": "2 – 5 – 3 – 1 – 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "It defines the fund, gives the usual advice, names the difficulty, and then offers a way to begin and go on."
+      },
+      {
+        "body": "2 – 5 – 1 – 3 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“That amount” in sentence 3 would then mean one week of expenses, which sentence 1 has just called a good place to start."
+      },
+      {
+        "body": "2 – 5 – 3 – 4 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This first goal” in sentence 4 means one week of expenses, which sentence 1 suggests."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0077",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "late-change-too-early",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "These sentences tell how a school dealt with fast cars. When they are in the right order, which one comes **third**? **(1)** By the next school year, however, drivers had grown used to the message, and their speed was rising once more. **(2)** Drivers slowed down to read those words, and the average speed fell by a third. **(3)** The principal then asked the pupils to paint a sign of their own. **(4)** Even after the town put up a speed limit sign, cars kept racing past an elementary school. **(5)** Theirs showed a smiling girl and the words “My little sister walks here.”",
+    "stimulus": null,
+    "solution": "The full order is 4 – 3 – 5 – 2 – 1. The town’s sign fails, the pupils paint one, “theirs” is described, drivers read “those words,” and “however” brings in the later change. Sentence 5 is third.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Theirs” means the pupils’ sign in sentence 3, and “those words” in sentence 2 are quoted here. So it is third."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes second. It follows the town’s sign that did not work, and “theirs” in sentence 5 points back to it."
+      },
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes fourth. “Those words” are quoted in sentence 5, so that sentence must come first."
+      },
+      {
+        "body": "Sentence 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This comes last. “However” and the rising speed need sentence 2, where drivers slow down."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0078",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "example-before-choice",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which order makes this explanation about maps easiest to follow? **(1)** Since such stretching cannot be avoided, mapmakers must decide what to keep true and what to let go. **(2)** That is why Greenland, on such a chart, can look as big as Africa, which is really about fourteen times larger. **(3)** The reason is that a round surface cannot be laid flat without being stretched or torn. **(4)** For many sailing charts, they keep directions true and let sizes go. **(5)** Every flat map of the world is wrong in some way.",
+    "stimulus": null,
+    "solution": "The claim is followed by “the reason.” The stretching in that reason leads to a choice, the sailing chart shows one such choice, and Greenland shows its result. The order is 5 – 3 – 1 – 4 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 – 4 – 2 – 3 – 1",
+        "visual": null,
+        "correct": false,
+        "rationale": "“They” in sentence 4 means the mapmakers, and letting sizes go is the choice that sentence 1 explains."
+      },
+      {
+        "body": "5 – 1 – 3 – 4 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Such stretching” in sentence 1 points back to the stretching that sentence 3 mentions first."
+      },
+      {
+        "body": "5 – 3 – 1 – 4 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "The claim, the reason, the choice, the example and its result each depend on the sentence before."
+      },
+      {
+        "body": "5 – 3 – 1 – 2 – 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Such a chart” in sentence 2 means a sailing chart, which appears first in sentence 4."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0079",
+    "topic": "paragraph-organization",
+    "skill": "organize-order",
+    "trap": "answer-before-question",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A paragraph begins: “One hospital in the province has the best doctors and also the highest death rate.” In which order should these sentences follow? **(1)** The contradiction fades once we ask what kind of patients are sent there. **(2)** Once this unfairness is removed by comparing only patients who are equally sick, the hospital turns out to save the most lives. **(3)** Comparing such severe cases with the milder ones elsewhere is therefore unfair. **(4)** At first, these two facts seem to contradict each other. **(5)** The answer is the most serious ones, many of whom would be likely to die in any hospital.",
+    "stimulus": null,
+    "solution": "“These two facts” are in the opening. “The contradiction” leads to a question, “the answer” follows it, “such severe cases” make the comparison unfair, and “this unfairness” is then removed. The order is 4 – 1 – 5 – 3 – 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 – 5 – 1 – 3 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The answer” in sentence 5 needs a question, and sentence 1 is the one that asks about the patients."
+      },
+      {
+        "body": "4 – 1 – 5 – 3 – 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It moves from the puzzle to the question, the answer, the unfair comparison, and the fair one."
+      },
+      {
+        "body": "4 – 1 – 3 – 5 – 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Such severe cases” in sentence 3 are the serious patients, who are described first in sentence 5."
+      },
+      {
+        "body": "4 – 1 – 5 – 2 – 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "“This unfairness” in sentence 2 needs sentence 3, which says that the usual comparison is unfair."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0080",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "one-detail-as-opener",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence best opens this paragraph? “______ It needs no charging and no signal. It still works after you drop it or sit on it. If it is lost, a new one costs less than a snack.”",
+    "stimulus": null,
+    "solution": "All the details are good points of a simple object used for notes. The opening must name the object and say that it is useful.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A small paper notebook has no battery that you must charge.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats only one of the details, so it does not cover the low price or the strength of the notebook."
+      },
+      {
+        "body": "A small paper notebook is often sold in packs of two or three.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how notebooks are sold. The details that follow do not support it."
+      },
+      {
+        "body": "A small paper notebook is too weak for the bag of a busy worker.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes against the paragraph, which says that it still works after you drop it or sit on it."
+      },
+      {
+        "body": "A small paper notebook is still a handy tool for busy workers.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It names the object and gives the main point. The three details that follow are reasons why it is handy."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0081",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "misses-the-yet",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence should come first in this paragraph? “______ Yet most of its towns do not have a single real court. Young players there practice on dirt roads, with a metal ring nailed to a coconut tree.”",
+    "stimulus": null,
+    "solution": "“Yet” needs a contrast: success on one side, a lack of real courts on the other. “Its towns” needs a place that has towns.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Our province has very few good courts where people can play basketball.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This agrees with the next sentence, which also says that courts are lacking, so “Yet” does not fit."
+      },
+      {
+        "body": "Our province has never had a basketball team that won a single game.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A lack of courts would be no surprise after this, so “Yet” would not fit."
+      },
+      {
+        "body": "Our province has sent five teams to the national basketball finals.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It names the place and tells of its success. That makes the lack of real courts a surprise, as “Yet” requires."
+      },
+      {
+        "body": "Basketball is a game that is played by two teams of five players each.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Its towns” would have no place to point to, and a rule of the game does not contrast with the lack of a court."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0082",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "one-cause-as-topic",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which topic sentence best covers this paragraph? “______ A clerk who typed the wrong date in a hurry needs time for a second look. A clerk who misread an unclear form needs a better form. A clerk who was never shown how to fill it out needs training.”",
+    "stimulus": null,
+    "solution": "The three examples give three different causes and three different remedies. The topic sentence must cover all of them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The best way to prevent an office error depends on its cause.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Hurry, an unclear form and lack of training each need a different remedy, so all three examples support this."
+      },
+      {
+        "body": "Most of the errors in an office come from a lack of training.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only the last example is about training, and nothing says that it is the most common cause."
+      },
+      {
+        "body": "Every clerk should check each form twice before sending it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A second look is the remedy in the first example only. It does not cover the other two."
+      },
+      {
+        "body": "Clerks who make many errors should be moved to other work.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph is about fixing causes. It never suggests moving anyone."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0083",
+    "topic": "paragraph-organization",
+    "skill": "organize-opening",
+    "trap": "request-does-not-fit-details",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence best opens this letter? “______ It was charged to my account on 3 June, although I had ended the plan on 28 May. The attached message confirms the date. Please return the amount within fifteen days.”",
+    "stimulus": null,
+    "solution": "“It” was charged to the account, so “it” must be a fee. The last sentence asks for the money back, so the opening should state that purpose.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "I am writing to ask how I can end my internet plan soon.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer already ended the plan on 28 May, so there is no need to ask how."
+      },
+      {
+        "body": "I am writing to ask for a refund of a ₱999 internet fee.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“It” then means the fee, and “return the amount” repeats the request for a refund."
+      },
+      {
+        "body": "I am writing to thank you for repairing my internet line.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The letter is about a wrong charge, not a repair, and it ends with a request for money."
+      },
+      {
+        "body": "I am writing to ask for a faster internet plan at home.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer has ended the plan and wants money back. Nothing in the letter asks for a faster plan."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0084",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "wrong-result-in-ending",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which sentence best ends this paragraph? “Last year, our office held its blood drive on a Saturday, and only nine people came. This year, the organizers moved it to a workday. Sixty-two people lined up to give blood. ______”",
+    "stimulus": null,
+    "solution": "The turnout rose from nine to sixty-two after the change of day. The ending should fit that good result.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Pleased with this turnout, the office will choose a workday again.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“This turnout” is the sixty-two people, and keeping the workday is a natural decision after a good result."
+      },
+      {
+        "body": "Upset by this turnout, the office will go back to a Saturday next year.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The turnout on a workday was much higher than on a Saturday, so there is no reason to be upset or to go back."
+      },
+      {
+        "body": "Because of this turnout, the office will move the drive to a workday.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The drive has already been moved to a workday, so this repeats an earlier step as if it were new."
+      },
+      {
+        "body": "After this turnout, only nine people came to give their blood.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nine people came last year, before the change. This mixes up the two years."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0085",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "ignores-the-limit",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which sentence best concludes this paragraph? “Boiling water for at least one minute kills the germs that make people sick. It does not, however, take away salt, heavy metals or most other chemicals. ______”",
+    "stimulus": null,
+    "solution": "The paragraph gives one thing that boiling does and one thing that it does not do. The conclusion must respect both.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Boiling, then, makes water from any source completely safe to drink.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the second sentence. Boiled water may still have harmful chemicals in it."
+      },
+      {
+        "body": "Boiling, then, does nothing useful and only wastes our cooking fuel.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the first sentence, which says that boiling kills germs."
+      },
+      {
+        "body": "Boiling, then, should be used to remove the salt from sea water.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph says that boiling water does not take away its salt."
+      },
+      {
+        "body": "Boiling, then, protects us from some dangers in water but not from all.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It covers the germs that boiling kills and the chemicals that it leaves behind."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0086",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "one-side-only-ending",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which ending fits this whole paragraph best? “Working from home saves Ana two hours of travel each day. She uses that time to cook and to help her son with his lessons. But she finds it hard to stop working, and her laptop often stays open until ten at night. ______”",
+    "stimulus": null,
+    "solution": "The paragraph gives a benefit, the hours saved, and a risk, work that does not stop. The best ending brings the two together.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Working from home has solved every problem that she once had with her time.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the trouble with stopping work, which the paragraph has just described."
+      },
+      {
+        "body": "Working from home has brought her nothing but late nights and tired mornings.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the two hours that she saves and the good use that she makes of them."
+      },
+      {
+        "body": "Unless she sets a closing time, work may take back the hours she has saved.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It joins both sides: the hours saved on travel and the work that runs late into the night."
+      },
+      {
+        "body": "Her son should learn to cook his own meals before he goes to high school.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns to a new subject and leaves the matter of her working hours unfinished."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0087",
+    "topic": "paragraph-organization",
+    "skill": "organize-closing",
+    "trap": "untested-claim-as-ending",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which conclusion is best supported by this paragraph? “A school tried a new reading program in two similar classes. Both received the same books. In the class whose teacher was also trained to use them, scores rose sharply. In the other class, scores stayed the same. ______”",
+    "stimulus": null,
+    "solution": "Both classes had the books, but only the one with a trained teacher improved. So, in this trial, the books did not raise scores without training.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "In this trial, at least, the training would have worked without books.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both classes had the books. No class had the training alone, so the trial cannot show this."
+      },
+      {
+        "body": "In this trial, at least, the books did not raise scores by themselves.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The class that had the books without the training did not improve. “In this trial, at least” keeps the claim within the facts."
+      },
+      {
+        "body": "In this trial, at least, the books raised the scores in both classes.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The scores in the other class stayed the same, so they did not rise in both."
+      },
+      {
+        "body": "In this trial, at least, the training made no difference to the scores.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The class with the trained teacher improved and the other did not, so the facts point the other way."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0088",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "neither-needs-two",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which sentence should come right before this one? “Neither of them, however, could open the door.”",
+    "stimulus": null,
+    "solution": "“Neither of them” needs exactly two people, and “however” needs an attempt that we hoped would work.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The guard tried his only key again and again.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names one person, but “neither of them” needs two."
+      },
+      {
+        "body": "All five of the guards tried their own keys.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Neither” is used for two people, not for five."
+      },
+      {
+        "body": "The guard and the janitor both tried their keys.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It names two people and tells what they tried. “However” then introduces their failure."
+      },
+      {
+        "body": "The guard and the janitor soon opened the door.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It names two people, but they cannot open the door and also fail to open it."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0089",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "count-or-fact-conflict",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Read this sentence: “Most of the seedlings planted on the hill in June had died by August.” Which sentence follows it best?",
+    "stimulus": null,
+    "solution": "If most of the seedlings died, only a few lived. The next sentence must agree with that and may tell more about those few.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The few that died were all beside a small spring.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Most of the seedlings died, so those that died were not “few.”"
+      },
+      {
+        "body": "Both of them had been planted beside a small spring.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Both” needs two things, but the first sentence is about many seedlings."
+      },
+      {
+        "body": "By that month, all of them were taller than a man.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Seedlings that had died could not all have grown taller than a man by August."
+      },
+      {
+        "body": "The few that lived were all beside a small spring.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“The few that lived” agrees with “most had died,” and the sentence adds where they were."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0090",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "latter-points-to-wrong-item",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence best fills the gap? “Employees may take the computer course in either of two ways. ______ Those who choose the latter must have their own laptop.”",
+    "stimulus": null,
+    "solution": "“The latter” means the second of two things. The missing sentence must give two ways, and the second must be the one that needs a personal laptop.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "They can use the computers at the office or join from their homes.",
+        "visual": null,
+        "correct": true,
+        "rationale": "It gives two ways, and “the latter” is joining from home, where a person needs a laptop."
+      },
+      {
+        "body": "They can join from their homes or use the computers at the office.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“The latter” would then mean using the office computers, so a personal laptop would not be needed."
+      },
+      {
+        "body": "They can join on Monday morning, on Tuesday or on Friday afternoon.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives three choices, but the paragraph promises two ways, and “the latter” needs two."
+      },
+      {
+        "body": "They must all use the computers at the office on Monday morning.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives only one way, so “either of two ways” and “the latter” would make no sense."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0091",
+    "topic": "paragraph-organization",
+    "skill": "organize-link",
+    "trap": "false-connector-between-paragraphs",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The first paragraph of a report tells how solar lamps helped fishers work more safely at night. The second paragraph tells why many of the lamps broke within a year. Which sentence should begin the second paragraph so that it links the two?",
+    "stimulus": null,
+    "solution": "The link must look back at the help that the lamps gave and then turn to the bad news. “However” marks that turn.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "These benefits, moreover, included savings on lamp fuel.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Moreover” adds one more benefit, so this belongs in the first paragraph and does not lead to the broken lamps."
+      },
+      {
+        "body": "These benefits, however, ended early for many of the fishers.",
+        "visual": null,
+        "correct": true,
+        "rationale": "“These benefits” looks back at the first paragraph, and “however” leads to the lamps that broke."
+      },
+      {
+        "body": "For this reason, many of the lamps broke within a year.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“For this reason” would mean that the lamps broke because they helped the fishers, which makes no sense."
+      },
+      {
+        "body": "Solar lamps are sold in many shapes, sizes and colors.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks back at nothing in the first paragraph and does not lead to the broken lamps."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0092",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "fee-named-too-late",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Where does this sentence fit best: “This extra fee, called a surcharge, pays for the boat trip.”? **(1)** A delivery company sets its prices by weight. **(2)** For parcels sent to an island, it adds twenty pesos. **(3)** Buyers who pick up their parcels at the mainland pier do not have to pay the surcharge. **(4)** They must, however, show a valid ID.",
+    "stimulus": null,
+    "solution": "“This extra fee” is the twenty pesos in sentence 2. Sentence 3 then uses the word “surcharge” as a word that the reader already knows.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 1 and 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "No extra fee has been mentioned yet. Sentence 1 is only about prices set by weight."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "It would explain “surcharge” after sentence 3 has used it, and it would separate “They” in sentence 4 from the buyers."
+      },
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "It follows the added twenty pesos and explains the word “surcharge” before sentence 3 uses it."
+      },
+      {
+        "body": "After sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "It would come right after the ID, far from the twenty pesos, and too late to explain “surcharge.”"
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0093",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "conclusion-before-clue",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Where should this sentence be placed: “This small match told her that the house and the store had stood on the same lot.”? **(1)** Ella was sorting old photographs of her town. **(2)** One showed a wooden house with a wide porch. **(3)** Another, taken years later, showed a concrete store. **(4)** She laid the two side by side and looked for anything that they shared. **(5)** In both, the same crooked mango tree leaned over a stone well.",
+    "stimulus": null,
+    "solution": "“This small match” is the tree and the well that appear in both photographs. Sentence 5 describes them, so the new sentence must come after it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "The store has not been mentioned yet, and nothing has been matched."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The house and the store are known by now, but Ella has not yet compared the photographs."
+      },
+      {
+        "body": "Between sentences 4 and 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ella has only started to look. The match itself does not appear until sentence 5."
+      },
+      {
+        "body": "After sentence 5",
+        "visual": null,
+        "correct": true,
+        "rationale": "The match is described in sentence 5, and the new sentence tells what Ella learned from it."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0094",
+    "topic": "paragraph-organization",
+    "skill": "organize-insert",
+    "trap": "opposite-placed-late",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "This sentence was left out: “The opposite problem, too much water, can also make its leaves droop.” Where does it belong? **(1)** A plant with drooping leaves is not always thirsty. **(2)** Roots that sit in soaked soil cannot get enough air, and they begin to die. **(3)** Damaged in this way, they cannot take up the water that the leaves need. **(4)** Before you water a drooping plant, then, push a finger into the soil to feel how wet it is.",
+    "stimulus": null,
+    "solution": "“The opposite problem” is the opposite of being thirsty, which sentence 1 mentions. Sentences 2 and 3 then explain how too much water does its harm.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Between sentences 1 and 2",
+        "visual": null,
+        "correct": true,
+        "rationale": "It turns from thirst to too much water, and “its leaves” means the leaves of the plant in sentence 1. Soaked soil in sentence 2 then makes sense."
+      },
+      {
+        "body": "Between sentences 2 and 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "It would separate “Damaged in this way, they” in sentence 3 from the roots in sentence 2."
+      },
+      {
+        "body": "Between sentences 3 and 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sentences 2 and 3 are already about too much water, so it would not be “the opposite problem” here."
+      },
+      {
+        "body": "After sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "The advice in sentence 4 already depends on this point, so it would come too late."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0095",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "cost-in-a-safety-paragraph",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which sentence does not belong in this paragraph? **(1)** The new playground is safer than the old one. **(2)** Soft rubber mats cover the ground under the swings. **(3)** The slide has high sides that keep children from falling off. **(4)** The town paid for the playground in two parts. **(5)** A fence keeps children from running into the road.",
+    "stimulus": null,
+    "solution": "The paragraph is about how the new playground keeps children safe. Sentence 4 is about how it was paid for.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "Soft mats make a fall less harmful, so this supports the main idea."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "High sides prevent falls from the slide, so this supports the main idea."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "A fence keeps children away from cars, so this supports the main idea."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "How the town paid does not show that the playground is safe."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0096",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "useful-but-not-faster",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which sentence does not support the main idea in sentence 1? **(1)** The new app of our cooperative has made borrowing faster for members. **(2)** A loan form that took an hour to fill out by hand now takes ten minutes. **(3)** Approval, which used to wait for the Friday meeting, now comes within a day. **(4)** Members can also see on their screens how much they have paid so far. **(5)** The money goes straight to their accounts, so nobody lines up for a check.",
+    "stimulus": null,
+    "solution": "The main idea is speed in borrowing. Sentence 4 names a useful feature, but it does not make any step of borrowing faster.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "The form now takes ten minutes instead of an hour, so this is a way that borrowing is faster."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": true,
+        "rationale": "Seeing past payments may be useful, but it does not shorten the time needed to get a loan."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "Members no longer wait for the Friday meeting, so this is a way that borrowing is faster."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "Members no longer line up for a check, so this is a way that borrowing is faster."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0097",
+    "topic": "paragraph-organization",
+    "skill": "organize-unity",
+    "trap": "right-subject-wrong-paragraph",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A notice has two paragraphs, but one sentence is in the wrong paragraph. Which sentence should move to the other one? **First paragraph: (1)** Renting the covered court costs ₱300 an hour. **(2)** Residents of the barangay pay only half of this. **(3)** Groups must sweep the floor before they leave. **Second paragraph: (4)** All users of the court must follow a few rules. **(5)** Players must wear rubber shoes. **(6)** Loud music must stop at nine in the evening.",
+    "stimulus": null,
+    "solution": "The first paragraph is about the cost of renting the court. The second is about rules for its users. Sentence 3 is a rule, so it belongs in the second.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Half of this” means half of the ₱300 in sentence 1, so it must stay in the paragraph about cost."
+      },
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "Wearing rubber shoes is a rule, so it is already in the right paragraph."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": true,
+        "rationale": "Sweeping the floor is a rule for users. It says nothing about the cost."
+      },
+      {
+        "body": "Sentence 6",
+        "visual": null,
+        "correct": false,
+        "rationale": "The time limit on music is a rule, so it is already in the right paragraph."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0098",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "break-one-sentence-late",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "This text should be divided into two paragraphs. Which sentence should begin the second one? **(1)** Termites can damage a wooden house before anyone sees them. **(2)** They often feed inside the wood, where the damage is hidden. **(3)** One common sign is a thin tube of mud on a wall. **(4)** By the time such a tube is noticed, the insects may have been there for a long time. **(5)** A few habits can make a house less inviting to termites. **(6)** Keep firewood away from the walls, and repair leaks at once. **(7)** Look over the posts and floors at least once a year.",
+    "stimulus": null,
+    "solution": "Sentences 1 to 4 describe the danger and its sign. Sentences 5 to 7 tell what a homeowner can do. The break comes where the text turns from the problem to the advice.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sentence 5",
+        "visual": null,
+        "correct": true,
+        "rationale": "It turns to the habits that help, and sentences 6 and 7 give those habits."
+      },
+      {
+        "body": "Sentence 3",
+        "visual": null,
+        "correct": false,
+        "rationale": "The mud tube is a sign of the hidden damage in sentence 2, so the text is still describing the problem."
+      },
+      {
+        "body": "Sentence 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Such a tube” points back to the tube in sentence 3, so the two sentences should stay together."
+      },
+      {
+        "body": "Sentence 6",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sentence 5 introduces the habits. Starting here would cut that sentence off from the habits themselves."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0099",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "support-or-oppose",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "How is this paragraph organized? “Many riders believe that a helmet is needed only on the highway. Last year, however, our town clinic treated forty people for motorcycle injuries. Thirty of them had been hurt on small streets near their homes.”",
+    "stimulus": null,
+    "solution": "The first sentence tells what many riders believe. “However” then brings in numbers that do not agree with it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It states a belief and then gives facts that support it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“However” and the thirty injuries on small streets go against the belief. They do not support it."
+      },
+      {
+        "body": "It states a problem and then gives the steps to solve it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The paragraph gives no steps. It only shows that the belief does not match the facts."
+      },
+      {
+        "body": "It states a belief and then gives facts that go against it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The belief is that only highways are risky, but most of the injuries happened on small streets."
+      },
+      {
+        "body": "It names two kinds of road and then tells how each is built.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It mentions highways and small streets, but it says nothing about how they are built."
+      }
+    ]
+  },
+  {
+    "slug": "paragraph-organization-0100",
+    "topic": "paragraph-organization",
+    "skill": "organize-plan",
+    "trap": "heading-repeated-or-misplaced",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A student is writing an outline. **Part I: How a Flood Affects a Town.** A. Homes and belongings; B. Health of the people; C. ______. **Part II: How a Town Can Prepare.** A. Clean canals; B. Safe places to stay. Which heading best fills the gap in Part I?",
+    "stimulus": null,
+    "solution": "Part I lists the areas of town life that a flood can harm. The missing heading must name one more area, not a cause, a way to prepare, or the whole part.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Early text warnings",
+        "visual": null,
+        "correct": false,
+        "rationale": "Warnings help a town get ready, so this belongs in Part II."
+      },
+      {
+        "body": "Jobs and businesses",
+        "visual": null,
+        "correct": true,
+        "rationale": "A flood can harm jobs and businesses, and this is a new area beside homes and health."
+      },
+      {
+        "body": "Causes of heavy rain",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about why floods happen. Neither part of the outline covers causes."
+      },
+      {
+        "body": "Effects of a flood",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the title of Part I. It would cover A and B instead of standing beside them."
+      }
+    ]
   }
 ]

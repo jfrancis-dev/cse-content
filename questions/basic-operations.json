@@ -1558,5 +1558,2345 @@
         "rationale": "This works only if you round twice, first to 3,350 and then to 3,400. Rounded once, the tens digit 4 gives 3,300."
       }
     ]
+  },
+  {
+    "slug": "basic-operations-0041",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "carrying-in-addition",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 5,086 + 947 + 1,359?",
+    "stimulus": null,
+    "solution": "Line up the ones digits, then add each column and carry. The ones add to 22, the tens to 19 and the hundreds to 13, counting what was carried. The sum is 7,392.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "7,382",
+        "visual": null,
+        "correct": false,
+        "rationale": "The ones digits add to 22, so 2 must be carried to the tens. This carries only 1, so the answer is 10 too small."
+      },
+      {
+        "body": "6,272",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds each column but never carries: the ones give 2, the tens 7, the hundreds 2 and the thousands 6."
+      },
+      {
+        "body": "7,392",
+        "visual": null,
+        "correct": true,
+        "rationale": "With every carry included, 5,086 + 947 = 6,033, and 6,033 + 1,359 = 7,392."
+      },
+      {
+        "body": "15,915",
+        "visual": null,
+        "correct": false,
+        "rationale": "This lines up 947 on the left, so it is added as 9,470. The ones digits must be lined up instead."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0042",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "zero-in-quotient",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is 7,344 ÷ 36?",
+    "stimulus": null,
+    "solution": "Divide 73 by 36 to get 2, with 1 left over. Bring down 4 to make 14, which is less than 36, so write 0. Bring down 4 to make 144, and 144 ÷ 36 = 4. The answer is 204. Check: 36 × 204 = 7,344.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "240",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the 0 at the end instead of in the tens place. Check: 36 × 240 = 8,640."
+      },
+      {
+        "body": "204",
+        "visual": null,
+        "correct": true,
+        "rationale": "36 × 204 = 7,344, so the quotient is 204 with no remainder."
+      },
+      {
+        "body": "203",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 3 in the last step, since 36 × 3 = 108, and drops what is left. But 144 − 108 = 36, so one more 36 fits."
+      },
+      {
+        "body": "24",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out the 0 for the step where 36 does not go into 14. Check: 36 × 24 is only 864."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0043",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "three-number-multiple",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is the least common multiple of 12, 18 and 30?",
+    "stimulus": null,
+    "solution": "Factor each number: 12 = 2² × 3, 18 = 2 × 3² and 30 = 2 × 3 × 5. Take the highest power of each prime: 2² × 3² × 5 = 180.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1,080",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides the product, 6,480, by the greatest common factor, 6. That shortcut works for two numbers, but not always for three."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the least common multiple of 12 and 18 only. It is not a multiple of 30."
+      },
+      {
+        "body": "90",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the least common multiple of 18 and 30 only. It is not a multiple of 12."
+      },
+      {
+        "body": "180",
+        "visual": null,
+        "correct": true,
+        "rationale": "180 = 12 × 15 = 18 × 10 = 30 × 6, and no smaller positive number is a multiple of all three."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0044",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "factor-counted-twice",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "How many positive whole numbers divide 36 with no remainder?",
+    "stimulus": null,
+    "solution": "List the factor pairs: 1 × 36, 2 × 18, 3 × 12, 4 × 9 and 6 × 6. The numbers are 1, 2, 3, 4, 6, 9, 12, 18 and 36, so there are 9.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "9",
+        "visual": null,
+        "correct": true,
+        "rationale": "The numbers are 1, 2, 3, 4, 6, 9, 12, 18 and 36."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts two numbers for each of the 5 factor pairs. In 6 × 6, both numbers are the same, so 6 is counted twice."
+      },
+      {
+        "body": "7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out 1 and 36. Both divide 36 with no remainder, so they must be counted."
+      },
+      {
+        "body": "5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts the factor pairs, such as 4 × 9, instead of the numbers in them."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0045",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "order-in-words",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Subtract 6 from the product of 9 and 8, and then divide the result by 3. What is the final answer?",
+    "stimulus": null,
+    "solution": "The product of 9 and 8 is 72. Subtract 6 from it: 72 − 6 = 66. Then divide: 66 ÷ 3 = 22.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "−22",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the product from 6: (6 − 72) ÷ 3 = −22. “Subtract 6 from” means that 6 is taken away."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": true,
+        "rationale": "(9 × 8 − 6) ÷ 3 = 66 ÷ 3 = 22."
+      },
+      {
+        "body": "6",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts 6 from the 8 before multiplying: 9 × 2 ÷ 3 = 6. The 6 must be taken from the product."
+      },
+      {
+        "body": "70",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides only the 6 by 3: 72 − 2 = 70. The whole result of the subtraction must be divided."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0046",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "shared-factor-used-twice",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is 17 × 46 + 17 × 54?",
+    "stimulus": null,
+    "solution": "Both products have the factor 17, so add the other factors first: 17 × (46 + 54) = 17 × 100 = 1,700.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "43,146",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works strictly from left to right: 782 + 17 = 799, and 799 × 54 = 43,146. Both products come before the addition."
+      },
+      {
+        "body": "3,400",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the 17s as well as the other factors: 34 × 100 = 3,400. The shared 17 should be used only once."
+      },
+      {
+        "body": "28,900",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies the two 17s together: 17 × 17 × 100 = 28,900. The shared 17 should be used only once."
+      },
+      {
+        "body": "1,700",
+        "visual": null,
+        "correct": true,
+        "rationale": "17 × 46 = 782 and 17 × 54 = 918, and 782 + 918 = 1,700."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0047",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "power-of-a-sum",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Follow the usual order of operations to find the value of 2 × 4² − (3 + 1)³ ÷ 4.",
+    "stimulus": null,
+    "solution": "Work inside the parentheses first: 3 + 1 = 4. Then find the powers: 4² = 16 and 4³ = 64. Multiply and divide: 2 × 16 = 32 and 64 ÷ 4 = 16. Last, subtract: 32 − 16 = 16.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16",
+        "visual": null,
+        "correct": true,
+        "rationale": "The expression becomes 2 × 16 − 64 ÷ 4 = 32 − 16 = 16."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 2 × 4 before squaring: 8² − 16 = 48. The exponent 2 belongs only to the 4."
+      },
+      {
+        "body": "−8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts before dividing: (32 − 64) ÷ 4 = −8. Division comes before subtraction here."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This cubes 3 and 1 separately: 27 + 1 = 28, and 32 − 28 ÷ 4 = 25. Add inside the parentheses before cubing."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0048",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "left-to-right-signs",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which operation sign should replace the box to make this statement true? Follow the usual order of operations.\n\n24 − 8 ☐ 2 + 3 = 11",
+    "stimulus": null,
+    "solution": "Try each sign. With ×, multiply first: 8 × 2 = 16. Then 24 − 16 + 3 = 11, which matches. The other signs give 21, 17 and 23.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "+",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives 11 only if you subtract the whole sum of 8, 2 and 3: 24 − 13. Working from left to right gives 24 − 8 + 2 + 3 = 21."
+      },
+      {
+        "body": "−",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives 11 only if you add 2 + 3 before subtracting: 24 − 8 − 5. Working from left to right gives 24 − 8 − 2 + 3 = 17."
+      },
+      {
+        "body": "×",
+        "visual": null,
+        "correct": true,
+        "rationale": "24 − 8 × 2 + 3 = 24 − 16 + 3 = 11."
+      },
+      {
+        "body": "÷",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives 11 only if you work strictly from left to right: 16 ÷ 2 + 3. Dividing first gives 24 − 4 + 3 = 23."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0049",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "change-across-negatives",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "The temperature in a freezer goes from −21°C to −6°C. What is the change in temperature, found as the final temperature minus the starting temperature?",
+    "stimulus": null,
+    "solution": "Subtract the starting temperature from the final one: −6 − (−21) = −6 + 21 = 15. The temperature rose by 15°C.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15°C",
+        "visual": null,
+        "correct": true,
+        "rationale": "−6 − (−21) = −6 + 21 = 15. The freezer became warmer, so the change is positive."
+      },
+      {
+        "body": "−27°C",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds −6 − 21 = −27. Subtracting −21 is the same as adding 21."
+      },
+      {
+        "body": "−15°C",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts in the wrong order: −21 − (−6) = −15. A negative change would mean that the freezer became colder."
+      },
+      {
+        "body": "27°C",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops both negative signs and adds: 21 + 6 = 27. Both temperatures are below zero, so they are closer together than that."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0050",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "negative-divided-by-negative",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is −72 ÷ (−9) − 10?",
+    "stimulus": null,
+    "solution": "Divide first. A negative divided by a negative is positive, so −72 ÷ (−9) = 8. Then 8 − 10 = −2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "−18",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the quotient negative: −8 − 10 = −18. Dividing two negative numbers gives a positive number."
+      },
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts in the wrong order: 10 − 8 = 2. The 10 is taken away from 8, so the answer is below zero."
+      },
+      {
+        "body": "−2",
+        "visual": null,
+        "correct": true,
+        "rationale": "The quotient is 8, and 8 − 10 = −2."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gets the quotient 8 but adds 10 instead of subtracting it: 8 + 10 = 18."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0051",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "ignoring-negative-signs",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which of these numbers is the greatest?",
+    "stimulus": null,
+    "solution": "Among negative numbers, the greatest is the one closest to zero. As decimals, −3/5 is −0.6 and −2/3 is about −0.667. So −3/5 is closest to zero.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "−0.65",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is greater than −0.7, but −3/5 is −0.6, which is greater still. The fractions must be compared with the decimals too."
+      },
+      {
+        "body": "−2/3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This may look closer to zero than −3/5 because 2 is less than 3. But 2/3 is about 0.667 and 3/5 is 0.6, so −2/3 is farther from zero."
+      },
+      {
+        "body": "−0.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the farthest from zero, so it is the least of the four. It looks largest only if the negative signs are ignored."
+      },
+      {
+        "body": "−3/5",
+        "visual": null,
+        "correct": true,
+        "rationale": "−3/5 is −0.6, which is closer to zero than the other three numbers."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0052",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "signs-with-brackets",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What is −3 × [5 − (−2)] − (−20) ÷ 4?",
+    "stimulus": null,
+    "solution": "Inside the brackets, 5 − (−2) = 7. Multiply and divide next: −3 × 7 = −21 and −20 ÷ 4 = −5. Then −21 − (−5) = −21 + 5 = −16.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "26",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the negative sign of −3: 21 + 5 = 26. A negative times a positive is negative, so the product is −21."
+      },
+      {
+        "body": "−16",
+        "visual": null,
+        "correct": true,
+        "rationale": "The expression becomes −21 − (−5) = −21 + 5 = −16."
+      },
+      {
+        "body": "−4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 5 − (−2) as 5 − 2 = 3, which leads to −9 + 5 = −4. Subtracting −2 means adding 2."
+      },
+      {
+        "body": "−26",
+        "visual": null,
+        "correct": false,
+        "rationale": "This loses the second negative before 20: −21 − 5 = −26. Subtracting −5 means adding 5."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0053",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "mixed-to-improper",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which improper fraction is equal to 4 3/7?",
+    "stimulus": null,
+    "solution": "Multiply the whole number by the denominator and add the numerator: 4 × 7 + 3 = 31. Keep the denominator: 31/7.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "43/7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the 4 and the 3 side by side as 43. The 4 wholes must first be changed to 28 sevenths."
+      },
+      {
+        "body": "19/7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the steps: 4 × 3 + 7 = 19. Multiply by the denominator, 7, and then add the numerator, 3."
+      },
+      {
+        "body": "12/7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 4 by 3/7. A mixed number means 4 plus 3/7, not 4 times 3/7."
+      },
+      {
+        "body": "31/7",
+        "visual": null,
+        "correct": true,
+        "rationale": "Four wholes are 28/7, and 28/7 + 3/7 = 31/7."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0054",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "ignoring-the-denominator",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A ribbon is 6 meters long. How many pieces, each 3/8 meter long, can be cut from it?",
+    "stimulus": null,
+    "solution": "Divide the total length by the length of one piece: 6 ÷ (3/8) = 6 × 8/3 = 48/3 = 16.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides by 3 and ignores the 8, as if each piece were 3 meters long."
+      },
+      {
+        "body": "16",
+        "visual": null,
+        "correct": true,
+        "rationale": "16 pieces of 3/8 meter use 16 × 3/8 = 6 meters exactly."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 6 by the numerator, 3. Check: 18 pieces of 3/8 meter would need 6 3/4 meters."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is how many pieces of 1/8 meter there are in 6 meters. Each piece here uses three eighths."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0055",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "multiplying-parts-separately",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is 1 3/4 × 2 2/5?",
+    "stimulus": null,
+    "solution": "Change both to improper fractions: 7/4 × 12/5 = 84/20 = 21/5. As a mixed number, this is 4 1/5.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4 1/5",
+        "visual": null,
+        "correct": true,
+        "rationale": "7/4 × 12/5 = 84/20 = 21/5, which is 4 1/5."
+      },
+      {
+        "body": "3 9/10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 1 3/4 by 2 to get 3 1/2, and then adds the 2/5. The 2/5 must also be multiplied by 1 3/4."
+      },
+      {
+        "body": "2 3/10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies the whole numbers and the fractions separately: 1 × 2 = 2 and 3/4 × 2/5 = 3/10. It misses the other two products."
+      },
+      {
+        "body": "4 3/20",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the two numbers instead of multiplying them: 1 3/4 + 2 2/5 = 4 3/20."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0056",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "subtract-before-multiply",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Find the value of 5/6 − 2/3 × 3/8 in lowest terms.",
+    "stimulus": null,
+    "solution": "Multiply first: 2/3 × 3/8 = 6/24 = 1/4. Then subtract, using twelfths: 5/6 − 1/4 = 10/12 − 3/12 = 7/12.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1/16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts first: 5/6 − 2/3 = 1/6, and 1/6 × 3/8 = 1/16. Multiplication should come before subtraction."
+      },
+      {
+        "body": "1/6",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes 5/6 to 5/12 without changing the numerator, so it finds 5/12 − 3/12 = 2/12. In twelfths, 5/6 is 10/12."
+      },
+      {
+        "body": "7/12",
+        "visual": null,
+        "correct": true,
+        "rationale": "The product is 1/4, and 10/12 − 3/12 = 7/12."
+      },
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gets the product 1/4 but then subtracts the numerators and the denominators: (5 − 1)/(6 − 4) = 4/2. A common denominator is needed."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0057",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "subtracting-from-a-whole",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 15 − 6.38?",
+    "stimulus": null,
+    "solution": "Write 15 as 15.00 and line up the decimal points. Then 15.00 − 6.38 = 8.62. Check: 8.62 + 6.38 = 15.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "9.62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts .38 from a borrowed 1 to get .62, but does not take that 1 away from the whole number."
+      },
+      {
+        "body": "8.62",
+        "visual": null,
+        "correct": true,
+        "rationale": "15.00 − 6.38 = 8.62, and 8.62 + 6.38 = 15."
+      },
+      {
+        "body": "8.72",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses 10 in both decimal places: 10 − 8 = 2 and 10 − 3 = 7. After lending to the hundredths, the tenths place has only 9."
+      },
+      {
+        "body": "9.38",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts only the whole numbers, 15 − 6 = 9, and brings down the .38. The .38 must be subtracted too."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0058",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "skipping-a-zero-place",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is the value of the digit 7 in the number 36.0725?",
+    "stimulus": null,
+    "solution": "The first place after the decimal point is tenths, and the second is hundredths. The 7 is in the second place, so its value is 7 hundredths, or 0.07.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "0.07",
+        "visual": null,
+        "correct": true,
+        "rationale": "The 0 is in the tenths place and the 7 is in the hundredths place, so the value is 0.07."
+      },
+      {
+        "body": "700",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts places from the right, as in the whole number 725. In a decimal, count from the decimal point."
+      },
+      {
+        "body": "0.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This skips the 0 and puts the 7 in the tenths place. The 0 already holds that place."
+      },
+      {
+        "body": "0.007",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts the 6 in the ones place as the first decimal place, so the 7 seems to be third. Start counting after the decimal point."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0059",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "miscounting-decimal-places",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "If 27 × 46 = 1,242, what is 2.7 × 0.046?",
+    "stimulus": null,
+    "solution": "The digits of the product stay the same, so only the decimal point must be placed. The factors have 1 + 3 = 4 decimal places in all, so the product is 0.1242.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1.242",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads 0.046 as 0.46 and counts only 3 decimal places in all."
+      },
+      {
+        "body": "0.01242",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts the 0 before the decimal point in 0.046 as a decimal place, giving 5 places instead of 4."
+      },
+      {
+        "body": "0.1242",
+        "visual": null,
+        "correct": true,
+        "rationale": "The factors have 4 decimal places in all, and 1,242 with 4 decimal places is 0.1242."
+      },
+      {
+        "body": "12.42",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts one decimal place in each factor, as if the problem were 2.7 × 4.6."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0060",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "squaring-a-decimal",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is 0.5² + 1.2 ÷ 0.4?",
+    "stimulus": null,
+    "solution": "Find the power first: 0.5² = 0.5 × 0.5 = 0.25. Then divide: 1.2 ÷ 0.4 = 12 ÷ 4 = 3. Add the results: 0.25 + 3 = 3.25.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3.625",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds before dividing: 1.45 ÷ 0.4 = 3.625. Division should come before addition."
+      },
+      {
+        "body": "0.55",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 1.2 ÷ 0.4 as 0.3, which gives 0.25 + 0.3 = 0.55. Moving both decimal points one place gives 12 ÷ 4 = 3."
+      },
+      {
+        "body": "5.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 0.5² as 2.5, which gives 2.5 + 3 = 5.5. Two decimal places are needed: 0.5 × 0.5 = 0.25."
+      },
+      {
+        "body": "3.25",
+        "visual": null,
+        "correct": true,
+        "rationale": "0.5 × 0.5 = 0.25 and 1.2 ÷ 0.4 = 3, so the sum is 3.25."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0061",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "more-than-the-whole",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is 140% of 85?",
+    "stimulus": null,
+    "solution": "Change 140% to 1.40 and multiply: 1.40 × 85 = 119. You can also add 40% of 85 to 85: 85 + 34 = 119.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "11.9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds 14% of 85: 0.14 × 85 = 11.9. As a decimal, 140% is 1.40."
+      },
+      {
+        "body": "34",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only 40% of 85. The other 100%, which is 85 itself, must be added."
+      },
+      {
+        "body": "119",
+        "visual": null,
+        "correct": true,
+        "rationale": "100% of 85 is 85 and 40% of 85 is 34, so 140% is 85 + 34 = 119."
+      },
+      {
+        "body": "125",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 40 to 85. The extra 40% means 40% of 85, which is 34, not 40."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0062",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "less-than-one-percent",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is 0.4% of 3,500?",
+    "stimulus": null,
+    "solution": "One percent of 3,500 is 35. Then 0.4% is 0.4 × 35 = 14.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "140",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses 0.04, which is 4%. For 0.4%, move the decimal point two places to the left to get 0.004."
+      },
+      {
+        "body": "1,400",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 0.4, which is 40%. The percent sign means that 0.4 must still be divided by 100."
+      },
+      {
+        "body": "1.4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves the decimal point three places instead of two, so it multiplies by 0.0004."
+      },
+      {
+        "body": "14",
+        "visual": null,
+        "correct": true,
+        "rationale": "0.4% is 0.004 as a decimal, and 0.004 × 3,500 = 14."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0063",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "stopping-at-the-whole",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "If 15% of a number is 27, what is 40% of the same number?",
+    "stimulus": null,
+    "solution": "Find the number first: 27 ÷ 0.15 = 180. Then find 40% of it: 0.40 × 180 = 72.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "72",
+        "visual": null,
+        "correct": true,
+        "rationale": "The number is 27 ÷ 0.15 = 180, and 0.40 × 180 = 72."
+      },
+      {
+        "body": "52",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 25 because 40 is 25 more than 15. The extra 25% means 25% of the number, which is 45."
+      },
+      {
+        "body": "10.8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds 40% of 27. The 27 is only 15% of the number. The 40% must be taken from the full number, which is 180."
+      },
+      {
+        "body": "180",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number itself: 27 ÷ 0.15 = 180. The question asks for 40% of it."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0064",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "percent-of-a-new-base",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A positive number is increased by 40%. The result is then decreased by 25% of itself. By what percent is the final number greater than the original number?",
+    "stimulus": null,
+    "solution": "Let the original number be 100. After the increase, it is 140. The decrease is 25% of 140, or 35, so the final number is 105. That is 5% greater than 100.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "65%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the two percents: 40 + 25 = 65. The second change is a decrease, so it cannot add to the increase."
+      },
+      {
+        "body": "5%",
+        "visual": null,
+        "correct": true,
+        "rationale": "100 becomes 140, and 140 − 35 = 105, which is 5% greater than 100."
+      },
+      {
+        "body": "15%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the percents: 40 − 25 = 15. They cannot be subtracted because the 25% is taken from the larger number, not the original."
+      },
+      {
+        "body": "30%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 25% off the increase only: 40 − 10 = 30. The decrease applies to the whole new number, 140."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0065",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "part-to-whole",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The seats in a hall are either filled or empty. The ratio of filled seats to empty seats is 7 : 5. What fraction of all the seats is filled?",
+    "stimulus": null,
+    "solution": "For every 7 filled seats, there are 5 empty ones, so there are 7 + 5 = 12 parts in all. The filled seats are 7/12 of all the seats.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "7/12",
+        "visual": null,
+        "correct": true,
+        "rationale": "7 of every 7 + 5 = 12 seats are filled."
+      },
+      {
+        "body": "5/7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares the empty seats with the filled seats. The question asks for the filled seats out of all the seats."
+      },
+      {
+        "body": "5/12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the fraction of the seats that are empty."
+      },
+      {
+        "body": "7/5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares the filled seats with the empty seats only. It is more than 1, and filled seats cannot be more than all the seats."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0066",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "adding-on-a-scale",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "On a map, 4 cm stands for 10 km. How many centimeters on the map stand for 35 km?",
+    "stimulus": null,
+    "solution": "Set up equal ratios with the same order of units: 4/10 = x/35. Then x = 4 × 35 ÷ 10 = 14.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "87.5 cm",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the scale around: 35 × 10 ÷ 4 = 87.5. Each centimeter stands for 2.5 km, so there are fewer centimeters than kilometers."
+      },
+      {
+        "body": "3.5 cm",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds only how many times 10 km fits into 35 km. Each of those parts is 4 cm on the map."
+      },
+      {
+        "body": "29 cm",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the difference: 35 − 10 = 25, and 4 + 25 = 29. A scale works by multiplying, not by adding."
+      },
+      {
+        "body": "14 cm",
+        "visual": null,
+        "correct": true,
+        "rationale": "35 km is 3.5 times 10 km, and 3.5 × 4 cm = 14 cm."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0067",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "comparing-only-numerators",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What is the ratio 2/3 : 5/6 in simplest whole-number form?",
+    "stimulus": null,
+    "solution": "Multiply both parts by 6, the least common denominator: 2/3 × 6 = 4 and 5/6 × 6 = 5. The ratio is 4 : 5.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 : 9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies the fractions: 2/3 × 5/6 = 10/18 = 5/9. To compare two numbers in a ratio, divide them instead."
+      },
+      {
+        "body": "4 : 5",
+        "visual": null,
+        "correct": true,
+        "rationale": "In sixths, the ratio is 4/6 : 5/6, which is 4 : 5."
+      },
+      {
+        "body": "2 : 5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares only the numerators. That works only when the denominators are the same."
+      },
+      {
+        "body": "1 : 2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares only the denominators: 3 : 6 = 1 : 2. The numerators are ignored."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0068",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "zeros-in-division",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Estimate 3,580 ÷ 62 by rounding 3,580 to the nearest hundred and 62 to the nearest ten before dividing.",
+    "stimulus": null,
+    "solution": "Round 3,580 to 3,600 and 62 to 60. Then 3,600 ÷ 60 = 360 ÷ 6 = 60.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "600",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the zero of 60 but not a zero of 3,600: 3,600 ÷ 6 = 600. Take one zero from both numbers."
+      },
+      {
+        "body": "6",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops all the zeros: 36 ÷ 6 = 6. The number 60 has only one zero, so only one zero can be dropped from 3,600."
+      },
+      {
+        "body": "60",
+        "visual": null,
+        "correct": true,
+        "rationale": "3,600 ÷ 60 = 60, since 60 × 60 = 3,600."
+      },
+      {
+        "body": "50",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rounds both numbers the wrong way: 3,500 ÷ 70 = 50. The 8 in 3,580 rounds up, and the 2 in 62 rounds down."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0069",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "rounding-too-early",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is the sum of 3.46 and 2.47, rounded to the nearest tenth?",
+    "stimulus": null,
+    "solution": "Add first: 3.46 + 2.47 = 5.93. The hundredths digit is 3, so the tenths digit stays the same. The result is 5.9.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5.8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the hundredths digits before adding: 3.4 + 2.4 = 5.8. The exact numbers must be added first."
+      },
+      {
+        "body": "5.9",
+        "visual": null,
+        "correct": true,
+        "rationale": "The exact sum is 5.93, which rounds to 5.9."
+      },
+      {
+        "body": "5.93",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the exact sum. It still has to be rounded to the nearest tenth."
+      },
+      {
+        "body": "6.0",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rounds each number before adding: 3.5 + 2.5 = 6.0. The rounding should be done once, on the sum."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0070",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "dividing-by-the-percent",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Without finding the exact value, decide which number is closest to 24.8% of 1,197.",
+    "stimulus": null,
+    "solution": "Use easy numbers close to these: 24.8% is about 25%, or 1/4, and 1,197 is about 1,200. One fourth of 1,200 is 300.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "300",
+        "visual": null,
+        "correct": true,
+        "rationale": "25% of 1,200 is 300, and the small changes from rounding move the answer only a little."
+      },
+      {
+        "body": "900",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is what remains after 25% of 1,200 is taken away: 1,200 − 300 = 900. The question asks for the 25%."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses 2.5% instead of 25%: 0.025 × 1,200 = 30. Even 10% of 1,200 is already 120."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides 1,200 by 25. To find 25% of a number, divide it by 4 instead."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0071",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "cross-products-left-out",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 68 × 37?",
+    "stimulus": null,
+    "solution": "Split 37 into 30 and 7. Then 68 × 30 = 2,040 and 68 × 7 = 476. Add them: 2,040 + 476 = 2,516.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "1,856",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies only tens by tens and ones by ones: 60 × 30 + 8 × 7 = 1,856. It leaves out 60 × 7 and 8 × 30."
+      },
+      {
+        "body": "680",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the 3 in 37 as 3 ones instead of 3 tens: 476 + 204 = 680."
+      },
+      {
+        "body": "2,466",
+        "visual": null,
+        "correct": false,
+        "rationale": "This forgets the 5 tens carried from 8 × 7 = 56, so 68 × 7 becomes 426 and the total is 50 too small."
+      },
+      {
+        "body": "2,516",
+        "visual": null,
+        "correct": true,
+        "rationale": "68 × 30 = 2,040 and 68 × 7 = 476, and these add up to 2,516."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0072",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "remainder-added-too-soon",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "When a number is divided by 19, the quotient is 24 and the remainder is 7. What is the number?",
+    "stimulus": null,
+    "solution": "Multiply the divisor by the quotient, and then add the remainder: 19 × 24 = 456, and 456 + 7 = 463.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "463",
+        "visual": null,
+        "correct": true,
+        "rationale": "19 × 24 = 456, and adding the remainder gives 463."
+      },
+      {
+        "body": "589",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the remainder to the quotient before multiplying: 19 × 31 = 589. The remainder is not another group of 19."
+      },
+      {
+        "body": "456",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is 19 × 24 only. The 7 left over must still be added."
+      },
+      {
+        "body": "449",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the remainder: 456 − 7 = 449. The number is 7 more than 456, not 7 less."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0073",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "stopping-prime-tests-early",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which of these numbers is prime?",
+    "stimulus": null,
+    "solution": "A prime number has exactly two factors: 1 and itself. Since 13 × 13 = 169 is more than 127, testing the primes 2, 3, 5, 7 and 11 is enough. None of them divides 127, so it is prime. The others are 3 × 37 = 111, 7 × 17 = 119 and 11 × 13 = 143.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "143",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has no factor of 2, 3, 5 or 7, so it looks prime if the testing stops there. But 11 × 13 = 143."
+      },
+      {
+        "body": "111",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is odd and does not end in 5, but that is not enough to make it prime. Its digits add up to 3, and 3 × 37 = 111."
+      },
+      {
+        "body": "127",
+        "visual": null,
+        "correct": true,
+        "rationale": "None of the primes 2, 3, 5, 7 and 11 divides 127, and 13 × 13 is already more than 127."
+      },
+      {
+        "body": "119",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks prime if only 2, 3 and 5 are tested. But 7 × 17 = 119."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0074",
+    "topic": "basic-operations",
+    "skill": "operations-whole",
+    "trap": "product-instead-of-lcm",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "What is the largest three-digit number that leaves a remainder of 3 when it is divided by 8 and also when it is divided by 12?",
+    "stimulus": null,
+    "solution": "The number must be 3 more than a multiple of both 8 and 12. Their least common multiple is 24. The largest multiple of 24 that leaves room for the 3 is 24 × 41 = 984, and 984 + 3 = 987. The next such number, 1,011, has four digits.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "999",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works only for 12: 12 × 83 + 3 = 999. Dividing 999 by 8 leaves a remainder of 7."
+      },
+      {
+        "body": "987",
+        "visual": null,
+        "correct": true,
+        "rationale": "987 − 3 = 984, which is both 8 × 123 and 12 × 82. The next number that works is 987 + 24 = 1,011."
+      },
+      {
+        "body": "963",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses 8 × 12 = 96 as the common multiple: 96 × 10 + 3 = 963. The least common multiple is 24, so larger numbers also work."
+      },
+      {
+        "body": "995",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works only for 8: 8 × 124 + 3 = 995. Dividing 995 by 12 leaves a remainder of 11."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0075",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "ignoring-parentheses",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 7 × (15 − 9) + 8?",
+    "stimulus": null,
+    "solution": "Work inside the parentheses first: 15 − 9 = 6. Then multiply: 7 × 6 = 42. Then add: 42 + 8 = 50.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "98",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the 8 before multiplying: 7 × (6 + 8) = 98. The 8 is outside the parentheses, so it is added last."
+      },
+      {
+        "body": "42",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops after 7 × 6 = 42 and leaves out the 8."
+      },
+      {
+        "body": "50",
+        "visual": null,
+        "correct": true,
+        "rationale": "15 − 9 = 6, then 7 × 6 = 42, and 42 + 8 = 50."
+      },
+      {
+        "body": "104",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works as if there were no parentheses: 7 × 15 − 9 + 8 = 104."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0076",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "half-grouped-division",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is (54 + 18) ÷ (9 − 3)?",
+    "stimulus": null,
+    "solution": "Find the value in each pair of parentheses first: 54 + 18 = 72 and 9 − 3 = 6. Then divide: 72 ÷ 6 = 12.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "53",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops both pairs of parentheses: 54 + 18 ÷ 9 − 3 = 54 + 2 − 3 = 53."
+      },
+      {
+        "body": "12",
+        "visual": null,
+        "correct": true,
+        "rationale": "The two groups are 72 and 6, and 72 ÷ 6 = 12."
+      },
+      {
+        "body": "57",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides only the 18 by 6: 54 + 3 = 57. The whole sum, 72, must be divided."
+      },
+      {
+        "body": "5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides 72 by 9 only, and then subtracts 3: 8 − 3 = 5. The subtraction in the second group comes before the division."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0077",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "undoing-in-wrong-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which number should replace the box to make this statement true? Follow the usual order of operations.\n\n76 − ☐ × 4 = 24",
+    "stimulus": null,
+    "solution": "The product ☐ × 4 is taken away from 76 to leave 24, so the product is 76 − 24 = 52. Then ☐ = 52 ÷ 4 = 13. Check: 76 − 13 × 4 = 76 − 52 = 24.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "52",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the value of the whole product ☐ × 4. It must still be divided by 4."
+      },
+      {
+        "body": "70",
+        "visual": null,
+        "correct": false,
+        "rationale": "This works from left to right, as if the statement were (76 − ☐) × 4 = 24. But ☐ × 4 is done before the subtraction."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 24 to 76 before dividing: 100 ÷ 4 = 25. The product is the difference between 76 and 24, not their sum."
+      },
+      {
+        "body": "13",
+        "visual": null,
+        "correct": true,
+        "rationale": "13 × 4 = 52, and 76 − 52 = 24."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0078",
+    "topic": "basic-operations",
+    "skill": "operations-order",
+    "trap": "squaring-each-number",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Follow the usual order of operations to find the value of 150 ÷ [(9 − 5)² − 2 × 3] × 5.",
+    "stimulus": null,
+    "solution": "Work inside the brackets first: (9 − 5)² = 4² = 16, and 16 − 2 × 3 = 16 − 6 = 10. Then divide and multiply from left to right: 150 ÷ 10 = 15, and 15 × 5 = 75.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "75",
+        "visual": null,
+        "correct": true,
+        "rationale": "The brackets equal 16 − 6 = 10, and 150 ÷ 10 × 5 = 15 × 5 = 75."
+      },
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 10 by 5 before dividing: 150 ÷ 50 = 3. Division and multiplication are done from left to right."
+      },
+      {
+        "body": "375",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles 4 instead of squaring it: 8 − 6 = 2, and 150 ÷ 2 × 5 = 375. The square of 4 is 16."
+      },
+      {
+        "body": "15",
+        "visual": null,
+        "correct": false,
+        "rationale": "This squares 9 and 5 separately: 81 − 25 − 6 = 50, and 150 ÷ 50 × 5 = 15. The subtraction in the parentheses comes before the square."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0079",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "exponent-as-multiplier",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is (−2)⁵ + 12?",
+    "stimulus": null,
+    "solution": "Multiply five factors of −2. An odd number of negative factors gives a negative product, so (−2)⁵ = −32. Then −32 + 12 = −20.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies −2 by 5 instead of using it as a factor five times: −10 + 12 = 2."
+      },
+      {
+        "body": "−20",
+        "visual": null,
+        "correct": true,
+        "rationale": "(−2)⁵ = −32, and −32 + 12 = −20."
+      },
+      {
+        "body": "−44",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds −32 correctly but then moves 12 in the wrong direction: −32 − 12 = −44. Adding 12 moves the value toward zero."
+      },
+      {
+        "body": "44",
+        "visual": null,
+        "correct": false,
+        "rationale": "This loses the negative sign of the power: 32 + 12 = 44. Five negative factors give a negative product."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0080",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "adding-instead-of-undoing",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What number must be added to −17 to get −45?",
+    "stimulus": null,
+    "solution": "Subtract −17 from −45: −45 − (−17) = −45 + 17 = −28. Check: −17 + (−28) = −45.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "28",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has the right size but the wrong sign: −17 + 28 = 11. Going from −17 down to −45 needs a negative number."
+      },
+      {
+        "body": "−62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the two numbers: −17 + (−45) = −62. The −45 is the result, so the −17 must be taken away from it."
+      },
+      {
+        "body": "62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the negative signs and adds 17 and 45. Adding a positive number to −17 cannot give −45."
+      },
+      {
+        "body": "−28",
+        "visual": null,
+        "correct": true,
+        "rationale": "−17 + (−28) = −45."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0081",
+    "topic": "basic-operations",
+    "skill": "operations-signed",
+    "trap": "average-without-signs",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What is the average (mean) of −15, 8, −6 and −3?",
+    "stimulus": null,
+    "solution": "Add the numbers: −15 + 8 + (−6) + (−3) = −16. There are 4 numbers, so the average is −16 ÷ 4 = −4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "−8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the three negative numbers: −24 ÷ 3 = −8. The 8 is also part of the list."
+      },
+      {
+        "body": "8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the negative signs: 32 ÷ 4 = 8."
+      },
+      {
+        "body": "−4",
+        "visual": null,
+        "correct": true,
+        "rationale": "The sum is −16, and −16 ÷ 4 = −4."
+      },
+      {
+        "body": "−16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the sum of the four numbers. It must still be divided by 4."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0082",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "one-part-only",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 5/8 of 72?",
+    "stimulus": null,
+    "solution": "Divide 72 into 8 equal parts: 72 ÷ 8 = 9. Five of these parts make 5 × 9 = 45.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only 1/8 of 72. Five of these parts are needed."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": true,
+        "rationale": "One eighth of 72 is 9, and 5 × 9 = 45."
+      },
+      {
+        "body": "27",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the part that remains after 5/8 is taken away: 72 − 45 = 27, which is 3/8 of 72."
+      },
+      {
+        "body": "360",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 72 by 5 but does not divide by 8. A part smaller than the whole cannot be more than 72."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0083",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "bigger-numbers-bigger-fraction",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which list shows 5/6, 7/9 and 3/4 in order from least to greatest?",
+    "stimulus": null,
+    "solution": "Use the common denominator 36: 5/6 = 30/36, 7/9 = 28/36 and 3/4 = 27/36. From least to greatest, the order is 3/4, 7/9, 5/6.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3/4, 7/9, 5/6",
+        "visual": null,
+        "correct": true,
+        "rationale": "In 36ths, these are 27/36, 28/36 and 30/36."
+      },
+      {
+        "body": "3/4, 5/6, 7/9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that larger numbers in a fraction make it larger. But 7/9 = 28/36 is less than 5/6 = 30/36."
+      },
+      {
+        "body": "5/6, 7/9, 3/4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This order goes from greatest to least, which is the reverse of what is asked."
+      },
+      {
+        "body": "7/9, 5/6, 3/4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at the denominators and assumes that a larger one always makes a smaller fraction. That is true when the numerators are equal, but here they are different."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0084",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "wrong-inverse",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What number multiplied by 3/5 gives 9/20?",
+    "stimulus": null,
+    "solution": "Undo the multiplication by dividing: 9/20 ÷ 3/5 = 9/20 × 5/3 = 45/60 = 3/4. Check: 3/4 × 3/5 = 9/20.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "27/100",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 9/20 by 3/5. Since 9/20 is already the product, it must be divided by 3/5."
+      },
+      {
+        "body": "4/3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides in the wrong order: 3/5 ÷ 9/20 = 4/3. The product, 9/20, is the number to be divided."
+      },
+      {
+        "body": "3/20",
+        "visual": null,
+        "correct": false,
+        "rationale": "This finds the difference between the two fractions: 12/20 − 9/20 = 3/20. Subtraction does not undo multiplication."
+      },
+      {
+        "body": "3/4",
+        "visual": null,
+        "correct": true,
+        "rationale": "3/4 × 3/5 = 9/20."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0085",
+    "topic": "basic-operations",
+    "skill": "operations-fraction",
+    "trap": "flipping-each-fraction",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "What is 2 ÷ (1/3 + 1/5)?",
+    "stimulus": null,
+    "solution": "Add inside the parentheses first: 1/3 + 1/5 = 5/15 + 3/15 = 8/15. Then 2 ÷ 8/15 = 2 × 15/8 = 30/8 = 3 3/4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the numerators and the denominators: 1/3 + 1/5 becomes 2/8, and 2 ÷ 2/8 = 8. A common denominator is needed."
+      },
+      {
+        "body": "1 1/15",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 8/15 instead of dividing by it: 2 × 8/15 = 16/15 = 1 1/15."
+      },
+      {
+        "body": "3 3/4",
+        "visual": null,
+        "correct": true,
+        "rationale": "The sum in the parentheses is 8/15, and 2 × 15/8 = 30/8 = 3 3/4."
+      },
+      {
+        "body": "16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This flips each fraction before adding: 2 × (3 + 5) = 16. The fractions must be added first, and then the sum is flipped."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0086",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "writing-zeros-at-the-end",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is 5.06 × 1,000?",
+    "stimulus": null,
+    "solution": "Multiplying by 1,000 moves each digit three places to the left, which is the same as moving the decimal point three places to the right. So 5.06 becomes 5,060.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "506,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the decimal point and then writes three zeros after 506. That multiplies 506, not 5.06, by 1,000."
+      },
+      {
+        "body": "506",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves the decimal point only two places, where the digits run out. That multiplies by 100."
+      },
+      {
+        "body": "5,060",
+        "visual": null,
+        "correct": true,
+        "rationale": "The decimal point moves three places to the right, with a 0 filling the empty ones place."
+      },
+      {
+        "body": "0.00506",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves the decimal point three places to the left, which divides by 1,000."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0087",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "changing-only-the-denominator",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which decimal is equal to 7/25?",
+    "stimulus": null,
+    "solution": "Change the denominator to 100 by multiplying both numbers by 4: 7/25 = 28/100 = 0.28.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "0.28",
+        "visual": null,
+        "correct": true,
+        "rationale": "7/25 = 28/100, or 28 hundredths."
+      },
+      {
+        "body": "0.07",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the denominator from 25 to 100 but leaves the 7 as it is. Both numbers must be multiplied by 4."
+      },
+      {
+        "body": "0.725",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the digits of 7 and 25 side by side after the decimal point. The fraction bar means 7 divided by 25."
+      },
+      {
+        "body": "0.028",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 7 by 4 correctly but writes 28 as thousandths. The new denominator is 100, so it should be 28 hundredths."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0088",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "half-the-gap-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What number is exactly halfway between 0.6 and 0.65?",
+    "stimulus": null,
+    "solution": "Add the two numbers and divide by 2: 0.6 + 0.65 = 1.25, and 1.25 ÷ 2 = 0.625. It is 0.025 away from each number.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "0.025",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is half of the gap between the two numbers. It must still be added to 0.6."
+      },
+      {
+        "body": "1.25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the sum of the two numbers. It must still be divided by 2."
+      },
+      {
+        "body": "0.675",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds half of the gap, 0.025, to the larger number. The result is above 0.65, so it is not between the two numbers."
+      },
+      {
+        "body": "0.625",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is 0.025 more than 0.6 and 0.025 less than 0.65."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0089",
+    "topic": "basic-operations",
+    "skill": "operations-decimal",
+    "trap": "decimal-as-minutes",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which length of time is equal to 3.35 hours?",
+    "stimulus": null,
+    "solution": "The 3 stands for 3 whole hours. The rest is 0.35 of an hour, and 0.35 × 60 = 21 minutes. So 3.35 hours is 3 hours 21 minutes.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3 hours 35 minutes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the digits after the decimal point as minutes. They show hundredths of an hour, and an hour has 60 minutes."
+      },
+      {
+        "body": "3 hours 21 minutes",
+        "visual": null,
+        "correct": true,
+        "rationale": "0.35 of 60 minutes is 21 minutes."
+      },
+      {
+        "body": "5 hours 35 minutes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the decimal point and changes 335 minutes to hours: 335 = 5 × 60 + 35."
+      },
+      {
+        "body": "3 hours 20 minutes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 0.35 as 1/3, which gives 20 minutes. But 1/3 is about 0.333, so this is not exact."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0090",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "percent-point-moves",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which percent is equal to 0.045?",
+    "stimulus": null,
+    "solution": "To change a decimal to a percent, multiply it by 100: 0.045 × 100 = 4.5, so 0.045 = 4.5%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "0.045%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only writes a percent sign after the decimal. The number must also be multiplied by 100."
+      },
+      {
+        "body": "45%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This skips the zero after the decimal point and reads the number as 0.45."
+      },
+      {
+        "body": "0.45%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves the decimal point one place instead of two. Multiplying by 100 moves it two places."
+      },
+      {
+        "body": "4.5%",
+        "visual": null,
+        "correct": true,
+        "rationale": "0.045 × 100 = 4.5, so this is 4.5 out of every 100."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0091",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "percent-off-the-result",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "270 is 20% more than what number?",
+    "stimulus": null,
+    "solution": "The unknown number is 100%, so 270 is 120% of it. Since 120% is six groups of 20%, 20% is 270 ÷ 6 = 45, and 100% is 45 × 5 = 225. Check: 225 + 20% of 225 = 225 + 45 = 270.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "225",
+        "visual": null,
+        "correct": true,
+        "rationale": "20% of 225 is 45, and 225 + 45 = 270."
+      },
+      {
+        "body": "216",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 20% of 270 away: 270 − 54 = 216. The 20% is based on the unknown number, not on 270."
+      },
+      {
+        "body": "324",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes 270 larger by 20%: 270 + 54 = 324. The unknown number must be less than 270."
+      },
+      {
+        "body": "1,350",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 270 as 20% of the number: 270 ÷ 0.20 = 1,350. But 270 is the number plus another 20% of it."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0092",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "stopping-at-the-equal-amount",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "30% of a number is equal to 45% of 80. What is the number?",
+    "stimulus": null,
+    "solution": "First find 45% of 80, which is 36. So 30% of the number is 36, and 10% of it is 12. The number is 12 × 10 = 120.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is 45% of 80. It equals 30% of the number, not the number itself."
+      },
+      {
+        "body": "95",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the difference between the percents, 45 − 30 = 15, to 80. Percents of different numbers cannot be used this way."
+      },
+      {
+        "body": "120",
+        "visual": null,
+        "correct": true,
+        "rationale": "30% of 120 is 36, and 45% of 80 is also 36."
+      },
+      {
+        "body": "10.8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 30% of 36. Since 36 is already 30% of the number, it must be divided by 0.30."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0093",
+    "topic": "basic-operations",
+    "skill": "operations-percent",
+    "trap": "percentage-points",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An office’s on-time rate rose from 60% to 75%. The increase is what percent of the original rate?",
+    "stimulus": null,
+    "solution": "The rate rose by 75 − 60 = 15 percentage points. Compare this with the original rate: 15 ÷ 60 = 1/4 = 25%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only subtracts the two rates. The 15 percentage points must still be compared with the original 60."
+      },
+      {
+        "body": "25%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The increase is 15 percentage points, and 15 is 25% of 60."
+      },
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares the increase with the new rate: 15 ÷ 75 = 20%. The question compares it with the original rate."
+      },
+      {
+        "body": "125%",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares the whole new rate with the original: 75 ÷ 60 = 125%. The question asks about the increase only."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0094",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "adding-to-both-parts",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which ratio is equal to 3 : 7?",
+    "stimulus": null,
+    "solution": "Multiply both parts of a ratio by the same number to get an equal ratio. Here 3 × 4 = 12 and 7 × 4 = 28, so 3 : 7 = 12 : 28.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "12 : 28",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both parts of 3 : 7 are multiplied by 4."
+      },
+      {
+        "body": "13 : 17",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 10 to both parts. Adding the same number to both parts changes this ratio."
+      },
+      {
+        "body": "28 : 12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies both parts by 4 but switches their order, so it is equal to 7 : 3."
+      },
+      {
+        "body": "9 : 49",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies each part by itself: 3 × 3 and 7 × 7. Both parts must be multiplied by the same number."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0095",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "scaling-the-wrong-way",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The ratio of pens to pencils in a supply box is 4 : 9. If there are 36 pens, how many pencils are there?",
+    "stimulus": null,
+    "solution": "The 4 parts for pens equal 36, so 1 part is 36 ÷ 4 = 9. The pencils are 9 parts: 9 × 9 = 81.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "117",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the total number of pens and pencils: 13 parts of 9 each. The question asks for the pencils only."
+      },
+      {
+        "body": "41",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the difference between the ratio numbers, 9 − 4 = 5, to 36. The parts must be multiplied, not added."
+      },
+      {
+        "body": "16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the 36 stand for the pencils: 36 ÷ 9 × 4 = 16. The 36 items are pens, and there are more pencils than pens."
+      },
+      {
+        "body": "81",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each part is 9, and 9 parts make 81. Check: 36 : 81 = 4 : 9."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0096",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "converting-scale-units",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A floor plan uses the scale 1 : 250, with both numbers in the same unit. A hallway is 14 cm long on the plan. What is its actual length in meters?",
+    "stimulus": null,
+    "solution": "Each centimeter on the plan stands for 250 cm. So the actual length is 14 × 250 = 3,500 cm. Since 1 m = 100 cm, this is 3,500 ÷ 100 = 35 m.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3,500 m",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number of centimeters with the wrong unit. It must be divided by 100 to get meters."
+      },
+      {
+        "body": "35 m",
+        "visual": null,
+        "correct": true,
+        "rationale": "14 × 250 = 3,500 cm, and 3,500 ÷ 100 = 35 m."
+      },
+      {
+        "body": "3.5 m",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides 3,500 cm by 1,000. There are 100 centimeters in a meter, not 1,000."
+      },
+      {
+        "body": "350 m",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides 3,500 cm by 10. That changes millimeters to centimeters, not centimeters to meters."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0097",
+    "topic": "basic-operations",
+    "skill": "operations-ratio",
+    "trap": "crossing-the-multipliers",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "If a : b = 5 : 6, what is the ratio of 2a to 3b in simplest form?",
+    "stimulus": null,
+    "solution": "Use a = 5 and b = 6. Then 2a = 10 and 3b = 18, and 10 : 18 = 5 : 9. Any other pair in the ratio 5 : 6 gives the same result.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5 : 4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This switches the multipliers: 3 × 5 = 15 and 2 × 6 = 12, and 15 : 12 = 5 : 4."
+      },
+      {
+        "body": "7 : 9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 2 and 3 to the ratio numbers: 5 + 2 = 7 and 6 + 3 = 9. In 2a and 3b, the numbers multiply."
+      },
+      {
+        "body": "5 : 9",
+        "visual": null,
+        "correct": true,
+        "rationale": "2 × 5 = 10 and 3 × 6 = 18, and 10 : 18 = 5 : 9."
+      },
+      {
+        "body": "5 : 6",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that the ratio stays the same. It would stay the same only if both parts were multiplied by the same number."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0098",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "rounding-twice",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A province has 72,547 registered fishers. What is this number rounded to the nearest hundred?",
+    "stimulus": null,
+    "solution": "The hundreds digit is 5, and the digit to its right is 4. Since 4 is less than 5, the hundreds digit stays the same: 72,500.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "72,600",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rounds twice: first to 72,550, and then to 72,600. Rounding to the nearest hundred must start from the original number."
+      },
+      {
+        "body": "72,500",
+        "visual": null,
+        "correct": true,
+        "rationale": "72,547 is 47 away from 72,500 and 53 away from 72,600."
+      },
+      {
+        "body": "73,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is rounded to the nearest thousand, not the nearest hundred."
+      },
+      {
+        "body": "72,550",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is rounded to the nearest ten, not the nearest hundred."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0099",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "adding-only-the-tops",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Without finding the exact sum, decide which whole number is closest to 14/15 + 7/8 + 1/20.",
+    "stimulus": null,
+    "solution": "Compare each fraction with 0 and 1. Both 14/15 and 7/8 are close to 1, and 1/20 is close to 0. So the sum is close to 1 + 1 + 0 = 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts every fraction as about 1. But 1/20 is very small and is close to 0."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds only the numerators: 14 + 7 + 1 = 22. Each fraction is less than 1, so the sum must be less than 3."
+      },
+      {
+        "body": "1",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the numerators and the denominators to get 22/43, which is a little more than 1/2 and rounds to 1. But 14/15 and 7/8 are each close to 1."
+      },
+      {
+        "body": "2",
+        "visual": null,
+        "correct": true,
+        "rationale": "Two of the fractions are a little less than 1, and the third is close to 0."
+      }
+    ]
+  },
+  {
+    "slug": "basic-operations-0100",
+    "topic": "basic-operations",
+    "skill": "operations-estimate",
+    "trap": "halving-instead-of-squaring",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which whole number, when multiplied by itself, gives a product closest to 200?",
+    "stimulus": null,
+    "solution": "Multiply nearby whole numbers by themselves: 14 × 14 = 196 and 15 × 15 = 225. The first product is 4 away from 200, and the second is 25 away. So the number is 14.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "14",
+        "visual": null,
+        "correct": true,
+        "rationale": "14 × 14 = 196, which is only 4 away from 200."
+      },
+      {
+        "body": "100",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is half of 200. But 100 × 100 = 10,000, which is far from 200."
+      },
+      {
+        "body": "15",
+        "visual": null,
+        "correct": false,
+        "rationale": "15 × 15 = 225, which is 25 away from 200. The product 14 × 14 = 196 is much closer."
+      },
+      {
+        "body": "20",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only removes a zero from 200. But 20 × 20 = 400, not 200."
+      }
+    ]
   }
 ]

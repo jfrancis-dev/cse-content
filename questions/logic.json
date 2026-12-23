@@ -1606,5 +1606,1223 @@
         "rationale": "Both parts are one step too early. The dot stays at bottom right once more, and the bars go to 3 before 1."
       }
     ]
+  },
+  {
+    "slug": "logic-0041",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "reversed-all",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "No visitor entered a museum’s gold exhibit without a badge. Which statement says the same thing?",
+    "stimulus": null,
+    "solution": "“No visitor entered without a badge” has two negatives. Together they mean that each visitor who entered had a badge. The sentence tells you about the visitors who entered, not about everyone who had a badge.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Every visitor who had a badge entered the exhibit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the statement. A visitor could have had a badge and spent the whole day in another room."
+      },
+      {
+        "body": "Every visitor who entered the exhibit had a badge",
+        "visual": null,
+        "correct": true,
+        "rationale": "If no one entered without a badge, then each visitor who entered had one. The two sentences rule out exactly the same case: a visitor who entered with no badge."
+      },
+      {
+        "body": "No visitor who had a badge entered the exhibit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the word “without.” The original sentence allows visitors with badges to enter. It rules out only those who had none."
+      },
+      {
+        "body": "Every visitor to the museum had a badge",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the statement to people who never entered the exhibit. A visitor with no badge could have seen only the other rooms."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0042",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "some-becomes-all",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Some of the trees in a barangay park are not native trees. Every tree in the park that was planted by the youth council is a native tree. Which statement about the trees in the park **must** be true?",
+    "stimulus": null,
+    "solution": "Start with the trees that are known to exist: the ones that are not native. The council’s trees are all native, so none of those trees can be the council’s.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "None of the trees are native trees",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads “some are not” as “none are.” The park could have three native trees and two that are not native."
+      },
+      {
+        "body": "All of the native trees were planted by the youth council",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the second fact. A native tree could have been planted by someone else, or it could have grown there by itself."
+      },
+      {
+        "body": "Some of the native trees were not planted by the youth council",
+        "visual": null,
+        "correct": false,
+        "rationale": "The trees that must have come from somewhere else are the ones that are not native. The council could have planted every native tree in the park."
+      },
+      {
+        "body": "Some of the trees were not planted by the youth council",
+        "visual": null,
+        "correct": true,
+        "rationale": "At least one tree is not native. The council planted only native trees there, so that tree was not planted by the council."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0043",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "reversed-all",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A supervisor says, “Every driver in our motor pool has a first-aid certificate.” Which fact, by itself, proves that the supervisor is wrong?",
+    "stimulus": null,
+    "solution": "A claim about “every driver” is false if even one driver does not fit it. Look for a driver in the motor pool who has no certificate. People outside that group cannot make the claim false.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "One driver in the motor pool has no first-aid certificate",
+        "visual": null,
+        "correct": true,
+        "rationale": "The claim covers every driver in the motor pool, so a single driver with no certificate makes it false."
+      },
+      {
+        "body": "One clerk in the records section has no first-aid certificate",
+        "visual": null,
+        "correct": false,
+        "rationale": "The claim is only about drivers in the motor pool. If the clerk is not one of them, every driver could still have a certificate."
+      },
+      {
+        "body": "Some people with first-aid certificates are not drivers",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would disprove the reverse claim, that everyone with a certificate is a driver. All the drivers could still have certificates."
+      },
+      {
+        "body": "At least one driver in the motor pool has a first-aid certificate",
+        "visual": null,
+        "correct": false,
+        "rationale": "“At least one” does not mean “not all.” This fact is also true when every driver has a certificate."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0044",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "minimum-as-exact",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An office has 10 employees. Exactly 7 of them ride a jeepney to work, and exactly 6 of them bring lunch from home. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Add the two groups: 7 + 6 = 13. The office has only 10 employees, so at least 13 − 10 = 3 of them were counted twice. The overlap can be any number from 3 to 6.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Exactly 3 employees do both",
+        "visual": null,
+        "correct": false,
+        "rationale": "Three is the smallest possible overlap, not the only one. All 6 who bring lunch could also be jeepney riders."
+      },
+      {
+        "body": "At least 1 employee does neither",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that someone is left out. If 3 do both, 4 only ride a jeepney and 3 only bring lunch, all 10 are covered."
+      },
+      {
+        "body": "At least 3 employees do both",
+        "visual": null,
+        "correct": true,
+        "rationale": "Only 3 employees do not ride a jeepney. Even if all 3 bring lunch, the other 3 who bring lunch must be jeepney riders."
+      },
+      {
+        "body": "Every employee does at least one of the two",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes the smallest overlap. If 6 do both and 1 only rides a jeepney, the other 3 employees do neither."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0045",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "some-becomes-all",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "At a fiesta cook-off, every dish made by Team Mayumi was spicy. No spicy dish contained milk. Some of the desserts contained milk. Which statement about the dishes in the cook-off **must** be true?",
+    "stimulus": null,
+    "solution": "Join the first two facts: Team Mayumi’s dishes were spicy, so none of them contained milk. Then use the third fact: at least one dessert contained milk, so that dessert was not Team Mayumi’s.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Some desserts were not made by Team Mayumi",
+        "visual": null,
+        "correct": true,
+        "rationale": "The desserts with milk were not spicy. Every Team Mayumi dish was spicy, so those desserts were made by others."
+      },
+      {
+        "body": "No dessert was made by Team Mayumi",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns “some desserts” into “all desserts.” Team Mayumi could have made a spicy dessert with no milk."
+      },
+      {
+        "body": "Some desserts were spicy",
+        "visual": null,
+        "correct": false,
+        "rationale": "The facts say only that some desserts contained milk, and those were not spicy. It is possible that every dessert contained milk, so that none was spicy."
+      },
+      {
+        "body": "Every dish without milk was spicy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the second fact. A plain rice dish could have had no milk and still not have been spicy."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0046",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "ignores-only-if",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Last month, a store refunded a customer’s payment if the item was defective, and **only** if it was defective. That month, each of two customers bought one item. The store refunded Mr. Cruz’s payment but did not refund Ms. Dizon’s. Which conclusion is correct?",
+    "stimulus": null,
+    "solution": "“If, and only if” works in both directions. A defective item always led to a refund, and a refund was given only for a defective item. So a refund shows that there was a defect, and no refund shows that there was none.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Mr. Cruz’s item was defective, but Ms. Dizon’s item may or may not have been",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the “only if” half. The “if” half says that a defective item was always refunded, so her item cannot have been defective."
+      },
+      {
+        "body": "Ms. Dizon’s item was not defective, but Mr. Cruz’s item may or may not have been",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses only the “if” half. The “only if” half says that an item with no defect was never refunded, so his item must have been defective."
+      },
+      {
+        "body": "Mr. Cruz’s item was defective, and Ms. Dizon’s item was not",
+        "visual": null,
+        "correct": true,
+        "rationale": "Refunds were given only for defective items, so his was defective. Every defective item led to a refund, so hers was not."
+      },
+      {
+        "body": "Neither customer’s item can be shown to be defective or not defective",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would fit a rule that works in neither direction. Here, the rule works both ways, so each customer’s result settles the matter."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0047",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "failed-means-absent",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a hiring round, every applicant who passed **both** the written test and the interview was hired. Nadia applied in that round. She passed the written test, but she was not hired. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Work backward. Nadia was not hired, so she did not pass both parts. She passed the written test, so the part she did not pass was the interview.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Nadia did not go to the interview",
+        "visual": null,
+        "correct": false,
+        "rationale": "Not passing is not the same as not going. She could have gone to the interview and failed it."
+      },
+      {
+        "body": "Nadia did not pass the interview",
+        "visual": null,
+        "correct": true,
+        "rationale": "If she had passed the interview too, she would have passed both parts and would have been hired. She was not hired."
+      },
+      {
+        "body": "Everyone who was hired passed the interview",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the rule. It says that those who passed both parts were hired, but someone else could have been hired in another way."
+      },
+      {
+        "body": "Everyone who passed the written test was hired, except Nadia",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops the interview from the rule. Another applicant could also have passed the test, failed the interview and not been hired."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0048",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "affirming-consequent",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Each parcel that a shop sent last week went either by air or by sea, but not both. Every parcel that went by air cost more than ₱500 to send. A parcel to Batanes cost ₱400 to send, and a parcel to Davao cost ₱650. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Compare each price with the rule for air. A price of ₱400 does not fit that rule, so the Batanes parcel did not go by air, and sea is the only other way. A price of ₱650 fits air, but nothing says that parcels sent by sea were cheaper.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "The parcel to Davao went by air",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the rule backward. Air meant a cost of more than ₱500, but a parcel sent by sea could also have cost ₱650."
+      },
+      {
+        "body": "The parcel to Davao went by sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing rules out air for this parcel. Its cost of ₱650 fits the rule for parcels sent by air."
+      },
+      {
+        "body": "Every parcel that went by sea cost ₱500 or less",
+        "visual": null,
+        "correct": false,
+        "rationale": "The rule gives a price only for air. A large parcel sent by sea could have cost ₱900."
+      },
+      {
+        "body": "The parcel to Batanes went by sea",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every parcel sent by air cost more than ₱500. This one cost ₱400, so it did not go by air. Sea is the only choice left."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0049",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "necessary-as-sufficient",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Last year, an applicant received a town scholarship **only if** the applicant lived in the town and had an average of at least 85. Tess, one of the applicants, lived in the town and had an average of 90. Which statement about last year **must** be true?",
+    "stimulus": null,
+    "solution": "“Only if” gives requirements, not a promise. Anyone who missed a requirement did not receive the scholarship. Someone who met both, like Tess, may or may not have received it.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "No applicant living outside the town received the scholarship",
+        "visual": null,
+        "correct": true,
+        "rationale": "Living in the town was a requirement. An applicant who did not live there could not have received the scholarship."
+      },
+      {
+        "body": "Tess received the scholarship",
+        "visual": null,
+        "correct": false,
+        "rationale": "She met both requirements, but “only if” does not promise a scholarship to everyone who did. There may have been just one slot, given to someone else."
+      },
+      {
+        "body": "Every applicant with an average of at least 85 received the scholarship",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats one requirement as if it were enough. An applicant with an average of 95 who lived in another town did not receive it."
+      },
+      {
+        "body": "Every applicant who did not receive the scholarship missed a requirement",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads “only if” as “if.” An applicant could have met both requirements and still not have been chosen, for example, because there were few slots."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0050",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "trusts-first-speaker",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Exactly one of three brothers ate the last suman. Each brother made one statement:\n\n**Carding:** “Dodong ate it.”\n\n**Dodong:** “Either Carding or Efren ate it.”\n\n**Efren:** “I did not eat it.”\n\nExactly one of the three statements is true. Who ate the last suman?",
+    "stimulus": null,
+    "solution": "Suppose each brother ate it in turn, and count the true statements. If Carding ate it, Dodong and Efren told the truth. If Dodong ate it, Carding and Efren told the truth. If Efren ate it, only Dodong told the truth. Only the last case has exactly one true statement.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Dodong",
+        "visual": null,
+        "correct": false,
+        "rationale": "This trusts the first speaker without checking the others. If Dodong ate it, Efren’s statement would also be true, which makes two true statements."
+      },
+      {
+        "body": "Carding",
+        "visual": null,
+        "correct": false,
+        "rationale": "This checks only that Carding’s own statement is false. If he ate it, the statements of Dodong and Efren would both be true."
+      },
+      {
+        "body": "Efren",
+        "visual": null,
+        "correct": true,
+        "rationale": "Then Carding’s statement is false, Dodong’s is true and Efren’s is false. That gives exactly one true statement, as required."
+      },
+      {
+        "body": "It cannot be determined",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops before testing every brother. Only one of the three cases gives exactly one true statement, so the answer is certain."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0051",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "picks-one-case",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "These facts are about an office trip. If Alma joined, then Berto joined. If Cely joined, then Berto did not join. At least one of Alma and Cely joined. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Alma and Cely could not both have joined, because Berto would have had to join and also not join. At least one of them joined, so it was exactly one. Two cases are left: Alma and Berto without Cely, or Cely alone among the three.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Alma joined, but Cely did not",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is only one of the two possible cases. Cely could have joined while Alma and Berto stayed behind."
+      },
+      {
+        "body": "Berto joined, whether or not Alma did",
+        "visual": null,
+        "correct": false,
+        "rationale": "Berto must have joined only in the case where Alma did. If Cely was the one who joined, Berto did not."
+      },
+      {
+        "body": "Alma and Cely both joined",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats “at least one” as “both.” Alma’s joining means that Berto joined, but Cely’s joining means that he did not."
+      },
+      {
+        "body": "Exactly one of Alma and Cely joined",
+        "visual": null,
+        "correct": true,
+        "rationale": "At least one of them joined. If both had joined, Berto would have joined and also not joined, which is impossible."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0052",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "wrong-direction",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What letter comes next?\n\n**W, U, S, Q, ___**",
+    "stimulus": null,
+    "solution": "Say the alphabet backward from W: W, V, U, T, S, R, Q, P, O. The series takes every second letter: W, U, S, Q, O.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "P",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes back only one place from Q. Each earlier step goes back two places."
+      },
+      {
+        "body": "O",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each letter is two places before the one to its left. Two places before Q is O."
+      },
+      {
+        "body": "S",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves two places forward from Q. The series moves backward through the alphabet."
+      },
+      {
+        "body": "N",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes back three places from Q. Each earlier step goes back two places."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0053",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "starts-next-group-early",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What letter comes next?\n\n**C, B, A, F, E, D, I, H, ___**",
+    "stimulus": null,
+    "solution": "Split the letters into groups of three: C B A, F E D, I H __. Each group is three neighboring letters written backward, so the last group is I H G.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "G",
+        "visual": null,
+        "correct": true,
+        "rationale": "The letters come in backward groups of three: CBA, FED and IHG. G completes the third group."
+      },
+      {
+        "body": "L",
+        "visual": null,
+        "correct": false,
+        "rationale": "L would start the fourth group. The third group, which begins I, H, still needs its last letter."
+      },
+      {
+        "body": "J",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes forward from I to the next unused letter. Inside each group, the letters go backward."
+      },
+      {
+        "body": "F",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes back two places from H. Inside each group, each step goes back one place, and F has already been used."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0054",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "one-letter-wrong-way",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Each letter in the groups below follows its own rule. Which group comes next?\n\n**BXC, DVF, FTI, ___**",
+    "stimulus": null,
+    "solution": "Read the first letters together, then the second letters, then the third. First: B, D, F, H (forward two). Second: X, V, T, R (back two). Third: C, F, I, L (forward three).",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "HVL",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first and third letters are right, but the second goes the wrong way. It moves back two places each time, from T to R."
+      },
+      {
+        "body": "HRK",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first two letters are right, but the third moves only two places. C, F, I goes forward three each time, so L is next."
+      },
+      {
+        "body": "HSL",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first and third letters are right, but the second moves back only one place. X, V, T goes back two each time, so R is next."
+      },
+      {
+        "body": "HRL",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first letter goes forward two places (F to H), the second goes back two (T to R), and the third goes forward three (I to L)."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0055",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "same-gap-again",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which pair of letters comes next?\n\n**AB, CE, FI, ___**",
+    "stimulus": null,
+    "solution": "Look at two things. Each pair starts with the letter right after the pair before it: B then C, E then F, I then J. The step inside the pair grows: 1, 2, 3 and then 4 places. Four places after J is N.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "JM",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the step inside the pair stays at 3 places. It grows by one each time, so it should be 4."
+      },
+      {
+        "body": "KO",
+        "visual": null,
+        "correct": false,
+        "rationale": "The step of 4 places is right, but the pair starts one letter too late. Each pair starts right after the last letter of the pair before it."
+      },
+      {
+        "body": "JN",
+        "visual": null,
+        "correct": true,
+        "rationale": "The new pair starts right after I, with J. The steps inside the pairs are 1, 2 and 3 places, so the next is 4: J to N."
+      },
+      {
+        "body": "JO",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the step inside the pair jumps from 3 places to 5. It grows by only one each time."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0056",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": "checks-first-gap-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In three of these groups, the step from the first letter to the second and the step from the second letter to the third follow the same rule. Which group does **not** follow that rule?",
+    "stimulus": null,
+    "solution": "Count the steps in each group. CEH, JLO and PRU all go forward two places and then three. UWY goes forward two places and then two.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "CEH",
+        "visual": null,
+        "correct": false,
+        "rationale": "From C to E is two places, and from E to H is three. JLO and PRU have the same steps, so this group fits."
+      },
+      {
+        "body": "JLO",
+        "visual": null,
+        "correct": false,
+        "rationale": "From J to L is two places, and from L to O is three. CEH and PRU have the same steps, so this group fits."
+      },
+      {
+        "body": "PRU",
+        "visual": null,
+        "correct": false,
+        "rationale": "From P to R is two places, and from R to U is three. CEH and JLO have the same steps, so this group fits."
+      },
+      {
+        "body": "UWY",
+        "visual": null,
+        "correct": true,
+        "rationale": "From U to W is two places, but from W to Y is also two. In each of the other groups, the second step is three places."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0057",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "same-shift-for-all",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In a code, **RENT** is written as **SDOS**. Using the same rule, how is **LIFT** written?",
+    "stimulus": null,
+    "solution": "Compare the letters one at a time: R to S is forward one, E to D is back one, N to O is forward one, and T to S is back one. Use the same steps on LIFT: forward, back, forward, back.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "MHGS",
+        "visual": null,
+        "correct": true,
+        "rationale": "The letters take turns moving forward one place and back one place: L to M, I to H, F to G and T to S."
+      },
+      {
+        "body": "MJGU",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves every letter forward one place. In RENT, the second and fourth letters move back: E to D and T to S."
+      },
+      {
+        "body": "KJEU",
+        "visual": null,
+        "correct": false,
+        "rationale": "This starts by moving back instead of forward. In RENT, the first letter moves forward, from R to S."
+      },
+      {
+        "body": "MHGU",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first three letters are right, but the last moves forward. In RENT, the fourth letter moves back, from T to S."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0058",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "reverses-whole-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In a code, **MARKET** is written as **AMKRTE**. Using the same rule, how is **GARDEN** written?",
+    "stimulus": null,
+    "solution": "Split the word into pairs: MA, RK, ET. Each pair is turned around: AM, KR, TE. Do the same with GA, RD, EN to get AG, DR, NE.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "NEDRAG",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the whole word backward. MARKET backward would be TEKRAM, not AMKRTE."
+      },
+      {
+        "body": "AGDREN",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first two pairs are right, but the last pair is left as it was. In MARKET, the last pair also changes, from ET to TE."
+      },
+      {
+        "body": "AGDRNE",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each pair of letters changes places: GA becomes AG, RD becomes DR, and EN becomes NE."
+      },
+      {
+        "body": "DENGAR",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the places of the two halves of the word. For MARKET, that would give KETMAR, not AMKRTE."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0059",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "leaves-out-a-letter",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In a code, each word is written as one number. **CAB** is written as **6**, and **BED** is written as **11**. The rule uses the place of each letter in the alphabet (A = 1, B = 2 and so on). Using the same rule, what number is **HEAD**?",
+    "stimulus": null,
+    "solution": "Find a rule that works for both words. CAB is 3 + 1 + 2 = 6, and BED is 2 + 5 + 4 = 11, so the rule is to add. HEAD is 8 + 5 + 1 + 4 = 18.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "14",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out the D: 8 + 5 + 1 = 14. All four letters must be added."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": true,
+        "rationale": "The rule is to add the places of the letters. H is 8, E is 5, A is 1 and D is 4, and they add up to 18."
+      },
+      {
+        "body": "17",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out the A: 8 + 5 + 4 = 17. A counts as 1, as it does in CAB."
+      },
+      {
+        "body": "19",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts H as the ninth letter. H is the eighth: A, B, C, D, E, F, G, H."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0060",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "skips-the-reversal",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a code, **HOME** is written as **FNPI**. Using the same rule, how is **RUST** written?",
+    "stimulus": null,
+    "solution": "Write HOME backward to get EMOH. Then move each letter forward one place: E to F, M to N, O to P and H to I. That gives FNPI. For RUST, write TSUR and then move each letter forward to get UTVS.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "SVTU",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves each letter forward one place but does not write the word backward. HOME would become IPNF that way."
+      },
+      {
+        "body": "TSUR",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the word backward but does not move the letters. HOME would become EMOH that way."
+      },
+      {
+        "body": "SRTQ",
+        "visual": null,
+        "correct": false,
+        "rationale": "This writes the word backward but moves each letter back one place. HOME would become DLNG that way."
+      },
+      {
+        "body": "UTVS",
+        "visual": null,
+        "correct": true,
+        "rationale": "RUST backward is TSUR. Moving each letter forward one place gives U, T, V, S."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0061",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": "swaps-two-digits",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "In a code, each letter always has the same digit, and different letters have different digits. **LEMON** is written as **73915**, and **MEAL** is written as **9327**. How is **ALONE** written?",
+    "stimulus": null,
+    "solution": "Match each letter with its digit. LEMON gives L = 7, E = 3, M = 9, O = 1 and N = 5. MEAL adds A = 2. Then write the digits for A, L, O, N, E in order.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "27135",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the places of the last two digits. N is 5 and E is 3, so ALONE ends in 53."
+      },
+      {
+        "body": "27153",
+        "visual": null,
+        "correct": true,
+        "rationale": "A is 2, L is 7, O is 1, N is 5 and E is 3. Written in order, they give 27153."
+      },
+      {
+        "body": "72153",
+        "visual": null,
+        "correct": false,
+        "rationale": "This changes the places of the first two digits. A is 2 and L is 7, so ALONE starts with 27."
+      },
+      {
+        "body": "27159",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the digit for M at the end. E is the second letter of LEMON, so its digit is 3."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0062",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "reads-tie-as-order",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Puring is older than Quino. Quino is exactly the same age as Rita. Sonny is younger than Rita. Which statement about these four people **must** be true?",
+    "stimulus": null,
+    "solution": "Write the ages in order, with the tie on one line: Puring, then Quino and Rita together, then Sonny. Quino and Rita share a place, so whatever is true of one person’s age is also true of the other’s.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Rita is older than Quino",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the tie as an order. Quino and Rita are exactly the same age."
+      },
+      {
+        "body": "Sonny is older than Quino",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misses the link through the tie. Sonny is younger than Rita, and Quino is the same age as Rita."
+      },
+      {
+        "body": "Sonny is the youngest of the four",
+        "visual": null,
+        "correct": true,
+        "rationale": "Sonny is younger than Rita, so he is also younger than Quino, who is the same age. Puring is older than those two, so she is older than Sonny."
+      },
+      {
+        "body": "Puring is the same age as Rita",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the tie to a third person. Puring is older than Quino, so she is also older than Rita."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0063",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "later-is-not-next",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A school program has five numbers, performed one after another: a dance, a debate, a drama, a poem and a song. The debate comes at some point before the drama. The dance comes **immediately** after the song. The poem is neither first nor last. Which order, from first to last, follows all of these rules?",
+    "stimulus": null,
+    "solution": "Use one rule at a time to cross out orders. Check that the debate comes before the drama, then that the dance is right after the song, and then that the poem is not at either end. Only one of the orders passes all three checks.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Debate, poem, song, dance, drama",
+        "visual": null,
+        "correct": true,
+        "rationale": "The debate is before the drama, the dance is right after the song, and the poem is second. All three rules are followed."
+      },
+      {
+        "body": "Debate, song, poem, dance, drama",
+        "visual": null,
+        "correct": false,
+        "rationale": "The dance comes later than the song but not immediately after it. The poem is between them."
+      },
+      {
+        "body": "Drama, poem, song, dance, debate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has the debate and the drama the wrong way around. The debate must come before the drama."
+      },
+      {
+        "body": "Debate, drama, song, dance, poem",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misses the rule about the poem. The poem cannot be last."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0064",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "forgets-group-size",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Six volunteers, Gerry, Helen, Ivan, Joyce, Kardo and Luz, are split into two teams of three for a beach cleanup. Gerry and Helen are on different teams. Ivan and Joyce are on the same team. Kardo is on the same team as Gerry. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Start with Gerry and Kardo, who are together. Their team has one place left. Ivan and Joyce need two places, so they cannot fit there and must join Helen. That fills Helen’s team, so Luz takes the last place with Gerry and Kardo.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Luz and Helen are on the same team",
+        "visual": null,
+        "correct": false,
+        "rationale": "This forgets that each team has three members. Helen’s team is already full with Ivan and Joyce."
+      },
+      {
+        "body": "Ivan and Kardo are on the same team",
+        "visual": null,
+        "correct": false,
+        "rationale": "Joyce would have to come too. With Gerry, that team would have four members instead of three."
+      },
+      {
+        "body": "Joyce and Helen are on different teams",
+        "visual": null,
+        "correct": false,
+        "rationale": "Joyce would then be with Gerry, Kardo and Ivan. That team would have four members instead of three."
+      },
+      {
+        "body": "Luz and Gerry are on the same team",
+        "visual": null,
+        "correct": true,
+        "rationale": "Ivan and Joyce need two places, so they join Helen. The last place on the team of Gerry and Kardo goes to Luz."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0065",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "adds-nothing-new",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Four boats, Amihan, Bituin, Dagat and Ligaya, arrived at a pier one at a time. Amihan arrived before Bituin. Bituin arrived before Ligaya. Dagat arrived before Ligaya. Which added fact is enough to give the **complete** order of arrival?",
+    "stimulus": null,
+    "solution": "The facts already give Amihan, Bituin, Ligaya in that order. Dagat came before Ligaya, but it could have been first, second or third. The added fact must leave only one of those three places for Dagat.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Amihan arrived before Dagat",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rules out only first place for Dagat. It could still have come second, before Bituin, or third, after Bituin."
+      },
+      {
+        "body": "Bituin arrived before Dagat",
+        "visual": null,
+        "correct": true,
+        "rationale": "Dagat then came after Bituin and before Ligaya. The only possible order is Amihan, Bituin, Dagat, Ligaya."
+      },
+      {
+        "body": "Dagat arrived before Bituin",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rules out only third place for Dagat. It could still have come first, before Amihan, or second, after Amihan."
+      },
+      {
+        "body": "Amihan arrived before Ligaya",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds nothing new, because Amihan came before Bituin and Bituin came before Ligaya. Dagat could still have been first, second or third."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0066",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": "uses-reader-view",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Six people sit at a long table, three on the north side and three on the south side. Each person faces the person directly opposite on the other side. Enzo sits immediately to Flor’s right. Cesar sits directly opposite Flor. Aldo sits immediately to Cesar’s left. Betty and Delia take the last two seats. Left and right are from each person’s own point of view. Who sits directly opposite Betty?",
+    "stimulus": null,
+    "solution": "Put Flor on the north side, facing south. Her right hand is then on the west, so Enzo is just west of her. Cesar is opposite Flor and faces north. His left hand is also on the west, so Aldo is just west of him, directly opposite Enzo. The two seats left, at the east end, are opposite each other. Starting with Flor on the south side gives the same pairs.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Enzo",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the reader’s left and right for everyone, which puts Enzo and Aldo at different ends. From their own points of view, Enzo and Aldo are opposite each other."
+      },
+      {
+        "body": "Aldo",
+        "visual": null,
+        "correct": false,
+        "rationale": "This puts Aldo on the wrong side of Cesar. Cesar’s left is at the same end as Flor’s right, so Aldo is opposite Enzo."
+      },
+      {
+        "body": "Delia",
+        "visual": null,
+        "correct": true,
+        "rationale": "People who face each other have left and right on opposite sides. So Flor’s right and Cesar’s left are the same end of the table, and Enzo is opposite Aldo. The last two seats, for Betty and Delia, are opposite each other."
+      },
+      {
+        "body": "Flor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misses the second clue about the seats. Cesar sits directly opposite Flor, so Betty cannot."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0067",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "follows-the-edge",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-opposite-corners",
+    "solution": "Follow the dot and the bars separately. The dot goes back and forth between two opposite corners, top left and bottom right. The bars go up by one: 1, 2, 3, 4.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Dot at bottom right, 4 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 4
+        },
+        "correct": true,
+        "rationale": "The dot jumps between top left and bottom right, so it goes back to bottom right. The bars go 1, 2, 3, so 4 is next."
+      },
+      {
+        "body": "Dot at top right, 4 bars",
+        "visual": {
+          "dot": "top-right",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "Four bars is right, but this moves the dot along the edge to the next corner. In this series, it jumps to the opposite corner each time."
+      },
+      {
+        "body": "Dot at top left, 4 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "Four bars is right, but the dot did not move. It changes corners in every figure."
+      },
+      {
+        "body": "Dot at bottom right, 2 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but this repeats the second figure. The bars keep going up by one, so 4 is next."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0068",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "wrong-direction",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-up-and-down",
+    "solution": "Follow the dot and the bars separately. The dot moves counterclockwise, one corner at a time, and is starting its second trip around. The bars go up to 3 and come back down to 1, one at a time, so they now go up again.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Dot at bottom right, 2 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but the dot moved clockwise. In every earlier step, it moves counterclockwise."
+      },
+      {
+        "body": "Dot at top left, 2 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 2
+        },
+        "correct": true,
+        "rationale": "The dot moves counterclockwise, from top right to top left. The bars go 1, 2, 3, 2, 1 and then up again to 2."
+      },
+      {
+        "body": "Dot at top left, 3 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 3
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but the bars skipped a step. They change by one each time, so 2 comes after 1."
+      },
+      {
+        "body": "Dot at bottom left, 3 bars",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 3
+        },
+        "correct": false,
+        "rationale": "This is one figure too far ahead. The dot must stop at top left with 2 bars before it reaches bottom left with 3."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0069",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "mixes-two-counts",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars-two-counts",
+    "solution": "Split the series in two. When the dot is at top left, the bars go 1, 2, 3. When it is at top right, the bars go 4, 3 and then 2. The next figure has the dot at top right, so it needs 2 bars.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Dot at top right, 4 bars",
+        "visual": {
+          "dot": "top-right",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but this adds one to the 3 bars just before it. The figures with the dot at top right go down: 4, 3, 2."
+      },
+      {
+        "body": "Dot at top left, 4 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "This continues only the figures with the dot at top left. The dot changes sides each time, so it must now be at top right."
+      },
+      {
+        "body": "Dot at top left, 2 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but the dot did not move. It changes sides in every figure."
+      },
+      {
+        "body": "Dot at top right, 2 bars",
+        "visual": {
+          "dot": "top-right",
+          "bars": 2
+        },
+        "correct": true,
+        "rationale": "The dot goes back to top right. The figures with the dot there have 4 bars and then 3, so the next one has 2."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0070",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "copies-the-example",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The second figure is made by changing the first figure. If the third figure is changed in the same way, which figure is the result?",
+    "stimulus": "dot-and-bars-same-change",
+    "solution": "Find what changed from the first figure to the second. The dot moved to the opposite corner, and the bars went down by 2. Do the same to the third figure: the opposite corner from bottom left is top right, and 4 − 2 = 2 bars.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Dot at top right, 2 bars",
+        "visual": {
+          "dot": "top-right",
+          "bars": 2
+        },
+        "correct": true,
+        "rationale": "The dot moves to the opposite corner, from bottom left to top right. Two bars are taken away, so 4 becomes 2."
+      },
+      {
+        "body": "Dot at top right, 1 bar",
+        "visual": {
+          "dot": "top-right",
+          "bars": 1
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but this copies the bar from the second figure. The change is to take away 2 bars, and 4 − 2 = 2."
+      },
+      {
+        "body": "Dot at bottom right, 2 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but this copies the corner from the second figure. The third figure starts at bottom left, so its opposite corner is top right."
+      },
+      {
+        "body": "Dot at top left, 2 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 2
+        },
+        "correct": false,
+        "rationale": "Two bars is right, but the dot only moved straight up. In the first change, it went to the opposite corner."
+      }
+    ]
   }
 ]

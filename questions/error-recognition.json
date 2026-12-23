@@ -2740,7 +2740,7 @@
     "stimulus": null,
     "solution": "In a question, the helping verb comes before the subject. The subject here is “the two branches,” which is plural, so the question should begin with “Do.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "Does",
@@ -2779,7 +2779,7 @@
     "stimulus": null,
     "solution": "The phrase “along with their nephew” is set off by commas and is not part of the subject. The subject is “the two fishermen,” so the verb must be plural: “the two fishermen … sell.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "Whenever",
@@ -2818,7 +2818,7 @@
     "stimulus": null,
     "solution": "“News” ends in “s,” but it takes a singular verb. The words “about the two missing hikers” only describe the news. The correct form is “the news … is good.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "have",
@@ -2857,7 +2857,7 @@
     "stimulus": null,
     "solution": "“More than one” has a plural idea, but when a singular noun such as “guest” follows it, standard English uses a singular verb: “More than one guest has asked.” The other bold parts are also correct.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "has",
@@ -2896,7 +2896,7 @@
     "stimulus": null,
     "solution": "After “were,” the passive needs the past participle. The forms are “write, wrote, written,” so the correct phrase is “were all written by hand.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "for",
@@ -2931,17 +2931,17 @@
     "trap": "wish-about-now",
     "difficulty": 3,
     "language": "en",
-    "stem": "The cook **has** only one small stove, and **on** busy days she often **wishes** that she **has** a bigger one. Which bold part has an error?",
+    "stem": "The cook has only **one** small stove, and **on** busy days she often **wishes** that she **has** a bigger one. Which bold part has an error?",
     "stimulus": null,
     "solution": "After “wish,” the past form shows that something is not true now. The cook does not have a bigger stove, so the sentence should say “she wishes that she had a bigger one.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
-        "body": "has",
+        "body": "one",
         "visual": null,
         "correct": false,
-        "rationale": "This part states a present fact, so “has” is correct."
+        "rationale": "“Stove” is singular, so “one” is correct before it."
       },
       {
         "body": "on",
@@ -2974,7 +2974,7 @@
     "stimulus": null,
     "solution": "In “look forward to,” the word “to” is a preposition, so a noun or an “-ing” form follows it: “looking forward to meeting the author.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "are",
@@ -3013,7 +3013,7 @@
     "stimulus": null,
     "solution": "When “make” means “force” and is active, the verb after its object has no “to”: “made the visitors leave.” The passive is different: “were made to wait” does need “to.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "The boys were made to wait outside.",
@@ -3052,7 +3052,7 @@
     "stimulus": null,
     "solution": "The pronoun is the subject of “had returned”: she had returned the child. A subject needs “who,” so the correct phrase is “the woman who had returned the lost child.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "thanked",
@@ -3091,7 +3091,7 @@
     "stimulus": null,
     "solution": "“That” already stands for “the song” as the object of “sang.” Adding “it” names the same object twice. The correct phrase is “the song that the choir sang at the wedding.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "that",
@@ -3130,19 +3130,19 @@
     "stimulus": null,
     "solution": "A pronoun should point clearly to one person or group. In “Carla told Grace that her bus had already left,” “her” could mean Carla’s bus or Grace’s bus. Naming the owner of the bus would make it clear.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "Ramon told his sisters that he had found a job.",
         "visual": null,
         "correct": false,
-        "rationale": "“He” can only be Ramon, because the other people named are his sisters."
+        "rationale": "Ramon and his sisters are the only people named, so “he” points to Ramon."
       },
       {
         "body": "The twins told their father that he looked tired.",
         "visual": null,
         "correct": false,
-        "rationale": "“He” can only be the father, because the twins would be “they.”"
+        "rationale": "“He” points to the father, because the twins would be “they.”"
       },
       {
         "body": "Mrs. Santos told her sons that they could go out.",
@@ -3169,7 +3169,7 @@
     "stimulus": null,
     "solution": "“Me” is an object of “chose,” and “we” is the subject of the last “had.” Test each one alone: “The coach chose me” and “we had.” Both are correct, and so is “had not trained.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "me",
@@ -3208,7 +3208,7 @@
     "stimulus": null,
     "solution": "The form “the shorter” compares two things. Four routes are compared here, so the sentence needs the “-est” form: “the shortest.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "Of",
@@ -3247,7 +3247,7 @@
     "stimulus": null,
     "solution": "When “enough” describes an adjective, it comes after the adjective. The correct order is “not long enough to reach the roof.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "strong",
@@ -3286,7 +3286,7 @@
     "stimulus": null,
     "solution": "“Lately” means “recently.” The adverb that means “after the expected time” is “late,” without “-ly”: “The ferry left the pier two hours late.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "left",
@@ -3325,7 +3325,7 @@
     "stimulus": null,
     "solution": "In standard English, “capable” is followed by “of” and an “-ing” form: “capable of lifting.” The pattern with “to” belongs to “able”: “able to lift.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "is",
@@ -3364,7 +3364,7 @@
     "stimulus": null,
     "solution": "“Listen” needs “to” before the thing that is heard. The correct phrase is “listened to the radio.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "listened",
@@ -3403,7 +3403,7 @@
     "stimulus": null,
     "solution": "When “between” gives two limits, “and” joins them: “between three and five days.” “To” would be correct only without “between”: “three to five days.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "usually",
@@ -3442,7 +3442,7 @@
     "stimulus": null,
     "solution": "The list tells what Mr. Ramos was told to do. The first two parts are “to eat” and “to walk,” so the third should be “to sleep.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "less",
@@ -3481,7 +3481,7 @@
     "stimulus": null,
     "solution": "“Whether … or” joins two choices here, and the choices should have the same form: “whether to repair the old well or to dig a new one.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "have",
@@ -3520,7 +3520,7 @@
     "stimulus": null,
     "solution": "The last part of a pair should match the first. “Watering” and “to feed” do not match, so the sentence should say “watering his plants and feeding the chickens.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "The shop repairs phones, sells cases and buys old laptops.",
@@ -3559,7 +3559,7 @@
     "stimulus": null,
     "solution": "The three parts do the same job and have the same form: each is a prepositional phrase that tells where visitors may sleep. The prepositions differ because the places differ. The parts do not need to begin with the same preposition.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "in tents",
@@ -3598,7 +3598,7 @@
     "stimulus": null,
     "solution": "“Loaf” changes its spelling in the plural: one loaf, forty loaves.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "sold",
@@ -3637,7 +3637,7 @@
     "stimulus": null,
     "solution": "Only one mountain can be the highest in the country, so the phrase needs “the”: “the highest mountain in the Philippines.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "is",
@@ -3676,7 +3676,7 @@
     "stimulus": null,
     "solution": "“Every” looks at the members of a group one at a time, so a singular noun follows it here: “every passenger.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "leaves",
@@ -3713,9 +3713,9 @@
     "language": "en",
     "stem": "The nurse **whose** mother **is** ill **has asked** for two **week’s** leave. Which bold part has an error?",
     "stimulus": null,
-    "solution": "The leave lasts two weeks, so the noun is plural. A plural that ends in “s” takes only an apostrophe after the “s”: “two weeks’ leave.” “One week’s leave” would be correct for a single week.",
+    "solution": "The leave lasts two weeks, so the noun must be plural, but “week’s” is singular. To make a plural that ends in “s” possessive, add only an apostrophe: “two weeks’ leave.” “One week’s leave” would be correct for a single week.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "whose",
@@ -3739,7 +3739,7 @@
         "body": "week’s",
         "visual": null,
         "correct": true,
-        "rationale": "“Two” calls for the plural, so the apostrophe must come after the “s”: “weeks’.”"
+        "rationale": "“Two” calls for the plural “weeks,” but “week’s” is singular. The usual form is “two weeks’ leave.”"
       }
     ]
   },
@@ -3754,7 +3754,7 @@
     "stimulus": null,
     "solution": "“Passed” is a verb form, as in “The parade passed the chapel.” This sentence already has the verb “moved,” so it needs the preposition “past”: “moved slowly past the chapel.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "turned",
@@ -3793,7 +3793,7 @@
     "stimulus": null,
     "solution": "“Although” already shows the contrast between the two parts. Adding “but” marks it twice. Remove “but”: “Although the food stall was tiny, it served more than a hundred customers a day.”",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "was",
@@ -3832,7 +3832,7 @@
     "stimulus": null,
     "solution": "The person who gives something for a time lends it. The person who receives it borrows it. The librarian gave the coat, so “lent me hers” is correct.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "had",
@@ -3871,7 +3871,7 @@
     "stimulus": null,
     "solution": "“Principal” can mean the head of a school. “Principle” means a rule or belief that guides a person’s actions. Each word is used with its correct meaning, and “respected” is a correct past form.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
       {
         "body": "principal",

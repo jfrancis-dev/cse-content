@@ -1558,5 +1558,2345 @@
     "rationale": "She recalls and spreads out her effort, but she may be practicing mistakes."
    }
   ]
- }
+ },
+ {
+  "slug": "reading-comprehension-0041",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "request-taken-as-approval",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "According to the memo, when can an employee be sure of having the van?",
+  "stimulus": "reading-office-van",
+  "solution": "The second paragraph says that a trip is approved only when Ms. Abad’s reply says so.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "When the request is sent two working days early",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the deadline for asking. The memo says that sending a request does not reserve the van."
+   },
+   {
+    "body": "When the driver agrees to the time of the trip",
+    "visual": null,
+    "correct": false,
+    "rationale": "Requests will no longer be made to the driver, so the driver’s agreement does not settle the matter."
+   },
+   {
+    "body": "When Ms. Abad replies that the trip is approved",
+    "visual": null,
+    "correct": true,
+    "rationale": "The memo says that a trip is approved only when her reply says so."
+   },
+   {
+    "body": "When one working day passes without a refusal",
+    "visual": null,
+    "correct": false,
+    "rationale": "Ms. Abad will reply within that time, but only a reply that approves the trip counts."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0042",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "general-rule-over-exception",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Four trips are requested on time for the same hours next Tuesday. Under the new rules, which one should get the van?",
+  "stimulus": "reading-office-van",
+  "solution": "For trips at the same hours, the one with the most passengers normally gets the van. The exception is a delivery of medicines to the field clinics, which always comes first.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Two employees taking medicines to a field clinic",
+    "visual": null,
+    "correct": true,
+    "rationale": "The memo says that such a delivery always comes first, whatever the number of passengers."
+   },
+   {
+    "body": "Nine employees attending a seminar in the capital",
+    "visual": null,
+    "correct": false,
+    "rationale": "This group is the largest, but the size of a group matters only when no medicines are to be delivered."
+   },
+   {
+    "body": "Five employees inspecting a new field clinic",
+    "visual": null,
+    "correct": false,
+    "rationale": "They are going to a clinic, but they are not delivering medicines. A larger group has also asked for the van."
+   },
+   {
+    "body": "One employee bringing a report that is due that day",
+    "visual": null,
+    "correct": false,
+    "rationale": "The memo gives no priority to reports or deadlines, and this trip has the fewest passengers."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0043",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "fact-read-as-accusation",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Why does the memo mention the 22 trips with only one passenger?",
+  "stimulus": "reading-office-van",
+  "solution": "The fourth paragraph sets these trips beside the groups that had to pay for their own rides, and then says that the new rules should put the seats to better use.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To prove that some employees used the van for family trips",
+    "visual": null,
+    "correct": false,
+    "rationale": "The memo says how many passengers there were. It does not say that any of the trips were personal."
+   },
+   {
+    "body": "To show that the office needs a van with more seats",
+    "visual": null,
+    "correct": false,
+    "rationale": "Trips with one passenger left most of the fourteen seats empty, so they do not show a need for more."
+   },
+   {
+    "body": "To explain why the driver will be given fewer trips",
+    "visual": null,
+    "correct": false,
+    "rationale": "The memo does not say that the driver will have fewer trips."
+   },
+   {
+    "body": "To show that the van could have been put to better use",
+    "visual": null,
+    "correct": true,
+    "rationale": "The same paragraph ends with the hope that the new rules will put the seats “to better use.”"
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0044",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "new-rule-read-as-old",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What can be inferred about the way the van was used **before** 1 August?",
+  "stimulus": "reading-office-van",
+  "solution": "The memo says that requests will “no longer” be made directly to the driver. This means that employees had been doing so.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The largest group was always given the van.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is one of the new rules. Earlier, groups of six or seven had to pay for rides while the van carried one person."
+   },
+   {
+    "body": "Employees asked the driver for a ride themselves.",
+    "visual": null,
+    "correct": true,
+    "rationale": "“No longer” shows that requests used to go directly to the driver."
+   },
+   {
+    "body": "Ms. Abad approved each trip by email.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Her part in scheduling the trips starts on 1 August."
+   },
+   {
+    "body": "Family members were allowed to join official trips.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The memo states a rule about family members, but it does not say what was allowed earlier."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0045",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "event-from-a-later-scene",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Why does Ramil most likely begin to keep his lights off in the evening?",
+  "stimulus": "reading-cup-of-salt",
+  "solution": "He has just complained about Aling Puring’s many visits. Dark rooms and soft steps would make it seem that no one is home.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "He is too sick to get up and turn them on.",
+    "visual": null,
+    "correct": false,
+    "rationale": "His fever comes later in the story."
+   },
+   {
+    "body": "He wants to spend less money on electricity.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The story says nothing about his bills, and saving electricity would not explain why he walks softly."
+   },
+   {
+    "body": "He does not want to wake Aling Puring at night.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He is bothered by her visits, not worried about her sleep."
+   },
+   {
+    "body": "He wants Aling Puring to think that he is out.",
+    "visual": null,
+    "correct": true,
+    "rationale": "He has counted her knocks and complained about them, and he also begins to walk softly so that he will not be heard."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0046",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "surface-explanation",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What does Ramil most likely realize when he sees the shelf in Aling Puring’s kitchen?",
+  "stimulus": "reading-cup-of-salt",
+  "solution": "She had plenty of the very things she kept asking for: salt, vinegar and matches. She had not needed to borrow them.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "She had not really needed the things that she asked for.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The shelf holds large amounts of exactly what she had come to borrow."
+   },
+   {
+    "body": "She had saved the things that he gave her.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She asked for things by the cup and once for a single match. The shelf holds full jars, bottles and a large box."
+   },
+   {
+    "body": "She had bought the things to pay him back.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She does not offer them to him or speak of paying him back. He sees them only because he puts the pot away."
+   },
+   {
+    "body": "She had gone to the market only while he was sick.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Nothing in the story shows when she bought them, and the time would not explain why he closes the cabinet so quietly."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0047",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "detail-read-as-mistake",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Why does the author point out that Aling Puring came in with “**no cup at all**”?",
+  "stimulus": "reading-cup-of-salt",
+  "solution": "On every earlier visit, she held out an empty cup to ask for something. This time she brings soup to a sick man. The missing cup marks the change.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To show that she had forgotten what she came for",
+    "visual": null,
+    "correct": false,
+    "rationale": "She had the landlord open the door and brought soup, so she knew why she was there."
+   },
+   {
+    "body": "To show that she had grown tired of his excuses",
+    "visual": null,
+    "correct": false,
+    "rationale": "Ramil never gives her an excuse in the story, and she comes to help him."
+   },
+   {
+    "body": "To show that this time she came to give, not to ask",
+    "visual": null,
+    "correct": true,
+    "rationale": "The cup stood for her requests. Now she carries a pot of soup for Ramil instead."
+   },
+   {
+    "body": "To show that she expected him to serve the soup",
+    "visual": null,
+    "correct": false,
+    "rationale": "Ramil has a fever and cannot get up. She brings the soup for him."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0048",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "literal-reading-of-a-gesture",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "What does the last sentence of the story suggest about Ramil?",
+  "stimulus": "reading-cup-of-salt",
+  "solution": "He has salt of his own, as the sentence shows, so he does not need to borrow any. He now uses an empty cup as she did, as a friendly reason to visit.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "He wants her to admit that she had been fooling him.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He closed the cabinet quietly and did not question her. Nothing shows that he wants her to explain."
+   },
+   {
+    "body": "He wants to visit her in the same way that she visited him.",
+    "visual": null,
+    "correct": true,
+    "rationale": "He carries an empty cup although he has salt, just as she did when her own shelf was full."
+   },
+   {
+    "body": "He wants to get back the salt that she borrowed from him.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He sees salt on his own shelf before he goes, and the story does not show him counting what he is owed."
+   },
+   {
+    "body": "He wants to cook a meal to thank her for the soup.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He carries only an empty cup, and the story does not mention any plan to cook."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0049",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "one-episode-as-main-idea",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which statement best expresses the main idea of the passage?",
+  "stimulus": "reading-maria-orosa",
+  "solution": "The canneries, the flour, the clay oven and the wartime foods all show Orosa using what she knew about food to help people, mostly with materials close at hand.",
+  "source": null,
+  "status": "draft",
+  "options": [
+   {
+    "body": "Orosa learned the most important part of her work in Alaska.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Her summer work there is one detail in the first paragraph. The passage does not call it the most important part."
+   },
+   {
+    "body": "Orosa used food science to meet the needs of ordinary people.",
+    "visual": null,
+    "correct": true,
+    "rationale": "This covers the whole passage: local flour, the clay oven, the teachers and the food for prisoners."
+   },
+   {
+    "body": "Orosa gave up a career abroad because she missed her family.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not give this reason, and her job offer is only one detail."
+   },
+   {
+    "body": "Orosa became a scientist in order to help prisoners of war.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She had been a scientist for many years before the war, and the prisoners appear only in the third paragraph."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0050",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "right-person-wrong-place",
+  "difficulty": 1,
+  "language": "en",
+  "stem": "According to the passage, where did Orosa learn how food is preserved on a large scale?",
+  "stimulus": "reading-maria-orosa",
+  "solution": "The first paragraph says that she learned this in the summers, while working in the fish canneries of Alaska.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "In the classrooms of a university",
+    "visual": null,
+    "correct": false,
+    "rationale": "She earned degrees in chemistry and pharmaceutical science there. The passage links large-scale preserving to her summer work."
+   },
+   {
+    "body": "In a state government laboratory",
+    "visual": null,
+    "correct": false,
+    "rationale": "The state government offered her a job, but she turned it down."
+   },
+   {
+    "body": "In a service that taught families",
+    "visual": null,
+    "correct": false,
+    "rationale": "She founded this service later, after she had come home."
+   },
+   {
+    "body": "In the fish canneries of Alaska",
+    "visual": null,
+    "correct": true,
+    "rationale": "The passage says that she worked there in the summers and learned large-scale preserving."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0051",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "reason-not-in-the-text",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What do Orosa’s choice in 1922 and her choice to stay in Manila have in common?",
+  "stimulus": "reading-maria-orosa",
+  "solution": "In 1922, she turned down a job in the United States and came home. In the war, she gave up the chance to leave the city with her family and stayed with her work.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "She followed the wishes of her family rather than her own.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Her family’s wishes are not mentioned in 1922, and in the war she refused to go with her family."
+   },
+   {
+    "body": "She obeyed an order from the government that employed her.",
+    "visual": null,
+    "correct": false,
+    "rationale": "No order is mentioned in either case. The passage presents both as her own decisions."
+   },
+   {
+    "body": "She could have been elsewhere but chose work in the Philippines.",
+    "visual": null,
+    "correct": true,
+    "rationale": "She let go of a job abroad in the first case and a chance to leave the city in the second."
+   },
+   {
+    "body": "She chose to work alone rather than as part of a group.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She stayed in Manila partly for the women who worked with her."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0052",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "praise-read-as-criticism",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What does the writer suggest by saying that being ordinary may be “the best praise” for Orosa’s inventions?",
+  "stimulus": "reading-maria-orosa",
+  "solution": "The writer adds that the clay oven was meant to be used, not admired. Something that serves people in daily life can come to seem ordinary, and that was its purpose.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "They did their job by being useful in everyday life.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The next sentences say that the oven was made to be used, not to be admired."
+   },
+   {
+    "body": "They were simple ideas that anyone could have had.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer is praising the inventions, and the passage describes the training behind her work."
+   },
+   {
+    "body": "They have been replaced by better inventions.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not mention any replacements."
+   },
+   {
+    "body": "They deserve to be displayed and admired more.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer says that the oven was never meant to be admired."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0053",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "earlier-step-as-later-step",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "According to the passage, what happens right **after** the hull breaks?",
+  "stimulus": "reading-popcorn",
+  "solution": "The second paragraph gives the order: the water turns to steam, pressure builds, the starch softens, the hull breaks, and then the steam expands and the starch swells.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The starch becomes hot and soft.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This happens while the pressure is building, before the hull breaks."
+   },
+   {
+    "body": "The water begins to turn to steam.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This happens as the kernel heats up, before the hull breaks."
+   },
+   {
+    "body": "The pressure inside begins to build.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Pressure builds while the hull still holds the steam in. It is what comes before the break."
+   },
+   {
+    "body": "The steam expands and the starch swells.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The passage says that this happens “at once” after the hull breaks."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0054",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "most-common-meaning",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "In the third paragraph, what does “**sound**” mean?",
+  "stimulus": "reading-popcorn",
+  "solution": "The paragraph compares two kernels that fail. One has a hull with a crack or a weak spot. The other fails “for a different reason,” so its hull may have no such damage.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "not damaged",
+    "visual": null,
+    "correct": true,
+    "rationale": "The dried kernel fails for a reason other than a crack or a weak spot, so its hull may be in good condition."
+   },
+   {
+    "body": "very noisy",
+    "visual": null,
+    "correct": false,
+    "rationale": "This uses the common meaning of “sound.” The paragraph is about whether the hull can hold steam, not about noise."
+   },
+   {
+    "body": "too thick",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage never says that a thick hull causes a kernel to fail."
+   },
+   {
+    "body": "fully dry",
+    "visual": null,
+    "correct": false,
+    "rationale": "The word “but” sets something good about the hull against the lack of water. A dry hull would not make that contrast."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0055",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "right-cure-wrong-problem",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Some old kernels have dried out and no longer pop. A cook puts them in a jar with a spoonful of water, closes it, and waits a few days. Based on the passage, why might this help?",
+  "stimulus": "reading-popcorn",
+  "solution": "Kernels that have dried out fail because they have too little water to make steam. If they take in some of the water, they may have enough again.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The water may close the cracks that let the steam escape.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Leaking hulls are a different problem, and the passage does not say that water can repair them."
+   },
+   {
+    "body": "The kernels may take in the water that they need to make steam.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The passage says that a dried-out kernel has too little water to make the steam."
+   },
+   {
+    "body": "The water may make the starch soft before the kernels are heated.",
+    "visual": null,
+    "correct": false,
+    "rationale": "In the passage, the starch becomes soft through heat, and dried-out kernels fail because they lack steam."
+   },
+   {
+    "body": "The kernels may become as moist as they were when freshly harvested.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that freshly harvested kernels have too much water and make small, chewy puffs."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0056",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "true-but-too-narrow",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which statement best gives the main idea of the whole passage?",
+  "stimulus": "reading-popcorn",
+  "solution": "The second paragraph explains how trapped steam makes a kernel pop. The third and fourth show what goes wrong when the hull leaks or when there is too little or too much water.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Popcorn that is stored in a closed jar will pop better than fresh corn.",
+    "visual": null,
+    "correct": false,
+    "rationale": "A closed jar is advice from one paragraph, and the passage does not compare the two in this way."
+   },
+   {
+    "body": "Popcorn turns crisp because its foam cools after the hull breaks.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is one step in the second paragraph. It leaves out why some kernels fail."
+   },
+   {
+    "body": "A kernel pops well if its hull holds in the right amount of water.",
+    "visual": null,
+    "correct": true,
+    "rationale": "This covers how popping works and all the reasons given for poor results."
+   },
+   {
+    "body": "Kernels that stay in the pot have been heated for too short a time.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage explains these kernels by leaks and lack of water, not by the length of cooking."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0057",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "claim-pushed-too-far",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What is the writer’s main claim?",
+  "stimulus": "reading-street-crossing",
+  "solution": "The fourth paragraph states it directly: “What we need is a crossing at street level.” The other paragraphs explain why the footbridge is not enough.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The footbridge should be removed because it is unsafe.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer says that the footbridge can stay and calls it strong."
+   },
+   {
+    "body": "The fine for running across the road should be higher.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer says that people still run across in spite of the fine, and does not ask for a higher one."
+   },
+   {
+    "body": "The market should be moved away from the busy highway.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer never suggests moving the market."
+   },
+   {
+    "body": "The highway needs a street-level crossing with a stoplight.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer proposes this in the fourth paragraph, and the rest of the column supports it."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0058",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "silence-misread",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The writer says that the mother said nothing and then adds, “**She did not need to.**” What does this mean?",
+  "stimulus": "reading-street-crossing",
+  "solution": "She had stopped four times on the steps. After seeing how quickly the boy crossed, she looked at the writer. The look made her point without words.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "It was already clear how she felt about the footbridge.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Her four stops and her look, right after she saw the boy cross, told the writer what she thought."
+   },
+   {
+    "body": "It was not her duty to correct the boy on the road.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer uses the moment to show how hard the footbridge is. Correcting the boy is never mentioned."
+   },
+   {
+    "body": "She had already told the writer that she was tired.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not report her saying this. The point is that she was understood without words."
+   },
+   {
+    "body": "She was not in a hurry to get home with the fish.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says nothing about her being in a hurry or not."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0059",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "concession-read-as-denial",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "How does the writer deal with the complaint that drivers are expected to make?",
+  "stimulus": "reading-street-crossing",
+  "solution": "The writer says that the drivers “will be right” that trips will take longer. The writer then gives the delay, about thirty seconds, and compares it with fifty-four steps.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "By denying that the new light would make trips longer",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer says that the drivers will be right about this."
+   },
+   {
+    "body": "By showing that drivers would save time in other ways",
+    "visual": null,
+    "correct": false,
+    "rationale": "The column mentions only the time that drivers would lose."
+   },
+   {
+    "body": "By accepting it and then showing that the delay is small",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer agrees that trips will take longer, then sets thirty seconds against fifty-four steps."
+   },
+   {
+    "body": "By saying that most drivers would not mind the wait",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer expects the drivers to complain."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0060",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "missing-the-irony",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "Why does the writer say that the footbridge can stay “for those who enjoy the view”?",
+  "stimulus": "reading-street-crossing",
+  "solution": "The writer has shown that few people use the footbridge to cross. Naming the view as the reason to keep it is a gentle joke about how little it does as a crossing.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To praise the officials who had it built",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer finds fault with the idea behind the footbridge and does not praise the officials."
+   },
+   {
+    "body": "To hint that it is of little use as a crossing",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer names the view, not safety or crossing, as the reason to keep it. The next sentence says that people refuse to use it."
+   },
+   {
+    "body": "To suggest that more people will soon use it",
+    "visual": null,
+    "correct": false,
+    "rationale": "The next sentence speaks of a path that people refuse to use."
+   },
+   {
+    "body": "To advise people to rest there on their way",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer’s point is that the climb itself is a problem. The column does not advise anyone to rest there."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0061",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "method-detail-without-its-reason",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Why did it matter to Lorna’s test that neither group of beds got more sun?",
+  "stimulus": "reading-rice-straw",
+  "solution": "Sun could also dry the soil or change how the plants grow. If one group had more sun, she could not tell whether the straw or the sun had made the difference.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Every plant could then get as much sun as possible.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She made the sun equal for the two groups. The passage does not say that she tried to increase it."
+   },
+   {
+    "body": "Any difference could then be linked to the straw.",
+    "visual": null,
+    "correct": true,
+    "rationale": "With the same planting day, seedlings and sun, the straw is the main difference between the two groups."
+   },
+   {
+    "body": "The straw could then stay dry and free of slugs.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She placed the beds this way to share the sun equally, not to dry the straw. In fact, it was damp and had slugs."
+   },
+   {
+    "body": "All the beds could then be watered on the same days.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She watered each bed only when its soil felt dry, and the two groups needed water on different numbers of days."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0062",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "difference-taken-as-similarity",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Which result was nearly the same in the covered beds and the bare beds?",
+  "stimulus": "reading-rice-straw",
+  "solution": "The fourth paragraph says that the harvest was almost equal: 31 kilos and 30 kilos.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The number of days with watering",
+    "visual": null,
+    "correct": false,
+    "rationale": "The bare beds needed water on 28 days, and the covered beds on only 15."
+   },
+   {
+    "body": "The time spent on weeding",
+    "visual": null,
+    "correct": false,
+    "rationale": "It was about twenty minutes a week in the covered beds and more than an hour in the bare ones."
+   },
+   {
+    "body": "The share of plants with holes",
+    "visual": null,
+    "correct": false,
+    "rationale": "It was nearly a fifth in the covered beds, but only a few plants in the bare beds."
+   },
+   {
+    "body": "The weight of the harvest",
+    "visual": null,
+    "correct": true,
+    "rationale": "The covered beds gave 31 kilos, and the bare beds gave 30."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0063",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "figurative-language-taken-literally",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Lorna says that she can tell which beds “**let me sit down**.” What does she mean?",
+  "stimulus": "reading-rice-straw",
+  "solution": "The covered beds needed water on fewer days and took less time to weed, so they left her more time to rest.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The covered beds give her less work to do.",
+    "visual": null,
+    "correct": true,
+    "rationale": "They needed less watering and weeding, so she could rest more."
+   },
+   {
+    "body": "The covered beds give her more pechay to sell.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She says that she cannot tell which beds grow more, and the harvests were almost equal."
+   },
+   {
+    "body": "The bare beds have more space for a chair.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She is speaking about rest from work. The passage says nothing about space for a chair."
+   },
+   {
+    "body": "The bare beds can be left alone for longer.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The bare beds needed water on almost every day of the test."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0064",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "plan-taken-as-result",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Which conclusion is best supported by Lorna’s test?",
+  "stimulus": "reading-rice-straw",
+  "solution": "The covered beds needed less watering and weeding, but more of their plants were damaged where slugs hid. The harvests were almost equal.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Straw can save water and weeding time, and it also makes harvests larger.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The harvests were almost equal, and Lorna says that she cannot tell which beds grow more."
+   },
+   {
+    "body": "Straw can bring in so many slugs that a farmer is better off without it.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The covered beds had more damage, but their harvest was not smaller. Lorna is using straw again."
+   },
+   {
+    "body": "Straw can save water and weeding time, but it can also attract slugs.",
+    "visual": null,
+    "correct": true,
+    "rationale": "All three points come from the results in the third paragraph."
+   },
+   {
+    "body": "Straw can keep the soil damp without slugs if it is spread in a thin layer.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She is only now trying a thinner layer. The passage gives no result for it, and she still looks for slugs."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0065",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "number-order-as-location",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "In some places in Japan, number 3 may stand right beside number 17. According to the passage, what would explain this?",
+  "stimulus": "reading-block-address",
+  "solution": "The passage says that in some places, the buildings on a block were numbered in the order in which they were built. A higher number then means a later building, not a farther one.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Number 17 faces a different street.",
+    "visual": null,
+    "correct": false,
+    "rationale": "In this system, building numbers do not depend on the street."
+   },
+   {
+    "body": "Number 17 belongs to a different district.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage describes numbers on the same block, and a block lies within a district."
+   },
+   {
+    "body": "Number 17 was given the wrong sign.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that neither sign is wrong."
+   },
+   {
+    "body": "Number 17 was built later than number 3.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Where numbers follow the order of building, the higher number belongs to the later building."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0066",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "question-read-as-proposal",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What is the role of the question at the end of the third paragraph?",
+  "stimulus": "reading-block-address",
+  "solution": "The paragraph first says that visitors may find block addresses confusing. The question then looks at street addresses from the other side, and the writer calls it “equally fair.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To propose that cities stop naming their roads",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer imagines what a person might ask. The passage does not propose any change."
+   },
+   {
+    "body": "To show that street addresses can seem odd too",
+    "visual": null,
+    "correct": true,
+    "rationale": "Someone who is used to blocks could wonder why roads have names and blocks do not."
+   },
+   {
+    "body": "To introduce a problem that the next paragraph solves",
+    "visual": null,
+    "correct": false,
+    "rationale": "The next paragraph compares the strengths of the two systems. It does not answer the question."
+   },
+   {
+    "body": "To prove that block addresses are easier to follow",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer calls the question “equally fair,” not better, and later says that a map is useful with block addresses."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0067",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "familiar-system-chosen",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Which of these gives a location in the way that **most** addresses in Japan do?",
+  "stimulus": "reading-block-address",
+  "solution": "A typical address in Japan narrows from a large area to a smaller one inside it: district, block, building. A cabinet, a drawer and a folder narrow in the same way.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "A file listed by its cabinet, its drawer and its folder",
+    "visual": null,
+    "correct": true,
+    "rationale": "Each part lies inside the one before it, as a building lies in a block and a block lies in a district."
+   },
+   {
+    "body": "A bus stop listed by its place along the route",
+    "visual": null,
+    "correct": false,
+    "rationale": "This follows a line, as a street address does."
+   },
+   {
+    "body": "A shop listed by the two roads that meet beside it",
+    "visual": null,
+    "correct": false,
+    "rationale": "This uses roads, as people in Kyoto often do. The passage calls Kyoto an exception."
+   },
+   {
+    "body": "A house listed by its distance from the start of a road",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gives a position along a road, so it is closer to a street address."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0068",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "blaming-the-other-person",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "What does the writer realize in the last sentence?",
+  "stimulus": "reading-bakery-signs",
+  "solution": "The counter stands for the distance between them. The writer had left all the effort of being understood to Arnel, and now sees that this was wrong.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The bakery should have had a counter that was easier to reach.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The counter is used as a picture of the distance between two people. Reaching it was never the problem."
+   },
+   {
+    "body": "The mistake about the bread should have been pointed out by Arnel.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer is finding fault with her or his own view, not with Arnel’s silence."
+   },
+   {
+    "body": "The lessons should have been given to Arnel and not to the writer.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This would again leave all the effort to Arnel, which is the view that the writer regrets."
+   },
+   {
+    "body": "The effort to understand should have come from both of them.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer regrets having thought that “only he” had to cross the distance between them."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0069",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "humor-without-its-point",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What is the writer’s main reason for telling the reader about the raisin bread?",
+  "stimulus": "reading-bakery-signs",
+  "solution": "In the first paragraph, the writer believed that the two of them understood each other “perfectly.” The raisin bread shows that even a simple daily order had been misunderstood.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To show how hard it was to please Arnel",
+    "visual": null,
+    "correct": false,
+    "rationale": "He took the wrong bread for two years, and the passage does not show him complaining."
+   },
+   {
+    "body": "To explain why Arnel began to use signs",
+    "visual": null,
+    "correct": false,
+    "rationale": "Arnel began to sign when the writer greeted him with a sign. The bread was understood only later."
+   },
+   {
+    "body": "To show how wrong an early belief had been",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer had believed that they understood each other perfectly, but had handed him the wrong bread for two years."
+   },
+   {
+    "body": "To explain why the bakery changed its bread",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not say that the bakery changed what it sold."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0070",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "gesture-taken-literally",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What does the phrase “**stopped with his coins in the air**” tell us about Arnel at that moment?",
+  "stimulus": "reading-bakery-signs",
+  "solution": "He was in the middle of paying when he saw the writer sign to him for the first time. He stopped because he had not expected it.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "He was annoyed.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He answered at once with many signs, as if he had long wanted to talk."
+   },
+   {
+    "body": "He was surprised.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer had never signed to him before, and he stopped in the middle of paying."
+   },
+   {
+    "body": "He was short of money.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He had his coins ready, and the passage says nothing about a lack of money."
+   },
+   {
+    "body": "He was unsure of the price.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He had bought bread there every morning for two years. What was new was the greeting."
+   }
+  ]
+ },
+  {
+    "slug": "reading-comprehension-0071",
+    "topic": "reading-comprehension",
+    "skill": "reading-detail",
+    "trap": "confirmation-expected",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "According to the notice, how will residents know on the morning of 17 May that the work has **not** been moved?",
+    "stimulus": "reading-power-notice",
+    "solution": "The second paragraph says that any change will be announced by 6:00 a.m. It then says, “If you hear nothing by then, the work will go on as planned.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A text message will confirm the original schedule.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Text messages will announce a change. The notice does not promise one if the schedule stays the same."
+      },
+      {
+        "body": "The radio will say that no heavy rain is expected.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The radio will be used to announce a change. The notice does not mention a weather report."
+      },
+      {
+        "body": "No change will have been announced by 6:00 a.m.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The notice says that if residents hear nothing by then, the work will go on as planned."
+      },
+      {
+        "body": "The crew will be seen working along the river road.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The crew will work there, but the interruption starts at 8:00 a.m. The notice gives 6:00 a.m. as the time by which residents will know."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0072",
+    "topic": "reading-comprehension",
+    "skill": "reading-apply",
+    "trap": "scheduled-time-over-signal",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The work goes on as planned on 17 May. In a home in Zone 2, the lamp that was left switched on lights up at 5:20 p.m. Based on the notice, what is the earliest time that the family should turn on its refrigerator?",
+    "stimulus": "reading-power-notice",
+    "solution": "The family should wait ten minutes after the lamp lights up. Ten minutes after 5:20 p.m. is 5:30 p.m.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5:00 p.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the scheduled end of the interruption in Zone 2, but the lamp shows that the power was not yet back."
+      },
+      {
+        "body": "5:10 p.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds ten minutes to the scheduled time. The notice says to count from the time that the lamp lights up."
+      },
+      {
+        "body": "5:20 p.m.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is when the power comes back. The notice says to wait ten more minutes because the voltage may be uneven at first."
+      },
+      {
+        "body": "5:30 p.m.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is ten minutes after the lamp lights up, as the notice advises."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0073",
+    "topic": "reading-comprehension",
+    "skill": "reading-inference",
+    "trap": "nearby-fact-as-reason",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Why does the notice most likely tell residents to treat every wire and outlet as live all day?",
+    "stimulus": "reading-power-notice",
+    "solution": "The sentence just before this advice says that power may return earlier than the times given. Someone who trusts the schedule could touch a wire that already carries electricity.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The power could come back before the scheduled time.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The advice comes right after the warning that power may return earlier than the times given."
+      },
+      {
+        "body": "The voltage could be uneven after the power returns.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The notice gives this as the reason for waiting before turning on a refrigerator, not for treating the wires as live all day."
+      },
+      {
+        "body": "The rain could make the wires dangerous to touch.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The notice says that the work cannot be done in heavy rain. It does not connect rain with the wires in people’s homes."
+      },
+      {
+        "body": "The poles along the river road could fall on the wires.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The old poles will be replaced, but the notice does not say that they might fall."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0074",
+    "topic": "reading-comprehension",
+    "skill": "reading-structure",
+    "trap": "location-read-as-limit",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Why does the notice most likely point out that the health office is in Zone 3?",
+    "stimulus": "reading-power-notice",
+    "solution": "The first paragraph says that Zone 3 is not affected. An office there will still have electricity, so it can serve people during the interruption.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "To show that only residents of Zone 3 may borrow a unit",
+        "visual": null,
+        "correct": false,
+        "rationale": "The units are for residents who depend on medical equipment at home. The notice does not limit them to one zone."
+      },
+      {
+        "body": "To show that the office will have power that day",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first paragraph says that Zone 3 is not affected, and the notice adds that the office will be open during the interruption."
+      },
+      {
+        "body": "To explain why a unit must be reserved ahead of time",
+        "visual": null,
+        "correct": false,
+        "rationale": "The notice gives a different reason for this: the units are limited."
+      },
+      {
+        "body": "To tell residents that the crew will not pass the office",
+        "visual": null,
+        "correct": false,
+        "rationale": "The notice says that the crew will work along the river road. It does not say where the office is in relation to that road."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0075",
+    "topic": "reading-comprehension",
+    "skill": "reading-inference",
+    "trap": "quarrel-read-as-cooperation",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What does the daily sweeping of the leaves show about the brothers at the start of the story?",
+    "stimulus": "reading-fallen-tree",
+    "solution": "Each brother sweeps the leaves to the other’s side, day after day. The leaves only go back and forth, because neither brother will give in.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "They took turns in keeping both of the yards clean.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Neither brother cleaned for the other. Each one put the leaves in the other’s yard."
+      },
+      {
+        "body": "They cared more about the leaves than about the fruit.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Each brother counted the fruit that the other had taken, so the fruit mattered to them."
+      },
+      {
+        "body": "They had each agreed to look after half of the tree.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The story says that they argued about whose tree it was. It mentions no agreement."
+      },
+      {
+        "body": "They kept their quarrel going in a small way each day.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The leaves went back and forth while the brothers argued about who owned the tree."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0076",
+    "topic": "reading-comprehension",
+    "skill": "reading-structure",
+    "trap": "object-without-its-meaning",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Why does it matter to the story that the father’s old saw has “**a handle at each end**”?",
+    "stimulus": "reading-fallen-tree",
+    "solution": "Ruben takes one handle and waits. The empty handle asks Carding for help, although no words are spoken.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It lets Ruben ask for Carding’s help without speaking.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Ruben “took one handle, and waited.” Carding then looked at the other handle and walked over."
+      },
+      {
+        "body": "It explains why the brothers needed until noon to finish.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The story says how long they worked, but it does not blame the saw for the time."
+      },
+      {
+        "body": "It shows that their father had expected the tree to fall.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The saw was their father’s, but the story does not say why he had it."
+      },
+      {
+        "body": "It reminds Carding that the saw had been promised to him.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The story does not mention any promise about the saw."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0077",
+    "topic": "reading-comprehension",
+    "skill": "reading-purpose",
+    "trap": "gesture-read-as-blame",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "What does the brothers’ answer to the visitor suggest about them at the end of the story?",
+    "stimulus": "reading-fallen-tree",
+    "solution": "For nine years, the brothers argued about who owned the tree. Now each one says that the bench belongs to the other. The gesture turns the old quarrel around.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Each still wants to prove that the other is wrong.",
+        "visual": null,
+        "correct": false,
+        "rationale": "To prove the other wrong in the old quarrel, each would have to claim the bench for himself."
+      },
+      {
+        "body": "Each is afraid that he will have to repair the bench.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The story does not say that the bench is damaged or needs repair."
+      },
+      {
+        "body": "Each is now willing to call the other the owner.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each once counted the fruit that the other took. Now each points to the other as the owner."
+      },
+      {
+        "body": "Each has forgotten which of them made the bench.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing in the story suggests that they forgot. The visitor asked whose the bench was, not who made it."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0078",
+    "topic": "reading-comprehension",
+    "skill": "reading-main",
+    "trap": "lesson-from-one-detail",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which lesson is best supported by the story as a whole?",
+    "stimulus": "reading-fallen-tree",
+    "solution": "The brothers are divided by a quarrel for nine years. They begin to come together when they cut up the fallen tree, and the bench, which is long enough for two families, shows the change.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Land should be divided before anything is planted on it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The tree was planted before the land was divided, but the story is about how the brothers change, not about how to divide land."
+      },
+      {
+        "body": "Working side by side can begin to heal an old quarrel.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The story moves from nine years of argument to a morning of shared work and then to a bench for two families."
+      },
+      {
+        "body": "Most quarrels will end by themselves if people wait.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nine years of waiting did not end this quarrel. The change began when Ruben brought out the saw and Carding took part."
+      },
+      {
+        "body": "A family should keep the tools that its parents used.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The father’s saw helps the brothers, but it is one detail and not the point of the whole story."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0079",
+    "topic": "reading-comprehension",
+    "skill": "reading-structure",
+    "trap": "evidence-tied-to-wrong-claim",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Why does the writer mention the people who had a damaged nerve in the hand?",
+    "stimulus": "reading-wrinkled-fingers",
+    "solution": "The writer says that this observation “did not fit” the sponge explanation. If the skin only soaked up water and swelled, a damaged nerve should not keep the fingers smooth.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "To warn readers about staying too long in water",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage does not say that water damaged the nerve or that long baths are harmful."
+      },
+      {
+        "body": "To prove that the folds improve a person’s grip",
+        "visual": null,
+        "correct": false,
+        "rationale": "The uses of the folds are discussed later, with different evidence."
+      },
+      {
+        "body": "To describe how doctors can treat a damaged nerve",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says what doctors noticed. It does not mention any treatment."
+      },
+      {
+        "body": "To show a weakness in the older explanation",
+        "visual": null,
+        "correct": true,
+        "rationale": "The observation “did not fit” the idea that skin swells like a sponge, because “a sponge needs no nerves.”"
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0080",
+    "topic": "reading-comprehension",
+    "skill": "reading-detail",
+    "trap": "later-study-mixed-in",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What did the 2013 study and the 2014 study have in common?",
+    "stimulus": "reading-wrinkled-fingers",
+    "solution": "The 2014 team used a task similar to the one in 2013. Both teams looked at whether people moved objects faster with wrinkled fingers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Both looked at how tightly people gripped objects.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only the 2021 study is said to have measured this."
+      },
+      {
+        "body": "Both looked at how fast people moved objects.",
+        "visual": null,
+        "correct": true,
+        "rationale": "People were “faster with wrinkled fingers” in the first study and “no faster” in the second, so both looked at speed."
+      },
+      {
+        "body": "Both found that wrinkles helped with wet objects.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The 2013 study found this, but the 2014 study did not."
+      },
+      {
+        "body": "Both tested the same number of people.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first study had twenty people and the second had forty."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0081",
+    "topic": "reading-comprehension",
+    "skill": "reading-inference",
+    "trap": "one-study-as-proof",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which statement goes **no further** than the evidence in the passage?",
+    "stimulus": "reading-wrinkled-fingers",
+    "solution": "The passage says that blood vessels become narrower and the tissue under the skin shrinks, and that how the wrinkles form is “fairly well understood.” Their use is “still an open question.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The wrinkles are caused at least partly by changes inside the finger.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The passage describes narrower blood vessels and shrinking tissue under the skin, and says that this process is fairly well understood."
+      },
+      {
+        "body": "The wrinkles must be useless, because the 2014 study found no benefit.",
+        "visual": null,
+        "correct": false,
+        "rationale": "One study found no gain in speed, but the 2021 study found that a lighter grip was enough. The question is still open."
+      },
+      {
+        "body": "The wrinkles have been proved to make all wet work faster.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The 2013 study tested only small objects, and the 2014 study did not find the same result."
+      },
+      {
+        "body": "The wrinkles help people with dry objects as much as with wet ones.",
+        "visual": null,
+        "correct": false,
+        "rationale": "In the 2013 study, wrinkles made no difference with dry objects."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0082",
+    "topic": "reading-comprehension",
+    "skill": "reading-vocab",
+    "trap": "most-common-meaning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In the last paragraph, what does “**hold**” mean?",
+    "stimulus": "reading-wrinkled-fingers",
+    "solution": "The next sentence describes a new team that gave a similar task to more people. The question was whether the 2013 result would still be true when it was tested again.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "keep something in the hand",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a common meaning of “hold,” and the passage is about hands, but a result cannot keep something in a hand."
+      },
+      {
+        "body": "have enough space inside",
+        "visual": null,
+        "correct": false,
+        "rationale": "A box or a room can hold things in this sense. The sentence is about a result."
+      },
+      {
+        "body": "stay true when tested again",
+        "visual": null,
+        "correct": true,
+        "rationale": "The next sentence tells of a second team that tried a similar task and got a different result."
+      },
+      {
+        "body": "make people wait for a time",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage does not say that the result delayed anyone."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0083",
+    "topic": "reading-comprehension",
+    "skill": "reading-detail",
+    "trap": "place-taken-as-source",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "According to the passage, what led Flores to think of selling yo-yos?",
+    "stimulus": "reading-pedro-flores",
+    "solution": "The second paragraph says that he read about a man who had grown rich by selling a ball tied to a rubber band. He then thought of the yo-yo.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "He saw children playing with yo-yos in California.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that he thought of the yo-yo after reading about a man who sold a different toy. It does not mention children playing with yo-yos in California."
+      },
+      {
+        "body": "He read about a man who sold a different toy.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The man in the story that he read sold a ball tied to a rubber band."
+      },
+      {
+        "body": "He met a businessman who wanted to buy yo-yos.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Donald Duncan bought the business only after Flores had already started it."
+      },
+      {
+        "body": "He won a contest that was held in Santa Barbara.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Flores organized contests after he had started his company. The passage does not say that he won one."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0084",
+    "topic": "reading-comprehension",
+    "skill": "reading-apply",
+    "trap": "famous-feature-chosen",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A child wants a yo-yo that comes straight back up and never stays spinning at the end of its string. Based on the passage, which kind should the child choose?",
+    "stimulus": "reading-pedro-flores",
+    "solution": "The passage says that when the string is knotted to the axle, a yo-yo can only go down and come back up. With a loop, it can keep spinning at the end of the string.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "One whose string is looped around the axle",
+        "visual": null,
+        "correct": false,
+        "rationale": "The loop is what lets a yo-yo stay spinning, which the child does not want."
+      },
+      {
+        "body": "One that is made by hand and not by machine",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first Flores yo-yos were made by hand, but it is the string that decides whether a yo-yo can sleep."
+      },
+      {
+        "body": "One whose string is knotted to the axle",
+        "visual": null,
+        "correct": true,
+        "rationale": "The passage says that this kind can only go down and come back up."
+      },
+      {
+        "body": "One that is made for players who do tricks",
+        "visual": null,
+        "correct": false,
+        "rationale": "Tricks need time, and a sleeping yo-yo gives the player that time. The child wants one that does not sleep."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0085",
+    "topic": "reading-comprehension",
+    "skill": "reading-purpose",
+    "trap": "sale-read-as-theft",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What does the writer suggest about Flores in the last paragraph?",
+    "stimulus": "reading-pedro-flores",
+    "solution": "Many people connect the yo-yo with Duncan’s name. The writer sets this beside the loop of string, which is “harder to see” but “still lets the toy sleep.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "His business was taken from him by a more powerful man.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that he sold the business and then helped to promote Duncan’s contests."
+      },
+      {
+        "body": "His yo-yos were soon replaced by ones of a better design.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer says that the loop still lets the toy sleep, so this part of the design has lasted."
+      },
+      {
+        "body": "His name would be famous if he had finished his law studies.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage mentions his studies only in the first paragraph and does not connect them with fame."
+      },
+      {
+        "body": "His part in the toy’s story lasts, although few may notice it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The loop is “harder to see” than Duncan’s name, but it “still lets the toy sleep.”"
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0086",
+    "topic": "reading-comprehension",
+    "skill": "reading-main",
+    "trap": "popularizer-as-inventor",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which summary of the passage is the most accurate?",
+    "stimulus": "reading-pedro-flores",
+    "solution": "The passage says that Flores did not invent the yo-yo. It then tells how he used a looped string and organized contests, and how the toy began to draw crowds.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Flores took an old toy, changed its string, and helped to make it popular.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The passage covers all of this: a toy that people had long enjoyed, the looped string, and the contests that he organized as the toy began to draw crowds."
+      },
+      {
+        "body": "Flores invented a new toy and became rich by selling it by hand.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that Flores did not invent the toy, and it does not say that he became rich."
+      },
+      {
+        "body": "Flores bought a toy company and gave its yo-yos a stronger string.",
+        "visual": null,
+        "correct": false,
+        "rationale": "He opened his own company and later sold it. The string was looped, not said to be stronger."
+      },
+      {
+        "body": "Flores left law school because he wanted to teach children to play.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that he did not finish his studies, but it gives no reason."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0087",
+    "topic": "reading-comprehension",
+    "skill": "reading-vocab",
+    "trap": "most-common-meaning",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In the second paragraph, what does “**healthy**” mean?",
+    "stimulus": "reading-sealed-fan",
+    "solution": "Only one small part had burned out. The writer means that the rest of the fan was still in good condition.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "good for a person’s body",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a common meaning of “healthy,” as in healthy food. Here the word describes a machine and its parts."
+      },
+      {
+        "body": "free from dust and dirt",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage mentions dust only when it gives the makers’ reason for sealed covers."
+      },
+      {
+        "body": "safe for children to use",
+        "visual": null,
+        "correct": false,
+        "rationale": "The makers speak of curious fingers, but this sentence is about which part of the fan had failed."
+      },
+      {
+        "body": "in good working condition",
+        "visual": null,
+        "correct": true,
+        "rationale": "Only one small part had burned out, so nothing else is said to be wrong with the fan."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0088",
+    "topic": "reading-comprehension",
+    "skill": "reading-purpose",
+    "trap": "irony-taken-as-praise",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What is the writer’s point in saying, “What glue keeps out best is the repairman”?",
+    "stimulus": "reading-sealed-fan",
+    "solution": "The makers say that sealed covers keep out dust and fingers. The writer answers that screws do this too. What glue adds is that a repairman cannot open the fan without breaking it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The glue is a good way to protect fans from bad repairs.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer wants repairmen to be able to open fans and trusts Mang Ador to do the work."
+      },
+      {
+        "body": "The clearest effect of the glue is to prevent repairs.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Screws also keep out dust and fingers, but a repairman can undo them. He cannot open a glued cover without breaking the fan."
+      },
+      {
+        "body": "The glue protects a fan from dust better than screws do.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer says that a cover with screws “does the same work.”"
+      },
+      {
+        "body": "The makers use glue because repairmen asked them to.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage gives the makers’ reasons as dust and curious fingers. It mentions no request from repairmen."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0089",
+    "topic": "reading-comprehension",
+    "skill": "reading-apply",
+    "trap": "fact-that-helps-the-other-side",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Which new fact, if true, would most **strengthen** the writer’s argument?",
+    "stimulus": "reading-sealed-fan",
+    "solution": "The writer argues that a fan should not be thrown away because of one cheap part. This argument is stronger if the same thing happens to most fans, and not only to the writer’s own.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Most families who own a fan also have a set of tools at home.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer wants repairmen like Mang Ador to do the work, so tools at home add little to the argument."
+      },
+      {
+        "body": "Most fans with screws cost twice as much as fans with glued covers.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would weaken the argument. The writer expects a difference of only “a hundred pesos or so.”"
+      },
+      {
+        "body": "Most fans that are thrown away have only one cheap part that failed.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This would show that the writer’s experience is common and that repairs could save many fans."
+      },
+      {
+        "body": "Most fans with glued covers run for many years before any part fails.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would weaken the argument, because owners of sealed fans would seldom need a repair."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0090",
+    "topic": "reading-comprehension",
+    "skill": "reading-main",
+    "trap": "rejected-demand-as-claim",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which statement best expresses the writer’s position?",
+    "stimulus": "reading-sealed-fan",
+    "solution": "The writer asks for “a cover that opens, a list of parts, and a shop that sells them.” All three would make it possible to repair a fan.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Fans should be made so that they can be repaired.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The three things that the writer asks for would all make repairs possible."
+      },
+      {
+        "body": "Fans should be made so well that they never break.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer says, “I am not asking for a fan that never breaks.”"
+      },
+      {
+        "body": "Fans should be sold at a much lower price.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer would gladly pay a little more for a fan that can be repaired."
+      },
+      {
+        "body": "Fans should be repaired by their makers for free.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer wants parts to be sold and says that Mang Ador can do the rest."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0091",
+    "topic": "reading-comprehension",
+    "skill": "reading-detail",
+    "trap": "popular-guess-as-finding",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which explanation for the slow first drill did the volunteers’ records show to be wrong?",
+    "stimulus": "reading-two-drills",
+    "solution": "Many people blamed the distance, but the records showed that no household had walked for more than 14 minutes.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Families were slow to leave home.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that “what took time was leaving.”"
+      },
+      {
+        "body": "The school was too far away.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Many people believed this, but “no household had walked for more than 14 minutes.”"
+      },
+      {
+        "body": "The school gate was too narrow.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage names the narrow gate as the second delay."
+      },
+      {
+        "body": "Papers were hard to find in a hurry.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Some families had spent more than 20 minutes looking for papers and medicines, or deciding who would carry a grandparent."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0092",
+    "topic": "reading-comprehension",
+    "skill": "reading-vocab",
+    "trap": "figurative-language-taken-literally",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What does the captain mean when she says, “**The river does not check the calendar**”?",
+    "stimulus": "reading-two-drills",
+    "solution": "She has just said that both drills were held on a dry Saturday morning. A real flood will not wait for such an easy time.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A flood is likely to come at the same time each year.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Her words mean the opposite: the river follows no schedule."
+      },
+      {
+        "body": "The drills should be held on the same day each month.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She is worried because the drills were too easy to prepare for. A fixed day would not solve that."
+      },
+      {
+        "body": "A flood may come at a much less convenient time.",
+        "visual": null,
+        "correct": true,
+        "rationale": "She compares the river with drills that were held on dry Saturday mornings and announced a week ahead."
+      },
+      {
+        "body": "The barangay held its second drill too late in the year.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She was pleased with the second drill and did not say that it was late."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0093",
+    "topic": "reading-comprehension",
+    "skill": "reading-inference",
+    "trap": "result-credited-to-one-change",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The passage does **not** show whether the emergency bags or the second gate saved more time. Why not?",
+    "stimulus": "reading-two-drills",
+    "solution": "Both changes were in place for the June drill, and the passage gives only one total time for it. That total shows what the changes did together, not what each one did alone.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Both drills were held in the same kind of weather.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Similar weather makes the two drills easier to compare. It does not hide which change helped more."
+      },
+      {
+        "body": "The path to the school was also repaired before June.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage says that nothing was done to the path."
+      },
+      {
+        "body": "The passage gives no time for the June drill.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage gives the June time: the last person arrived after 24 minutes."
+      },
+      {
+        "body": "Both were already in place when the June drill was held.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bags were packed and the gate was opened before the June drill, and only their combined result is given."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0094",
+    "topic": "reading-comprehension",
+    "skill": "reading-apply",
+    "trap": "same-cure-for-a-new-problem",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Another purok holds a drill. Every household leaves within 5 minutes, but the walk takes 35 minutes. No one has to wait at the wide school gate. If this purok studies its records as Purok Maligaya did, what should it work on first?",
+    "stimulus": "reading-two-drills",
+    "solution": "Purok Maligaya looked for the step that took the most time and worked on that. In the other purok, the longest step is the walk.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Finding a shorter route or a nearer shelter",
+        "visual": null,
+        "correct": true,
+        "rationale": "The walk takes 35 minutes, so it is the step that takes the most time."
+      },
+      {
+        "body": "Having every family pack an emergency bag",
+        "visual": null,
+        "correct": false,
+        "rationale": "This helped people who were slow to leave. Here, every household leaves within 5 minutes."
+      },
+      {
+        "body": "Opening another gate at the school",
+        "visual": null,
+        "correct": false,
+        "rationale": "This helped where people had to squeeze through a narrow gate. Here, no one has to wait."
+      },
+      {
+        "body": "Choosing who will help the older residents leave",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would make leaving faster, but leaving is already quick in this purok."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0095",
+    "topic": "reading-comprehension",
+    "skill": "reading-main",
+    "trap": "one-method-as-the-principle",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which idea guides most of the choices that Nina describes?",
+    "stimulus": "reading-subtitle-writer",
+    "solution": "She asks “what the viewer would miss,” shows respect in different ways, and tries “to save the laugh, not the words.” Each time, the effect on the viewer matters more than the exact words.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Give viewers every word, even if they must read very fast.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She says that she cannot keep every word when an actor talks fast."
+      },
+      {
+        "body": "Leave out whatever is hard to say in a second language.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She sometimes leaves out “po,” but at other times she adds “sir” or makes the sentence more polite. She also replaced the pun instead of cutting it."
+      },
+      {
+        "body": "Give viewers what they need, even if the words must change.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This fits all her examples: the words that she cuts, the ways that she handles “po,” and the new joke about the fish."
+      },
+      {
+        "body": "Make the lines funnier than they were in the first language.",
+        "visual": null,
+        "correct": false,
+        "rationale": "She tries to save a laugh that is already in the film. She does not say that she makes the lines funnier."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0096",
+    "topic": "reading-comprehension",
+    "skill": "reading-apply",
+    "trap": "safe-full-version-chosen",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In a film, a man shakes his head and says, “No, Carlo, well, you know, I can’t sell this house. My mother was born here.” Viewers have heard Carlo’s name many times. Which subtitle is Nina most likely to write?",
+    "stimulus": "reading-subtitle-writer",
+    "solution": "Nina first cuts names that viewers have heard. Next, she cuts “well,” “you know,” and anything that the actor’s body is already saying. The shaking head already says “no.” The house and the reason must stay.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "“No, Carlo, I can’t sell this house. My mother was born here.”",
+        "visual": null,
+        "correct": false,
+        "rationale": "It keeps a name that viewers have already heard, and names are the first thing that Nina cuts."
+      },
+      {
+        "body": "“No, well, you know, I can’t sell this house, Carlo.”",
+        "visual": null,
+        "correct": false,
+        "rationale": "It keeps the words that Nina cuts and loses the reason, which the viewer would miss."
+      },
+      {
+        "body": "“Well, my mother was born here, you know.”",
+        "visual": null,
+        "correct": false,
+        "rationale": "It keeps “well” and “you know” but loses the man’s decision about the house."
+      },
+      {
+        "body": "“I can’t sell this house. My mother was born here.”",
+        "visual": null,
+        "correct": true,
+        "rationale": "It drops only what Nina says she cuts, and it keeps the decision and the reason for it."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0097",
+    "topic": "reading-comprehension",
+    "skill": "reading-inference",
+    "trap": "objection-the-text-answers",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Why did Nina’s friend most likely think that the new joke was a mistake?",
+    "stimulus": "reading-subtitle-writer",
+    "solution": "The friend speaks both languages and could compare the two jokes. The English one was different from what the man said in the film.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It was not what the man in the film had really said.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Nina “gave him a different joke,” and a friend who speaks both languages would notice the change."
+      },
+      {
+        "body": "It did not make the people in the audience laugh.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nina says that “the audience laughed at the right moment.”"
+      },
+      {
+        "body": "It made the next line of the film hard to follow.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nina says that “the next line still made sense.”"
+      },
+      {
+        "body": "It was about something other than the fish.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nina says that the new joke was “about the same fish.”"
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0098",
+    "topic": "reading-comprehension",
+    "skill": "reading-structure",
+    "trap": "echo-missed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "How is the writer’s reply to the new teller connected with the pottery class?",
+    "stimulus": "reading-leaning-bowl",
+    "solution": "The pottery teacher said, “Good. Now you know what too much water does.” The writer tells the teller, “Good. Now we know which box is the tricky one.” Both replies treat a mistake as something to learn from.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It repeats a joke that the other students had told.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage does not say that the other students told jokes. The writer’s words are like the teacher’s."
+      },
+      {
+        "body": "It treats a mistake in the way that the teacher did.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both replies begin with “Good” and name what the mistake has shown."
+      },
+      {
+        "body": "It shows that the writer would rather be at the class.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer pulls up a chair to help the teller and does not speak of wanting to be elsewhere."
+      },
+      {
+        "body": "It compares the form with a bowl that was badly made.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer speaks to the teller about a box on the form and does not mention the bowl."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0099",
+    "topic": "reading-comprehension",
+    "skill": "reading-vocab",
+    "trap": "sigh-given-to-the-wrong-person",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What does the writer mean by “**how loud a sigh is when you are the one being taught**”?",
+    "stimulus": "reading-leaning-bowl",
+    "solution": "The writer once “only sighed” when a trainee repeated a mistake. After being the worst in a class, the writer understands how strongly a learner feels such a small sign of impatience.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A learner often sighs when a lesson is too difficult.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sigh that the writer remembers came from the trainer, not from the learner."
+      },
+      {
+        "body": "A teacher should speak softly so that learners can relax.",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Loud” describes how the sigh feels to a learner. The passage does not discuss how softly teachers should speak."
+      },
+      {
+        "body": "A learner strongly feels even a small sign of impatience.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The writer once thought little of sighing at trainees. Being a beginner changed that view."
+      },
+      {
+        "body": "A teacher who sighs is easier to hear in a quiet room.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes “loud” literally. The passage is about how a sigh affects a learner, not about sound in a room."
+      }
+    ]
+  },
+  {
+    "slug": "reading-comprehension-0100",
+    "topic": "reading-comprehension",
+    "skill": "reading-purpose",
+    "trap": "object-read-as-boast",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In the last paragraph, what does the way that the writer treats the bowl suggest about the writer?",
+    "stimulus": "reading-leaning-bowl",
+    "solution": "The bowl is plainly not perfect. By telling the truth about it, the writer lets trainees see that their trainer has been a struggling beginner too.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The writer is willing to let trainees see an imperfect effort.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The bowl “leans to the left,” and the writer tells the truth about who made it."
+      },
+      {
+        "body": "The writer wants trainees to admire a skill learned quickly.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer was “by far the worst” in the class and says openly that the bowl leans."
+      },
+      {
+        "body": "The writer hopes that trainees will join the same class.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The passage does not say that the writer invites anyone to the class."
+      },
+      {
+        "body": "The writer believes that pottery is more useful than bank work.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The writer still trains tellers and uses what the class taught to do that work better."
+      }
+    ]
+  }
 ]
