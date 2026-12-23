@@ -634,7 +634,7 @@
     "stimulus": null,
     "solution": "A word that describes how an action is done must be an adverb. The machine prints “quietly.”",
     "source": null,
-    "status": "checked",
+    "status": "draft",
     "options": [
       {
         "body": "quiet",

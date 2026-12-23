@@ -19,6 +19,7 @@ The goal is 40 questions in each of the 17 topics, then 100 in each. `sessions.m
 | `.claude/agents/question-reviewer.md` | Claude Code agent that reviews questions independently |
 | `.claude/agents/question-resolver.md` | Claude Code agent that settles drafts and judgment calls |
 | `.claude/agents/question-auditor.md` | Claude Code agent that tries to prove answers wrong before they go live |
+| `.claude/agents/loop-decider.md` | Claude Code agent that decides what to do when the session loop is blocked |
 | `sql/01_schema.sql` | Tables, import functions and access rules |
 | `sessions.md` | Checklist and rules for writing questions with Claude Code |
 | `neon.ts`, `package.json` | Neon project settings |

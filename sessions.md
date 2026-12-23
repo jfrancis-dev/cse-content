@@ -72,6 +72,17 @@ Every question must pass `question-auditor` before it goes live, because no pers
 - Skip questions that are still `draft`.
 - If a question is still `draft` after the last **S** session, leave it. Learners don't see it.
 
+## When the loop is blocked
+
+The owner is away, so don't stop to ask. Give `loop-decider` the session, what happened, the exact output and the choices.
+
+- `CONTINUE`: follow its steps.
+- `PARK`: leave the box unticked, write "parked:" and the reason beside it, and go on to the next session.
+  Try parked sessions once more at the end of the phase. One that is still parked doesn't block Phase 2.
+- `STOP`: stop and tell the owner why.
+- Put its `NOTE FOR OWNER` under Notes, if there is one.
+- More than a quarter of a batch failing the audit counts as blocked only when the batch has 8 or more questions.
+
 ## Load into Neon
 
 - `node scripts/load.mjs --check` rehearses the load and saves nothing. Read which questions would be added or updated.
@@ -94,7 +105,7 @@ Every question must pass `question-auditor` before it goes live, because no pers
 - [x] 6. `reading-comprehension`: 0 → 40 (write 40), add skills first
 - [x] 7. `basic-operations`: 0 → 40 (write 40), add skills first
 - [x] 8. `number-sequence`: 0 → 40 (write 40), add skills first
-- [ ] A1. Audit every `checked` question from before this session, one topic at a time. Note finished topics here:
+- [ ] A1. Audit every `checked` question from before this session, one topic at a time. Note finished topics here: `word-meaning`, `sentence-completion`, `error-recognition`, `sentence-structure`, `paragraph-organization`, `reading-comprehension`, `basic-operations`, `number-sequence`, `logic`, `word-analogy` (all draft)
 - [ ] 9. `word-problems`: 0 → 40 (write 40), add skills first
 - [ ] 10. `word-analogy`: 8 → 40 (write 32)
 - [ ] 11. `logic`: 8 → 40 (write 32)
@@ -158,6 +169,10 @@ Start only when Phase 1 is fully ticked.
 
 Keep this short. Delete lines that are no longer needed.
 
-- `sentence-completion` 0001 to 0040: independently reviewed, no problems found, uploaded.
 - `error-recognition-0020`: draft. Replaced with a new "as ... as" question, which passed its review. S1 can set it to `checked`, then audit it.
 - Format: a `passage` in `stimuli.json` has `data` as {title, paragraphs: [text, …]}. The app must show both. Some questions refer to a paragraph by position ("the third paragraph").
+- word-meaning-0038 failed audit: the rationale says distaste is a mild dislike; Oxford Pocket says mild, but Merriam-Webster Learner's calls it a strong feeling. Key (Loathing) not in question. Set to draft.
+- sentence-completion-0030: failed audit. The rationale for "complaint" says people do not "take" a complaint to something, which is false ("take your complaint to the ombudsman" is standard). Key is fine; fix the rationale.
+- error-recognition-0017 failed audit: "prints quiet" is debatable, since Merriam-Webster lists "quiet" as an adverb ("an engine that runs quiet"), so "No error" can be defended.
+- logic-0004 failed audit: "Only employees with an ID may enter" is a permission rule, not a fact that nobody else got in, so "It cannot be determined" is also defensible.
+- assumptions-0004 failed audit: the rationale for "All applicants who passed the written test were hired" says "Only some of them passed the interview". The stem says "some", which does not mean "only some". Key is correct.

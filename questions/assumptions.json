@@ -127,7 +127,7 @@
     "stimulus": null,
     "solution": "Follow only the overlap that is stated: passed the written test AND the interview → hired. Options with “all,” “everyone” or “nobody” claim more than the statements give.",
     "source": null,
-    "status": "checked",
+    "status": "draft",
     "options": [
       {
         "body": "All applicants who passed the written test were hired",
