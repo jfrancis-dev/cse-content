@@ -1,4 +1,4 @@
--- CSE content database. Run once in the Supabase SQL Editor.
+-- CSE content database for Neon. Run once, as the database owner.
 -- Content only. Learner progress belongs in a later, separate migration.
 begin;
 
@@ -149,9 +149,21 @@ begin
   from jsonb_array_elements(l->'steps') with ordinality as s(e, n);
 end $$;
 revoke execute on function public.import_question(jsonb), public.import_lesson(jsonb)
-  from public, anon, authenticated;
+  from public;
 
--- Security: signed-in users can read live content. No one can write through the app.
+-- Security: the app reads through cse_reader, which sees live content and cannot write.
+-- The database owner bypasses these rules, so an app connected as the owner must run
+--   begin; set local role cse_reader; ...queries...; commit;
+-- If you enable the Neon Data API, run: grant cse_reader to authenticated;
+do $$
+begin
+  if not exists (select 1 from pg_catalog.pg_roles where rolname = 'cse_reader') then
+    create role cse_reader nologin;
+  end if;
+end $$;
+grant cse_reader to current_user with inherit false, set true;
+grant usage on schema public to cse_reader;
+
 alter table public.subtests enable row level security;
 alter table public.topics enable row level security;
 alter table public.skills enable row level security;
@@ -164,23 +176,24 @@ alter table public.lesson_steps enable row level security;
 
 revoke all on public.subtests, public.topics, public.skills, public.stimuli, public.questions,
   public.question_options, public.question_versions, public.lessons, public.lesson_steps
-  from anon, authenticated;
+  from public;
 grant select on public.subtests, public.topics, public.skills, public.stimuli, public.questions,
   public.question_options, public.question_versions, public.lessons, public.lesson_steps
-  to authenticated;
+  to cse_reader;
 
-create policy "read" on public.subtests for select to authenticated using (true);
-create policy "read" on public.topics for select to authenticated using (true);
-create policy "read" on public.skills for select to authenticated using (true);
-create policy "read" on public.stimuli for select to authenticated using (true);
-create policy "read history" on public.question_versions for select to authenticated using (true);
-create policy "read live" on public.questions for select to authenticated using (
+create policy "read" on public.subtests for select to cse_reader using (true);
+create policy "read" on public.topics for select to cse_reader using (true);
+create policy "read" on public.skills for select to cse_reader using (true);
+create policy "read" on public.stimuli for select to cse_reader using (true);
+create policy "read history" on public.question_versions for select to cse_reader using (
+  exists (select 1 from public.questions q where q.id = question_id));
+create policy "read live" on public.questions for select to cse_reader using (
   status = 'verified' or (status = 'checked' and language = 'en' and not exists (
     select 1 from public.topics t where t.id = topic_id and t.needs_human_review)));
-create policy "read live" on public.question_options for select to authenticated using (
+create policy "read live" on public.question_options for select to cse_reader using (
   exists (select 1 from public.questions q where q.id = question_id));
-create policy "read live" on public.lessons for select to authenticated using (status = 'verified');
-create policy "read live" on public.lesson_steps for select to authenticated using (
+create policy "read live" on public.lessons for select to cse_reader using (status = 'verified');
+create policy "read live" on public.lesson_steps for select to cse_reader using (
   exists (select 1 from public.lessons l where l.id = lesson_id));
 
 -- How far each topic is from its target.
@@ -192,6 +205,6 @@ select t.sort, t.name as topic,
   t.target_count as target
 from public.topics t left join public.questions q on q.topic_id = t.id
 group by t.id;
-revoke all on public.topic_counts from anon, authenticated;
+revoke all on public.topic_counts from public;
 
 commit;
