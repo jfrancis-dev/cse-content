@@ -12,7 +12,7 @@ Open a new session in this folder and paste:
 ## Steps
 
 1. Read this file, `taxonomy.json`, and the first question in `questions/logic.json` (about 45 lines) for the format.
-   Don't open other question files in full, `sql/02_content.sql`, or files for other topics.
+   Don't open other question files in full, or files for other topics.
 2. If the topic already has questions, list only what exists, to avoid repeats and find the next slug number:
    `grep -oE '"(slug|skill|stem)": ?"([^"\\]|\\.)*"' questions/<topic>.json`
 3. If the topic has no skills in `taxonomy.json`, add 4 to 8.
@@ -20,9 +20,12 @@ Open a new session in this folder and paste:
    instead of rewriting the file. Don't print finished questions in the chat.
 5. After each batch, run `node scripts/build.mjs`. Fix every error. If two questions look alike, rewrite one.
    It also prints the count per topic.
-6. Load into Neon (see below).
+6. Audit the new questions (see Audit), then load into Neon (see below). Leave doubtful questions as `draft` and go on: a later settle session handles them.
 7. Tick the session here. Add a line under Notes only if a later session needs it.
-8. Report in a few lines: new total, checked and draft counts, and anything the owner must review. Then stop.
+8. Report in a few lines: new total, checked and draft counts, and any `OWNER:` line. Then stop.
+
+Sessions marked **S** are settle sessions. They write no new questions: follow Settle drafts instead of steps 1 to 5.
+The session marked **A** only audits questions that went live before the audit existed.
 
 If you can't finish, leave the build passing, keep the box unticked, and write the current count beside it.
 
@@ -42,37 +45,70 @@ If you can't finish, leave the build passing, keep the box unticked, and write t
 
 - `checked`: the answer was confirmed by code, or by solving it again without looking at the key.
   Use code for numerical, data and letter-pattern questions.
-- `draft`: anything unconfirmed or debatable, and **all** General Information questions.
+- `draft`: anything unconfirmed or debatable, and every General Information question until a settle session confirms it.
 - `verified`: only the owner sets this.
 - General Information (`constitution`, `ra-6713`, `human-rights`, `environment`): look up an official or primary source
   for every question and fill in `source` as {title, url, locator}. Never write facts from memory.
 
+## Settle drafts
+
+No person reviews drafts. The `question-resolver` agent settles them in the **S** sessions, about 20 at a time.
+Everything it confirms goes live, including General Information, if it is relevant to the Civil Service Exam.
+
+1. Give `question-resolver` the draft slugs of the topics that the session names. It keeps, fixes or replaces each one.
+2. Give the slugs under `NEEDS REVIEW` to a new `question-reviewer`.
+3. Give that review to a new `question-resolver`. It sets the clean ones to `checked` and replaces the others.
+   Repeat from 2 until none are left, at most 3 reviews. After that, leave the rest as `draft`, which learners don't see.
+
+## Audit
+
+Every question must pass `question-auditor` before it goes live, because no person reads it first.
+
+- After the review and fixes, or after Settle drafts, give a new `question-auditor` the topic and question numbers.
+  Don't tell it what earlier reviews said. Give it about 20 questions at a time.
+- It sets failed questions to `draft` and gives the reason under Notes. Don't set them back to `checked` in the same
+  session. The next **S** session settles them, and then they are audited again.
+- If a question changes after its audit, audit it again before loading.
+- Skip questions that are still `draft`.
+- If a question is still `draft` after the last **S** session, leave it. Learners don't see it.
+
 ## Load into Neon
 
-- Run all of `sql/02_content.sql` on the production branch, using `DATABASE_URL_UNPOOLED` from `.env.local`
-  and the `pg` driver installed in a temp folder, not in this project. Never print credentials.
-- Then check that `public.topic_counts` matches the build's counts.
-- Don't create branches, run `sql/01_schema.sql`, or change the schema, access rules or statuses in the database.
+- `node scripts/load.mjs --check` rehearses the load and saves nothing. Read which questions would be added or updated.
+- `node scripts/load.mjs` loads into the production branch (the one in `.env.local`). It runs the build, sends only new
+  and changed content, and saves all of it or none. `SAVED` means every question here is in Neon.
+- It also moves `draft` and `checked` in Neon to match the JSON. It never touches `verified` or `archived`.
+- It stops if an existing question would change. If every question under "Updated" and "Status now" was changed on purpose,
+  run it again with `--allow-updates`.
+- Report any `OWNER:` line to the owner. Don't fix it in the database.
+- Don't write your own load script, and never print credentials.
+- Don't create branches, run `sql/01_schema.sql`, or change the schema, access rules or statuses in the database yourself.
 
 ## Phase 1: every topic to 40
 
 - [x] 1. `word-meaning`: 0 → 40 (write 40), add skills first
 - [x] 2. `sentence-completion`: 0 → 40 (write 40), add skills first
-- [ ] 3. `error-recognition`: 0 → 40 (write 40), add skills first
-- [ ] 4. `sentence-structure`: 0 → 40 (write 40), add skills first
-- [ ] 5. `paragraph-organization`: 0 → 40 (write 40), add skills first
-- [ ] 6. `reading-comprehension`: 0 → 40 (write 40), add skills first
-- [ ] 7. `basic-operations`: 0 → 40 (write 40), add skills first
-- [ ] 8. `number-sequence`: 0 → 40 (write 40), add skills first
+- [x] 3. `error-recognition`: 0 → 40 (write 40), add skills first
+- [x] 4. `sentence-structure`: 0 → 40 (write 40), add skills first
+- [x] 5. `paragraph-organization`: 0 → 40 (write 40), add skills first
+- [x] 6. `reading-comprehension`: 0 → 40 (write 40), add skills first
+- [x] 7. `basic-operations`: 0 → 40 (write 40), add skills first
+- [x] 8. `number-sequence`: 0 → 40 (write 40), add skills first
+- [ ] A1. Audit every `checked` question from before this session, one topic at a time. Note finished topics here:
 - [ ] 9. `word-problems`: 0 → 40 (write 40), add skills first
 - [ ] 10. `word-analogy`: 8 → 40 (write 32)
 - [ ] 11. `logic`: 8 → 40 (write 32)
 - [ ] 12. `assumptions`: 7 → 40 (write 33)
 - [ ] 13. `data-interpretation`: 7 → 40 (write 33)
+- [ ] S1. Settle all drafts outside General Information
 - [ ] 14. `constitution`: 0 → 40 (write 40), add skills first, sources required
+- [ ] S2. Settle `constitution` drafts
 - [ ] 15. `ra-6713`: 0 → 40 (write 40), add skills first, sources required
+- [ ] S3. Settle `ra-6713` drafts
 - [ ] 16. `human-rights`: 0 → 40 (write 40), add skills first, sources required
+- [ ] S4. Settle `human-rights` drafts
 - [ ] 17. `environment`: 0 → 40 (write 40), add skills first, sources required
+- [ ] S5. Settle `environment` drafts
 
 ## Phase 2: every topic to 100
 
@@ -104,15 +140,24 @@ Start only when Phase 1 is fully ticked.
 - [ ] 41. `assumptions`: 70 → 100 (write 30)
 - [ ] 42. `data-interpretation`: 40 → 70 (write 30)
 - [ ] 43. `data-interpretation`: 70 → 100 (write 30)
+- [ ] S6. Settle all drafts outside General Information
 - [ ] 44. `constitution`: 40 → 70 (write 30), sources required
 - [ ] 45. `constitution`: 70 → 100 (write 30), sources required
+- [ ] S7. Settle `constitution` drafts
 - [ ] 46. `ra-6713`: 40 → 70 (write 30), sources required
 - [ ] 47. `ra-6713`: 70 → 100 (write 30), sources required
+- [ ] S8. Settle `ra-6713` drafts
 - [ ] 48. `human-rights`: 40 → 70 (write 30), sources required
 - [ ] 49. `human-rights`: 70 → 100 (write 30), sources required
+- [ ] S9. Settle `human-rights` drafts
 - [ ] 50. `environment`: 40 → 70 (write 30), sources required
 - [ ] 51. `environment`: 70 → 100 (write 30), sources required
+- [ ] S10. Settle `environment` drafts
 
 ## Notes
 
 Keep this short. Delete lines that are no longer needed.
+
+- `sentence-completion` 0001 to 0040: independently reviewed, no problems found, uploaded.
+- `error-recognition-0020`: draft. Replaced with a new "as ... as" question, which passed its review. S1 can set it to `checked`, then audit it.
+- Format: a `passage` in `stimuli.json` has `data` as {title, paragraphs: [text, …]}. The app must show both. Some questions refer to a paragraph by position ("the third paragraph").

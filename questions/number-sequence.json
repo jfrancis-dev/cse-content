@@ -1,0 +1,1562 @@
+[
+  {
+    "slug": "number-sequence-0001",
+    "topic": "number-sequence",
+    "skill": "sequence-add",
+    "trap": "near-gap",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Aling Nena's sari-sari store sold 17, 26, 35 and 44 packs of noodles in its first four weeks. If the pattern continues, how many packs will it sell in the fifth week?",
+    "stimulus": null,
+    "solution": "Each week is 9 more than the week before: 26 − 17 = 9, 35 − 26 = 9 and 44 − 35 = 9. The next number is 44 + 9 = 53.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "52",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 8 instead of 9: 44 + 8 = 52. The gap from 17 to 26 is 9."
+      },
+      {
+        "body": "54",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 10 instead of 9: 44 + 10 = 54. No gap in the list is 10."
+      },
+      {
+        "body": "53",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gap is always 9, and 44 + 9 = 53."
+      },
+      {
+        "body": "79",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last two numbers: 35 + 44 = 79. That rule fails earlier, because 17 + 26 = 43, not 35."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0002",
+    "topic": "number-sequence",
+    "skill": "sequence-add",
+    "trap": "partial-subtraction",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What number comes next?\n\n203, 191, 179, 167, ____",
+    "stimulus": null,
+    "solution": "The numbers go down by 12 each time: 203 − 12 = 191, 191 − 12 = 179 and 179 − 12 = 167. Next is 167 − 12 = 155.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "155",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every step takes away 12, and 167 − 12 = 155."
+      },
+      {
+        "body": "157",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away 10 instead of 12: 167 − 10 = 157."
+      },
+      {
+        "body": "165",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away only the 2 in 12 and forgets the 10: 167 − 2 = 165."
+      },
+      {
+        "body": "156",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away 11 instead of 12: 167 − 11 = 156. Check the gap: 203 − 191 = 12."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0003",
+    "topic": "number-sequence",
+    "skill": "sequence-add",
+    "trap": "crossing-zero",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Find the missing number.\n\n−19, −12, ____, 2, 9",
+    "stimulus": null,
+    "solution": "The known neighbors show the gap: −12 − (−19) = 7 and 9 − 2 = 7. So the missing number is −12 + 7 = −5. Check: −5 + 7 = 2.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has the right size but loses the negative sign. Adding 7 to it would give 5 + 7 = 12, not 2."
+      },
+      {
+        "body": "−4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 8 instead of 7: −12 + 8 = −4. Then −4 + 7 = 3, not 2."
+      },
+      {
+        "body": "−7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks for the middle of −12 and −2 instead of −12 and 2: (−12 − 2) ÷ 2 = −7."
+      },
+      {
+        "body": "−5",
+        "visual": null,
+        "correct": true,
+        "rationale": "Adding 7 each time gives −12 + 7 = −5, and then −5 + 7 = 2."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0004",
+    "topic": "number-sequence",
+    "skill": "sequence-add",
+    "trap": "decimal-regrouping",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A water tank is draining at a steady rate. Its depth in meters is recorded every hour as 3.4, 2.75, 2.1 and 1.45. What will the next reading be?",
+    "stimulus": null,
+    "solution": "Each reading is 0.65 lower than the one before: 3.4 − 2.75 = 0.65, 2.75 − 2.1 = 0.65 and 2.1 − 1.45 = 0.65. Next is 1.45 − 0.65 = 0.8.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "0.7",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away 0.75 instead of 0.65: 1.45 − 0.75 = 0.7."
+      },
+      {
+        "body": "0.8",
+        "visual": null,
+        "correct": true,
+        "rationale": "The depth falls by 0.65 each hour, and 1.45 − 0.65 = 0.8."
+      },
+      {
+        "body": "0.9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away 0.55 instead of 0.65: 1.45 − 0.55 = 0.9."
+      },
+      {
+        "body": "1.4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away only the 0.05 part of 0.65: 1.45 − 0.05 = 1.4."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0005",
+    "topic": "number-sequence",
+    "skill": "sequence-add",
+    "trap": "one-step-too-many",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A sequence begins 7, 13, 19, 25 and keeps growing by the same amount. What is its 30th term?",
+    "stimulus": null,
+    "solution": "The sequence grows by 6 each time. To get from the 1st term to the 30th, you take 29 steps, not 30. So the 30th term is 7 + 29 × 6 = 7 + 174 = 181.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "187",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 30 steps from the first term: 7 + 30 × 6 = 187. That is the 31st term."
+      },
+      {
+        "body": "181",
+        "visual": null,
+        "correct": true,
+        "rationale": "There are 29 steps after the first term, and 7 + 29 × 6 = 181."
+      },
+      {
+        "body": "180",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only multiplies the position by the gap: 30 × 6 = 180. The same shortcut gives 1 × 6 = 6 for the first term, not 7."
+      },
+      {
+        "body": "175",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes 28 steps from the first term: 7 + 28 × 6 = 175. That is the 29th term."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0006",
+    "topic": "number-sequence",
+    "skill": "sequence-multiply",
+    "trap": "repeats-last-gap",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A video is shared 4 times in the first hour, 12 times in the second, 36 in the third and 108 in the fourth. If the pattern continues, how many times is it shared in the fifth hour?",
+    "stimulus": null,
+    "solution": "Each number is 3 times the one before: 4 × 3 = 12, 12 × 3 = 36 and 36 × 3 = 108. Next is 108 × 3 = 324.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "180",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 108 − 36 = 72 and 108 + 72 = 180. The gaps are not equal, so adding does not work."
+      },
+      {
+        "body": "216",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 2 instead of 3: 108 × 2 = 216."
+      },
+      {
+        "body": "304",
+        "visual": null,
+        "correct": false,
+        "rationale": "This forgets to carry the 2 from 8 × 3 = 24. The correct product is 108 × 3 = 324."
+      },
+      {
+        "body": "324",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every step multiplies by 3, and 108 × 3 = 324."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0007",
+    "topic": "number-sequence",
+    "skill": "sequence-multiply",
+    "trap": "halves-instead",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What number comes next in this list?\n\n1,280, 320, 80, 20, ____",
+    "stimulus": null,
+    "solution": "Each number is divided by 4: 1,280 ÷ 4 = 320, 320 ÷ 4 = 80 and 80 ÷ 4 = 20. Next is 20 ÷ 4 = 5.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every step divides by 4, and 20 ÷ 4 = 5."
+      },
+      {
+        "body": "4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the number you divide by, not the next term. The next term is 20 ÷ 4 = 5."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides by 2 instead of 4: 20 ÷ 2 = 10."
+      },
+      {
+        "body": "−40",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes away the last gap again: 80 − 20 = 60 and 20 − 60 = −40. The gaps are not equal, so subtracting does not work."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0008",
+    "topic": "number-sequence",
+    "skill": "sequence-multiply",
+    "trap": "halfway-value",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "One number is missing from this pattern. What is it?\n\n162, 54, ____, 6, 2",
+    "stimulus": null,
+    "solution": "The known neighbors show division by 3: 162 ÷ 54 = 3 and 6 ÷ 2 = 3. The missing number is 54 ÷ 3 = 18. Check: 18 ÷ 3 = 6.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is halfway between the neighbors: (54 + 6) ÷ 2 = 30. That works only when the same number is added or subtracted each time."
+      },
+      {
+        "body": "27",
+        "visual": null,
+        "correct": false,
+        "rationale": "This divides by 2 instead of 3: 54 ÷ 2 = 27. Then 27 ÷ 3 = 9, not 6."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": true,
+        "rationale": "Dividing by 3 each time gives 54 ÷ 3 = 18, and then 18 ÷ 3 = 6."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the two neighbors: 54 − 6 = 48. The rule is division, not subtraction."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0009",
+    "topic": "number-sequence",
+    "skill": "sequence-multiply",
+    "trap": "sign-change",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Study the signs as well as the numbers. What comes next?\n\n3, −6, 12, −24, ____",
+    "stimulus": null,
+    "solution": "Each term is multiplied by −2: 3 × (−2) = −6, −6 × (−2) = 12 and 12 × (−2) = −24. Next is −24 × (−2) = 48.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "−48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles but keeps the sign: −24 × 2 = −48. The signs switch at every step, so the next term is positive."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores the sign and adds the two sizes: 24 + 12 = 36. The sizes double each time instead."
+      },
+      {
+        "body": "72",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by −3 instead of −2: −24 × (−3) = 72."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every step multiplies by −2, and a negative times a negative is positive: −24 × (−2) = 48."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0010",
+    "topic": "number-sequence",
+    "skill": "sequence-multiply",
+    "trap": "fraction-ratio",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What is the next term of this sequence?\n\n16, 24, 36, 54, ____",
+    "stimulus": null,
+    "solution": "The gaps are 8, 12 and 18, so the same number is not being added. Compare by division: 24 ÷ 16 = 1.5, 36 ÷ 24 = 1.5 and 54 ÷ 36 = 1.5. Next is 54 × 1.5 = 81.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "72",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 54 + 18 = 72. The gaps are growing, so the next one must be larger than 18."
+      },
+      {
+        "body": "81",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every term is one and a half times the one before, and 54 × 1.5 = 81."
+      },
+      {
+        "body": "78",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the gap grow by 6 again: 18 + 6 = 24 and 54 + 24 = 78. The gaps grew by 4 and then by 6, so that growth is not constant."
+      },
+      {
+        "body": "108",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles the last term: 54 × 2 = 108. Doubling fails at the start, because 16 × 2 = 32, not 24."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0011",
+    "topic": "number-sequence",
+    "skill": "sequence-changing",
+    "trap": "repeats-last-gap",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What number should follow 29?\n\n5, 8, 13, 20, 29, ____",
+    "stimulus": null,
+    "solution": "Look at the gaps: 3, 5, 7 and 9. They grow by 2 each time, so the next gap is 9 + 2 = 11. The next number is 29 + 11 = 40.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "38",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the last gap again: 29 + 9 = 38. The gaps grow by 2 each time."
+      },
+      {
+        "body": "39",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the gap grow by 1 instead of 2: 29 + 10 = 39."
+      },
+      {
+        "body": "40",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gaps are 3, 5, 7 and 9, so the next is 11, and 29 + 11 = 40."
+      },
+      {
+        "body": "49",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last two numbers: 20 + 29 = 49. That rule fails earlier, because 5 + 8 = 13 but 8 + 13 = 21, not 20."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0012",
+    "topic": "number-sequence",
+    "skill": "sequence-changing",
+    "trap": "repeats-last-gap",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A rice dealer counts the sacks left at closing time each day: 90, 88, 84, 78 and 70. If sales keep changing in the same way, how many sacks will be left at the next closing?",
+    "stimulus": null,
+    "solution": "The daily drops are 2, 4, 6 and 8, so the next drop is 10. That leaves 70 − 10 = 60 sacks.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "60",
+        "visual": null,
+        "correct": true,
+        "rationale": "The drops grow by 2 each day, so the next is 10, and 70 − 10 = 60."
+      },
+      {
+        "body": "62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the last drop: 70 − 8 = 62. The drop grows by 2 each day."
+      },
+      {
+        "body": "61",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the drop grow by 1 instead of 2: 70 − 9 = 61."
+      },
+      {
+        "body": "80",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the next change instead of taking it away: 70 + 10 = 80. The stock goes down every day."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0013",
+    "topic": "number-sequence",
+    "skill": "sequence-changing",
+    "trap": "gap-doubled",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which number belongs in the blank?\n\n4, 7, 13, ____, 34, 49",
+    "stimulus": null,
+    "solution": "The known gaps are 7 − 4 = 3, 13 − 7 = 6 and 49 − 34 = 15. Gaps of 3, 6, 9, 12 and 15 fit, so the missing number is 13 + 9 = 22. Check: 22 + 12 = 34.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "19",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the gap of 6 again: 13 + 6 = 19. Then the jump to 34 would be 34 − 19 = 15, the same as the last gap."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles the gap to 12: 13 + 12 = 25. The next gap would then shrink to 34 − 25 = 9."
+      },
+      {
+        "body": "28",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the gap of 6 backward from the number after the blank: 34 − 6 = 28. Then the gap before it would be 28 − 13 = 15, larger than the gap after it."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gaps grow by 3: 3, 6, 9, 12, 15. So 13 + 9 = 22, and 22 + 12 = 34."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0014",
+    "topic": "number-sequence",
+    "skill": "sequence-changing",
+    "trap": "forgets-adjustment",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Find the number that continues the pattern.\n\n6, 9, 15, 27, 51, ____",
+    "stimulus": null,
+    "solution": "The gaps are 3, 6, 12 and 24. Each gap is double the one before, so the next gap is 24 × 2 = 48. The next number is 51 + 48 = 99.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "75",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the last gap again: 51 + 24 = 75. The gaps double each time."
+      },
+      {
+        "body": "99",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gaps double each time, so the next is 48, and 51 + 48 = 99."
+      },
+      {
+        "body": "102",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles the last number: 51 × 2 = 102. Doubling fails at the start, because 6 × 2 = 12, not 9."
+      },
+      {
+        "body": "78",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last two numbers: 27 + 51 = 78. That rule fails later in the list, because 15 + 27 = 42, not 51."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0015",
+    "topic": "number-sequence",
+    "skill": "sequence-changing",
+    "trap": "second-gap-repeated",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The rule here may take more than one look. What comes next?\n\n2, 3, 6, 12, 22, 37, ____",
+    "stimulus": null,
+    "solution": "The gaps are 1, 3, 6, 10 and 15. Those gaps grow by 2, 3, 4 and 5, so the next gap grows by 6: 15 + 6 = 21. The next number is 37 + 21 = 58.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "52",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the last gap again: 37 + 15 = 52. The gaps are still growing."
+      },
+      {
+        "body": "58",
+        "visual": null,
+        "correct": true,
+        "rationale": "The gaps 1, 3, 6, 10 and 15 grow by 2, 3, 4 and 5. The next gap is 15 + 6 = 21, and 37 + 21 = 58."
+      },
+      {
+        "body": "57",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the gap grow by 5 a second time: 15 + 5 = 20 and 37 + 20 = 57. The growth itself goes up by 1 each time, so it should be 6."
+      },
+      {
+        "body": "59",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last two numbers: 22 + 37 = 59. That rule fails earlier, because 3 + 6 = 9, not 12."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0016",
+    "topic": "number-sequence",
+    "skill": "sequence-twostep",
+    "trap": "drops-second-step",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is the next number?\n\n3, 7, 15, 31, ____",
+    "stimulus": null,
+    "solution": "Each number is doubled, then 1 is added: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15 and 15 × 2 + 1 = 31. Next is 31 × 2 + 1 = 63.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles but forgets to add 1: 31 × 2 = 62."
+      },
+      {
+        "body": "47",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 31 − 15 = 16 and 31 + 16 = 47. The gaps double each time."
+      },
+      {
+        "body": "61",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles and then subtracts 1 instead of adding it: 31 × 2 − 1 = 61."
+      },
+      {
+        "body": "63",
+        "visual": null,
+        "correct": true,
+        "rationale": "Doubling and adding 1 works at every step, and 31 × 2 + 1 = 63."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0017",
+    "topic": "number-sequence",
+    "skill": "sequence-twostep",
+    "trap": "wrong-second-step",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Each term is made from the one before it by the same two-step rule. What is the next term?\n\n2, 5, 14, 41, ____",
+    "stimulus": null,
+    "solution": "Multiply by 3, then subtract 1: 2 × 3 − 1 = 5, 5 × 3 − 1 = 14 and 14 × 3 − 1 = 41. Next is 41 × 3 − 1 = 122.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "122",
+        "visual": null,
+        "correct": true,
+        "rationale": "Multiplying by 3 and subtracting 1 works at every step, and 41 × 3 − 1 = 122."
+      },
+      {
+        "body": "123",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 3 but forgets to subtract 1: 41 × 3 = 123."
+      },
+      {
+        "body": "124",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 1 instead of subtracting it: 41 × 3 + 1 = 124."
+      },
+      {
+        "body": "68",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 41 − 14 = 27 and 41 + 27 = 68. The gaps are 3, 9 and 27, so they are not equal."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0018",
+    "topic": "number-sequence",
+    "skill": "sequence-twostep",
+    "trap": "drops-second-step",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The numbers below fall quickly at first, then more slowly. Which number is next?\n\n200, 104, 56, 32, ____",
+    "stimulus": null,
+    "solution": "Each number is halved, then 4 is added: 200 ÷ 2 + 4 = 104, 104 ÷ 2 + 4 = 56 and 56 ÷ 2 + 4 = 32. Next is 32 ÷ 2 + 4 = 20.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This halves but forgets to add 4: 32 ÷ 2 = 16."
+      },
+      {
+        "body": "8",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the last drop: 56 − 32 = 24 and 32 − 24 = 8. The drops get smaller each time."
+      },
+      {
+        "body": "20",
+        "visual": null,
+        "correct": true,
+        "rationale": "Halving and adding 4 works at every step, and 32 ÷ 2 + 4 = 20. The drops 96, 48, 24 and 12 also halve each time."
+      },
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts 4 after halving instead of adding it: 32 ÷ 2 − 4 = 12."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0019",
+    "topic": "number-sequence",
+    "skill": "sequence-twostep",
+    "trap": "halfway-value",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Fill in the missing term.\n\n4, 10, 28, ____, 244",
+    "stimulus": null,
+    "solution": "Multiply by 3, then subtract 2: 4 × 3 − 2 = 10 and 10 × 3 − 2 = 28. The missing term is 28 × 3 − 2 = 82. Check: 82 × 3 − 2 = 244.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "84",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 3 but forgets to subtract 2: 28 × 3 = 84. Then 84 × 3 − 2 = 250, not 244."
+      },
+      {
+        "body": "46",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 28 − 10 = 18 and 28 + 18 = 46. The gaps are not equal."
+      },
+      {
+        "body": "136",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is halfway between the neighbors: (28 + 244) ÷ 2 = 136. That works only when the same number is added each time."
+      },
+      {
+        "body": "82",
+        "visual": null,
+        "correct": true,
+        "rationale": "Multiplying by 3 and subtracting 2 gives 28 × 3 − 2 = 82, and 82 × 3 − 2 = 244."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0020",
+    "topic": "number-sequence",
+    "skill": "sequence-twostep",
+    "trap": "added-number-repeated",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "In this sequence, one part of the rule changes a little at every step. What number comes next?\n\n1, 3, 8, 19, 42, ____",
+    "stimulus": null,
+    "solution": "Each number is doubled, and then a growing number is added: 1 × 2 + 1 = 3, 3 × 2 + 2 = 8, 8 × 2 + 3 = 19 and 19 × 2 + 4 = 42. Next is 42 × 2 + 5 = 89.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "88",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 4 again instead of 5: 42 × 2 + 4 = 88. The added number goes up by 1 at every step."
+      },
+      {
+        "body": "89",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each step doubles, then adds 1, 2, 3, 4 and now 5: 42 × 2 + 5 = 89."
+      },
+      {
+        "body": "84",
+        "visual": null,
+        "correct": false,
+        "rationale": "This only doubles the last number: 42 × 2 = 84. Something is also added at every step."
+      },
+      {
+        "body": "65",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 42 − 19 = 23 and 42 + 23 = 65. The gaps are 2, 5, 11 and 23, so they keep growing."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0021",
+    "topic": "number-sequence",
+    "skill": "sequence-alternate",
+    "trap": "wrong-turn",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Two different steps take turns in this pattern. What number comes next?\n\n5, 8, 16, 19, 38, ____",
+    "stimulus": null,
+    "solution": "The steps take turns: add 3, then multiply by 2. So 5 + 3 = 8, 8 × 2 = 16, 16 + 3 = 19 and 19 × 2 = 38. It is time to add 3 again: 38 + 3 = 41.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "41",
+        "visual": null,
+        "correct": true,
+        "rationale": "The last step was multiplying by 2, so the next step adds 3: 38 + 3 = 41."
+      },
+      {
+        "body": "76",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies by 2 twice in a row: 38 × 2 = 76. It is the turn of the adding step."
+      },
+      {
+        "body": "57",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 38 − 19 = 19 and 38 + 19 = 57. The gaps are not equal."
+      },
+      {
+        "body": "35",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts 3 instead of adding it: 38 − 3 = 35."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0022",
+    "topic": "number-sequence",
+    "skill": "sequence-alternate",
+    "trap": "wrong-row",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What number comes next?\n\n10, 3, 15, 6, 20, 9, ____",
+    "stimulus": null,
+    "solution": "Two patterns are mixed. The 1st, 3rd and 5th numbers are 10, 15 and 20, which grow by 5. The 2nd, 4th and 6th are 3, 6 and 9, which grow by 3. The next number belongs to the first pattern: 20 + 5 = 25.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This continues the other pattern, 3, 6, 9: 9 + 3 = 12. That number comes one place later."
+      },
+      {
+        "body": "14",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 5 to the wrong number: 9 + 5 = 14. The 5 belongs to the pattern 10, 15, 20."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": true,
+        "rationale": "The blank is the 7th number, so it continues 10, 15, 20, and 20 + 5 = 25."
+      },
+      {
+        "body": "29",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last two numbers: 20 + 9 = 29. That rule fails earlier, because 10 + 3 = 13, not 15."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0023",
+    "topic": "number-sequence",
+    "skill": "sequence-alternate",
+    "trap": "wrong-turn",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A jeepney's passenger count after each stop is 12, 19, 16, 23, 20 and 27. If the pattern continues, what is the count after the next stop?",
+    "stimulus": null,
+    "solution": "The count goes up by 7, then down by 3, again and again: 12 + 7 = 19, 19 − 3 = 16, 16 + 7 = 23, 23 − 3 = 20 and 20 + 7 = 27. Next it goes down: 27 − 3 = 24.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "34",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes up by 7 twice in a row: 27 + 7 = 34. A drop of 3 comes after every rise."
+      },
+      {
+        "body": "24",
+        "visual": null,
+        "correct": true,
+        "rationale": "The last change was up 7, so the next is down 3: 27 − 3 = 24."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 3 instead of subtracting it: 27 + 3 = 30."
+      },
+      {
+        "body": "23",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts 4, the total gain from two steps (7 − 3 = 4): 27 − 4 = 23. The next single step is down 3."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0024",
+    "topic": "number-sequence",
+    "skill": "sequence-alternate",
+    "trap": "halfway-value",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Find the missing number.\n\n3, 50, 6, 45, 12, 40, ____, 35, 48",
+    "stimulus": null,
+    "solution": "Two patterns are mixed. One is 50, 45, 40, 35, which falls by 5. The other is 3, 6, 12, ____, 48, which doubles. The missing number is 12 × 2 = 24. Check: 24 × 2 = 48.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "18",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 6 again: 12 + 6 = 18. The pattern 3, 6, 12 doubles, and 18 × 2 = 36, not 48."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is halfway between 12 and 48: (12 + 48) ÷ 2 = 30. That works only when the same number is added each time."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This subtracts the numbers on either side in the same pattern: 48 − 12 = 36. The pattern doubles instead."
+      },
+      {
+        "body": "24",
+        "visual": null,
+        "correct": true,
+        "rationale": "The blank belongs to 3, 6, 12, ____, 48. Each number doubles, so 12 × 2 = 24 and 24 × 2 = 48."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0025",
+    "topic": "number-sequence",
+    "skill": "sequence-alternate",
+    "trap": "wrong-row",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Two sequences have been woven together, one term at a time. Which number is next?\n\n1, 2, 4, 6, 9, 18, 16, 54, ____",
+    "stimulus": null,
+    "solution": "Separate the two sequences. The 1st, 3rd, 5th and 7th numbers are 1, 4, 9 and 16, the squares of 1, 2, 3 and 4. The others are 2, 6, 18 and 54, which multiply by 3. The next number is the 9th, so it is a square: 5 × 5 = 25.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "162",
+        "visual": null,
+        "correct": false,
+        "rationale": "This continues the other sequence, 2, 6, 18, 54: 54 × 3 = 162. That number comes one place later."
+      },
+      {
+        "body": "23",
+        "visual": null,
+        "correct": false,
+        "rationale": "This continues 1, 4, 9, 16 by using the last gap again: 16 + 7 = 23. The gaps are 3, 5 and 7, so the next is 9."
+      },
+      {
+        "body": "25",
+        "visual": null,
+        "correct": true,
+        "rationale": "The 9th number continues 1, 4, 9, 16, and 5 × 5 = 25."
+      },
+      {
+        "body": "32",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles 16: 16 × 2 = 32. The sequence 1, 4, 9, 16 does not double, because 4 × 2 = 8, not 9."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0026",
+    "topic": "number-sequence",
+    "skill": "sequence-special",
+    "trap": "skipped-square",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What number comes next?\n\n16, 25, 36, 49, ____",
+    "stimulus": null,
+    "solution": "These are the squares of 4, 5, 6 and 7: 4 × 4 = 16, 5 × 5 = 25, 6 × 6 = 36 and 7 × 7 = 49. Next is 8 × 8 = 64.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "64",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are squares in order, and 8 × 8 = 64."
+      },
+      {
+        "body": "62",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 49 + 13 = 62. The gaps are 9, 11 and 13, so the next is 15."
+      },
+      {
+        "body": "81",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is 9 × 9 = 81. It skips the square of 8."
+      },
+      {
+        "body": "56",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is 7 × 8 = 56. A square multiplies a number by itself."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0027",
+    "topic": "number-sequence",
+    "skill": "sequence-special",
+    "trap": "looks-prime",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is the next number in this list?\n\n13, 17, 19, 23, 29, ____",
+    "stimulus": null,
+    "solution": "These are prime numbers in order. A prime can be divided evenly only by 1 and itself. After 29, the number 30 is not prime, but 31 is.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "33",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks prime because it is odd, but 3 × 11 = 33."
+      },
+      {
+        "body": "35",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 29 + 6 = 35. It is not prime, because 5 × 7 = 35."
+      },
+      {
+        "body": "39",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks prime, but 3 × 13 = 39. It also passes over a smaller prime."
+      },
+      {
+        "body": "31",
+        "visual": null,
+        "correct": true,
+        "rationale": "The list shows primes in order, and 31 is the first prime after 29."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0028",
+    "topic": "number-sequence",
+    "skill": "sequence-special",
+    "trap": "forgets-adjustment",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which number completes the pattern?\n\n2, 9, ____, 65, 126",
+    "stimulus": null,
+    "solution": "Each number is 1 more than a cube: 1 × 1 × 1 + 1 = 2, 2 × 2 × 2 + 1 = 9, 4 × 4 × 4 + 1 = 65 and 5 × 5 × 5 + 1 = 126. The missing number is 3 × 3 × 3 + 1 = 28.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "27",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the cube itself: 3 × 3 × 3 = 27. Every number in the list is 1 more than a cube."
+      },
+      {
+        "body": "28",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each number is a cube plus 1, and 3 × 3 × 3 + 1 = 28."
+      },
+      {
+        "body": "37",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is halfway between the neighbors: (9 + 65) ÷ 2 = 37. That works only when the same number is added each time."
+      },
+      {
+        "body": "16",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the first gap again: 9 + 7 = 16. The gaps are not equal, because 126 − 65 = 61."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0029",
+    "topic": "number-sequence",
+    "skill": "sequence-special",
+    "trap": "wrong-pair",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Each number after the second depends on the numbers before it. What comes next?\n\n3, 4, 7, 11, 18, 29, ____",
+    "stimulus": null,
+    "solution": "Each number is the sum of the two before it: 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18 and 11 + 18 = 29. Next is 18 + 29 = 47.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "40",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 11 to the last number: 29 + 11 = 40. The number just before 29 is 18, not 11."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds 7 to the last number: 29 + 7 = 36. The rule uses the last two numbers, 18 and 29."
+      },
+      {
+        "body": "58",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles the last number: 29 × 2 = 58. The rule adds the last two numbers."
+      },
+      {
+        "body": "47",
+        "visual": null,
+        "correct": true,
+        "rationale": "Add the last two numbers: 18 + 29 = 47."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0030",
+    "topic": "number-sequence",
+    "skill": "sequence-special",
+    "trap": "two-instead-of-three",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "What number continues this sequence?\n\n1, 2, 4, 7, 13, 24, ____",
+    "stimulus": null,
+    "solution": "Each number from the fourth on is the sum of the three before it: 1 + 2 + 4 = 7, 2 + 4 + 7 = 13 and 4 + 7 + 13 = 24. Next is 7 + 13 + 24 = 44.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "37",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds only the last two numbers: 13 + 24 = 37. That rule fails earlier, because 2 + 4 = 6, not 7."
+      },
+      {
+        "body": "35",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the last gap again: 24 − 13 = 11 and 24 + 11 = 35. The gaps are not equal."
+      },
+      {
+        "body": "44",
+        "visual": null,
+        "correct": true,
+        "rationale": "Add the last three numbers: 7 + 13 + 24 = 44."
+      },
+      {
+        "body": "48",
+        "visual": null,
+        "correct": false,
+        "rationale": "This doubles the last number: 24 × 2 = 48. Doubling stops working at the fourth number, because 4 × 2 = 8, not 7."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0031",
+    "topic": "number-sequence",
+    "skill": "sequence-letter",
+    "trap": "miscounted-letters",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Shelves in a records office are labeled C, F, I and L, in that order. If the pattern continues, what is the label of the next shelf?",
+    "stimulus": null,
+    "solution": "Each label moves 3 letters forward: C to F, F to I, and I to L. Three letters after L are M, N, O. The next label is O.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "O",
+        "visual": null,
+        "correct": true,
+        "rationale": "Three letters after L is O: M, N, O."
+      },
+      {
+        "body": "N",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves only 2 letters forward from L: M, N. Each step in the pattern is 3 letters."
+      },
+      {
+        "body": "P",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves 4 letters forward from L: M, N, O, P. Each step in the pattern is 3 letters."
+      },
+      {
+        "body": "M",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is simply the letter after L. The labels skip two letters each time."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0032",
+    "topic": "number-sequence",
+    "skill": "sequence-letter",
+    "trap": "repeats-last-gap",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which letter comes next?\n\nY, W, T, P, ____",
+    "stimulus": null,
+    "solution": "The letters move backward by a growing number: Y to W is 2, W to T is 3, and T to P is 4. The next move is 5 back from P: O, N, M, L, K. The answer is K.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "L",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves back 4 letters again. The moves grow by 1 each time, so the next one is 5."
+      },
+      {
+        "body": "J",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves back 6 letters and skips the move of 5."
+      },
+      {
+        "body": "K",
+        "visual": null,
+        "correct": true,
+        "rationale": "The backward moves are 2, 3 and 4, so the next is 5. Five letters before P is K."
+      },
+      {
+        "body": "M",
+        "visual": null,
+        "correct": false,
+        "rationale": "This moves back only 3 letters. The moves are getting longer, not shorter."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0033",
+    "topic": "number-sequence",
+    "skill": "sequence-letter",
+    "trap": "adds-instead-of-doubling",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What comes next in this letter-number pattern?\n\nB3, D6, F12, H24, ____",
+    "stimulus": null,
+    "solution": "The letters move 2 forward each time: B, D, F, H, J. The numbers double: 3, 6, 12, 24, and 24 × 2 = 48. The next term is J48.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "J36",
+        "visual": null,
+        "correct": false,
+        "rationale": "The letter is right, but the number adds the last gap again: 24 + 12 = 36. The numbers double."
+      },
+      {
+        "body": "J48",
+        "visual": null,
+        "correct": true,
+        "rationale": "Two letters after H is J, and 24 × 2 = 48."
+      },
+      {
+        "body": "I48",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number is right, but the letter moves only 1 forward. The letters skip one each time."
+      },
+      {
+        "body": "K48",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number is right, but the letter moves 3 forward from H. Each move is 2 letters."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0034",
+    "topic": "number-sequence",
+    "skill": "sequence-letter",
+    "trap": "wrong-direction",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Each pair below follows one rule for its first letter and another for its second letter. Which pair is next?\n\nAK, CJ, EI, GH, ____",
+    "stimulus": null,
+    "solution": "The first letters move 2 forward: A, C, E, G, I. The second letters move 1 back: K, J, I, H, G. The next pair is IG.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "HG",
+        "visual": null,
+        "correct": false,
+        "rationale": "The second letter is right, but the first letter moves only 1 forward from G. It should move 2."
+      },
+      {
+        "body": "II",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the second letter moves forward from H to I. It should move back to G."
+      },
+      {
+        "body": "IF",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first letter is right, but the second letter moves 2 back from H. It should move back only 1."
+      },
+      {
+        "body": "IG",
+        "visual": null,
+        "correct": true,
+        "rationale": "Two letters after G is I, and one letter before H is G."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0035",
+    "topic": "number-sequence",
+    "skill": "sequence-letter",
+    "trap": "halfway-value",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Find the missing term. Think about where each letter is in the alphabet.\n\nD16, E25, ____, G49, H64",
+    "stimulus": null,
+    "solution": "Each number is the square of the letter's place in the alphabet. D is 4th, and 4 × 4 = 16. E is 5th, and 5 × 5 = 25. The missing letter is F, which is 6th, and 6 × 6 = 36. The term is F36.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "F37",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the number halfway between the neighbors: (25 + 49) ÷ 2 = 37. The gaps between the numbers are not equal."
+      },
+      {
+        "body": "F30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This multiplies 5 by 6: 5 × 6 = 30. Each number is a place multiplied by itself."
+      },
+      {
+        "body": "F36",
+        "visual": null,
+        "correct": true,
+        "rationale": "F is the 6th letter, and 6 × 6 = 36."
+      },
+      {
+        "body": "F34",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds the first gap again: 25 − 16 = 9 and 25 + 9 = 34. The gaps grow, because these are squares."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0036",
+    "topic": "number-sequence",
+    "skill": "sequence-wrong",
+    "trap": "off-by-one",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "One number in this list breaks the pattern. Which one is it?\n\n8, 15, 22, 28, 36, 43, 50, 57",
+    "stimulus": null,
+    "solution": "The numbers should grow by 7: 8, 15, 22, 29, 36, 43, 50, 57. The list has 28 where 29 should be, because 22 + 7 = 29 and 29 + 7 = 36.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "28",
+        "visual": null,
+        "correct": true,
+        "rationale": "It should be 29, because 22 + 7 = 29 and 29 + 7 = 36."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the rule of adding 7: 15 + 7 = 22. The gap after it is wrong because of the next number."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the rule of adding 7: 36 + 7 = 43. The gap before it is wrong because of the number in front of it."
+      },
+      {
+        "body": "15",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the rule of adding 7: 8 + 7 = 15 and 15 + 7 = 22."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0037",
+    "topic": "number-sequence",
+    "skill": "sequence-wrong",
+    "trap": "blames-neighbor",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A clerk copied a number pattern but wrote one number incorrectly. Which number is wrong?\n\n3, 6, 12, 24, 46, 96, 192",
+    "stimulus": null,
+    "solution": "Each number should be double the one before: 3, 6, 12, 24, 48, 96, 192. The clerk wrote 46 instead of 48, because 24 × 2 = 48 and 48 × 2 = 96.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "24",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the doubling rule: 12 × 2 = 24. The number after it is the one that does not."
+      },
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the doubling rule: 6 × 2 = 12 and 12 × 2 = 24."
+      },
+      {
+        "body": "6",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the doubling rule: 3 × 2 = 6 and 6 × 2 = 12."
+      },
+      {
+        "body": "46",
+        "visual": null,
+        "correct": true,
+        "rationale": "It should be 48, because 24 × 2 = 48 and 48 × 2 = 96."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0038",
+    "topic": "number-sequence",
+    "skill": "sequence-wrong",
+    "trap": "blames-neighbor",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Changing just one number would make this sequence follow a rule. Which number must be changed?\n\n2, 5, 10, 17, 28, 37, 50, 65",
+    "stimulus": null,
+    "solution": "The gaps should be the odd numbers 3, 5, 7, 9, 11, 13 and 15. That gives 2, 5, 10, 17, 26, 37, 50, 65. The number 28 should be 26, because 17 + 9 = 26 and 26 + 11 = 37.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "17",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits: 10 + 7 = 17, after gaps of 3 and 5. The gap after it is wrong because of the next number."
+      },
+      {
+        "body": "28",
+        "visual": null,
+        "correct": true,
+        "rationale": "It should be 26. Then the gaps are 3, 5, 7, 9, 11, 13 and 15."
+      },
+      {
+        "body": "37",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits: 37 + 13 = 50, and the gap of 13 leads correctly to 50 + 15 = 65. The gap before it is wrong because of the number in front of it."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits: 5 + 5 = 10 and 10 + 7 = 17, which are the correct second and third gaps."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0039",
+    "topic": "number-sequence",
+    "skill": "sequence-wrong",
+    "trap": "miscounted-letters",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which letter does not belong in its place in this series?\n\nB, E, H, L, N, Q, T, W",
+    "stimulus": null,
+    "solution": "Each letter should be 3 places after the one before: B, E, H, K, N, Q, T, W. The series has L where K should be.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "H",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is in the right place, because it is 3 letters after E. The letter after it is the one that is off."
+      },
+      {
+        "body": "N",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is in the right place, because it is 3 letters before Q. The letter in front of it is the one that is off."
+      },
+      {
+        "body": "E",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is in the right place, because it is 3 letters after B and 3 letters before H."
+      },
+      {
+        "body": "L",
+        "visual": null,
+        "correct": true,
+        "rationale": "It should be K, which is 3 letters after H and 3 letters before N."
+      }
+    ]
+  },
+  {
+    "slug": "number-sequence-0040",
+    "topic": "number-sequence",
+    "skill": "sequence-wrong",
+    "trap": "drops-second-step",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Exactly one term below was computed incorrectly. Which one?\n\n1, 4, 13, 40, 120, 364",
+    "stimulus": null,
+    "solution": "Each term should be 3 times the one before, plus 1: 1 × 3 + 1 = 4, 4 × 3 + 1 = 13 and 13 × 3 + 1 = 40. Next should be 40 × 3 + 1 = 121, not 120. Check: 121 × 3 + 1 = 364.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "364",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is correct when the term before it is fixed: 121 × 3 + 1 = 364. It looks wrong only because 120 × 3 + 1 = 361."
+      },
+      {
+        "body": "40",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the rule: 13 × 3 + 1 = 40. The term after it is the one that does not."
+      },
+      {
+        "body": "120",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is only 40 × 3 = 120. The rule also adds 1, so it should be 121, and 121 × 3 + 1 = 364."
+      },
+      {
+        "body": "13",
+        "visual": null,
+        "correct": false,
+        "rationale": "This fits the rule: 4 × 3 + 1 = 13 and 13 × 3 + 1 = 40."
+      }
+    ]
+  }
+]

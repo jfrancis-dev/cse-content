@@ -214,10 +214,10 @@
         "rationale": "Being sleepy is expected on a tiring ride, so “but” would make no sense."
       },
       {
-        "body": "restless",
+        "body": "grumpy",
         "visual": null,
         "correct": false,
-        "rationale": "Restless children are expected on a long ride. This gives no contrast."
+        "rationale": "A bad mood is expected on a long, tiring ride. This gives no contrast."
       },
       {
         "body": "bored",
@@ -1387,7 +1387,7 @@
         "body": "night-shift workers can still buy food",
         "visual": null,
         "correct": true,
-        "rationale": "Serving people who finish work late is a sensible purpose for staying open until midnight."
+        "rationale": "Serving people who work at night is a sensible purpose for staying open until midnight."
       },
       {
         "body": "its customers must go home hungry",
@@ -1534,10 +1534,10 @@
     "status": "checked",
     "options": [
       {
-        "body": "stops all stores from giving them out",
+        "body": "forbids every type of plastic bag",
         "visual": null,
         "correct": false,
-        "rationale": "This is a complete ban on giving out the bags, which the first half says the ordinance does not do."
+        "rationale": "This is a complete ban, which the first half says the ordinance does not impose."
       },
       {
         "body": "makes it a crime to carry even one",

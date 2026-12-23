@@ -1,0 +1,1562 @@
+[
+ {
+  "slug": "reading-comprehension-0001",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "right-place-wrong-time",
+  "difficulty": 1,
+  "language": "en",
+  "stem": "According to the notice, where and when can a visitor file a new request on 16 March?",
+  "stimulus": "reading-records-counter",
+  "solution": "16 March falls within the transfer period, so requests go to Room 204. The second paragraph limits new requests to 8:00 a.m. to 12:00 noon.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "In Room 204, at any time of the day",
+    "visual": null,
+    "correct": false,
+    "rationale": "The room is right, but afternoons are for releasing documents, not for accepting new requests."
+   },
+   {
+    "body": "At the ground-floor counter, in the morning only",
+    "visual": null,
+    "correct": false,
+    "rationale": "The ground-floor counter is closed for repairs until about 30 March."
+   },
+   {
+    "body": "In Room 204, in the morning only",
+    "visual": null,
+    "correct": true,
+    "rationale": "The notice says that Room 204 accepts new requests only from 8:00 a.m. to 12:00 noon during the transfer."
+   },
+   {
+    "body": "In the second-floor hallway, in the afternoon only",
+    "visual": null,
+    "correct": false,
+    "rationale": "The hallway is only a place to wait, and new requests are not accepted in the afternoon."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0002",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "mixing-new-and-old-requests",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Mr. Reyes filed a request on 3 March. His claim stub shows 12 March as the release date. He can climb stairs. What should he do?",
+  "stimulus": "reading-records-counter",
+  "solution": "He filed before 6 March, so he does not file again. On the date on the stub, 12 March, he presents the stub in Room 204. Documents are released there in the afternoon.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Bring his stub to Room 204 on the afternoon of 12 March",
+    "visual": null,
+    "correct": true,
+    "rationale": "The old stub is still valid in Room 204 on its release date, and afternoons are for releasing documents."
+   },
+   {
+    "body": "Bring his stub to the ground-floor counter on 30 March",
+    "visual": null,
+    "correct": false,
+    "rationale": "The stub should be presented in Room 204 on the date printed on it. There is no need to wait for the counter to reopen."
+   },
+   {
+    "body": "Leave his stub with the guard on the morning of 12 March",
+    "visual": null,
+    "correct": false,
+    "rationale": "The notice asks visitors not to leave claim stubs with the guard."
+   },
+   {
+    "body": "File a new request in Room 204 on the morning of 12 March",
+    "visual": null,
+    "correct": false,
+    "rationale": "Requests filed on or before 6 March do not need to be filed again."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0003",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "expected-means-certain",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "What can be inferred from the last paragraph of the notice?",
+  "stimulus": "reading-records-counter",
+  "solution": "The counter is “expected” to reopen on 30 March, and any change will be posted. Both details show that the date is a plan, not a promise.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The repairs have already fallen behind schedule",
+    "visual": null,
+    "correct": false,
+    "rationale": "The notice mentions a possible change, but nothing says that a delay has already happened."
+   },
+   {
+    "body": "The new date will be sent to each visitor",
+    "visual": null,
+    "correct": false,
+    "rationale": "Any change will be posted at the main entrance. Personal messages are not mentioned."
+   },
+   {
+    "body": "The counter will stay in Room 204 for good",
+    "visual": null,
+    "correct": false,
+    "rationale": "The notice calls the transfer temporary and gives a date for reopening the ground-floor counter."
+   },
+   {
+    "body": "The repairs could take longer than planned",
+    "visual": null,
+    "correct": true,
+    "rationale": "The words “expected” and “any change in this date” show that the office allows for a different reopening date."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0004",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "minor-detail-as-purpose",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What is the main purpose of the notice?",
+  "stimulus": "reading-records-counter",
+  "solution": "Almost every paragraph tells people where, when and how to request or claim documents while the counter is closed. The repair is only the reason for the change.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To explain why the ground floor needs to be repaired",
+    "visual": null,
+    "correct": false,
+    "rationale": "The repair is mentioned only as the reason for the transfer. The notice does not say what is wrong with the floor."
+   },
+   {
+    "body": "To tell people how to get documents during the repairs",
+    "visual": null,
+    "correct": true,
+    "rationale": "Each part of the notice covers filing, claiming, waiting or getting help while the usual counter is closed."
+   },
+   {
+    "body": "To ask visitors to delay their requests until 30 March",
+    "visual": null,
+    "correct": false,
+    "rationale": "The notice does the opposite: it explains how to file requests before that date."
+   },
+   {
+    "body": "To announce new duties for the guard at the entrance",
+    "visual": null,
+    "correct": false,
+    "rationale": "The guard’s help is one small detail for visitors who cannot climb the stairs."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0005",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "invented-lesson",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which statement best expresses the main idea of the story?",
+  "stimulus": "reading-the-net",
+  "solution": "Nena begins bored and careless. After mending a hole herself, she comes early, admires her knot and asks for more work. The story is about this change.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "A fishing family struggles because it cannot afford a new net",
+    "visual": null,
+    "correct": false,
+    "rationale": "The story never says that the family lacks the money for a new net."
+   },
+   {
+    "body": "Doing a task herself makes a girl care about it",
+    "visual": null,
+    "correct": true,
+    "rationale": "Nena’s interest begins only after she mends a hole with her own hands, and it grows when she sees that her knot held."
+   },
+   {
+    "body": "A girl discovers that she mends nets better than her father does",
+    "visual": null,
+    "correct": false,
+    "rationale": "Her knot is “lumpy and crooked,” and nothing suggests that she is better than he is."
+   },
+   {
+    "body": "A father teaches his daughter that buying new things is wasteful",
+    "visual": null,
+    "correct": false,
+    "rationale": "Nena asks about a new net, but her father never answers or gives a lesson about waste."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0006",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "detail-from-the-wrong-time",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Which detail best shows that Nena is **not** interested in the work at the start of the story?",
+  "stimulus": "reading-the-net",
+  "solution": "Look for a detail from the start that shows little effort. She was supposed to hold the net, but she gave it only one hand.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "She looks at one knot for a long time.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This happens a week later and shows interest, not boredom."
+   },
+   {
+    "body": "She is in the yard before her father.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Coming early is a sign that her interest has grown by the second Sunday."
+   },
+   {
+    "body": "Her first two knots slip.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This shows that she is a beginner. She keeps trying, so it does not show a lack of interest."
+   },
+   {
+    "body": "She uses one hand to fan herself.",
+    "visual": null,
+    "correct": true,
+    "rationale": "She gives the job only part of her attention, which shows that she is not interested."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0007",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "reason-the-text-rules-out",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Why does Nena most likely say, “That one stays”?",
+  "stimulus": "reading-the-net",
+  "solution": "She searches for her own knot, sees that it held for a week at sea, and looks at it for a long time. Her words show pride in work that lasted.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "She is proud that her own work held.",
+    "visual": null,
+    "correct": true,
+    "rationale": "She looks for her knot, finds it “still holding after a week at sea,” and does not want it replaced."
+   },
+   {
+    "body": "She thinks the knot looks neat.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The knot is described as “lumpy and crooked,” so neatness is not the reason."
+   },
+   {
+    "body": "She wants to stop working soon.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Right after saying this, she picks up the needle and asks for the next hole."
+   },
+   {
+    "body": "She is afraid of making a new hole.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Nothing in the story shows fear. She goes on mending at once."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0008",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "taking-teasing-literally",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What does the phrase “trying not to smile” suggest about Tatay Berto?",
+  "stimulus": "reading-the-net",
+  "solution": "His words criticize the knot, but he has to hold back a smile. He is teasing her while feeling pleased that she now cares about the work.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "He is hiding his anger so that Nena will keep working.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He is holding back a smile, not anger."
+   },
+   {
+    "body": "He is amused that Nena still wants to buy a new net.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She asked about a new net a week earlier. Now she is looking at her own knot."
+   },
+   {
+    "body": "He is pleased with Nena, even as he criticizes her knot.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The hidden smile shows that his real feeling is warmer than his words."
+   },
+   {
+    "body": "He is ashamed that Nena’s knot was used at sea.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Shame would not make him want to smile, and he never says that the knot caused trouble."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0009",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "true-but-too-narrow",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which statement best gives the main idea of the whole passage?",
+  "stimulus": "reading-ripening-fruit",
+  "solution": "The main idea must cover all four paragraphs. The bag, its limits and the bruised fruit are all explained by one thing: the gas that ripening fruit gives off.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Paper bags are the best containers for storing all kinds of fruit.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that the bag does not help grapes, pineapples or oranges."
+   },
+   {
+    "body": "Fruit bought at the market is often picked before it is ready to eat.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not say how often this happens, and it is not what the passage explains."
+   },
+   {
+    "body": "Bruised fruit should be taken out of a basket before it affects the rest.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says this, but it is only one example in the last paragraph."
+   },
+   {
+    "body": "A gas from fruit explains how ripening can be sped up or slowed down.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Ethylene links every part: the paper bag that speeds ripening, the fruits it does not help, and the ways sellers slow it."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0010",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "shared-feature-as-difference",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "According to the passage, what advantage does a closed paper bag have over a sealed plastic bag?",
+  "stimulus": "reading-ripening-fruit",
+  "solution": "The second paragraph says that both bags hold the gas. The difference is moisture: paper lets some of it out, while plastic traps it and encourages mold.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "It keeps the gas near the fruit.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Both bags do this, so it is not an advantage of paper over plastic."
+   },
+   {
+    "body": "It keeps the fruit cooler.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not compare the temperature inside the two bags."
+   },
+   {
+    "body": "It lets some moisture escape.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Paper releases some moisture, while sealed plastic traps it and encourages mold."
+   },
+   {
+    "body": "It lets the gas drift away.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This describes an open bowl. A closed paper bag keeps more of the gas in."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0011",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "method-applied-to-everything",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A shopper puts each of these in its own closed paper bag with a ripe banana. Based on the passage, which one will the trick help to ripen?",
+  "stimulus": "reading-ripening-fruit",
+  "solution": "The third paragraph lists the fruits that continue to ripen after picking: bananas, mangoes, avocados and papayas. Only the papaya is on that list.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "A small, sour orange",
+    "visual": null,
+    "correct": false,
+    "rationale": "Oranges may soften or spoil in the bag, but they will not become noticeably sweeter."
+   },
+   {
+    "body": "A firm green papaya",
+    "visual": null,
+    "correct": true,
+    "rationale": "Papayas are among the fruits that continue to ripen after they are picked."
+   },
+   {
+    "body": "A pale, sour pineapple",
+    "visual": null,
+    "correct": false,
+    "rationale": "Pineapples are on the list of fruits that largely do not ripen after picking."
+   },
+   {
+    "body": "A bunch of sour grapes",
+    "visual": null,
+    "correct": false,
+    "rationale": "Grapes largely do not ripen after picking, so the bag will not make them noticeably sweeter."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0012",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "limit-read-as-rejection",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "What is the role of the third paragraph in the passage?",
+  "stimulus": "reading-ripening-fruit",
+  "solution": "It opens with “The trick has limits” and then separates the fruits that ripen after picking from those that do not.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To show where the trick does not work",
+    "visual": null,
+    "correct": true,
+    "rationale": "It names fruits, such as grapes and oranges, that the bag will not make sweeter."
+   },
+   {
+    "body": "To argue that the trick is useless",
+    "visual": null,
+    "correct": false,
+    "rationale": "It gives limits only. It still says that mangoes, avocados and papayas ripen after picking."
+   },
+   {
+    "body": "To list the steps of the trick",
+    "visual": null,
+    "correct": false,
+    "rationale": "The first paragraph describes what to do. The third gives no steps."
+   },
+   {
+    "body": "To explain why the trick works",
+    "visual": null,
+    "correct": false,
+    "rationale": "The first two paragraphs explain this through ethylene and the closed bag."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0013",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "most-common-meaning",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "In the last paragraph, one bad piece of fruit can “**push** the rest to overripen.” What does “push” mean here?",
+  "stimulus": "reading-ripening-fruit",
+  "solution": "The bad fruit works through the gas it releases, not by touching the others. “Push” here means to cause something to happen.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "cause",
+    "visual": null,
+    "correct": true,
+    "rationale": "The extra gas from the damaged fruit makes the others ripen too far."
+   },
+   {
+    "body": "press",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the physical meaning. The fruit acts through its gas, not by pressing on the others."
+   },
+   {
+    "body": "advertise",
+    "visual": null,
+    "correct": false,
+    "rationale": "“Push” can mean to promote a product, but a piece of fruit does not promote anything here."
+   },
+   {
+    "body": "move",
+    "visual": null,
+    "correct": false,
+    "rationale": "The other pieces are not moved anywhere. Their ripeness changes."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0014",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "supporting-point-as-claim",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What is the writer’s main claim?",
+  "stimulus": "reading-tool-library",
+  "solution": "The proposal is in the second paragraph: the barangay should open a tool library. The other paragraphs give reasons for it and answer a worry about it.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The reading center should lend its books more carefully.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer praises how the reading center handles its books."
+   },
+   {
+    "body": "The barangay should lend tools to residents.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The writer proposes a tool library, then defends the idea and lists its benefits."
+   },
+   {
+    "body": "Neighbors should try to know one another better.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is one possible benefit, mentioned at the very end."
+   },
+   {
+    "body": "Families should donate the tools they do not use.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Donations are only a suggested way to get the first tools."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0015",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "example-mistaken-for-topic",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Why does the writer mention the reading center’s rule about lost books?",
+  "stimulus": "reading-tool-library",
+  "solution": "The rule comes right after the neighbors’ worry about broken or missing tools. The reading center faced the same doubt and did well, so the example answers the worry.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To suggest that borrowers of tools should pay a fee",
+    "visual": null,
+    "correct": false,
+    "rationale": "The rule is about replacing a lost book. No fee is mentioned."
+   },
+   {
+    "body": "To explain why the reading center needs more books",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer says that its shelves are fuller than when it began."
+   },
+   {
+    "body": "To show that a worry about lending can be solved",
+    "visual": null,
+    "correct": true,
+    "rationale": "A simple rule worked for the books, so the writer suggests that the same worry about tools can be handled."
+   },
+   {
+    "body": "To show that residents often lose what they borrow",
+    "visual": null,
+    "correct": false,
+    "rationale": "The point is the reverse: after four years, the shelves are fuller than before."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0016",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "figurative-language-taken-loosely",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "The writer says that a drill “**sleeps** in a cabinet.” What does the writer mean?",
+  "stimulus": "reading-tool-library",
+  "solution": "A sleeping person is not active. After about an hour of work, the drill stays in the cabinet and does nothing, which supports the point that owning one is a waste.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "It is kept safe.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer’s point is how little the drill is used, not how well it is protected."
+   },
+   {
+    "body": "It is out of order.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Nothing suggests that the drill is broken. It is just not needed often."
+   },
+   {
+    "body": "It is easily forgotten.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer is talking about how rarely the drill works, not about the owner’s memory."
+   },
+   {
+    "body": "It is left unused.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The phrase contrasts the drill’s one hour of work with the long time it does nothing."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0017",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "pushing-the-view-too-far",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "With which statement would the writer most likely agree?",
+  "stimulus": "reading-tool-library",
+  "solution": "The writer says that a tool library “will not suit everyone” and gives the carpenter, who needs his own saw every day, as an example.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Borrowers should be allowed to keep tools for a month.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The proposal sets a limit of three days."
+   },
+   {
+    "body": "People who use a tool daily should have their own.",
+    "visual": null,
+    "correct": true,
+    "rationale": "This matches the example of the carpenter who needs his own saw every day."
+   },
+   {
+    "body": "Residents who worry about lost tools are being unfair.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer calls their concern “fair.”"
+   },
+   {
+    "body": "Every household should give away all its tools.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer suggests donating unused things, and accepts that some people need their own tools."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0018",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "changed-item-as-unchanged",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Which of these stayed the same after the new system began?",
+  "stimulus": "reading-single-line",
+  "solution": "The second paragraph ends by saying that the number of counters and clerks stayed the same. The wait, the complaints and the way people lined up all changed.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The number of clerks",
+    "visual": null,
+    "correct": true,
+    "rationale": "The passage says that the number of counters and clerks stayed the same."
+   },
+   {
+    "body": "The longest waiting time",
+    "visual": null,
+    "correct": false,
+    "rationale": "Some customers used to wait twenty-five minutes. Later, almost everyone waited eleven minutes or less."
+   },
+   {
+    "body": "The way customers lined up",
+    "visual": null,
+    "correct": false,
+    "rationale": "Four separate lines became one."
+   },
+   {
+    "body": "The number of complaints",
+    "visual": null,
+    "correct": false,
+    "rationale": "Complaints fell from about thirty in two weeks to four."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0019",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "average-versus-range",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "According to the timing results, what was the biggest improvement?",
+  "stimulus": "reading-single-line",
+  "solution": "The average wait fell by only one minute. The real change was in the range: waits of two to twenty-five minutes became waits of about six to eleven.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Customers waited about half as long on average as before.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The average went only from nine minutes to eight."
+   },
+   {
+    "body": "Clerks needed much less time to serve each customer.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The staff timed how long customers waited. Nothing is said about faster service."
+   },
+   {
+    "body": "More customers came to the store in the two weeks after the change.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The store was less busy than usual in the last week, and a few shoppers left on seeing the line."
+   },
+   {
+    "body": "Customers had waiting times that were closer to one another.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Waits that once ran from two to twenty-five minutes were now mostly between six and eleven."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0020",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "fact-without-its-reason",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Why does the manager point out that the store was less busy in the last week?",
+  "stimulus": "reading-single-line",
+  "solution": "With fewer customers, waits would be shorter under any system. She is being careful: some of the improvement may have come from the slow week, so it “might not last.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The store may need fewer counters now that there is one line.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She never suggests removing counters."
+   },
+   {
+    "body": "The staff may have timed too few customers before the change.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The slow week came after the change, not before it."
+   },
+   {
+    "body": "Fewer customers may have helped to make the results look good.",
+    "visual": null,
+    "correct": true,
+    "rationale": "A slow week shortens waits by itself, so she warns that part of the improvement might not last."
+   },
+   {
+    "body": "The single line may have driven most of the regular customers away.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only “a few shoppers” left, and she does not blame the line for the slow week."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0021",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "obvious-cause",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What do the manager’s final words suggest about the earlier complaints?",
+  "stimulus": "reading-single-line",
+  "solution": "She says that people can accept a wait but not seeing a later customer served first. In her view, the complaints were about unfair treatment more than about minutes.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "They came mainly from the behavior of the clerks.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Neither she nor the passage criticizes the clerks."
+   },
+   {
+    "body": "They came mainly from customers with long shopping lists.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Such customers held up the lines. The passage does not say that they were the ones complaining."
+   },
+   {
+    "body": "They came mainly from a sense of unfairness.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Being passed by someone who came later is what she says people do not accept."
+   },
+   {
+    "body": "They came mainly from the length of the average wait.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She says that people can accept a wait, and the average hardly changed while complaints dropped."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0022",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "most-common-meaning",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "In the third paragraph, what does “**spread**” mean?",
+  "stimulus": "reading-single-line",
+  "solution": "The next sentences explain the word: before, waits ran from two to twenty-five minutes, and after, from six to eleven. The “spread” is the gap between short and long waits.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "the range from the shortest to the longest wait",
+    "visual": null,
+    "correct": true,
+    "rationale": "The two sentences that follow compare exactly these ranges."
+   },
+   {
+    "body": "the space between one counter and the next",
+    "visual": null,
+    "correct": false,
+    "rationale": "The counters are not said to have moved, and the paragraph is about time."
+   },
+   {
+    "body": "the growth in the number of people in line",
+    "visual": null,
+    "correct": false,
+    "rationale": "The paragraph gives minutes and complaints, not the number of people in line."
+   },
+   {
+    "body": "the way news of the change reached customers",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is another use of the word, but nothing here is about news."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0023",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "later-fix-as-cause",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "According to the letter, what led the company to find the missing order?",
+  "stimulus": "reading-late-chairs",
+  "solution": "The letter says, “We found it only after you called to ask where it was.” Scanning began later, as a result of this mistake.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "A message from the northern warehouse",
+    "visual": null,
+    "correct": false,
+    "rationale": "The order was sent there, but the letter does not say that the warehouse reported it."
+   },
+   {
+    "body": "A report from the truck driver",
+    "visual": null,
+    "correct": false,
+    "rationale": "The letter mentions a driver only for Thursday’s delivery, not for finding the order."
+   },
+   {
+    "body": "A scan of the packages",
+    "visual": null,
+    "correct": false,
+    "rationale": "Scanning started only after this problem, to prevent it from happening again."
+   },
+   {
+    "body": "A call from Ms. Salcedo",
+    "visual": null,
+    "correct": true,
+    "rationale": "The company found the order only after she called to ask where it was."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0024",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "planned-versus-undecided",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Which matter is still undecided at the time the letter is written?",
+  "stimulus": "reading-late-chairs",
+  "solution": "Mr. Lim cannot approve the discount and has passed the request to the sales manager. The other matters have already been settled, even if some are not yet done.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Whether the delivery fee will be returned",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is decided: the company is returning the fee for the entire order."
+   },
+   {
+    "body": "Whether Ms. Salcedo will get a discount",
+    "visual": null,
+    "correct": true,
+    "rationale": "The sales manager still has to answer this request, by Friday."
+   },
+   {
+    "body": "Whether the company will scan its packages",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is already being done to every package as it is loaded."
+   },
+   {
+    "body": "Whether the two damaged chairs will be replaced",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is decided: two new chairs will be delivered on Thursday."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0025",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "polite-means-evasive",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which phrase best describes the tone of the letter?",
+  "stimulus": "reading-late-chairs",
+  "solution": "The writer says plainly, “The delay was our mistake,” then lists what the company is doing: new chairs, a returned fee and a new scanning step.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Polite but unwilling to accept any blame",
+    "visual": null,
+    "correct": false,
+    "rationale": "The letter is polite, but it says openly, “The delay was our mistake.”"
+   },
+   {
+    "body": "Honest about the mistake and ready to correct it",
+    "visual": null,
+    "correct": true,
+    "rationale": "The letter admits fault directly and gives clear steps with dates."
+   },
+   {
+    "body": "Friendly but unsure about what went wrong",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer knows exactly what happened: the order was put on the wrong truck."
+   },
+   {
+    "body": "Formal and doubtful about the customer’s complaint",
+    "visual": null,
+    "correct": false,
+    "rationale": "The writer accepts everything she reported, including the cracked armrests."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0026",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "title-from-one-detail",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which title would best fit the whole passage?",
+  "stimulus": "reading-loud-tasks",
+  "solution": "The passage explains how urgent tasks take time away from important ones, and then how to protect the important ones. The best title covers that conflict.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Working Faster to Finish the Whole List",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that working faster does not help."
+   },
+   {
+    "body": "Why Every Office Needs a Better Safety Plan",
+    "visual": null,
+    "correct": false,
+    "rationale": "The safety plan is one small example of an important task that is easy to put off."
+   },
+   {
+    "body": "How to Answer Office Calls More Politely",
+    "visual": null,
+    "correct": false,
+    "rationale": "The phone is only an example of an urgent demand. Politeness is never discussed."
+   },
+   {
+    "body": "When Loud Tasks Crowd Out Important Ones",
+    "visual": null,
+    "correct": true,
+    "rationale": "It covers the difference between urgent and important, the problem it causes, and the need for a solution."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0027",
+  "topic": "reading-comprehension",
+  "skill": "reading-vocab",
+  "trap": "figurative-language-taken-literally",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The writer says that many important tasks “**never shout**.” What does this mean?",
+  "stimulus": "reading-loud-tasks",
+  "solution": "The next sentence explains it: “No alarm rings” when we skip these tasks. They do not call for our attention the way a ringing phone does.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Nothing reminds us right away that they need to be done.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Like the missing alarm in the next sentence, this means that the tasks do not demand attention."
+   },
+   {
+    "body": "They can be done without speaking to anyone.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This takes “shout” literally. Training an employee, for example, involves speaking."
+   },
+   {
+    "body": "They are easier to do than urgent tasks.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage calls them “large” and says nothing about their being easy."
+   },
+   {
+    "body": "Nothing bad happens if they are left undone.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that there is a cost, but it “arrives quietly, often years later.”"
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0028",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "urgent-and-important-mixed",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Based on the passage’s definitions, which task is important but **not** urgent?",
+  "stimulus": "reading-loud-tasks",
+  "solution": "Important means lasting results. Urgent means a short deadline. Training someone two years ahead has lasting results and no short deadline.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Moving patient records out of a room that is starting to flood",
+    "visual": null,
+    "correct": false,
+    "rationale": "This has lasting results, but it must be done at once, so it is also urgent."
+   },
+   {
+    "body": "Sending a yearly budget request that is due in one hour",
+    "visual": null,
+    "correct": false,
+    "rationale": "The budget matters for the whole year, but a one-hour deadline makes it urgent."
+   },
+   {
+    "body": "Training someone to replace a clerk who will retire in two years",
+    "visual": null,
+    "correct": true,
+    "rationale": "The result will last, but the deadline is far away, so nothing forces us to start today."
+   },
+   {
+    "body": "Choosing the snacks for a short meeting that starts in ten minutes",
+    "visual": null,
+    "correct": false,
+    "rationale": "This has a short deadline but no lasting results, so it is urgent, not important."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0029",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "reasonable-but-unsupported-benefit",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Why does the writer suggest naming a person who will ask about an important task?",
+  "stimulus": "reading-loud-tasks",
+  "solution": "The writer wants to give quiet work “a noise of its own.” A person who will ask about it creates the pressure that a ringing phone has: “someone waiting for an answer.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "It makes the task take less time to finish.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage does not say this, and it says that working faster does not help."
+   },
+   {
+    "body": "It helps in judging whether the task is important.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The task is already known to be important. The problem is that it gets put off."
+   },
+   {
+    "body": "It allows the task to be shared by two people.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The person will “ask about it,” not help to do it."
+   },
+   {
+    "body": "It adds pressure that the task lacks by itself.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The named person plays the part of the ringing phone by waiting for an answer."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0030",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "reason-the-text-rules-out",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Why did Mrs. Dela Cruz most likely leave the clock broken?",
+  "stimulus": "reading-classroom-clock",
+  "solution": "She says that her first class watched the clock more than they watched her. Once it stopped, they had to turn to her, and there was always time for “one more question.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "She wanted to remember the day it stopped.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Nobody could remember when it stopped, and she does not mention that day as special."
+   },
+   {
+    "body": "She had not noticed that it was broken.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She tells the class about the time when it “died,” so she knew."
+   },
+   {
+    "body": "Her students paid more attention to her without it.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Before it stopped, the class “watched that clock more than they watched me.”"
+   },
+   {
+    "body": "She had no money to pay for the repair.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Visitors often offered to have it fixed, and she politely avoided the offers."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0031",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "guessing-beyond-the-text",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "What does the last paragraph suggest about the narrator?",
+  "stimulus": "reading-classroom-clock",
+  "solution": "The narrator stays late to finish a little more and sees the teacher’s wall. This echoes “enough for one more,” so her lesson has lasted.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The narrator now teaches in the same classroom.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The narrator mentions only “my own desk” and never says what the job is or where."
+   },
+   {
+    "body": "The narrator still follows what Mrs. Dela Cruz taught.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Staying to finish something more is like her answer that there was “enough for one more.”"
+   },
+   {
+    "body": "The narrator is unhappy about having to work late.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The work “could have” been left for the morning, so staying is a choice, and no complaint is made."
+   },
+   {
+    "body": "The narrator has forgotten the teachers who came later.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The narrator remembers them well enough to mention that some had excellent clocks."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0032",
+  "topic": "reading-comprehension",
+  "skill": "reading-purpose",
+  "trap": "missing-the-irony",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "What does the narrator hint at with the words “some with excellent clocks”?",
+  "stimulus": "reading-classroom-clock",
+  "solution": "The contrast matters: other teachers had working clocks, “but” it is Mrs. Dela Cruz’s wall that the narrator remembers. Good equipment did not make a teacher unforgettable.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Good equipment is not what makes a teacher memorable.",
+    "visual": null,
+    "correct": true,
+    "rationale": "The narrator remembers the teacher with the broken clock, not the ones with excellent clocks."
+   },
+   {
+    "body": "Classrooms with working clocks are better places to learn.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The sentence that follows points the other way, to the room with the broken clock."
+   },
+   {
+    "body": "Mrs. Dela Cruz should have accepted the visitors’ offers.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The narrator admires her, and the broken clock is the reason for the memory."
+   },
+   {
+    "body": "Later teachers were stricter about time than she was.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The phrase describes their clocks. Nothing is said about how strict they were."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0033",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "one-writer-only",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "On which point do **both** writers agree?",
+  "stimulus": "reading-plaza-letters",
+  "solution": "Mr. Tolentino says that buyers find no place to park on market days. Ms. Javier says, “I know how hard it is to park on market days.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Parking is a problem on market days.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Both letters say so, even though the writers want the cars in different places."
+   },
+   {
+    "body": "The old bus terminal would make a good parking area.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only Ms. Javier mentions the terminal."
+   },
+   {
+    "body": "The town should collect a fee for parking.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only Mr. Tolentino suggests a fee."
+   },
+   {
+    "body": "The east side of the plaza is hardly ever used.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only Mr. Tolentino says this. Ms. Javier answers that children play there every weekday."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0034",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "reply-read-as-attack",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Why does Ms. Javier mention the time when Mr. Tolentino’s shop closes?",
+  "stimulus": "reading-plaza-letters",
+  "solution": "The children play after four, and his shop closes at four. This explains how he could honestly believe that nobody uses the east side.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To suggest that he loses customers by closing early",
+    "visual": null,
+    "correct": false,
+    "rationale": "She agrees that the shops need customers and does not blame his hours."
+   },
+   {
+    "body": "To explain how he could have missed the children",
+    "visual": null,
+    "correct": true,
+    "rationale": "He leaves just when they arrive, so “he may never have seen them.”"
+   },
+   {
+    "body": "To show that he is lying about the plaza",
+    "visual": null,
+    "correct": false,
+    "rationale": "She gives an innocent reason for his mistake. She does not question his honesty."
+   },
+   {
+    "body": "To prove that his shop does not need parking",
+    "visual": null,
+    "correct": false,
+    "rationale": "She agrees that the shops need customers and that parking is hard."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0035",
+  "topic": "reading-comprehension",
+  "skill": "reading-inference",
+  "trap": "same-fact-different-meaning",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Which fact do both writers mention but use to support **opposite** views?",
+  "stimulus": "reading-plaza-letters",
+  "solution": "Mr. Tolentino uses the lack of benches as a sign that the east side is free for cars. Ms. Javier says that the lack of benches is why children play there.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Buyers have trouble parking.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Both mention this, but they agree about it. It is not used for opposite views."
+   },
+   {
+    "body": "The bus terminal is not in use.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only Ms. Javier mentions the terminal."
+   },
+   {
+    "body": "The east side has no benches.",
+    "visual": null,
+    "correct": true,
+    "rationale": "To him, it shows that the space is unused. To her, it is what makes the space good for play."
+   },
+   {
+    "body": "Vendors come on weekends.",
+    "visual": null,
+    "correct": false,
+    "rationale": "Only Mr. Tolentino mentions the vendors."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0036",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "weakens-the-other-side",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "Which new fact, if true, would most weaken Ms. Javier’s proposal?",
+  "stimulus": "reading-plaza-letters",
+  "solution": "Her proposal depends on one thing: that the old bus terminal is free to use for parking. A fact that takes the terminal away removes her solution.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "More children have begun to play on the east side after school.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This would support her wish to keep the cars away from the east side."
+   },
+   {
+    "body": "The number of buyers who come on market days is rising.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This makes parking more needed, and her site holds more cars than his."
+   },
+   {
+    "body": "The mall outside town has begun to charge for parking.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This may help the town’s shops, but it does not affect the use of the terminal."
+   },
+   {
+    "body": "A clinic will soon be built on the site of the old bus terminal.",
+    "visual": null,
+    "correct": true,
+    "rationale": "If the site will be used for a clinic, the cars cannot be placed there as she proposes."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0037",
+  "topic": "reading-comprehension",
+  "skill": "reading-main",
+  "trap": "claim-made-too-strong",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Which statement best expresses the main idea of the passage?",
+  "stimulus": "reading-closed-book",
+  "solution": "The passage compares two ways to review. It says that recalling usually works better than rereading, explains why, and adds that it feels worse.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Students should stop using their notes when they prepare for examinations.",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is too strong. Learners still need to check their answers."
+   },
+   {
+    "body": "Recalling from memory works better than rereading, though it feels harder.",
+    "visual": null,
+    "correct": true,
+    "rationale": "This covers the comparison, the explanation and the final point about comfort."
+   },
+   {
+    "body": "Several short study sessions are more useful than one long session at night.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says something like this, but only as one condition for the method."
+   },
+   {
+    "body": "Marking the key lines in one’s notes makes them much easier to remember.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage links the marker with rereading, which it calls less effective."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0038",
+  "topic": "reading-comprehension",
+  "skill": "reading-detail",
+  "trap": "benefit-from-another-paragraph",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "According to the passage, why should learners check their answers when they test themselves?",
+  "stimulus": "reading-closed-book",
+  "solution": "The fourth paragraph says that learners need to check their answers, “or they may practice a mistake.”",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "To avoid practicing something wrong",
+    "visual": null,
+    "correct": true,
+    "rationale": "Without checking, a learner may keep repeating a mistake."
+   },
+   {
+    "body": "To find the pages that should be marked",
+    "visual": null,
+    "correct": false,
+    "rationale": "Marking pages appears only in the description of rereading."
+   },
+   {
+    "body": "To make each study session shorter",
+    "visual": null,
+    "correct": false,
+    "rationale": "Short sessions are a separate condition and are not a result of checking."
+   },
+   {
+    "body": "To feel more comfortable while studying",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage says that self-testing feels worse, and it warns against trusting comfort."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0039",
+  "topic": "reading-comprehension",
+  "skill": "reading-structure",
+  "trap": "link-between-distant-paragraphs",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "How are the first and last paragraphs of the passage related?",
+  "stimulus": "reading-closed-book",
+  "solution": "In the first, rereading is comfortable and so “feels like learned.” In the last, self-testing feels worse, so people think it is failing. In both cases, the feeling misleads the learner.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "The first states a rule, and the last gives an exception to it.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The first paragraph describes a common habit. It does not state a rule."
+   },
+   {
+    "body": "The first asks a question, and the last gives the answer to it.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The passage’s question, “Why should this be so?”, is in the third paragraph and is answered there."
+   },
+   {
+    "body": "Both give reasons for choosing rereading over self-testing.",
+    "visual": null,
+    "correct": false,
+    "rationale": "The last paragraph defends self-testing by saying that the struggle is part of what makes it work."
+   },
+   {
+    "body": "Both show how feelings can give a wrong idea of progress.",
+    "visual": null,
+    "correct": true,
+    "rationale": "Comfort makes rereading seem better than it is, and struggle makes self-testing seem worse than it is."
+   }
+  ]
+ },
+ {
+  "slug": "reading-comprehension-0040",
+  "topic": "reading-comprehension",
+  "skill": "reading-apply",
+  "trap": "one-condition-missing",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Which learner follows the passage’s advice most fully?",
+  "stimulus": "reading-closed-book",
+  "solution": "The advice has three parts: recall from memory, check the answers, and spread the effort over several days. Only one learner does all three.",
+  "source": null,
+  "status": "checked",
+  "options": [
+   {
+    "body": "Ben rereads his notes for 20 minutes a day, then marks the key lines.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He spreads out his effort, but he rereads instead of recalling."
+   },
+   {
+    "body": "Carlo recalls his lessons for three hours on the last night, then checks his notes.",
+    "visual": null,
+    "correct": false,
+    "rationale": "He recalls and checks, but he puts all his effort into one long session."
+   },
+   {
+    "body": "Ana recalls her lessons for 20 minutes a day, then checks her notes.",
+    "visual": null,
+    "correct": true,
+    "rationale": "She recalls, checks and spreads out her effort."
+   },
+   {
+    "body": "Dina recalls her lessons for 20 minutes a day, but never checks her notes.",
+    "visual": null,
+    "correct": false,
+    "rationale": "She recalls and spreads out her effort, but she may be practicing mistakes."
+   }
+  ]
+ }
+]
