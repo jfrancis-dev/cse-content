@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "assumptions-0001",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "likely-not-proven",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The school canteen stopped selling soft drinks. Since then, soft-drink sales at the store across the street have doubled.” Which conclusion **must** be true?",
+    "stimulus": null,
+    "solution": "A conclusion that must be true often looks boring, like a restatement. Options that explain why something happened are guesses unless the statement gives the reason.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Students who used to buy at the canteen now buy at the store instead",
+        "visual": null,
+        "correct": false,
+        "rationale": "Very likely, but not proven. Other customers, a promo or a new product could explain the increase."
+      },
+      {
+        "body": "The canteen’s decision failed to reduce soft-drink drinking",
+        "visual": null,
+        "correct": false,
+        "rationale": "The statement says nothing about how much students drink overall. This is an opinion, not a forced conclusion."
+      },
+      {
+        "body": "Soft-drink sales at the store across the street are higher than before the canteen stopped selling them",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Doubled” means higher than before. This restates the given fact, so it must be true."
+      },
+      {
+        "body": "The store across the street raised its prices",
+        "visual": null,
+        "correct": false,
+        "rationale": "Prices are never mentioned. This is invented."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0002",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "helpful-not-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“We should hire Ana because she has ten years of experience in government accounting.” Which is an **assumption** of this argument?",
+    "stimulus": null,
+    "solution": "Negation test: flip each option to its opposite. If the argument still stands, it is not the assumption. Only “the experience is not relevant” destroys the argument.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Ana is the only applicant",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument doesn’t compare her with anyone. It works even with many applicants."
+      },
+      {
+        "body": "Experience in government accounting is relevant to the job",
+        "visual": null,
+        "correct": true,
+        "rationale": "If that experience had nothing to do with the job, it would be no reason to hire her. Negating it breaks the argument, so it is the assumption."
+      },
+      {
+        "body": "Ana is older than the other applicants",
+        "visual": null,
+        "correct": false,
+        "rationale": "Age is never part of the reasoning."
+      },
+      {
+        "body": "No other applicant has more experience than Ana",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would make the case stronger, but the argument doesn’t need it. Relevant experience can be a good reason even if someone has more."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0003",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "after-means-because",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Since new traffic enforcers were deployed on EDSA, travel times have dropped. The enforcers must have reduced the traffic.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "Whenever an argument says “since X, Y happened, so X caused Y,” the hidden assumption is that nothing else caused Y.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Nothing else that happened at the same time, such as a school break, explains the drop",
+        "visual": null,
+        "correct": true,
+        "rationale": "The argument goes from “happened after” to “caused by.” That only works if nothing else explains the drop. Negate it, and the argument breaks."
+      },
+      {
+        "body": "The traffic enforcers are well trained",
+        "visual": null,
+        "correct": false,
+        "rationale": "Training might explain how they helped, but the argument doesn’t depend on it."
+      },
+      {
+        "body": "EDSA is the busiest road in Metro Manila",
+        "visual": null,
+        "correct": false,
+        "rationale": "Whether it is the busiest has nothing to do with what caused the drop."
+      },
+      {
+        "body": "Travel times will keep dropping",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument is about what already happened, not the future."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0004",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "some-becomes-all",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Some applicants who passed the written test also passed the interview. All applicants who passed the interview were hired.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Follow only the overlap that is stated: passed the written test AND the interview → hired. Options with “all,” “everyone” or “nobody” claim more than the statements give.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "All applicants who passed the written test were hired",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only some of them passed the interview. The rest may not have been hired."
+      },
+      {
+        "body": "Everyone who was hired passed the written test",
+        "visual": null,
+        "correct": false,
+        "rationale": "Everyone who passed the interview was hired, and not all of them are said to have passed the written test."
+      },
+      {
+        "body": "Nobody who failed the written test was hired",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing rules this out. Someone could have failed the written test, passed the interview and been hired."
+      },
+      {
+        "body": "Some applicants who passed the written test were hired",
+        "visual": null,
+        "correct": true,
+        "rationale": "The ones who passed both were hired, because everyone who passed the interview was hired. So at least some written-test passers were hired."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0005",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "likely-not-proven",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The bus left the terminal at 7:00 a.m. and arrived in Baguio at 1:00 p.m.” Which conclusion **must** be true?",
+    "stimulus": null,
+    "solution": "A conclusion must come from the given facts alone. The only thing you can work out here is the trip time; every other option adds a story.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "The bus was delayed by traffic",
+        "visual": null,
+        "correct": false,
+        "rationale": "Six hours may be normal for this trip. The statement never mentions a delay."
+      },
+      {
+        "body": "The bus stopped for lunch",
+        "visual": null,
+        "correct": false,
+        "rationale": "Possible on a long trip, but not stated."
+      },
+      {
+        "body": "The trip from the terminal to Baguio took six hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "From 7:00 a.m. to 1:00 p.m. is six hours. This follows directly from the given times."
+      },
+      {
+        "body": "The driver drove too slowly",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a judgment with no support in the statement."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0006",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "helpful-not-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“To save electricity, the office will turn off the air conditioners every day from 12:00 to 1:00 p.m.” The plan **assumes** that:",
+    "stimulus": null,
+    "solution": "For a plan, the assumption is usually that the action actually achieves the goal. Ask: what must be true for this plan to work at all?",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Employees will not mind the heat",
+        "visual": null,
+        "correct": false,
+        "rationale": "Comfort is a separate issue. The plan can save electricity even if people complain."
+      },
+      {
+        "body": "Turning off the air conditioners for an hour will lower electricity use",
+        "visual": null,
+        "correct": true,
+        "rationale": "The plan only saves electricity if switching off actually reduces use. Negate it and the plan has no point."
+      },
+      {
+        "body": "The office has many windows",
+        "visual": null,
+        "correct": false,
+        "rationale": "Windows are never mentioned and aren’t needed for the plan to save power."
+      },
+      {
+        "body": "Electricity rates will rise next year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Future rates don’t affect whether this saves electricity now."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0007",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "overgeneralizing",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“In a survey, 8 out of 10 respondents in Barangay San Jose said they prefer paying local fees online.” Which conclusion follows?",
+    "stimulus": null,
+    "solution": "Keep the conclusion inside the group that was actually studied. “Should” statements are recommendations, not facts that follow.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "Most of the survey respondents prefer paying online",
+        "visual": null,
+        "correct": true,
+        "rationale": "8 out of 10 is a majority of the people surveyed, so this follows directly."
+      },
+      {
+        "body": "Most residents of the whole city prefer paying online",
+        "visual": null,
+        "correct": false,
+        "rationale": "The survey covered one barangay. Stretching it to the whole city is an overgeneralization."
+      },
+      {
+        "body": "The barangay should stop accepting cash",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a recommendation, not a conclusion. Also, 2 in 10 still prefer other ways to pay."
+      },
+      {
+        "body": "The respondents who did not choose online payment have no internet",
+        "visual": null,
+        "correct": false,
+        "rationale": "No reason for their choice is given. This is a guess."
+      }
+    ]
+  }
+]

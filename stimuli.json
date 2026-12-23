@@ -1,0 +1,63 @@
+[
+  {
+    "id": "training-enrollees",
+    "kind": "table",
+    "data": {
+      "caption": "Enrollees in four skills-training programs. Practice data, not real figures.",
+      "columns": [
+        "Program",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Bookkeeping",
+          80,
+          100,
+          120
+        ],
+        [
+          "Welding",
+          150,
+          135,
+          120
+        ],
+        [
+          "Baking",
+          60,
+          90,
+          105
+        ],
+        [
+          "Computer literacy",
+          200,
+          240,
+          300
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "A dot moves clockwise from corner to corner while the number of bars goes 1, 2, 3.",
+      "figures": [
+        {
+          "dot": "top-left",
+          "bars": 1
+        },
+        {
+          "dot": "top-right",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 3
+        }
+      ]
+    }
+  }
+]

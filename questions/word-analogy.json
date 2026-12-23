@@ -1,0 +1,314 @@
+[
+  {
+    "slug": "word-analogy-0001",
+    "topic": "word-analogy",
+    "skill": "analogy-part-whole",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**CHAPTER : NOVEL** :: ____",
+    "stimulus": null,
+    "solution": "Say it as a sentence first: “A chapter is one section of a novel.” Only stanza : poem fits that sentence.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "stanza : poem",
+        "visual": null,
+        "correct": true,
+        "rationale": "A stanza is one section of a poem, just as a chapter is one section of a novel. Same part-to-whole relationship."
+      },
+      {
+        "body": "author : book",
+        "visual": null,
+        "correct": false,
+        "rationale": "An author writes a book. That is creator to work, not part to whole."
+      },
+      {
+        "body": "title : cover",
+        "visual": null,
+        "correct": false,
+        "rationale": "A title is printed on a cover. It is not one of the sections that make up the cover."
+      },
+      {
+        "body": "reader : story",
+        "visual": null,
+        "correct": false,
+        "rationale": "A reader reads a story. That is user to thing used, not part to whole."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0002",
+    "topic": "word-analogy",
+    "skill": "analogy-function",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "**THERMOMETER : TEMPERATURE** :: ____",
+    "stimulus": null,
+    "solution": "Sentence: “A thermometer is used to measure temperature.” Put each pair into that exact sentence and keep the one that still makes sense.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "clock : alarm",
+        "visual": null,
+        "correct": false,
+        "rationale": "A clock may have an alarm as a feature. It does not measure alarms."
+      },
+      {
+        "body": "scale : kitchen",
+        "visual": null,
+        "correct": false,
+        "rationale": "A scale may be kept in a kitchen. That is object to location."
+      },
+      {
+        "body": "compass : map",
+        "visual": null,
+        "correct": false,
+        "rationale": "A compass and a map are used together for finding your way. Neither one measures the other."
+      },
+      {
+        "body": "ruler : length",
+        "visual": null,
+        "correct": true,
+        "rationale": "A ruler measures length, just as a thermometer measures temperature. Instrument to what it measures."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0003",
+    "topic": "word-analogy",
+    "skill": "analogy-opposite",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**IGNITE : EXTINGUISH** :: ____",
+    "stimulus": null,
+    "solution": "Ignite and extinguish are opposite actions. Look for two verbs where one undoes the other.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "begin : start",
+        "visual": null,
+        "correct": false,
+        "rationale": "These mean the same thing. Synonyms, not opposites."
+      },
+      {
+        "body": "burn : ash",
+        "visual": null,
+        "correct": false,
+        "rationale": "Burning produces ash. That is process to result."
+      },
+      {
+        "body": "assemble : dismantle",
+        "visual": null,
+        "correct": true,
+        "rationale": "To assemble is to put together and to dismantle is to take apart. Opposite actions, like starting a fire and putting it out."
+      },
+      {
+        "body": "light : lamp",
+        "visual": null,
+        "correct": false,
+        "rationale": "A lamp gives light. That is object to what it produces, not two opposite actions."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0004",
+    "topic": "word-analogy",
+    "skill": "analogy-worker",
+    "trap": "loose-relation",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**CARPENTER : WOOD** :: ____",
+    "stimulus": null,
+    "solution": "Make the sentence specific: “A carpenter makes things out of wood.” Pilot : airplane fits a vague sentence like “works with,” so tighten it until only one option fits.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "doctor : hospital",
+        "visual": null,
+        "correct": false,
+        "rationale": "A hospital is where a doctor works. That is worker to workplace."
+      },
+      {
+        "body": "tailor : cloth",
+        "visual": null,
+        "correct": true,
+        "rationale": "A tailor makes clothes out of cloth, as a carpenter makes things out of wood. Worker to the material they shape."
+      },
+      {
+        "body": "pilot : airplane",
+        "visual": null,
+        "correct": false,
+        "rationale": "A pilot operates an airplane but doesn’t build things out of it. That is operator to machine."
+      },
+      {
+        "body": "chef : recipe",
+        "visual": null,
+        "correct": false,
+        "rationale": "A recipe is instructions a chef follows. A chef’s material would be ingredients."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0005",
+    "topic": "word-analogy",
+    "skill": "analogy-degree",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**ANNOYED : FURIOUS** :: ____",
+    "stimulus": null,
+    "solution": "Degree pairs show the same thing at low and high intensity. Check that the second word is a stronger version of the first, not an opposite or a synonym.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "tired : exhausted",
+        "visual": null,
+        "correct": true,
+        "rationale": "Exhausted is an extreme form of tired, as furious is an extreme form of annoyed. Mild to intense, same feeling."
+      },
+      {
+        "body": "happy : sad",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are opposite feelings, not mild and strong versions of one feeling."
+      },
+      {
+        "body": "angry : mad",
+        "visual": null,
+        "correct": false,
+        "rationale": "These mean about the same thing. There is no step up in intensity."
+      },
+      {
+        "body": "calm : peaceful",
+        "visual": null,
+        "correct": false,
+        "rationale": "Near-synonyms with no clear increase in strength."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0006",
+    "topic": "word-analogy",
+    "skill": "analogy-cause",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**NEGLIGENCE : ACCIDENT** :: ____",
+    "stimulus": null,
+    "solution": "Cause-and-effect questions are mostly about direction. Say “negligence causes accidents,” then check that the first word of your answer causes the second.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "reward : effort",
+        "visual": null,
+        "correct": false,
+        "rationale": "Effort leads to a reward, so this pair runs effect to cause, which is backwards."
+      },
+      {
+        "body": "honest : truthful",
+        "visual": null,
+        "correct": false,
+        "rationale": "Synonyms. There is no cause and effect."
+      },
+      {
+        "body": "teacher : lesson",
+        "visual": null,
+        "correct": false,
+        "rationale": "A teacher gives a lesson. That is worker to what they deliver."
+      },
+      {
+        "body": "practice : improvement",
+        "visual": null,
+        "correct": true,
+        "rationale": "Practice leads to improvement, as negligence leads to an accident. Cause to effect, in the same direction."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0007",
+    "topic": "word-analogy",
+    "skill": "analogy-group",
+    "trap": "reversed-order",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "**ARCHIPELAGO : ISLAND** :: ____",
+    "stimulus": null,
+    "solution": "Check the order. ARCHIPELAGO comes first, so the pair runs group to member. A pair like star : galaxy is the right relationship backwards, a classic trap.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "island : ocean",
+        "visual": null,
+        "correct": false,
+        "rationale": "An island is located in an ocean. That is object to location."
+      },
+      {
+        "body": "star : galaxy",
+        "visual": null,
+        "correct": false,
+        "rationale": "A star is a member of a galaxy. Right kind of relationship, but member to group, which is the reverse order."
+      },
+      {
+        "body": "constellation : star",
+        "visual": null,
+        "correct": true,
+        "rationale": "A constellation is a group of stars, as an archipelago is a group of islands. Group to member, in the same order."
+      },
+      {
+        "body": "mountain : valley",
+        "visual": null,
+        "correct": false,
+        "rationale": "Neighboring landforms. Neither is made up of the other."
+      }
+    ]
+  },
+  {
+    "slug": "word-analogy-0008",
+    "topic": "word-analogy",
+    "skill": "analogy-synonym",
+    "trap": "repeated-word",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "**METICULOUS : CAREFUL** :: ____",
+    "stimulus": null,
+    "solution": "When the two words share a meaning, look for another pair that shares a meaning. Be wary of options that reuse a word from the question; they are often traps.",
+    "source": null,
+    "status": "draft",
+    "options": [
+      {
+        "body": "brave : cowardly",
+        "visual": null,
+        "correct": false,
+        "rationale": "Opposites, not synonyms."
+      },
+      {
+        "body": "frugal : thrifty",
+        "visual": null,
+        "correct": true,
+        "rationale": "Frugal and thrifty both mean careful with money. Near-synonyms, like meticulous and careful."
+      },
+      {
+        "body": "careful : careless",
+        "visual": null,
+        "correct": false,
+        "rationale": "Opposites. It also reuses a word from the question to catch your eye."
+      },
+      {
+        "body": "rich : money",
+        "visual": null,
+        "correct": false,
+        "rationale": "A rich person has a lot of money. That is a “has” relationship."
+      }
+    ]
+  }
+]

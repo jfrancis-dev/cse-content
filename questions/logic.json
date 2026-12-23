@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "logic-0001",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "reversed-all",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Some teachers are poets. All poets are readers. Which statement **must** be true?",
+    "stimulus": null,
+    "solution": "Follow the chain only through the overlap: some teachers → poets → readers. A chain that starts with “some” can only end with “some,” never “all.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "All readers are poets",
+        "visual": null,
+        "correct": false,
+        "rationale": "This flips the second statement. “All poets are readers” does not mean every reader is a poet."
+      },
+      {
+        "body": "Some teachers are readers",
+        "visual": null,
+        "correct": true,
+        "rationale": "The teachers who are poets must be readers, because every poet is a reader. So at least some teachers are readers."
+      },
+      {
+        "body": "All teachers are readers",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only the teachers who are poets are covered. Teachers who are not poets may or may not be readers."
+      },
+      {
+        "body": "Some readers are not teachers",
+        "visual": null,
+        "correct": false,
+        "rationale": "Possible, but not forced. Every reader could happen to be a teacher; nothing rules that out."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0002",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "denying-antecedent",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "If Liza passes the exam, she will apply for a government job. Liza did **not** pass the exam. Which conclusion is valid?",
+    "stimulus": null,
+    "solution": "This trap is called denying the antecedent: “if P then Q” plus “not P” does not prove “not Q.” The only two valid moves are: P, so Q; and not Q, so not P.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It cannot be determined whether she will apply",
+        "visual": null,
+        "correct": true,
+        "rationale": "The rule covers only the case where she passes. When she doesn’t pass, the rule says nothing either way."
+      },
+      {
+        "body": "Liza will not apply for a government job",
+        "visual": null,
+        "correct": false,
+        "rationale": "Tempting, but the rule only says what happens if she passes. She could still apply for other reasons."
+      },
+      {
+        "body": "Liza will apply for a government job",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nothing says she will apply if she fails. This has no support."
+      },
+      {
+        "body": "Liza will retake the exam",
+        "visual": null,
+        "correct": false,
+        "rationale": "Retaking is never mentioned. This is invented."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0003",
+    "topic": "logic",
+    "skill": "logic-series",
+    "trap": null,
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What comes next? **Z, X, U, Q, ___**",
+    "stimulus": null,
+    "solution": "Turn the letters into numbers (A=1 … Z=26) and write the gaps between them. Here the series runs backward and each gap is one bigger than the last.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "M",
+        "visual": null,
+        "correct": false,
+        "rationale": "M is 13, a gap of −4. That repeats the last gap, but the gap grows each step."
+      },
+      {
+        "body": "K",
+        "visual": null,
+        "correct": false,
+        "rationale": "K is 11, a gap of −6. One step too far."
+      },
+      {
+        "body": "N",
+        "visual": null,
+        "correct": false,
+        "rationale": "N is 14, a gap of −3. That repeats an earlier gap."
+      },
+      {
+        "body": "L",
+        "visual": null,
+        "correct": true,
+        "rationale": "Z=26, X=24, U=21, Q=17. The gaps are −2, −3, −4, so the next is −5: 17 − 5 = 12, which is L."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0004",
+    "topic": "logic",
+    "skill": "logic-conditional",
+    "trap": "misread-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Only employees with an ID may enter the building.” Marco entered the building. Therefore:",
+    "stimulus": null,
+    "solution": "“Only A may do B” means “anyone who does B is A.” Read “only” as pointing to the requirement.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Everyone with an ID entered the building",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Only” sets a requirement for entering. It doesn’t say everyone with an ID actually went in."
+      },
+      {
+        "body": "Marco is a manager",
+        "visual": null,
+        "correct": false,
+        "rationale": "Job titles are never mentioned."
+      },
+      {
+        "body": "Marco has an ID",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Only those with an ID may enter” means entering requires an ID. Marco entered, so he has one."
+      },
+      {
+        "body": "It cannot be determined",
+        "visual": null,
+        "correct": false,
+        "rationale": "It can be: the rule makes an ID necessary to enter, and Marco entered."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0005",
+    "topic": "logic",
+    "skill": "logic-coding",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "If **PLANT** is coded as **TNALP**, how is **WATER** coded?",
+    "stimulus": null,
+    "solution": "Compare the code with the word letter by letter: P-L-A-N-T and T-N-A-L-P. The first letter became the last, so the rule is “write it backwards.”",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "RETWA",
+        "visual": null,
+        "correct": false,
+        "rationale": "The last two letters are swapped. Written backwards, W must come last."
+      },
+      {
+        "body": "RETAW",
+        "visual": null,
+        "correct": true,
+        "rationale": "TNALP is PLANT written backwards. WATER backwards is R-E-T-A-W."
+      },
+      {
+        "body": "WRETA",
+        "visual": null,
+        "correct": false,
+        "rationale": "W stays in front, so this does not reverse the word."
+      },
+      {
+        "body": "TAWER",
+        "visual": null,
+        "correct": false,
+        "rationale": "This rearranges the letters, but it is not the word written backwards."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0006",
+    "topic": "logic",
+    "skill": "logic-ordering",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Five friends sit in a row of five chairs. Ben sits at the left end. Carla sits next to Ben. Dan sits at the right end. Ella sits next to Dan. Where does Fe sit?",
+    "stimulus": null,
+    "solution": "Draw five boxes. Place the fixed people first (the ends), then their neighbors. Whatever is left answers the question.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "In the middle chair",
+        "visual": null,
+        "correct": true,
+        "rationale": "From the left: chair 1 Ben, chair 2 Carla, chair 5 Dan, chair 4 Ella. Only chair 3, the middle, is left for Fe."
+      },
+      {
+        "body": "Next to Ben",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ben is at the end, so he has only one neighbor, and that is Carla."
+      },
+      {
+        "body": "At the left end",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ben sits at the left end."
+      },
+      {
+        "body": "Next to Dan",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ella is in the only chair next to Dan."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0007",
+    "topic": "logic",
+    "skill": "logic-syllogism",
+    "trap": "reversed-all",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Every member of the club is a student. No student is under 15. Which **must** be true?",
+    "stimulus": null,
+    "solution": "Draw it: the club circle sits inside the student circle, and the student circle is completely outside “under 15.” So the club is outside “under 15” too.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "All students are club members",
+        "visual": null,
+        "correct": false,
+        "rationale": "This flips the first statement. Many students may not be in the club."
+      },
+      {
+        "body": "Some club members are under 15",
+        "visual": null,
+        "correct": false,
+        "rationale": "This contradicts the statements."
+      },
+      {
+        "body": "Some students under 15 are club members",
+        "visual": null,
+        "correct": false,
+        "rationale": "There are no students under 15 at all."
+      },
+      {
+        "body": "No club member is under 15",
+        "visual": null,
+        "correct": true,
+        "rationale": "Every club member is a student, and no student is under 15, so no club member can be under 15."
+      }
+    ]
+  },
+  {
+    "slug": "logic-0008",
+    "topic": "logic",
+    "skill": "logic-figure",
+    "trap": "one-feature-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which figure comes next in the series?",
+    "stimulus": "dot-and-bars",
+    "solution": "Track each feature on its own: first the dot’s position, then the number of bars. The answer has to satisfy both rules.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dot at bottom left, 3 bars",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 3
+        },
+        "correct": false,
+        "rationale": "The dot is in the right corner, but the bars stay at 3. The count has to go up to 4."
+      },
+      {
+        "body": "Dot at top left, 4 bars",
+        "visual": {
+          "dot": "top-left",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "Four bars is right, but the dot jumped back to top left. Clockwise after bottom right is bottom left."
+      },
+      {
+        "body": "Dot at bottom left, 4 bars",
+        "visual": {
+          "dot": "bottom-left",
+          "bars": 4
+        },
+        "correct": true,
+        "rationale": "The dot moves one corner clockwise each step (top left, top right, bottom right), so next it goes to bottom left. The bars go 1, 2, 3, so next there are 4."
+      },
+      {
+        "body": "Dot at bottom right, 4 bars",
+        "visual": {
+          "dot": "bottom-right",
+          "bars": 4
+        },
+        "correct": false,
+        "rationale": "Four bars is right, but the dot stayed at bottom right. It moves every step."
+      }
+    ]
+  }
+]
