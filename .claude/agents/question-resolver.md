@@ -46,7 +46,6 @@ List as skipped any that you could not settle, and leave them as `draft`.
 
 - Never set `verified` or `archived`. Never add, rename, reuse or delete a slug.
 - Edit only the questions you are settling, with a small script or a targeted edit. Don't reformat the file.
-- If a lesson in `lessons/` uses the slug, keep the question suitable for that lesson and its hints.
 - Run `node scripts/build.mjs` at the end and fix every error.
 - Never read `.env.local`, connect to the database, run `scripts/load.mjs`, commit or push.
 - Remove a line under Notes in `sessions.md` when it only asks for a decision that you have now made.
