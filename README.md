@@ -1,6 +1,6 @@
 # CSE content
 
-The question bank and lessons for a Philippine Civil Service Exam (CSE) reviewer.
+The question bank for a Philippine Civil Service Exam (CSE) reviewer.
 Content is written as JSON in this folder and served to the app from a Neon Postgres database.
 
 The goal is 40 questions in each of the 17 topics, then 100 in each. `sessions.md` tracks progress.
@@ -10,7 +10,6 @@ The goal is 40 questions in each of the 17 topics, then 100 in each. `sessions.m
 | Path | What it is |
 |---|---|
 | `questions/` | Questions, one file per topic |
-| `lessons/` | Lessons, one file each |
 | `stimuli.json` | Tables, figures and passages that questions share |
 | `taxonomy.json` | Subtests, topics and skills |
 | `scripts/build.mjs` | Checks all content and prints the counts |
@@ -55,25 +54,23 @@ the JSON does not remove it from Neon. To retire one, set its status to `archive
 | `verified` | Approved by a person | Yes |
 | `archived` | Retired, but kept in the database | No |
 
-Filipino questions and all lessons stay hidden until `verified`. General Information questions go live once they
+Filipino questions stay hidden until `verified`. General Information questions go live once they
 are `checked`, which needs proof from an official source.
 
 Changing a question raises its version and resets its status to the one in the file.
 The loader also moves `draft` and `checked` in Neon to match the JSON, so change those two in the JSON.
 It never changes the status of an unchanged question that is `verified` or `archived` in Neon.
-Lessons always keep their status in Neon.
 
 Drafts are settled by the `question-resolver` agent, not by a person. It keeps, fixes or replaces each one,
 and `question-reviewer` checks whatever it rewrote. This happens in the sessions marked **S** in `sessions.md`.
 `question-auditor` is the last check before loading. A question that fails goes back to `draft`.
-Lessons still need your approval. To see every draft, run this in the Neon SQL Editor:
+To see every draft, run this in the Neon SQL Editor:
 
     select slug, stem from public.questions where status = 'draft' order by slug;
 
 Approve content there after reading it:
 
     update public.questions set status = 'verified' where slug in ('word-analogy-0001');
-    update public.lessons set status = 'verified' where slug = 'assumptions-must-be-true';
 
 To hide a live question, set it to `draft` in the JSON and load it. If it is `verified`, set it to
 `draft` in Neon too.
@@ -96,6 +93,7 @@ Signed-in learners could then read the answers to every live question straight f
 The app should:
 - Shuffle options and never refer to them by letter.
 - Treat `**text**` as bold and escape everything else.
+- Keep the line breaks in a stem. Some questions use them to separate items.
 - Save the question `id` and `version` with every attempt. `question_versions` holds the text
   of each version, for questions that are live now.
 - Keep `is_correct`, rationales, solutions and `question_versions` on the server until the learner

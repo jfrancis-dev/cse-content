@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const dir=d=>fs.readdirSync(d).filter(f=>f.endsWith('.json')).sort().map(f=>read(`${d}/${f}`));
-const tax=read('taxonomy.json'),stimuli=read('stimuli.json'),qs=dir('questions').flat(),lessons=dir('lessons');
+const tax=read('taxonomy.json'),stimuli=read('stimuli.json'),qs=dir('questions').flat();
 const errs=[],warn=[],bad=(s,m)=>errs.push(`${s}: ${m}`);
 const topics=new Map(tax.topics.map(t=>[t[0],t[1]])),skills=new Map(tax.skills.map(s=>[s[0],s[1]])),stim=new Set(stimuli.map(s=>s.id)),slugs=new Set();
 const words=q=>new Set((q.stem+' '+(q.stimulus??'')+' '+q.options?.map(o=>o.body).join(' ')).toLowerCase().match(/[\p{L}\d]+/gu));
@@ -24,7 +24,6 @@ for(const q of qs){const s=q.slug??'(no slug)';
   if(topics.get(q.topic)==='general'&&q.status!=='draft'&&!(q.source?.title&&q.source?.url&&q.source?.locator))bad(s,'General Information needs a source title, url and locator');
 }
 for(let i=0;i<qs.length;i++)for(let j=i+1;j<qs.length;j++)if(qs[i].topic===qs[j].topic&&!qs[i].stimulus){const a=words(qs[i]),b=words(qs[j]),n=[...a].filter(x=>b.has(x)).length;if(n/(a.size+b.size-n)>.6)warn.push(`${qs[i].slug} and ${qs[j].slug} look alike`)}
-for(const l of lessons){if(!topics.has(l.topic))bad(l.slug,'unknown topic');for(const s of l.steps)if(s.component==='QuestionRef'&&!slugs.has(s.settings.slug))bad(l.slug,`missing question ${s.settings.slug}`)}
 warn.forEach(w=>console.log('WARN ',w));
 if(errs.length){errs.forEach(e=>console.error('ERROR',e));process.exit(1)}
-const c={};qs.forEach(q=>{(c[q.topic]??={})[q.status]=(c[q.topic][q.status]??0)+1});console.table(c);console.log(`${qs.length} questions, ${lessons.length} lesson(s): all checks passed`);
+const c={};qs.forEach(q=>{(c[q.topic]??={})[q.status]=(c[q.topic][q.status]??0)+1});console.table(c);console.log(`${qs.length} questions: all checks passed`);

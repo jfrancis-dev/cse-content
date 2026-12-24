@@ -10,7 +10,7 @@ if(args.some(a=>!['--check','--allow-updates'].includes(a))){console.error('Usag
 try{execSync('node scripts/build.mjs',{stdio:['ignore','ignore','inherit']})}catch{console.error('STOPPED, nothing was sent. Fix the build errors first.');process.exit(1)}
 
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8')),dir=d=>fs.readdirSync(d).filter(f=>f.endsWith('.json')).sort().map(f=>read(`${d}/${f}`));
-const tax=read('taxonomy.json'),stimuli=read('stimuli.json'),questions=dir('questions').flat(),lessons=dir('lessons');
+const tax=read('taxonomy.json'),stimuli=read('stimuli.json'),questions=dir('questions').flat();
 
 // Fingerprint: md5 of the value written the way Postgres prints jsonb (keys by length, then bytes).
 // A false mismatch is harmless: import_question compares again and reports "unchanged".
@@ -20,7 +20,6 @@ const text=v=>Array.isArray(v)?`[${v.map(text).join(', ')}]`:v&&typeof v==='obje
 const md5=v=>crypto.createHash('md5').update(text(v)).digest('hex');
 const stimData=new Map(stimuli.map(s=>[s.id,s.data]));
 const questionPrint=({status,...q})=>md5({...q,stimulus_data:stimData.get(q.stimulus)??null});
-const lessonPrint=l=>md5({slug:l.slug,topic:l.topic,skill:l.skill??null,title:l.title,sort:l.sort,steps:l.steps.map(s=>({component:s.component,settings:s.settings}))});
 
 let url=process.env.DATABASE_URL_UNPOOLED;
 if(!url&&fs.existsSync('.env.local'))url=fs.readFileSync('.env.local','utf8').match(/^\s*(?:export\s+)?DATABASE_URL_UNPOOLED\s*=\s*(.*?)\s*$/m)?.[1].replace(/^(['"])(.*)\1$/,'$2');
@@ -44,11 +43,9 @@ try{
   const inDb=await prints(`select q.slug as key, md5(v.snapshot::text) as print from public.questions q
     left join public.question_versions v on v.question_id=q.id and v.version=q.version`);
   const stimDb=await prints('select id as key, md5(data::text) as print from public.stimuli');
-  const lessonDb=await prints(`select l.slug as key, md5(jsonb_build_object('slug',l.slug,'topic',l.topic_id,'skill',l.skill_id,'title',l.title,'sort',l.sort,
-    'steps',(select jsonb_agg(jsonb_build_object('component',s.component,'settings',s.settings) order by s.position) from public.lesson_steps s where s.lesson_id=l.id))::text) as print from public.lessons l`);
 
   const send=questions.filter(q=>inDb.get(q.slug)!==questionPrint(q));
-  const sendStim=stimuli.filter(s=>stimDb.get(s.id)!==md5(s.data)),sendLessons=lessons.filter(l=>lessonDb.get(l.slug)!==lessonPrint(l));
+  const sendStim=stimuli.filter(s=>stimDb.get(s.id)!==md5(s.data));
 
   await upsert('subtests',['id','name','sort'],tax.subtests.map(([id,name],i)=>({id,name,sort:i+1})));
   // needs_human_review would hide checked questions until a person verifies them. The owner turned it off for all topics.
@@ -57,10 +54,9 @@ try{
   if(sendStim.length)await upsert('stimuli',['id','kind','data'],sendStim);
   const done={added:[],updated:[],unchanged:[]};
   if(send.length)for(const r of await rows("select e->>'slug' as slug, public.import_question(e) as result from jsonb_array_elements($1::jsonb) as e",json(send)))done[r.result].push(r.slug);
-  if(sendLessons.length)await rows('select public.import_lesson(e) from jsonb_array_elements($1::jsonb) as e',json(sendLessons));
   await db.query('set constraints all immediate');
 
-  console.log(`${questions.length} questions here. Sent ${send.length} (${Math.round(Buffer.byteLength(json(send))/1024)} KB), ${sendStim.length} stimuli, ${sendLessons.length} lesson(s).`);
+  console.log(`${questions.length} questions here. Sent ${send.length} (${Math.round(Buffer.byteLength(json(send))/1024)} KB), ${sendStim.length} stimuli.`);
   console.log(`Added ${done.added.length}${done.added.length?': '+list(done.added):''}`);
   console.log(`Updated ${done.updated.length}${done.updated.length?': '+list(done.updated):''}`);
 

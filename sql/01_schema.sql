@@ -57,22 +57,6 @@ create table public.question_versions (
   created_at timestamptz not null default now(),
   primary key (question_id, version)
 );
-create table public.lessons (
-  id uuid primary key default gen_random_uuid(),
-  slug text not null unique,
-  topic_id text not null references public.topics,
-  skill_id text references public.skills,
-  title text not null, sort int not null default 0,
-  status text not null default 'draft'
-    check (status in ('draft','checked','verified','archived'))
-);
-create table public.lesson_steps (
-  lesson_id uuid not null references public.lessons on delete cascade,
-  position int not null,
-  component text not null,            -- name of the app component that draws it
-  settings jsonb not null,
-  primary key (lesson_id, position)
-);
 
 create index on public.questions (topic_id, status);
 create index on public.questions (skill_id);
@@ -133,23 +117,7 @@ begin
   return case when v = 1 then 'added' else 'updated' end;
 end $$;
 
-create function public.import_lesson(l jsonb) returns void
-language plpgsql set search_path = '' as $$
-declare lid uuid;
-begin
-  -- An existing lesson keeps its status, so rerunning never undoes an approval.
-  insert into public.lessons as t (slug, topic_id, skill_id, title, sort, status)
-  values (l->>'slug', l->>'topic', l->>'skill', l->>'title', (l->>'sort')::int, l->>'status')
-  on conflict (slug) do update set topic_id=excluded.topic_id, skill_id=excluded.skill_id,
-      title=excluded.title, sort=excluded.sort
-  returning t.id into lid;
-  delete from public.lesson_steps where lesson_id = lid;
-  insert into public.lesson_steps
-  select lid, s.n, s.e->>'component', s.e->'settings'
-  from jsonb_array_elements(l->'steps') with ordinality as s(e, n);
-end $$;
-revoke execute on function public.import_question(jsonb), public.import_lesson(jsonb)
-  from public;
+revoke execute on function public.import_question(jsonb) from public;
 
 -- Security: the app reads through cse_reader, which sees live content and cannot write.
 -- The database owner bypasses these rules, so an app connected as the owner must run
@@ -171,14 +139,12 @@ alter table public.stimuli enable row level security;
 alter table public.questions enable row level security;
 alter table public.question_options enable row level security;
 alter table public.question_versions enable row level security;
-alter table public.lessons enable row level security;
-alter table public.lesson_steps enable row level security;
 
 revoke all on public.subtests, public.topics, public.skills, public.stimuli, public.questions,
-  public.question_options, public.question_versions, public.lessons, public.lesson_steps
+  public.question_options, public.question_versions
   from public;
 grant select on public.subtests, public.topics, public.skills, public.stimuli, public.questions,
-  public.question_options, public.question_versions, public.lessons, public.lesson_steps
+  public.question_options, public.question_versions
   to cse_reader;
 
 create policy "read" on public.subtests for select to cse_reader using (true);
@@ -192,9 +158,6 @@ create policy "read live" on public.questions for select to cse_reader using (
     select 1 from public.topics t where t.id = topic_id and t.needs_human_review)));
 create policy "read live" on public.question_options for select to cse_reader using (
   exists (select 1 from public.questions q where q.id = question_id));
-create policy "read live" on public.lessons for select to cse_reader using (status = 'verified');
-create policy "read live" on public.lesson_steps for select to cse_reader using (
-  exists (select 1 from public.lessons l where l.id = lesson_id));
 
 -- How far each topic is from its target.
 create view public.topic_counts with (security_invoker = true) as
