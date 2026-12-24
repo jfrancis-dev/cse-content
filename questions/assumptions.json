@@ -1558,5 +1558,2345 @@
         "rationale": "The argument is about whether the reminders work, not about whether they save money."
       }
     ]
+  },
+  {
+    "slug": "assumptions-0041",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "likely-not-proven",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A snack stand at a basketball league sold only bottled water and bottled juice. In each of the league’s three weeks, it sold more bottles of water than bottles of juice.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "If water was ahead in every week, adding the three weeks together keeps water ahead. The facts say nothing about prices, reasons, or how one week compares with another.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The stand sold more bottles of water in the third week than it did in the first week",
+        "visual": null,
+        "correct": false,
+        "rationale": "Weeks are not compared with each other. Water sales could have been 50, 40 and 30 bottles, with juice lower each week."
+      },
+      {
+        "body": "The stand charged a lower price for a bottle of water than for a bottle of juice",
+        "visual": null,
+        "correct": false,
+        "rationale": "A lower price could explain the sales, but it is not given. Water could have cost the same and sold better because of the heat."
+      },
+      {
+        "body": "Over the three weeks together, the stand sold more bottles of water than bottles of juice",
+        "visual": null,
+        "correct": true,
+        "rationale": "Water was ahead in each week, so the total for water must be larger than the total for juice."
+      },
+      {
+        "body": "The people who watched the games liked the taste of water better than the taste of juice",
+        "visual": null,
+        "correct": false,
+        "rationale": "This guesses at a reason. People could have liked juice better but bought water because they were thirsty."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0042",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "relevant-information",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A rice dealer weighed the same sack of rice on two scales. The old scale showed 50 kilograms, and the new scale showed 51. So the new scale is wrong.” Which information would be **most useful** in deciding whether this conclusion is right?",
+    "stimulus": null,
+    "solution": "The two scales disagree, so at least one of them is wrong, but the readings alone do not show which. The most useful information is the true weight of the sack.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "How many years the dealer has been using the old scale in the store",
+        "visual": null,
+        "correct": false,
+        "rationale": "Age does not settle it. A scale that is many years old may still be accurate, or it may not be."
+      },
+      {
+        "body": "What the same sack weighs on a scale that is known to be accurate",
+        "visual": null,
+        "correct": true,
+        "rationale": "If the accurate scale shows 51 kilograms, the new scale was right. If it shows any other weight, the new scale was wrong. Either way, this settles the question."
+      },
+      {
+        "body": "How much more the dealer paid for the new scale than for the old one",
+        "visual": null,
+        "correct": false,
+        "rationale": "Price does not settle it. An expensive scale can be set wrongly, and a cheap one can be accurate."
+      },
+      {
+        "body": "How many sacks of rice the dealer weighs and sells in a usual week",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number of sacks sold does not show which scale gave the true weight of this one."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0043",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "absence-as-proof",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“For two weeks, 12 volunteers drank a cup of herbal tea every night. The researchers measured their sleep before and during the two weeks, and found no clear change.” Which conclusion is best supported?",
+    "stimulus": null,
+    "solution": "A small, short study that finds no clear change tells us what was found in that study. It does not prove that the tea never has an effect, or that it would work under other conditions.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The study proved that the tea has no effect on the sleep of anyone who drinks it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes from 12 people and two weeks to everyone. The tea could have an effect on other people, or one too small for this study to detect."
+      },
+      {
+        "body": "The study showed that the tea will improve sleep if it is drunk for over two weeks",
+        "visual": null,
+        "correct": false,
+        "rationale": "No one was measured after a longer time. A longer study could also find no change."
+      },
+      {
+        "body": "The study did not find clear evidence that the tea changed the volunteers’ sleep",
+        "visual": null,
+        "correct": true,
+        "rationale": "This only reports the result: the researchers measured sleep and found no clear change."
+      },
+      {
+        "body": "The study showed that the volunteers had all been sleeping well before it began",
+        "visual": null,
+        "correct": false,
+        "rationale": "The volunteers’ sleep was measured, but the result does not say that it was good. They could have slept badly both before and during the study."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0044",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "restates-a-premise",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Of the people who studied at a review center, 90% passed a licensing exam. Of all the people who took the exam, only 60% passed. So studying at this center raises a person’s chance of passing.” Which fact, if true, most **weakens** this argument?",
+    "stimulus": null,
+    "solution": "The argument credits the center for the higher passing rate. It is weakened if the center’s students were already more likely to pass before they studied there.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The center had a few students who studied there for months but still did not pass the exam",
+        "visual": null,
+        "correct": false,
+        "rationale": "The 90% rate already tells us that some of its students did not pass. This adds almost nothing against the argument."
+      },
+      {
+        "body": "The center accepts only people who have already scored high on a practice form of the exam",
+        "visual": null,
+        "correct": true,
+        "rationale": "These people were likely to pass even without the center, so the 90% may come from who was accepted and not from the review."
+      },
+      {
+        "body": "The center’s students who came to every class passed more often than those who missed many",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives some support to the argument, because more time at the center went with a higher passing rate."
+      },
+      {
+        "body": "The center charges its students a higher fee than most of the other review centers charge",
+        "visual": null,
+        "correct": false,
+        "rationale": "A high fee may make the center a poor choice for some people, but the review could still raise their chance of passing."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0045",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "helpful-not-needed",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The ferry ticket office closes at 5:00 p.m. Ben will reach its counter at 4:30 p.m. today. So he will be able to buy a ticket there today for tomorrow’s ferry.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument shows only that the office will be open when Ben arrives. An open office is not enough if it has no tickets left to sell.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "There will be no other people in line when Ben arrives there",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would help, but it is not needed. A few people could be ahead of him and he could still be served before 5:00 p.m."
+      },
+      {
+        "body": "Tomorrow’s ferry will leave the pier exactly on time",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument is about buying a ticket today. Ben could buy one even if the ferry leaves late tomorrow."
+      },
+      {
+        "body": "Ben has bought ferry tickets at this office before",
+        "visual": null,
+        "correct": false,
+        "rationale": "Past visits are not needed. Ben could buy a ticket there for the first time today."
+      },
+      {
+        "body": "Tickets for tomorrow’s ferry will not run out before 4:30 p.m.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the tickets run out before Ben arrives, he cannot buy one even though the office is open. The argument needs this."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0046",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "helpful-not-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“The unsigned note on the library door was written in green ink by one of the library’s five clerks. Omar is the only one of the five who owns a green pen. So Omar wrote the note.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "Owning the only green pen among the clerks is not the same as being the only clerk who could use one. The argument must take for granted that no other clerk wrote the note with a borrowed pen.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "No other clerk borrowed Omar’s pen to write the note",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if another clerk borrowed the pen and wrote the note, Omar did not write it. The argument needs this."
+      },
+      {
+        "body": "Omar uses his green pen for all the notes he writes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is more than the argument needs. Omar could often use a blue pen and still have written this note in green."
+      },
+      {
+        "body": "Omar did not want people to know that he wrote the note",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument needs no motive. Omar could simply have forgotten to sign the note."
+      },
+      {
+        "body": "The other clerks have often seen Omar’s handwriting",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument relies on the ink, not on handwriting. It works the same way even if no one knows his handwriting."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0047",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "overgeneralizing",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“You can trust this guidebook, because everything it says is true. And we know that everything it says is true, because it is a guidebook that you can trust.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The first claim rests on the second, and the second rests on the first. Someone who doubts the guidebook is given no separate reason to trust it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It uses the claim it is trying to prove as a reason for that same claim",
+        "visual": null,
+        "correct": true,
+        "rationale": "“You can trust it” is supported by “it is all true”, which is supported only by “you can trust it”. The reasoning goes in a circle."
+      },
+      {
+        "body": "It uses the good character of the writer as a reason to trust the book",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument never mentions the writer, so it does not judge anyone’s character."
+      },
+      {
+        "body": "It uses one trusted guidebook as a reason to trust all other guidebooks",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument is only about this guidebook."
+      },
+      {
+        "body": "It uses the large number of people who own the book as a reason to trust it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an appeal to popularity. The argument says nothing about how many people own the book."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0048",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "helpful-not-needed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“In the three months before a barangay repainted a faded crosswalk, 6 accidents happened there. In the three months after, 6 accidents happened there again. So the repainting did not prevent any accidents.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "An equal count can hide a real effect if something else was pushing the number up. The argument must take for granted that, without the repainting, there would not have been more than 6 accidents.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "No driver was able to see the lines of the crosswalk at all before the barangay repainted it",
+        "visual": null,
+        "correct": false,
+        "rationale": "The lines were faded, but some drivers could have seen them. The argument compares accident counts and does not need this."
+      },
+      {
+        "body": "No other crosswalk in the barangay had fewer than 6 accidents in the three months after",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument is about one crosswalk. Another one could have had 2 accidents without changing the reasoning."
+      },
+      {
+        "body": "No other change would have led to more than 6 accidents if the crosswalk had stayed faded",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if heavier traffic would have led to 10 accidents at a faded crosswalk, the repainting prevented some. The argument needs this."
+      },
+      {
+        "body": "No one would have asked for the repainting if there had been fewer accidents at the crosswalk",
+        "visual": null,
+        "correct": false,
+        "rationale": "Why the crosswalk was repainted does not matter. The argument is about what the repainting did."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0049",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "stronger-than-needed",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“On a city’s buses, passengers who tap a card take an average of 2 seconds to pay. Passengers who pay in cash take an average of 8 seconds. So the total time spent on paying would go down if all the passengers tapped a card.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The conclusion is about what would happen if cash payers changed to cards. The time saved must come from them, so at least some of them must be able to pay faster with a card.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Every passenger who taps a card pays faster than every passenger who uses cash",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. One slow card user could take longer than one quick cash payer, and the change could still save time overall."
+      },
+      {
+        "body": "Most of the passengers who pay in cash would be willing to start using a card",
+        "visual": null,
+        "correct": false,
+        "rationale": "The conclusion says what would happen **if** all passengers tapped a card. It does not claim that they are willing to."
+      },
+      {
+        "body": "The passengers who tap a card took an average of 8 seconds when they paid in cash",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would help, but it is not needed. They could have taken 5 seconds on average with cash, and cash payers could still save time by changing."
+      },
+      {
+        "body": "At least some of the passengers who pay in cash would pay faster with a card",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if none of the cash payers would pay faster with a card, changing would save no time. The argument needs this."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0050",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "off-target-fact",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A cafeteria will stop giving its customers free plastic spoons. So its customers will throw away less plastic.” Which fact, if true, most **weakens** this argument?",
+    "stimulus": null,
+    "solution": "To weaken the argument, a fact must give a reason to think that the customers’ plastic waste will not fall. Facts about money, complaints or past use do not do that.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Most of the customers will instead bring and throw away plastic spoons that have more plastic than the free ones",
+        "visual": null,
+        "correct": true,
+        "rationale": "If most customers switch to throwaway spoons with more plastic, their plastic waste may not fall and could even rise."
+      },
+      {
+        "body": "Many of the customers will complain to the manager of the cafeteria when they learn that the spoons are no longer free",
+        "visual": null,
+        "correct": false,
+        "rationale": "Complaints show that the change is disliked. The customers could complain and still throw away less plastic."
+      },
+      {
+        "body": "The cafeteria will save money every month because it will no longer have to order plastic spoons",
+        "visual": null,
+        "correct": false,
+        "rationale": "Savings are an extra benefit for the cafeteria. They say nothing against a fall in plastic waste."
+      },
+      {
+        "body": "The cafeteria’s customers now throw away several hundred of the free plastic spoons every day",
+        "visual": null,
+        "correct": false,
+        "rationale": "This shows that there is a lot of plastic waste to cut, so it does not weaken the argument."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0051",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "helpful-not-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The eight students with the lowest scores on the first science quiz were each given a tutor. On the second quiz, all eight scored higher. So the tutoring raised their scores.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The scores rose after the tutoring, but the two quizzes may not have been equally hard. The argument must take for granted that an easier quiz is not the whole reason for the rise.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The students who had no tutors got lower scores on the second quiz than on the first quiz",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would help, but it is not needed. The other students’ scores could have stayed the same while tutoring raised the scores of the eight."
+      },
+      {
+        "body": "The tutors who were given to the eight students had already tutored other students before",
+        "visual": null,
+        "correct": false,
+        "rationale": "New tutors could also have raised the scores. Experience is not needed."
+      },
+      {
+        "body": "The scores of the eight students went up by the same number of points on the second quiz",
+        "visual": null,
+        "correct": false,
+        "rationale": "One student could have gained 2 points and another 10. Tutoring could still be the cause of both."
+      },
+      {
+        "body": "The second quiz was not so easy that all eight would have scored just as high without tutors",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if all eight would have scored just as high without tutors, the tutoring did not raise their scores. The argument needs this."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0052",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Under a company’s rules, only employees with at least five years of service may apply for a study grant. Liza is an employee with six years of service. So the rules allow her to apply.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "“Only employees with at least five years may apply” gives one requirement. It does not say that this requirement is enough. The argument must take for granted that nothing else in the rules stops Liza.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The rules have no requirement other than five years of service",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. The rules could also ask for a good work rating. If Liza has one, the argument still stands."
+      },
+      {
+        "body": "The rules have no other requirement that Liza fails to meet",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the rules have another requirement that Liza fails, such as a good work rating, they do not allow her to apply. The argument needs this."
+      },
+      {
+        "body": "The rules allow the grant to be given to only one employee a year",
+        "visual": null,
+        "correct": false,
+        "rationale": "The conclusion is about being allowed to apply, not about how many grants are given."
+      },
+      {
+        "body": "The rules are likely to give the grant to Liza if she applies for it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Being allowed to apply is different from getting the grant. Liza could be allowed to apply and then not be chosen."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0053",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "reversed-statement",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“At a hospital, every nurse who took the refresher course passed the skills check. No nurse who passed the skills check was put on the practice list. Some of the night-shift nurses were put on the practice list.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Start with the night-shift nurses on the practice list. No one on the list passed the skills check, so they did not pass it. Everyone who took the course passed, so these nurses did not take the course.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "None of the night-shift nurses took the refresher course",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns “some” into “all”. Other night-shift nurses could have taken the course, passed, and stayed off the list."
+      },
+      {
+        "body": "Some of the night-shift nurses did not take the refresher course",
+        "visual": null,
+        "correct": true,
+        "rationale": "Those on the practice list did not pass the skills check. Everyone who took the course passed, so these nurses did not take it."
+      },
+      {
+        "body": "All of the nurses who passed the skills check took the refresher course",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the first statement. A nurse could have passed the skills check without taking the course."
+      },
+      {
+        "body": "All of the nurses who did not pass the skills check work the night shift",
+        "visual": null,
+        "correct": false,
+        "rationale": "A day-shift nurse could also have failed to pass the skills check. Nothing in the statements rules this out."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0054",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "helpful-not-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“On Monday night, the power went out at a small store. On Tuesday morning, the owner found that the ice cream in the store’s freezer had melted. So the power cut made the ice cream melt.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The melted ice cream was found after the power cut, but that does not show when it melted. The argument must take for granted that it had not melted earlier.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The power went out in all of the houses and stores nearby as well",
+        "visual": null,
+        "correct": false,
+        "rationale": "The power cut could have affected only this store and still melted its ice cream."
+      },
+      {
+        "body": "The ice cream had not already melted before the power went out",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the ice cream had already melted, perhaps because the freezer was broken, the power cut did not cause it. The argument needs this."
+      },
+      {
+        "body": "The ice cream was the only food in the freezer that was spoiled",
+        "visual": null,
+        "correct": false,
+        "rationale": "Other food could have been spoiled too. That would not stop the power cut from being the cause."
+      },
+      {
+        "body": "The store had never lost power at night before that Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "The store could have lost power for a minute last year. Monday’s power cut could still be what melted the ice cream."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0055",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "quantity-as-value",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“By weight, vegetables made up exactly half of a farm’s total harvest last year. This year, they again made up exactly half. This year’s total harvest was heavier than last year’s.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Half of a larger total is more than half of a smaller total. So the weight of the vegetables rose, even though their share stayed the same.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The farm harvested a greater weight of vegetables this year than last year",
+        "visual": null,
+        "correct": true,
+        "rationale": "For example, if the total rose from 10 tons to 12 tons, vegetables rose from 5 tons to 6. Half of any heavier total is heavier."
+      },
+      {
+        "body": "The farm earned more money from its vegetables this year than last year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats weight as money. If vegetable prices fell sharply, a heavier harvest could have earned less."
+      },
+      {
+        "body": "The farm’s harvest of other crops weighed the same this year as last year",
+        "visual": null,
+        "correct": false,
+        "rationale": "The other crops made up the other half, so their weight rose too. This statement is contradicted."
+      },
+      {
+        "body": "The farm planted vegetables on a larger area of land this year than last year",
+        "visual": null,
+        "correct": false,
+        "rationale": "The heavier harvest could have come from the same area, for example because of better weather."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0056",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "expected-as-certain",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“Each day, one name is drawn from a box that holds the names of an office’s 20 employees. All 20 names are in the box for every draw, and each is equally likely to be drawn. Lito’s name was not drawn in the last 30 draws. So his name is more likely than any other to be drawn today.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "All 20 names are in the box for every draw, and each is equally likely. Lito’s chance today is 1 in 20, the same as everyone else’s, whatever happened before.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It overlooks that every name must have been drawn at least once in the last 30 draws",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is false. A name can be drawn more than once, so 30 draws can leave out a name, as they left out Lito’s."
+      },
+      {
+        "body": "It takes what is true of only one employee to be true of all the employees in the office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument sets Lito apart from the others and does not judge them by him."
+      },
+      {
+        "body": "It treats the results of past draws as if they changed the chances in today’s draw",
+        "visual": null,
+        "correct": true,
+        "rationale": "The box is the same for every draw. Not being drawn before does not make Lito’s name more likely today."
+      },
+      {
+        "body": "It treats a name that has a small chance of being drawn as if it had no chance at all",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument makes a different mistake: it says that Lito’s chance is larger than the others’, not that it is zero."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0057",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "attacks-the-person",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Mrs. Lim said, “Let us make the school program 30 minutes shorter.” Mr. Go replied, “Mrs. Lim is wrong. We should not cancel the program, because the pupils have practiced for weeks.” What is the main flaw in Mr. Go’s reasoning?",
+    "stimulus": null,
+    "solution": "Mrs. Lim asked for a shorter program, not for no program. Mr. Go gives a reason against canceling it, so her real proposal is left unanswered.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It argues against Mrs. Lim’s character, not her proposal",
+        "visual": null,
+        "correct": false,
+        "rationale": "Mr. Go says that she is wrong, but he does not criticize her as a person. His reason is about the pupils’ practice."
+      },
+      {
+        "body": "It argues from the practice of a few pupils to all pupils",
+        "visual": null,
+        "correct": false,
+        "rationale": "Mr. Go does not use a few pupils to judge the rest. He speaks of the pupils in the program as a whole."
+      },
+      {
+        "body": "It argues that the practice caused Mrs. Lim’s proposal",
+        "visual": null,
+        "correct": false,
+        "rationale": "Mr. Go does not say what led to the proposal. He uses the practice as a reason to keep the program."
+      },
+      {
+        "body": "It argues against a proposal that Mrs. Lim did not make",
+        "visual": null,
+        "correct": true,
+        "rationale": "She proposed a shorter program. A reason against canceling the program does not show that shortening it is wrong."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0058",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "attacks-the-person",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“Nearly everyone in our class believes that our town is the oldest in the province. So our town must be the oldest in the province.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The only reason given is that many people believe the claim. Many people can share the same mistake, so the number of believers does not prove the claim.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It accepts a claim just because many people believe it",
+        "visual": null,
+        "correct": true,
+        "rationale": "The class’s belief is the only support offered. The whole class could have heard the same wrong story."
+      },
+      {
+        "body": "It rejects a claim because of the person who made it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an attack on a person. The argument accepts a claim, and it criticizes no one."
+      },
+      {
+        "body": "It offers only two choices when there are others",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a false choice. The argument does not ask anyone to pick between two choices."
+      },
+      {
+        "body": "It says that one event caused another that came later",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a mistake about causes. The argument does not say that anything caused anything else."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0059",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "overgeneralizing",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“No one has shown that the old footbridge is unsafe. So the footbridge is safe.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "“Not shown to be unsafe” is different from “shown to be safe”. It is possible that no one has inspected the footbridge at all.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It treats the safety of one footbridge as proof that all old footbridges are safe",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument speaks about one footbridge only."
+      },
+      {
+        "body": "It treats the age of the footbridge as proof that it is no longer safe to use",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument says the opposite: that the footbridge is safe. It does not use age as a reason."
+      },
+      {
+        "body": "It treats the number of people who use the footbridge as proof that it is safe",
+        "visual": null,
+        "correct": false,
+        "rationale": "The argument never mentions how many people use the footbridge."
+      },
+      {
+        "body": "It treats a lack of proof that the footbridge is unsafe as proof that it is safe",
+        "visual": null,
+        "correct": true,
+        "rationale": "The footbridge could have a hidden crack that no one has looked for. Missing proof on one side does not prove the other side."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0060",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "stronger-than-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“In one school, the pupils who eat breakfast have higher average marks than the pupils who skip it. So eating breakfast raises the marks of these pupils.” Which is an **assumption** of this argument?",
+    "stimulus": null,
+    "solution": "The two groups may differ in more ways than breakfast. To say that breakfast raises the marks, the argument must take for granted that some other difference is not the whole explanation.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The pupils who eat the most food at breakfast have the highest marks among all the pupils",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is more than the argument needs. A small breakfast could help as much as a big one."
+      },
+      {
+        "body": "The gap in marks does not come entirely from another difference, such as more help at home",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the whole gap comes from more help at home, it gives no reason to say that breakfast raises marks. The argument needs this."
+      },
+      {
+        "body": "The pupils who skip breakfast do so mainly because their families leave home very early",
+        "visual": null,
+        "correct": false,
+        "rationale": "Why some pupils skip breakfast can vary. The argument does not depend on this one reason."
+      },
+      {
+        "body": "The pupils who skip breakfast would get higher marks than the others if they began to eat it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes too far. Breakfast could raise their marks and still leave them equal to or below the others."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0061",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "overgeneralizing",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Last year, a hospital treated 50 motorcycle riders who had been hurt in crashes. Of these, 35 had not been wearing helmets, and 15 had.” Which conclusion is best supported?",
+    "stimulus": null,
+    "solution": "The figures describe only the 50 riders the hospital treated. To compare the risks of riding with and without a helmet, we would also need to know how many riders use helmets and how often each group crashes.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Among all the motorcycle riders in the area last year, most did not wear helmets on the road",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes from injured riders to all riders. Most riders could wear helmets, while those without them were hurt more often."
+      },
+      {
+        "body": "Riders without helmets were more likely to be in a crash last year than riders with helmets",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number of riders in each group is not given. If 90% of all riders had no helmets, 35 of 50 would not show a higher risk for them."
+      },
+      {
+        "body": "The 35 riders without helmets would not have been hurt last year if they had worn helmets",
+        "visual": null,
+        "correct": false,
+        "rationale": "The 15 riders who wore helmets were also hurt. Some of the 35 could have broken a leg, which a helmet does not protect."
+      },
+      {
+        "body": "Among the injured riders the hospital treated last year, most had not been wearing helmets",
+        "visual": null,
+        "correct": true,
+        "rationale": "35 of 50 is more than half, and the statement claims nothing about other riders."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0062",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "likely-not-proven",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The fountain in the town plaza runs only on Sundays. When Rica passed by the plaza last week, the fountain was running.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "“Only on Sundays” means that the fountain never runs on any other day. Rica saw it running, so that day was a Sunday.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Rica passes by the plaza every Sunday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns one visit into a habit. It could have been her first time there."
+      },
+      {
+        "body": "Rica passed by the plaza on a Sunday",
+        "visual": null,
+        "correct": true,
+        "rationale": "The fountain runs only on Sundays, and it was running when she passed. No other day fits."
+      },
+      {
+        "body": "The fountain runs on every Sunday",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Only on Sundays” rules out the other days. It does not promise every Sunday: the fountain could be under repair on some of them."
+      },
+      {
+        "body": "Rica went out to see the fountain",
+        "visual": null,
+        "correct": false,
+        "rationale": "Her reason is not given. She could have been on her way to the market."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0063",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "belief-as-evidence",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Every morning this week, a market guard found the same three trash bins knocked over. He concludes that stray dogs, and not the wind, knocked them over during the night.” Which fact, if true, most **strengthens** his conclusion?",
+    "stimulus": null,
+    "solution": "The conclusion chooses dogs over the wind. The best support both points to dogs and makes the wind unlikely.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Strong winds blew through the market on each of those nights, and several signs were knocked down",
+        "visual": null,
+        "correct": false,
+        "rationale": "This weakens the conclusion, because winds that knocked down signs could also have knocked over the bins."
+      },
+      {
+        "body": "Several of the vendors told the guard that they too believe that stray dogs knocked over the bins",
+        "visual": null,
+        "correct": false,
+        "rationale": "This shows only what the vendors believe. They could be guessing, just as the guard could be."
+      },
+      {
+        "body": "There was no wind on any of those nights, and new dog tracks were found beside the bins each morning",
+        "visual": null,
+        "correct": true,
+        "rationale": "This removes the wind as an explanation and places a dog beside the bins on each of those nights."
+      },
+      {
+        "body": "The three bins that were knocked over were bought in the same year as the other bins in the market",
+        "visual": null,
+        "correct": false,
+        "rationale": "When the bins were bought does not favor dogs over the wind, or the wind over dogs."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0064",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "reports-as-events",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“In May, a mall began to let shoppers report lost items online. In April, 20 lost items had been reported. In May, 45 were reported.” Which conclusion is best supported?",
+    "stimulus": null,
+    "solution": "The figures count reports, not losses. They show how many items were reported in each month, but not why the number rose.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Shoppers at the mall lost more than twice as many items in May as they did in April",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats reports as losses. Shoppers could have lost 60 items in each month and reported more of them in May."
+      },
+      {
+        "body": "More than twice as many lost items were reported in May as were reported in April",
+        "visual": null,
+        "correct": true,
+        "rationale": "Twice 20 is 40, and 45 is more than 40. This follows from the figures alone."
+      },
+      {
+        "body": "More lost items were reported in May because shoppers were able to report them online",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a likely reason, but it is not proven. May could have been a much busier month, with all the reports made in person."
+      },
+      {
+        "body": "The mall gave back more lost items to their owners in May than it gave back in April",
+        "visual": null,
+        "correct": false,
+        "rationale": "The figures say nothing about items returned. The mall could have found very few of the items reported in May."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0065",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "percent-base-ignored",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“In March, a store raised the price of a rice cooker by 20%. In April, it cut this new, higher price by 20%. The price did not change at any other time.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "The 20% cut is taken from the higher March price, so it is larger in pesos than the increase. For example, ₱1,000 becomes ₱1,200, and 20% of ₱1,200 is ₱240, which leaves ₱960.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "After the April cut, the price was the same as it had been before the increase",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the two 20% changes as equal amounts. The cut is 20% of a higher price, so it is more pesos than the increase."
+      },
+      {
+        "body": "After the April cut, the store sold more of the rice cookers than it had in March",
+        "visual": null,
+        "correct": false,
+        "rationale": "The statement gives only prices. Sales could have fallen in April, for example because another store had a bigger sale."
+      },
+      {
+        "body": "After the April cut, the store was losing money on each of the rice cookers it sold",
+        "visual": null,
+        "correct": false,
+        "rationale": "The store’s cost is not given. If it paid ₱700 for a cooker that it now sells for ₱960, it still earns money."
+      },
+      {
+        "body": "After the April cut, the price was lower than it had been before the increase",
+        "visual": null,
+        "correct": true,
+        "rationale": "The final price is 1.20 × 0.80 = 0.96 of the first price. This is lower whatever the first price was."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0066",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“The stump of a pine tree has 60 growth rings. So these rings must have formed in 60 different years.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument counts each ring as a different year. That fails if two of the rings came from one year. Years with no ring would not hurt it, because the 60 rings could still have come from 60 different years.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The tree grew exactly one ring in every year of its life",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. If the tree grew one ring in most years and none in the others, the 60 rings still formed in 60 different years."
+      },
+      {
+        "body": "The tree was still healthy in the year when it was cut down",
+        "visual": null,
+        "correct": false,
+        "rationale": "The tree could have been sick when it was cut. The rings it had already grown would still be there to count."
+      },
+      {
+        "body": "The tree did not grow more than one ring in any year",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the tree grew two of these rings in one year, the 60 rings formed in fewer than 60 different years. The argument needs this."
+      },
+      {
+        "body": "The tree grew rings that were all of about the same width",
+        "visual": null,
+        "correct": false,
+        "rationale": "Wide and narrow rings count the same. Only the number of rings matters to the argument."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0067",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "relative-as-absolute",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A school ran three electric fans, Models A, B and C, at the same speed for the same number of hours. Model A used less electricity than Model B, and Model B used less than Model C.” Which conclusion stays within the evidence?",
+    "stimulus": null,
+    "solution": "The test compares three fans with one another on one point: the electricity used. It cannot tell us about other fans, about the best buy, or about whether the amount used was small.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Model A is a fan that uses only a small amount of electricity",
+        "visual": null,
+        "correct": false,
+        "rationale": "“Less than the others” does not mean “a small amount”. All three fans could use a lot of electricity."
+      },
+      {
+        "body": "Model A uses less electricity than any other fan now being sold",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only three models were tested. A fourth model could use even less."
+      },
+      {
+        "body": "Model A is a better fan for the school to buy than Model B or C",
+        "visual": null,
+        "correct": false,
+        "rationale": "Electricity is only one point to compare. Model A could cost far more or break easily."
+      },
+      {
+        "body": "In the test, Model A used the least electricity of the three fans",
+        "visual": null,
+        "correct": true,
+        "rationale": "A used less than B, and B used less than C, so A used the least of the three."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0068",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "helpful-not-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“A jeepney cooperative has opened a repair fund, which is now empty. At the end of each month, it will add exactly ₱5,000 to the fund. No other money will be added. So at the end of 12 months, the fund will hold ₱60,000.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument adds up what goes into the fund: 12 times ₱5,000 is ₱60,000. This will be what the fund holds only if nothing is taken out.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The cooperative’s repairs in the 12 months will not cost over ₱60,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "The repairs could cost ₱80,000 and be paid for with other money. The fund would still hold ₱60,000."
+      },
+      {
+        "body": "The cooperative will go on adding ₱5,000 a month after the 12 months",
+        "visual": null,
+        "correct": false,
+        "rationale": "The conclusion is about the end of the 12 months. What happens later does not affect it."
+      },
+      {
+        "body": "The cooperative will not spend any of the fund during the 12 months",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if some of the fund is spent, it will hold less than ₱60,000, because only ₱60,000 is put in. The argument needs this."
+      },
+      {
+        "body": "The cooperative’s members will each give the same share of the ₱5,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "Some members could give more than others. The fund would still receive ₱5,000 a month."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0069",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "up-to-as-at-least",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A flashlight’s label says: “On one full charge, this flashlight works for up to 10 hours.” If the label is accurate, which **must** be true?",
+    "stimulus": null,
+    "solution": "“Up to 10 hours” sets a highest limit. The time can be 10 hours or anything less, so the label does not give a lowest or a usual time.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "On one full charge, the flashlight will not work for longer than 10 hours",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Up to 10 hours” means 10 hours at most, so a longer time would make the label wrong."
+      },
+      {
+        "body": "On one full charge, the flashlight will work for no less than 10 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads “up to” as “at least”. The flashlight could work for 7 hours on a charge, and the label would still be accurate."
+      },
+      {
+        "body": "On most full charges, the flashlight will work for very close to 10 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "The label gives no usual time. The flashlight could reach 10 hours once and last about 6 hours on most charges."
+      },
+      {
+        "body": "On half of a full charge, the flashlight will work for exactly 5 hours",
+        "visual": null,
+        "correct": false,
+        "rationale": "The label speaks only of a full charge, and it gives a limit, not an exact time. Half a charge could last 3 hours."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0070",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "another-cause",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“In June, a barangay moved its garbage collection from the afternoon to the early morning on most of its streets. Complaints about uncollected garbage fell from 30 in May to 12 in June. So the new schedule improved garbage collection.” Which fact, if true, would **not** weaken this argument?",
+    "stimulus": null,
+    "solution": "A fact weakens the argument if it gives another reason for the fall in complaints. A fact that ties the remaining complaints to the old schedule does not weaken it. It supports it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nearly all of the June complaints came from the few streets where garbage was still collected in the afternoon",
+        "visual": null,
+        "correct": true,
+        "rationale": "The streets with the new schedule had very few complaints, while those with the old one had most of them. This supports the argument."
+      },
+      {
+        "body": "The barangay used twice as many garbage trucks in June as it had used in any of the earlier months of the year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This weakens the argument, because the extra trucks could explain the better result."
+      },
+      {
+        "body": "The phone line that residents use to send complaints to the barangay was broken for most of June",
+        "visual": null,
+        "correct": false,
+        "rationale": "This weakens the argument, because fewer complaints could mean only that people could not call."
+      },
+      {
+        "body": "Many of the residents who had complained in May were away on vacation for the whole month of June",
+        "visual": null,
+        "correct": false,
+        "rationale": "This weakens the argument, because complaints could fall when the people who usually complain are away."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0071",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "reversed-statement",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“All the jars on the top shelf of Ines’s kitchen contain sugar. None of the blue jars in the kitchen contain sugar.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Every jar on the top shelf has sugar in it. A blue jar has no sugar in it, so it cannot be one of the jars on that shelf.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "All the jars with sugar are on the top shelf",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the first statement. Another jar of sugar could be on a lower shelf."
+      },
+      {
+        "body": "All the jars that are not blue contain sugar",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reverses the second statement. A green jar on a lower shelf could contain salt."
+      },
+      {
+        "body": "None of the blue jars are on the top shelf",
+        "visual": null,
+        "correct": true,
+        "rationale": "A blue jar on the top shelf would have to contain sugar, but no blue jar does."
+      },
+      {
+        "body": "All the blue jars are on the bottom shelf",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks one place without proof. A blue jar could be on a middle shelf or on the table."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0072",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "most-votes-as-majority",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“In a cooperative’s election, exactly 90 members voted. Each of them voted for one of three candidates. Rosa received more votes than each of the other two candidates.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Suppose Rosa had 30 votes or fewer. Each of the others would then have 29 at most, and the total could not go above 88. So she had at least 31. A result of 31, 30 and 29 shows that she could have won with just 31.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Rosa received at least 31 votes",
+        "visual": null,
+        "correct": true,
+        "rationale": "With 30 votes or fewer for Rosa, the other two could have at most 29 each. That adds up to less than 90."
+      },
+      {
+        "body": "Each of the other two received fewer than 30 votes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats 30, an equal share of the votes, as a limit for the losers. The votes could have been 40, 35 and 15."
+      },
+      {
+        "body": "Each of the other two received at least 1 vote",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes for granted that every candidate got some support. The votes could have been 60, 30 and 0."
+      },
+      {
+        "body": "Rosa received more than 45 votes",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the most votes as more than half of the votes. Rosa could have won with 40 votes against 30 and 20."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0073",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "amount-paid-as-amount-used",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“In March, a barangay hall’s water bill was higher than its electric bill. In April, its water bill was higher than in March, and its electric bill was lower than in March.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "The higher bill went up and the lower bill went down, so the gap between them grew. For example, ₱900 and ₱700 could become ₱950 and ₱600.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "In May, the hall’s electric bill will be lower than in April",
+        "visual": null,
+        "correct": false,
+        "rationale": "This expects a change to continue. The hall could use more electricity in May than in April."
+      },
+      {
+        "body": "In April, the hall used more water than it had used in March",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the amount paid as the amount used. The hall could have used the same amount of water at a higher price."
+      },
+      {
+        "body": "In April, the hall’s two bills added up to more than in March",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at the bill that rose. If the water bill rose by ₱50 and the electric bill fell by ₱100, the total went down."
+      },
+      {
+        "body": "In April, the hall’s water bill was higher than its electric bill",
+        "visual": null,
+        "correct": true,
+        "rationale": "The water bill was already higher in March. It then rose while the electric bill fell, so it was still higher in April."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0074",
+    "topic": "assumptions",
+    "skill": "conclusion-must",
+    "trap": "owners-as-items",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Each of the 30 households in a purok keeps at least one dog, at least one cat, or both. More households keep a dog than keep a cat.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "Households with both animals are counted once among the dog keepers and once among the cat keepers. Take them out of both counts, and the dog side is still larger.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "More dogs than cats are kept by the 30 households in the purok",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the number of households as the number of animals. Sixteen households could have one dog each, while the other 14 have three cats each."
+      },
+      {
+        "body": "More households keep a dog but no cat than keep a cat but no dog",
+        "visual": null,
+        "correct": true,
+        "rationale": "The households that keep both add the same number to each count. So the difference must come from those that keep only one kind."
+      },
+      {
+        "body": "More households keep only one of the two animals than keep both",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats having both as unusual. Twenty-five households could keep both, 3 only a dog, and 2 only a cat. The dog keepers would still be more: 28 against 27."
+      },
+      {
+        "body": "At least one household in the purok keeps both a dog and a cat",
+        "visual": null,
+        "correct": false,
+        "rationale": "The statement allows both but does not say that any household has both. Twenty could keep only a dog and 10 only a cat."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0075",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“One cake needs four eggs. There are six eggs in the basket. So the basket has enough eggs for one cake.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument counts the eggs but does not say whether they can be used. It must take for granted that no more than two of the six are spoiled.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The other things needed for the cake are also in the house",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would help someone bake the cake, but the conclusion is only about eggs. Without flour, there are still enough eggs."
+      },
+      {
+        "body": "The two eggs that are left will be used in another cake",
+        "visual": null,
+        "correct": false,
+        "rationale": "What happens to the extra eggs does not matter. They could stay in the basket, and four would still be enough."
+      },
+      {
+        "body": "All of the six eggs in the basket are good enough to use",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. One egg could be spoiled, and five good ones would still be enough."
+      },
+      {
+        "body": "At least four of the six eggs are good enough to use",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if fewer than four can be used, the basket does not have enough eggs for the cake. The argument needs this."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0076",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“A path across a rice field is the shortest way to a school. When it rains, a pupil who takes the path saves ten minutes but could slip and get hurt. So pupils should not take the path when it rains.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The path has a benefit and a danger. The facts alone do not say which counts for more. To reach its advice, the argument must take for granted that the danger does.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Most of the pupils do not know that the path is dangerous when it rains",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would make the advice more useful, but it is not needed. Pupils who already know about the danger could still be right to stay off the path."
+      },
+      {
+        "body": "Every pupil who takes the path when it rains will slip and get hurt",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. If only a few pupils slipped, the danger could still be a good reason to stay off the path."
+      },
+      {
+        "body": "Avoiding the danger of getting hurt matters more than saving ten minutes",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if avoiding the danger does not matter more than the ten minutes, the argument gives no good reason to stay off the path."
+      },
+      {
+        "body": "There is no danger at all for pupils who take the path on dry days",
+        "visual": null,
+        "correct": false,
+        "rationale": "The advice is only about rainy days. The path could have some danger on dry days too, and the advice would still stand."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0077",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A museum lets students in for free. Nilo is enrolled in a weekend cooking course at a community center. So this course gives him the right to enter the museum for free.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The rule speaks of “students”, but the reason speaks of being “enrolled in a weekend cooking course”. The argument must take for granted that the second fits the first under the museum’s rule.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The museum’s rule counts a person who is taking this course as a student",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the rule does not count such a person as a student, the course does not give Nilo free entry. The argument needs this."
+      },
+      {
+        "body": "The museum’s rule counts a person who is taking any course as a student",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. The rule could leave out one-day courses but still cover Nilo’s course."
+      },
+      {
+        "body": "The museum is open on days when Nilo does not have his cooking class",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would help him make a visit, but the conclusion is about his right to enter for free. He could have that right and never use it."
+      },
+      {
+        "body": "The museum has let in other people from the same cooking course for free",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would support the argument, but it is not needed. Nilo could be the first person from the course to visit."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0078",
+    "topic": "assumptions",
+    "skill": "assumption-find",
+    "trap": "stronger-than-needed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Two passersby saw a tricycle hit a parked car. The police questioned them separately, and both gave the same account of how it happened. So their account is probably correct.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument trusts the account because two people gave it separately. That has weight only if the match did not come from a plan between them.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The two were standing in the same place when the tricycle hit the parked car",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. If they stood in different places and still gave the same account, the argument would be just as good."
+      },
+      {
+        "body": "The two had never seen an accident between two vehicles before this one",
+        "visual": null,
+        "correct": false,
+        "rationale": "Past experience does not matter to the argument. If one of them had seen an accident before, the match would still count."
+      },
+      {
+        "body": "The two had not talked to anyone about the accident before the police came",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. One of them could have phoned a friend about it, and the match between the two would still count."
+      },
+      {
+        "body": "The two had not agreed on what to say before the police questioned them",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if they had agreed on what to say, the match shows only that they kept to their plan. The argument’s reason is gone."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0079",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "stronger-than-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“When it rains, water comes in through a hole in a storeroom’s roof and wets the floor. The hole will be repaired tomorrow. So from then on, rain will not wet the floor.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "Repairing the hole stops only the water that comes in through the hole. To say that rain will not wet the floor at all, the argument must take for granted that rain has no other way to reach it.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The floor has never been wet for any reason other than the rain",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is more than the argument needs. Someone could have spilled water there before, and the repair could still keep the rain out."
+      },
+      {
+        "body": "The goods in the storeroom would be damaged by a wet floor",
+        "visual": null,
+        "correct": false,
+        "rationale": "This could be a good reason to repair the hole. It does not affect whether the repair will keep the floor dry when it rains."
+      },
+      {
+        "body": "The rain does not also reach the floor in some other way",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if rain also reaches the floor in another way, such as through a broken window, it will still wet the floor after the repair. The argument needs this."
+      },
+      {
+        "body": "The hole in the roof was made by a storm and not by a person",
+        "visual": null,
+        "correct": false,
+        "rationale": "How the hole was made does not matter. The argument is about what will happen after it is repaired."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0080",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "helpful-not-needed",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“Lola Ising watered her rosebush with rice water every day for a week. At the end of the week, the rosebush bloomed. So the rice water made it bloom that week.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The rosebush bloomed after it got rice water, but the order of events does not prove the cause. The argument must take for granted that the bush was not going to bloom that week anyway.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The rosebush had never bloomed at any time before that week",
+        "visual": null,
+        "correct": false,
+        "rationale": "This might help the argument, but it is not needed. The bush could have bloomed last year, and the rice water could still have made it bloom now."
+      },
+      {
+        "body": "The rice water would make any other kind of plant bloom as well",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes beyond the argument, which is about one rosebush. Rice water could work on roses and not on orchids."
+      },
+      {
+        "body": "The rosebush would not have bloomed that week without the rice water",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the bush would have bloomed that week anyway, its blooming gives no reason to credit the rice water. The argument needs this."
+      },
+      {
+        "body": "The other plants in her garden did not bloom during that week",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. Another plant could have bloomed for its own reasons, and the rice water could still have worked on the rosebush."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0081",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "trend-as-certain",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“A farmer planted the same rice on two equal plots. The plot that got one bag of fertilizer gave 10 sacks of rice. The plot that got two bags gave 14 sacks. So another equal plot that gets three bags will give more than 14 sacks.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "More fertilizer helped once, but there may be a point where more no longer helps. The argument must take for granted that two bags have not already reached that point.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Two bags are not already the most fertilizer that a plot like these can make use of",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if a plot can make use of no more than two bags, the third bag adds nothing, and the conclusion has no support."
+      },
+      {
+        "body": "A plot like these that gets no fertilizer at all will not give any sacks of rice",
+        "visual": null,
+        "correct": false,
+        "rationale": "What happens without fertilizer does not matter. Such a plot could give 6 sacks, and a third bag could still raise the harvest above 14."
+      },
+      {
+        "body": "A farmer can sell the extra rice for more than the price of the third bag of fertilizer",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about profit, but the conclusion is only about the harvest. The harvest could rise even if the farmer lost money."
+      },
+      {
+        "body": "A third bag will add four sacks to the harvest of a plot, just as the second bag did",
+        "visual": null,
+        "correct": false,
+        "rationale": "This expects the same gain each time, which is more than the argument needs. A gain of one sack would still give more than 14."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0082",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "stronger-than-needed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“A public market began to charge drivers for using its parking lot. The number of cars in the lot then fell from about 90 a day to about 60. So the charge has led some people to leave their cars at home when they go to the market.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "Fewer cars in the lot could mean fewer cars driven to the market, or just cars parked in other places. The argument must take for granted that parking elsewhere is not the whole explanation.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The market now earns more from the parking charge than it spends on taking care of the lot",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about the market’s money. The charge could earn very little and still lead some people to leave their cars at home."
+      },
+      {
+        "body": "The drop did not come even in part from drivers who now park on the streets nearby",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. Ten drivers could now park on the streets while 20 others leave their cars at home."
+      },
+      {
+        "body": "The people who now leave their cars at home take a jeepney when they go to the market",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. They could walk, ride a bicycle or take a tricycle, and their cars would still be at home."
+      },
+      {
+        "body": "The drop did not come entirely from drivers who now park in other places near the market",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if the whole drop comes from drivers who now park nearby, it gives no reason to say that anyone left a car at home."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0083",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "average-as-everyone",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“A year ago, 80 people joined an exercise class. Only 30 of them are still in it. The average blood pressure of these 30 is now lower than the average for all 80 was at the start. So the class has lowered the average blood pressure of these 30 people.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "The argument compares 30 people now with 80 people then. Those who stayed may have had lower blood pressure from the start. To say that their average was lowered, the argument must take for granted that it used to be higher than it is now.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "At the start, the average for these 30 people was the same as for all 80",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is stronger than needed. Their average could have been a little below that of all 80 and still have gone down since then."
+      },
+      {
+        "body": "At the start, each of these 30 people had higher blood pressure than now",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns an average into a fact about each person. One person’s blood pressure could have risen while the average of the 30 fell."
+      },
+      {
+        "body": "At the start, the average for these 30 people was higher than it is now",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if their average at the start was the same as now or lower, it has not gone down, so the class has not lowered it."
+      },
+      {
+        "body": "At the start, the 50 people who later left had lower blood pressure than these 30",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. Those who left could have started higher, and the average of the 30 could still have gone down."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0084",
+    "topic": "assumptions",
+    "skill": "assumption-causal",
+    "trap": "helpful-not-needed",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A grocery played slow music all day on Saturday. On average, shoppers stayed longer that day than shoppers had stayed on Friday. So the slow music made shoppers stay longer.” The argument **assumes** that:",
+    "stimulus": null,
+    "solution": "Music was not the only thing that changed: the day of the week changed too. The argument must take for granted that shoppers do not simply stay that much longer on Saturdays.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The gap is not just the usual gap between a Friday and a Saturday",
+        "visual": null,
+        "correct": true,
+        "rationale": "Negate it: if shoppers stay that much longer on any Saturday, the gap gives no reason to credit the music. The argument needs this."
+      },
+      {
+        "body": "The grocery had not played any kind of music before that Saturday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. The grocery could have played fast music on other days, and the slow music could still have had an effect."
+      },
+      {
+        "body": "The shoppers who came on Saturday all liked the slow music they heard",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is not needed. The music could have kept many shoppers in the store even if a few disliked it."
+      },
+      {
+        "body": "The shoppers who stayed longer on Saturday also bought more goods",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how much people bought. The music could make them stay longer without making them buy more."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0085",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "silence-as-permission",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A public pool has several notices on its wall. One of them says: “Every swimmer under 12 must be with an adult.” Which conclusion follows from this notice?",
+    "stimulus": null,
+    "solution": "The notice sets a rule for swimmers under 12 and says nothing about anyone else. Another notice could have a rule for older swimmers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A swimmer aged 10 is more likely to get hurt in the pool than one aged 14",
+        "visual": null,
+        "correct": false,
+        "rationale": "This guesses at the reason for the rule. The notice gives no reason and compares no risks."
+      },
+      {
+        "body": "A swimmer aged 10 who is not with an adult is breaking a rule of the pool",
+        "visual": null,
+        "correct": true,
+        "rationale": "Ten is under 12, so the rule covers this swimmer and requires an adult."
+      },
+      {
+        "body": "A swimmer aged 14 who is not with an adult is following all the pool’s rules",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats silence as permission. Another notice could say that no one under 16 may swim alone."
+      },
+      {
+        "body": "An adult who goes with a swimmer aged 10 must also know how to swim well",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a detail. The notice asks for an adult but does not say what the adult must be able to do."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0086",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "slower-growth-as-decline",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“A butterfly garden had 2,000 visitors in 2021, 2,600 in 2022, 3,100 in 2023 and 3,400 in 2024.” Which conclusion stays within the evidence?",
+    "stimulus": null,
+    "solution": "The increases were 600, 500 and 300. The figures show how the count changed in these years. They do not show why it changed or what happened afterward.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "From 2021 to 2024, people became less and less interested in the garden",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats slower growth as a decline. The count rose every year, and people could have been more interested each year."
+      },
+      {
+        "body": "In 2025, the garden had more visitors than it had received in 2024",
+        "visual": null,
+        "correct": false,
+        "rationale": "This expects the rise to go on. A storm could have closed the garden for half of 2025."
+      },
+      {
+        "body": "In 2024, the garden did less to attract visitors than it had in 2022",
+        "visual": null,
+        "correct": false,
+        "rationale": "This guesses at a reason. The garden could have done more in 2024 and still gained fewer new visitors."
+      },
+      {
+        "body": "In both 2023 and 2024, the count rose by less than it had the year before",
+        "visual": null,
+        "correct": true,
+        "rationale": "The count rose by 600 in 2022, by 500 in 2023 and by 300 in 2024. This comes straight from the figures."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0087",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "relative-as-absolute",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“At a reunion, some guests ate the shrimp and the others did not. In each of these two groups, at least one guest later had a stomachache. The share of guests who had a stomachache was twice as large in the group that ate the shrimp as in the other group.” Which **must** be true?",
+    "stimulus": null,
+    "solution": "The statement compares two shares. It does not give the size of the shares or of the groups. With groups of equal size, a share that is twice as large means twice as many guests. With groups of different sizes, the counts could go either way.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Whatever the size of the two groups, most guests with a stomachache had eaten the shrimp",
+        "visual": null,
+        "correct": false,
+        "rationale": "This ignores group size. If 2 of 10 shrimp eaters and 9 of 90 others had a stomachache, only 2 of these 11 guests had eaten the shrimp."
+      },
+      {
+        "body": "Whatever the size of the two groups, most guests who ate the shrimp had a stomachache",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats “twice as large” as “large”. The shares could be 20% and 10%, so that most of the shrimp eaters were well."
+      },
+      {
+        "body": "If the two groups were equal in size, most guests with a stomachache had eaten the shrimp",
+        "visual": null,
+        "correct": true,
+        "rationale": "In groups of equal size, twice the share means twice the number. So two out of every three guests with a stomachache had eaten the shrimp."
+      },
+      {
+        "body": "If no guest had eaten the shrimp, no guest at the reunion would have had a stomachache",
+        "visual": null,
+        "correct": false,
+        "rationale": "This blames the shrimp for every case. At least one guest who did not eat it also had a stomachache, so something else could have caused some of them."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0088",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "chance-as-certainty",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“Weather forecast: On Saturday, there is a 70% chance of rain in our town.” Which conclusion follows from this forecast?",
+    "stimulus": null,
+    "solution": "A 70% chance of rain leaves a 30% chance of no rain. The forecast tells us which is more likely, not what will surely happen.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The forecast says that rain is more likely than no rain on Saturday",
+        "visual": null,
+        "correct": true,
+        "rationale": "A 70% chance of rain is greater than the 30% chance of no rain."
+      },
+      {
+        "body": "The forecast says that the rain on Saturday will be very heavy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a high chance of rain as a large amount of rain. A light shower is still rain."
+      },
+      {
+        "body": "The forecast says that it is certain to rain in the town on Saturday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a chance as a sure thing. The forecast leaves a 30% chance that Saturday will be dry."
+      },
+      {
+        "body": "The forecast says that rain will fall for 70% of the day on Saturday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the chance of rain as the length of the rain. It could rain for only 20 minutes."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0089",
+    "topic": "assumptions",
+    "skill": "conclusion-scope",
+    "trap": "oldest-record-as-beginning",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The oldest known record of a town’s lantern parade is a letter written in 1890. In it, a visitor describes the parade that she had watched in the town the night before. Her description is accurate.” Which conclusion is best supported?",
+    "stimulus": null,
+    "solution": "The letter proves that a parade took place the night before it was written. The oldest record that we know of does not have to come from the first parade.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The town’s lantern parade took place for the very first time in 1890",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the oldest known record as the beginning. The parade could have been held for 50 years before anyone wrote about it."
+      },
+      {
+        "body": "The town’s lantern parade has taken place every year since 1890",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns one parade into a yearly event. The town could have stopped the parade for some years."
+      },
+      {
+        "body": "The town’s lantern parade was a larger event in 1890 than it is now",
+        "visual": null,
+        "correct": false,
+        "rationale": "The statement does not compare sizes. The parade could be ten times as large today."
+      },
+      {
+        "body": "The town’s lantern parade had taken place at least once by the end of 1890",
+        "visual": null,
+        "correct": true,
+        "rationale": "The visitor watched the parade the night before she wrote the letter, and she wrote it in 1890."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0090",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "parts-to-whole",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Our farmers’ cooperative earns more money than any other cooperative in the province. Mang Delfin is a member of our cooperative. So Mang Delfin must earn more money than any farmer in the other cooperatives.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The first statement is about the cooperative’s total earnings. A cooperative can earn the most because it has many members, even if each member earns little.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It assumes that what most members say about their group must be true",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an appeal to what many people believe. The argument does not mention what the members say."
+      },
+      {
+        "body": "It assumes that what is true of a group must be true of each of its members",
+        "visual": null,
+        "correct": true,
+        "rationale": "The cooperative as a whole earns the most, but that does not tell us how much Mang Delfin earns."
+      },
+      {
+        "body": "It assumes that what happened first must be the cause of what came later",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a mistake about causes. The argument does not say that one event led to another."
+      },
+      {
+        "body": "It assumes that what is true of one member must be true of the whole group",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the argument around. The argument goes from the cooperative to Mang Delfin, not from him to the cooperative."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0091",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "overgeneralizing",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "“The sign says, ‘Fine for parking here.’ Something that is fine is all right to do. So it is all right to park here.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "On the sign, “fine” means money that a person must pay for breaking a rule. In the second sentence, “fine” means “all right”. The argument works only by mixing the two.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It uses an insult to reject what someone else has said",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an attack on a person. The argument does not criticize anyone."
+      },
+      {
+        "body": "It uses one sign to judge what all other signs mean",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument is about one sign and one parking place."
+      },
+      {
+        "body": "It uses the word “fine” in two different meanings",
+        "visual": null,
+        "correct": true,
+        "rationale": "The sign warns of a penalty, but the argument reads the word as “all right”."
+      },
+      {
+        "body": "It uses the opinion of many drivers as its only proof",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an appeal to what many people believe. The argument does not mention other drivers."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0092",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "overgeneralizing",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“If we let Grace leave one hour early today to see her dentist, another clerk will ask to leave early tomorrow. Soon, every clerk will leave early every day, and our office will have to close. So we should not let Grace leave early today.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The argument jumps from one early leave to the closing of the office. It gives no reason to think that each step would follow. The office could allow Grace’s request and still refuse others.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It claims that one small step will lead to a very bad result, without showing that it would",
+        "visual": null,
+        "correct": true,
+        "rationale": "The steps from Grace’s one hour to a closed office are only stated, not supported."
+      },
+      {
+        "body": "It claims that all the clerks have a bad habit, because one clerk was seen to have that habit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion drawn from one example. The argument predicts what the clerks will do. It does not say that Grace has a bad habit."
+      },
+      {
+        "body": "It claims that a request should be refused, because the person who made it cannot be trusted",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an attack on a person. The argument does not say anything bad about Grace."
+      },
+      {
+        "body": "It claims that something is true, and gives the same claim in other words as its only reason",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names reasoning in a circle. The reason here is a prediction about the office, which is different from the conclusion."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0093",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "attacks-the-person",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“Dr. Abad is a respected heart doctor who has never studied engineering. She says that the design of the new bridge is strong enough for heavy trucks. So the design must be strong enough.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "Dr. Abad’s skill is in treating hearts, not in judging bridges. Respect in one field does not make a person’s word enough proof in another.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It relies on the word of many people who agree with one another",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an appeal to what many people believe. The argument uses the word of one person only."
+      },
+      {
+        "body": "It relies on the word of an expert about a subject outside her field",
+        "visual": null,
+        "correct": true,
+        "rationale": "The only support is Dr. Abad’s word, and she has not studied how bridges are designed."
+      },
+      {
+        "body": "It relies on the strength of one bridge to judge all other bridges",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument is about the design of one bridge only."
+      },
+      {
+        "body": "It rejects the word of an expert by criticizing her as a person",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names an attack on a person. The argument does the opposite: it accepts what Dr. Abad says."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0094",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "overgeneralizing",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“Our office has spent ₱80,000 on repairs to its old copier, and we cannot get that money back. From now on, more repairs would cost us more than a new copier that works just as well. But if we buy a new one, the ₱80,000 will have been wasted. So we should keep repairing the old copier.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The ₱80,000 is gone whether the office repairs the old copier or buys a new one. Only the costs from now on can still change, and those favor the new copier.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It treats the money spent on repairs as the cause of the problems that the old copier now has",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a mistake about causes. The argument does not say why the copier needs repairs."
+      },
+      {
+        "body": "It treats the high cost of repairing one copier as proof that all copiers cost a lot to repair",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a conclusion that is too wide. The argument is only about what to do with one copier."
+      },
+      {
+        "body": "It treats the new copier as the better choice for the office only because it is the newer one",
+        "visual": null,
+        "correct": false,
+        "rationale": "This names a preference for new things. The argument does the opposite: it ends by choosing the old copier."
+      },
+      {
+        "body": "It treats money that is gone in either case as a reason to choose the plan that costs more",
+        "visual": null,
+        "correct": true,
+        "rationale": "Repairing the old copier does not bring back the ₱80,000. It only adds a higher cost from now on."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0095",
+    "topic": "assumptions",
+    "skill": "argument-flaw",
+    "trap": "off-target-flaw",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "“Last year, 9 of the 10 employees whom our company promoted had taken its computer course. So an employee who takes the course has a 9 in 10 chance of being promoted.” What is the main flaw in this reasoning?",
+    "stimulus": null,
+    "solution": "The figure 9 in 10 describes the promoted employees. To find the chance for someone who takes the course, we also need to know how many took it. If 300 took it and 9 were promoted, only 3 in 100 of them were promoted.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "It confuses the share of promoted employees who took the course with the share of course takers who were promoted",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first share is 9 in 10. The second could be far smaller, because hundreds of employees could have taken the course without being promoted."
+      },
+      {
+        "body": "It confuses the number of employees who started the computer course with the number of employees who finished it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks for a mistake in counting who took the course. The mistake in the argument would remain even if everyone who started it had finished it."
+      },
+      {
+        "body": "It confuses the skills that are taught in the computer course with the skills that are needed in the higher positions",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks for a reason why the course might not help. The mistake in the argument would remain even if the course taught just what the higher positions need."
+      },
+      {
+        "body": "It confuses the employees whom the company promoted last year with the employees who had asked to be promoted",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at who asked for a promotion. The mistake in the argument would remain even if all those promoted had asked for it."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0096",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "belief-as-evidence",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“A clinic gave some of its new patients a printed map. It gave the others directions by phone. A larger share of the patients with maps came on time. So the maps helped patients come on time.” Which fact, if true, most **strengthens** this argument?",
+    "stimulus": null,
+    "solution": "The two groups may have differed in more than the map. The best support shows that nothing about the patients themselves decided who got a map.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The clinic’s clerk, who drew the map himself, is sure that it helped patients come on time",
+        "visual": null,
+        "correct": false,
+        "rationale": "This shows only what the clerk believes. Being sure does not make him right, and he may favor his own work."
+      },
+      {
+        "body": "The clinic paid more to print the maps than it paid to call the other patients by phone",
+        "visual": null,
+        "correct": false,
+        "rationale": "The cost does not show whether the maps worked. An expensive map can be useless, and a cheap one can help."
+      },
+      {
+        "body": "The clinic tossed a coin for each patient to decide whether that patient would get a map",
+        "visual": null,
+        "correct": true,
+        "rationale": "Chance decided who got a map, so nothing about the patients themselves decided it. This makes the map a more likely reason for the gap."
+      },
+      {
+        "body": "The clinic gave the maps to the patients who lived nearest to it, and phoned all the others",
+        "visual": null,
+        "correct": false,
+        "rationale": "This weakens the argument. Patients who live near the clinic could come on time more often even without a map."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0097",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "supports-instead-of-weakens",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "“A river flooded a village every year from 2019 to 2023. In January 2024, the village built a wall along the river. There was no flood at any time in 2024. So the wall kept the river from flooding the village that year.” Which fact, if true, most **weakens** this argument?",
+    "stimulus": null,
+    "solution": "The wall gets credit only if the river would have flooded the village without it. A fact that shows that there was no floodwater to hold back weakens the argument.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The people of the village had asked for a wall for many years before it was built",
+        "visual": null,
+        "correct": false,
+        "rationale": "When people first asked for the wall does not show whether it worked."
+      },
+      {
+        "body": "In mid-2024, the river rose as high as it had in the years when it flooded the village",
+        "visual": null,
+        "correct": false,
+        "rationale": "This strengthens the argument. The water was high enough to cause a flood, but no flood came after the wall was built."
+      },
+      {
+        "body": "The wall took more time and more money to build than the village had planned for",
+        "visual": null,
+        "correct": false,
+        "rationale": "The time and cost do not show whether the wall held back the river."
+      },
+      {
+        "body": "All through 2024, the river stayed too low to reach the village even without a wall",
+        "visual": null,
+        "correct": true,
+        "rationale": "There was no floodwater for the wall to stop, so the village would have stayed dry without it."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0098",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "one-lucky-guess",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Nico says, “By taste alone, I can tell whether a cup of coffee was made from Batangas beans or from Benguet beans.” Which test would **best** show whether his claim is true?",
+    "stimulus": null,
+    "solution": "A good test hides the answer from Nico and gives him many tries. If he can only guess, he will probably be right about half of the time. If his claim is true, he will be right far more often.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Give him 20 unmarked cups, some of each kind, and count how many he names correctly",
+        "visual": null,
+        "correct": true,
+        "rationale": "The cups have no marks to help him, and it is very unlikely that he would name nearly all of 20 correctly just by guessing."
+      },
+      {
+        "body": "Give him 1 unmarked cup of either kind, and see whether he names the beans correctly",
+        "visual": null,
+        "correct": false,
+        "rationale": "This trusts a single try. With only two kinds of beans to choose from, he could easily be right by guessing."
+      },
+      {
+        "body": "Give him 20 cups marked with the kind of beans, and ask him to describe each taste",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives him the answer. He could describe the tastes well and still be unable to name the beans without marks."
+      },
+      {
+        "body": "Give him 2 unmarked cups, one of each kind, and ask him which one he likes better",
+        "visual": null,
+        "correct": false,
+        "rationale": "This tests what he likes, not what he can name. He could like one cup better without knowing which beans it has."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0099",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "exception-as-disproof",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "“In one town, children whose families get a daily newspaper read more often, on average, than the other children do. So getting a daily newspaper makes children read more often.” Which fact, if true, most **weakens** this argument?",
+    "stimulus": null,
+    "solution": "The argument takes the newspaper to be the cause and the reading to be the effect. The fact that weakens it most shows that the link runs the other way.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "A few of the children whose families do not get the newspaper read every day of the week",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a few exceptions as disproof. The claim is based on averages, and some children can read often for other reasons."
+      },
+      {
+        "body": "Most of these families began to get the newspaper because their children already read often",
+        "visual": null,
+        "correct": true,
+        "rationale": "This turns the cause around: the children’s reading led to the newspaper. So the link is a poor reason to say that the newspaper led to the reading."
+      },
+      {
+        "body": "A few of the families who get the newspaper pay for it by the month and not by the day",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is about how families pay. It does not show whether the newspaper makes their children read more."
+      },
+      {
+        "body": "Most of these children began to read more often soon after their families got the newspaper",
+        "visual": null,
+        "correct": false,
+        "rationale": "This strengthens the argument, because the reading increased after the newspaper came."
+      }
+    ]
+  },
+  {
+    "slug": "assumptions-0100",
+    "topic": "assumptions",
+    "skill": "argument-evidence",
+    "trap": "missed-support",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "“The clay jar that I bought at a fair has a small star pressed into its base. The Luntian workshop presses a small star into the base of its jars. So my jar was made at the Luntian workshop.” Which fact, if true, would **not** strengthen this argument?",
+    "stimulus": null,
+    "solution": "A fact strengthens the argument if it ties the jar more closely to the Luntian workshop. If other workshops use the same mark, the star tells us less about who made the jar.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The person who sold the jar at the fair buys nearly all of her jars from Luntian",
+        "visual": null,
+        "correct": false,
+        "rationale": "This strengthens the argument, because a jar from this seller is likely to be a Luntian jar. It is easy to miss, since it is about the seller and not the jar."
+      },
+      {
+        "body": "The jar is made of a rare red clay that no workshop other than Luntian has ever used",
+        "visual": null,
+        "correct": false,
+        "rationale": "This strengthens the argument, because it rules out every other workshop."
+      },
+      {
+        "body": "Three other workshops also press a small star into the base of the jars that they make",
+        "visual": null,
+        "correct": true,
+        "rationale": "This weakens the argument, because the jar could have come from any of these other workshops."
+      },
+      {
+        "body": "The star on the jar has a broken point, just like the star on Luntian’s only stamp",
+        "visual": null,
+        "correct": false,
+        "rationale": "This strengthens the argument. The same damage on both makes it much more likely that Luntian’s stamp made the mark."
+      }
+    ]
   }
 ]

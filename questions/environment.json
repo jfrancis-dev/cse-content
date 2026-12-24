@@ -1718,5 +1718,2585 @@
         "rationale": "They form sulfuric and nitric acids in the air."
       }
     ]
+  },
+  {
+    "slug": "environment-0041",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": null,
+    "difficulty": 1,
+    "language": "en",
+    "stem": "RA 9003 requires each municipality to form a board that plans how to manage the solid waste of the town. Who heads this board?",
+    "stimulus": null,
+    "solution": "Section 12 makes the mayor the head of the City or Municipal Solid Waste Management Board. The other officials and sector representatives in the section are members only.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 12, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The governor",
+        "visual": null,
+        "correct": false,
+        "rationale": "The governor chairs the provincial board under Section 11, not the municipal one."
+      },
+      {
+        "body": "The health officer",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 does not give the health officer the leadership of the board. Health officers are mentioned in the provincial board, as members."
+      },
+      {
+        "body": "The mayor",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 names the mayor as head of the board."
+      },
+      {
+        "body": "The president of the Association of Barangay Councils",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official is a member of the board, not its head."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0042",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "any-second-life-is-recycling",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A family turns an old wooden ladder into a plant stand. They do not cut it, treat it or change it in any way. Which term in RA 9003 fits this best?",
+    "stimulus": null,
+    "solution": "RA 9003 defines re-use as recovering materials for the same or a different purpose without altering their physical and chemical characteristics. The ladder got a new purpose but stayed as it was.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 3(ee); compare Section 3(f), (bb) and (jj)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Re-use",
+        "visual": null,
+        "correct": true,
+        "rationale": "The ladder serves a new purpose, and its physical and chemical characteristics are the same."
+      },
+      {
+        "body": "Recycling",
+        "visual": null,
+        "correct": false,
+        "rationale": "Recycling treats used material through a process that makes it suitable for new use. Nothing was done to the ladder."
+      },
+      {
+        "body": "Composting",
+        "visual": null,
+        "correct": false,
+        "rationale": "Composting is the controlled decomposition of organic matter into a product like humus. The ladder did not decompose."
+      },
+      {
+        "body": "Segregation at source",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means separating different waste materials where they are produced. The family did not sort waste."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0043",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "membership-is-required",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A large company must run an Extended Producer Responsibility program for its plastic packaging. Under RA 9003, as amended by RA 11898, must it also join a Producer Responsibility Organization?",
+    "stimulus": null,
+    "solution": "Section 44-D lets covered enterprises run their program individually or collectively, with or without a Producer Responsibility Organization. Section 44-H says that they may form or authorize one voluntarily.",
+    "source": {
+      "title": "Republic Act No. 11898, Extended Producer Responsibility Act of 2022, amending RA 9003 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_18/RA11898.pdf",
+      "locator": "Section 6, inserting Sections 44-D and 44-H in RA 9003"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, every covered company must be a member.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The program is required, but membership is voluntary under Section 44-H."
+      },
+      {
+        "body": "Yes, but only after it misses a recovery target.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Missing a target leads to fines. The law does not make membership a penalty."
+      },
+      {
+        "body": "No, such groups are open only to small enterprises.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law lets the covered large enterprises form these groups. Smaller ones may take part too."
+      },
+      {
+        "body": "No, it may do the work on its own instead.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The program may be individual or collective, with or without such an organization."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0044",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "agency-order-is-enough",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "DENR officers suspect that a family is violating RA 9003 inside its private house, but the family refuses to let them in. Section 9 lets the DENR enter the premises of waste generators to investigate. What does it need before it can use this power on the house?",
+    "stimulus": null,
+    "solution": "Section 9 gives the DENR a broad right to enter premises, but says that the section does not apply to private dwelling places unless the visitorial power is otherwise judicially authorized. The authority must come from a court.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 9, last sentence"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "An order from the DENR Secretary",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Secretary’s own power to enter is what Section 9 limits here, so an order from the Secretary is not enough."
+      },
+      {
+        "body": "Authority from a court",
+        "visual": null,
+        "correct": true,
+        "rationale": "Private dwellings are outside Section 9 unless the power is judicially authorized."
+      },
+      {
+        "body": "The consent of the barangay captain",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not let a barangay official open a private home to inspection."
+      },
+      {
+        "body": "A written notice sent to the family",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not make notice a substitute for judicial authority."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0045",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "thrown-away-is-free-to-take",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Residents place sorted bottles at their gates for the city’s authorized collector. Before the truck arrives, a man without any authority takes the bottles to sell them. What does Section 48 of RA 9003 say about this?",
+    "stimulus": null,
+    "solution": "Section 48(7) prohibits the unauthorized removal of recyclable material intended for collection by authorized persons. The bottles were waiting for the authorized collector, and the man had no authority to take them.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 48(7)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is prohibited, because the bottles were not his to take.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The law protects recyclable material that is intended for collection by authorized persons."
+      },
+      {
+        "body": "It is allowed, because the residents had thrown the bottles away.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The bottles were set out for an authorized collector. Section 48(7) covers exactly this material."
+      },
+      {
+        "body": "It is allowed, because the bottles will still be recycled.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law makes no exception for a person who will sell or recycle the material."
+      },
+      {
+        "body": "It is prohibited only if he scatters other waste.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Littering is a separate prohibited act. Taking the bottles without authority is already prohibited."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0046",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 3 of the Philippine Clean Air Act (RA 8749) says what the State should **primarily** focus on in dealing with dirty air. What is it?",
+    "stimulus": null,
+    "solution": "Section 3(c) says that the State shall focus primarily on pollution prevention rather than on control, and provide for a comprehensive management program for air pollution.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 3(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Controlling pollution already released",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law has control measures, but Section 3(c) says that the primary focus is not on control."
+      },
+      {
+        "body": "Punishing those who pollute",
+        "visual": null,
+        "correct": false,
+        "rationale": "Penalties are in Chapter 6. They are not the primary focus stated in Section 3."
+      },
+      {
+        "body": "Repairing the damage from pollution",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3(e) mentions clean-up and rehabilitation as part of accountability, not as the primary focus."
+      },
+      {
+        "body": "Preventing pollution before it happens",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(c) puts prevention ahead of control."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0047",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "project-certificate-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A dealer imports brand-new vans. Under Section 22 of the Philippine Clean Air Act (RA 8749), which DENR document shows that the vans meet the emission standards, so that they can be registered?",
+    "stimulus": null,
+    "solution": "Section 22 says that an imported new or locally assembled new motor vehicle shall not be registered unless it complies with the emission standards, as evidenced by a Certificate of Conformity issued by the DENR.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 22, first paragraph; Section 5(e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Environmental Compliance Certificate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is for projects under the environmental impact statement system, not for vehicles."
+      },
+      {
+        "body": "Certificate of Conformity",
+        "visual": null,
+        "correct": true,
+        "rationale": "The DENR issues it for a new vehicle or vehicle type that meets the requirements of the law."
+      },
+      {
+        "body": "Permit for a Stationary Source",
+        "visual": null,
+        "correct": false,
+        "rationale": "Permits under Section 16 cover sources that do not move, such as factories. A van is a mobile source."
+      },
+      {
+        "body": "Discharge Permit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is for facilities that release regulated wastewater under the Clean Water Act."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0048",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "total-freeze",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The DENR has designated a city as a nonattainment area because one pollutant in its air already exceeds the standard. A company wants to open a plant there that will release the same pollutant. Which rule must the DENR’s program follow under Section 10 of RA 8749?",
+    "stimulus": null,
+    "solution": "Section 10 requires a program that will prohibit new sources of the exceeded pollutant without a corresponding reduction in existing sources. So the bar on a new source is tied to a cut in the present ones. The DENR’s rules set the exact ratio of the cut.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 10, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The plant is barred even if existing sources make a corresponding cut.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes too far. Section 10 ties the ban to the lack of a corresponding reduction."
+      },
+      {
+        "body": "The plant is allowed once it pays a higher emission fee.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Emission fees are in Section 13. Paying one does not replace the reduction that Section 10 requires."
+      },
+      {
+        "body": "The plant is barred unless existing sources make a corresponding cut.",
+        "visual": null,
+        "correct": true,
+        "rationale": "New sources of the pollutant are prohibited without a corresponding reduction in existing sources."
+      },
+      {
+        "body": "The plant is allowed once nearby residents are relocated.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Relocation is a measure to protect residents when necessary. It does not permit a new source."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0049",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "dismissal-alone",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Rosa files a citizen suit against a factory under the Philippine Clean Air Act (RA 8749). The factory then sues Rosa, and the evidence shows that it did so only to harass her. Under Section 43, what must the court do about the factory’s case?",
+    "stimulus": null,
+    "solution": "Section 43 deals with suits filed to harass, vex, exert undue pressure on or stifle people who complain under the law or enforce it. Once this is determined, and the evidence warrants it, the court must dismiss the case and award attorney’s fees and double damages.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 43, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dismiss it and award attorney’s fees and double damages",
+        "visual": null,
+        "correct": true,
+        "rationale": "These are the consequences that Section 43 sets for a suit filed to harass."
+      },
+      {
+        "body": "Dismiss it, with each side paying its own lawyers and losses",
+        "visual": null,
+        "correct": false,
+        "rationale": "Dismissal is only half of the rule. Section 43 also requires an award of attorney’s fees and double damages."
+      },
+      {
+        "body": "Suspend it until the citizen suit has been finally decided",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 43 calls for a determination within 30 days, not for waiting until the other case ends."
+      },
+      {
+        "body": "Join it with the citizen suit and hear the two cases together",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 43 does not combine the cases. It ends the one that was filed to harass."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0050",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "lead-agency-does-everything",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Under Section 22 of RA 9275, the Philippine Clean Water Act, which department is primarily responsible for issuing, revising and enforcing the standards for drinking water?",
+    "stimulus": null,
+    "solution": "The DENR is the lead agency of the law, but Section 22(d) gives the Department of Health the primary responsibility for the promulgation, revision and enforcement of drinking water quality standards.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 22(d); compare Section 19"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Department of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is the lead agency under Section 19, but Section 22(d) gives drinking water standards to another department."
+      },
+      {
+        "body": "Department of Public Works and Highways",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22(b) gives it sewerage and sanitation facilities, through its attached agencies."
+      },
+      {
+        "body": "Department of Health",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 22(d) gives it this task."
+      },
+      {
+        "body": "Department of Science and Technology",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22(e) gives it a program on pollution prevention and cleaner production technologies."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0051",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "fisheries-office-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Dirty water from an offshore platform is spreading in the sea near Mindoro. Under Section 22 of RA 9275, the Philippine Clean Water Act, which agency enforces water quality standards in marine waters, specifically against offshore sources, in coordination with the DA and the DENR?",
+    "stimulus": null,
+    "solution": "Section 22(a) gives this task to the Philippine Coast Guard, in coordination with the Department of Agriculture and the DENR.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 22(a); compare Section 22(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Bureau of Fisheries and Aquatic Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22(c) makes it responsible for water pollution in relation to fisheries and aquatic resources. It is not the enforcer in Section 22(a)."
+      },
+      {
+        "body": "Philippine Coast Guard",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 22(a) names it as the enforcer for marine waters, specifically from offshore sources."
+      },
+      {
+        "body": "Philippine Ports Authority",
+        "visual": null,
+        "correct": false,
+        "rationale": "It manages ports. Section 22 does not give it this task."
+      },
+      {
+        "body": "Local Water Utilities Administration",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22(b) links it to sewerage and sanitation facilities, not to offshore pollution."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0052",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "government-pays",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A factory’s chemicals make a river unfit for use. Emergency clean-up is needed, but the factory does nothing, so the DENR does the work. After proper proceedings find that the factory caused the pollution, who bears the cost under Section 16 of RA 9275?",
+    "stimulus": null,
+    "solution": "The polluter must clean up at its own expense. If it fails to act at once in an emergency, the DENR does the work, and the persons found to have caused the pollution must reimburse the expenses.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 16"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The DENR, which chose to do the work itself",
+        "visual": null,
+        "correct": false,
+        "rationale": "The DENR only steps in because the polluter failed to act. Its expenses must be reimbursed."
+      },
+      {
+        "body": "The city, which has territory along the river",
+        "visual": null,
+        "correct": false,
+        "rationale": "Local governments share in managing water quality, but Section 16 does not charge them for a polluter’s clean-up."
+      },
+      {
+        "body": "The factory and the DENR, which must split it equally",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 16 does not divide the cost. Reimbursement comes from the polluter."
+      },
+      {
+        "body": "The factory, which must pay back the expenses",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 16 says that the persons found to have caused the pollution shall reimburse the expenses."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0053",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "bad-news-is-confidential",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A resident asks the DENR for a report that a factory submitted under RA 9275, the Philippine Clean Water Act. The factory wants one part withheld. Under Section 23, which reason, if shown to the DENR’s satisfaction, can keep that part from the public?",
+    "stimulus": null,
+    "solution": "Records obtained under Section 23 are open to the public. The exception is for parts that would divulge secret methods or processes entitled to protection as intellectual property, and the entity must show this satisfactorily to the DENR.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 23, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It would reveal a protected secret process.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 23 excepts secret methods or processes that are entitled to protection as intellectual property."
+      },
+      {
+        "body": "It would show that the factory broke the standards.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A violation is not a ground for secrecy. This is information that the public has a right to see."
+      },
+      {
+        "body": "It would cause customers to avoid the factory.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 23 protects secret methods and processes, not the factory’s public image or sales."
+      },
+      {
+        "body": "It would be read by a person who is not a party to a case.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The records are for the public. A person does not need to be in a case to see them."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0054",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": "regulator-pays",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A firm wants to bring a new industrial chemical into the country, and RA 6969 requires that the chemical be tested. Under Section 9, who pays for the testing?",
+    "stimulus": null,
+    "solution": "Section 9 says that the manufacturers, processors or importers shall shoulder the costs of testing the chemical that will be manufactured, processed or imported.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 9, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The DENR",
+        "visual": null,
+        "correct": false,
+        "rationale": "It implements the law and can require testing, but Section 9 does not make it pay."
+      },
+      {
+        "body": "The Department of Health",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its Secretary is a member of the advisory council under Section 7. The department does not pay for the test."
+      },
+      {
+        "body": "The future buyers of the chemical",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 places the cost on makers, processors and importers, not on buyers."
+      },
+      {
+        "body": "The importer",
+        "visual": null,
+        "correct": true,
+        "rationale": "The firm that brings in the chemical shoulders the cost under Section 9."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0055",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": "foreign-approval-is-enough",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Four new chemicals are not yet on the inventory of existing chemicals, and nothing shows whether they are free of unreasonable risk. Under Section 11 of RA 6969, which one is exempt from pre-manufacture notification?",
+    "stimulus": null,
+    "solution": "Section 11(b) exempts chemicals to be produced in small quantities solely for experimental or research and developmental purposes. The other three will be made in large amounts, so this exemption does not cover them, even the paint meant for research.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 11(b); compare Section 11(a) and (c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A glue to be made in bulk after its approval abroad",
+        "visual": null,
+        "correct": false,
+        "rationale": "Approval in another country is not among the exemptions in Section 11."
+      },
+      {
+        "body": "A paint to be made by the ton for research on road use",
+        "visual": null,
+        "correct": false,
+        "rationale": "Research alone is not enough. Section 11(b) covers only small quantities, and this paint will be made by the ton."
+      },
+      {
+        "body": "A dye to be made in small amounts only for research",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(b) exempts small quantities made solely for experiments or research and development."
+      },
+      {
+        "body": "A cleaner to be made in large volumes by a Filipino firm",
+        "visual": null,
+        "correct": false,
+        "rationale": "The nationality of the maker does not matter under Section 11."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0056",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A trading firm illegally brings a shipload of hazardous waste into the Philippines. Aside from the penalties, what does Section 14 of RA 6969 oblige the firm to do with the waste?",
+    "stimulus": null,
+    "solution": "Section 14(d) puts the person or firm responsible for bringing in hazardous or nuclear wastes under obligation to transport or send back the prohibited wastes.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 14(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Bury it in a landfill",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law aims to keep such waste out. It does not let the importer dispose of it here."
+      },
+      {
+        "body": "Send it back to where it came from",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 14(d) obliges the one responsible to transport or send back the prohibited waste."
+      },
+      {
+        "body": "Sell it to a recycler",
+        "visual": null,
+        "correct": false,
+        "rationale": "Selling the waste would keep it in the country and let the firm profit from an illegal act."
+      },
+      {
+        "body": "Store it until a court orders its sale",
+        "visual": null,
+        "correct": false,
+        "rationale": "Keeping any amount of hazardous waste in storage in the country is itself prohibited by Section 13(d)."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0057",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "bond-makes-it-legal",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A souvenir maker applies to the DENR for a permit to remove stalactites from a cave. What does Section 5 of RA 9072, the National Caves and Cave Resources Management and Protection Act, say about this?",
+    "stimulus": null,
+    "solution": "The DENR may issue permits to collect guano and other cave resources, but Section 5(c) says that the Secretary cannot issue permits for the removal of stalactites and stalagmites. Section 5(c) states no exception to this bar.",
+    "source": {
+      "title": "Republic Act No. 9072, National Caves and Cave Resources Management and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09072.pdf",
+      "locator": "Section 5(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The DENR cannot allow it in any case.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5(c) does not let the Secretary issue permits for removing stalactites and stalagmites."
+      },
+      {
+        "body": "The DENR may allow it if the maker posts a bond.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A bond is required from those who get a permit for other cave resources. It does not make this removal possible."
+      },
+      {
+        "body": "The DENR cannot allow it unless the mayor agrees.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5(c) has no exception for a mayor’s consent. The Secretary cannot issue this permit at all."
+      },
+      {
+        "body": "The DENR may allow it if the cave is on private land.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law’s definition of a cave covers those with entrances on private or public land."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0058",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "government-is-exempt",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The engineering office of a city in Cebu owns a chain saw and will use it to cut trees that block a road project. What does RA 9175, the Chain Saw Act, require before the office operates it?",
+    "stimulus": null,
+    "solution": "Section 5 says that government agencies that use chain saws in some aspects of their functions must likewise secure the necessary permit from the DENR before operating them.",
+    "source": {
+      "title": "Republic Act No. 9175, Chain Saw Act of 2002 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09175.pdf",
+      "locator": "Section 5, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nothing, since a government office is exempt",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 says the opposite: agencies of the government must likewise secure the permit."
+      },
+      {
+        "body": "A resolution from the city council",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law gives the authority to issue chain saw permits to the DENR, not to a local council."
+      },
+      {
+        "body": "A permit from the DENR",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5 requires this of government agencies too."
+      },
+      {
+        "body": "A clearance from the Philippine National Police",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law does not give the police the power to authorize chain saws."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0059",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "governor-chairs",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A protected area on land lies entirely within one region. Under Section 11 of RA 7586, as amended by RA 11038, who chairs its Protected Area Management Board?",
+    "stimulus": null,
+    "solution": "Section 11(a) names the DENR Regional Director under whose jurisdiction the protected area is located as Chairperson. Governors, mayors and other officials are members.",
+    "source": {
+      "title": "Republic Act No. 11038, Expanded National Integrated Protected Areas System Act of 2018, amending RA 7586 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_17/RA11038.pdf",
+      "locator": "Section 9, amending Section 11(a) to (g) of RA 7586"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The provincial governor",
+        "visual": null,
+        "correct": false,
+        "rationale": "The governor, or a representative, is a member under Section 11(b)."
+      },
+      {
+        "body": "The Protected Area Superintendent",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official heads the management office and serves as secretariat of the board, but does not chair it."
+      },
+      {
+        "body": "The regional director of the DA",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official is a member under Section 11(g), not the Chairperson."
+      },
+      {
+        "body": "The DENR Regional Director",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(a) makes this official the Chairperson."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0060",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "protected-area-term",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A forest that is **not** part of any protected area is home to a threatened frog species. Under Section 25 of RA 9147, what may the forest be designated as, so that the species is protected?",
+    "stimulus": null,
+    "solution": "Section 25 provides for the designation of critical habitats outside protected areas under RA 7586, where threatened species are found. They must be protected from exploitation or destruction that may harm those species.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 25"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A strict nature reserve",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a category within the protected areas system under RA 7586, as amended."
+      },
+      {
+        "body": "A critical habitat",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 25 uses this term for such places outside protected areas."
+      },
+      {
+        "body": "A natural park",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is also a category of protected area under RA 7586, as amended."
+      },
+      {
+        "body": "A buffer zone",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is an area next to a protected area that needs special development control. It is not the term in Section 25."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0061",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "small-scale-is-allowed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A team asks to explore for energy resources in a protected landscape. Under Section 14 of RA 7586, as amended by RA 11038, exploration may be allowed there only for which purpose?",
+    "stimulus": null,
+    "solution": "Section 14 allows exploration for energy resources in protected areas only for the purpose of gathering data and information, and only if it is carried out with the least damage to surrounding areas.",
+    "source": {
+      "title": "Republic Act No. 11038, Expanded National Integrated Protected Areas System Act of 2018, amending RA 7586 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_17/RA11038.pdf",
+      "locator": "Section 13, amending Section 14 of RA 7586, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To gather data and information",
+        "visual": null,
+        "correct": true,
+        "rationale": "Gathering data and information is the only purpose that Section 14 allows for exploration."
+      },
+      {
+        "body": "To extract fuel on a small scale",
+        "visual": null,
+        "correct": false,
+        "rationale": "Taking out fuel goes beyond exploration for data, whatever its scale."
+      },
+      {
+        "body": "To supply power to nearby villages",
+        "visual": null,
+        "correct": false,
+        "rationale": "Helping nearby villages is not a purpose that Section 14 allows for exploration."
+      },
+      {
+        "body": "To earn income for the protected area",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fees and other income support protected areas, but earning income is not an allowed purpose of exploration."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0062",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "action-means-mitigation",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A city builds its measures against climate change into its land use plan, its health program and its yearly budget decisions, instead of keeping them in a separate project. Which term in the Climate Change Act (RA 9729), as amended by RA 10174, names this practice?",
+    "stimulus": null,
+    "solution": "The law defines mainstreaming as the integration of policies and measures that address climate change into development planning and sectoral decision-making.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 2, amending Section 3(n) of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Mitigation",
+        "visual": null,
+        "correct": false,
+        "rationale": "This means reducing emissions and enhancing their removal by sinks. The question is about where the measures are placed, not what they reduce."
+      },
+      {
+        "body": "Climate finance",
+        "visual": null,
+        "correct": false,
+        "rationale": "This refers to resources for adaptation and mitigation. Including measures in plans and programs is something else."
+      },
+      {
+        "body": "Mainstreaming",
+        "visual": null,
+        "correct": true,
+        "rationale": "The city made climate measures part of its regular planning and decisions."
+      },
+      {
+        "body": "Adaptive capacity",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the ability of a system to adjust to climate change, not the practice of building measures into plans."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0063",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "commission-official-chairs",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Who chairs the People’s Survival Fund Board under the Climate Change Act (RA 9729), as amended by RA 10174?",
+    "stimulus": null,
+    "solution": "The board is lodged under the Climate Change Commission, but Section 21 names the Secretary of Finance as its Chair. The Vice Chairperson of the Commission and the Secretary of Budget and Management are members.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 13, inserting Section 21(a) to (c) in RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Vice Chairperson of the Climate Change Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official is a member of the board under Section 21(b), not its Chair."
+      },
+      {
+        "body": "The Secretary of Finance",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 21(a) names this official as Chair."
+      },
+      {
+        "body": "The Secretary of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official is in the Commission’s advisory board, but is not on the list of members of the fund’s board."
+      },
+      {
+        "body": "The Secretary of Budget and Management",
+        "visual": null,
+        "correct": false,
+        "rationale": "This official is a member under Section 21(c), not the Chair."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0064",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "treaty-concurrence-mix-up",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A foreign government offers the Climate Change Commission a donation for its programs. Under Section 17 of RA 9729, as amended by RA 10174, what is needed before the Commission can accept it?",
+    "stimulus": null,
+    "solution": "The Commission may accept donations from local and foreign sources. But if the donor is a foreign government, acceptance needs the prior clearance and approval of the President, upon the recommendation of the Department of Finance.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 12, amending Section 17 of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The concurrence of the Senate",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Senate concurs in treaties and international agreements. Section 17 does not ask for this for a donation."
+      },
+      {
+        "body": "The vote of the People’s Survival Fund Board",
+        "visual": null,
+        "correct": false,
+        "rationale": "This board approves projects that will use the fund. It does not clear donations to the Commission."
+      },
+      {
+        "body": "The consent of the Department of Foreign Affairs",
+        "visual": null,
+        "correct": false,
+        "rationale": "Before the amendment, the Secretary of Foreign Affairs only made a recommendation. That role now belongs to the Department of Finance."
+      },
+      {
+        "body": "The approval of the President",
+        "visual": null,
+        "correct": true,
+        "rationale": "Donations from foreign governments need the President’s prior clearance and approval."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0065",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": null,
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 3 of PD 1151, the Philippine Environmental Policy, recognizes the people’s right to a healthful environment. What duty toward the environment does this section give to each individual?",
+    "stimulus": null,
+    "solution": "Section 3 pairs the right with a duty: each individual has the duty and responsibility to contribute to the preservation and enhancement of the Philippine environment.",
+    "source": {
+      "title": "Presidential Decree No. 1151, Philippine Environmental Policy (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1151.pdf",
+      "locator": "Section 3"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To file an impact statement before building a home",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 4 asks for statements from agencies and private entities for projects that significantly affect the environment. It is not a duty of each individual under Section 3."
+      },
+      {
+        "body": "To pay a yearly fee for the use of natural resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 does not set any fee."
+      },
+      {
+        "body": "To help preserve it and make it better",
+        "visual": null,
+        "correct": true,
+        "rationale": "The decree says that each individual must contribute to its preservation and enhancement."
+      },
+      {
+        "body": "To report the polluters in the community to the police",
+        "visual": null,
+        "correct": false,
+        "rationale": "Reporting may help, but Section 3 does not state this as the duty of each individual."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0066",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": "statement-for-every-project",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The President has not declared a planned project or its location environmentally critical. What does Section 5 of PD 1586 itself say about this project?",
+    "stimulus": null,
+    "solution": "Section 5 treats projects and areas that the President has not declared critical as non-critical. They are not required to submit an environmental impact statement, but the government may still require additional environmental safeguards. This question follows the decree. The DENR’s rules on the system have more detailed categories.",
+    "source": {
+      "title": "Presidential Decree No. 1586, Environmental Impact Statement System (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1586.pdf",
+      "locator": "Section 5"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No impact statement is required, but added safeguards may be.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5 lifts the requirement of a statement and still allows additional environmental safeguards."
+      },
+      {
+        "body": "No impact statement is required, and no safeguards may be added.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first part is right, but Section 5 says that non-critical projects may be required to provide additional safeguards."
+      },
+      {
+        "body": "An impact statement is required, as it is for all other projects.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 says that non-critical projects shall not be required to submit an environmental impact statement."
+      },
+      {
+        "body": "An impact statement is required, but only after the project opens.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does not set a later deadline. It removes the requirement for non-critical projects."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0067",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": "young-children-are-exempt",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The owner of a private preschool says that RA 9512, the environmental education law, does not cover her school. Is she correct?",
+    "stimulus": null,
+    "solution": "Section 3 says that environmental education shall be integrated in school curricula at all levels, whether public or private, including in barangay daycare and preschool.",
+    "source": {
+      "title": "Republic Act No. 9512, Environmental Awareness and Education Act of 2008 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09512.pdf",
+      "locator": "Section 3"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, since it covers only the schools run by the government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 says “whether public or private.”"
+      },
+      {
+        "body": "Yes, since it covers private schools only from the elementary level",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 3 expressly includes barangay daycare and preschool."
+      },
+      {
+        "body": "No, since it covers private schools that receive government funds",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law does cover her school, but not because of funding. Section 3 has no such condition."
+      },
+      {
+        "body": "No, since it covers public and private schools at all levels",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3 covers all levels, whether public or private, and names preschool."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0068",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "ground-level-ozone-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "How does the ozone layer, high in the stratosphere, protect life on Earth?",
+    "stimulus": null,
+    "solution": "The ozone layer absorbs part of the sun’s radiation, most importantly most of the harmful ultraviolet light called UVB. Less ozone there means more UVB at the surface, with more skin cancer and cataracts and damage to crops.",
+    "source": {
+      "title": "Basic Ozone Layer Science (US Environmental Protection Agency)",
+      "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science",
+      "locator": "Introduction and Part I, The Ozone Layer"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It adds oxygen to the air that we breathe.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The ozone layer lies far above the air that we breathe, and it protects life by absorbing radiation, not by supplying oxygen."
+      },
+      {
+        "body": "It absorbs harmful ultraviolet light.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The layer takes in most of the UVB from the sun before it reaches the surface."
+      },
+      {
+        "body": "It cleans smoke from the air in our cities.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Ozone near the ground is itself a main part of smog. The layer in the stratosphere does not clean city air."
+      },
+      {
+        "body": "It keeps dust from space from falling.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The layer is a gas that absorbs radiation. It does not stop solid matter."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0069",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "micro-means-invisible",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "How does the US National Oceanic and Atmospheric Administration define microplastics?",
+    "stimulus": null,
+    "solution": "Microplastics are plastic pieces less than five millimeters long, or about the size of a pencil eraser. They can come from larger pieces that break apart or be made small, such as microbeads.",
+    "source": {
+      "title": "What are microplastics? (US National Oceanic and Atmospheric Administration)",
+      "url": "https://oceanservice.noaa.gov/facts/microplastics.html",
+      "locator": "Main text on the size and sources of microplastics"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Plastic pieces too small to be seen without a microscope",
+        "visual": null,
+        "correct": false,
+        "rationale": "Many microplastics can be seen. A piece the size of a pencil eraser is at the upper limit."
+      },
+      {
+        "body": "Plastic pieces made as tiny beads for soaps and toothpastes",
+        "visual": null,
+        "correct": false,
+        "rationale": "Microbeads are only one type. Larger pieces that break apart also become microplastics."
+      },
+      {
+        "body": "Plastic pieces less than five millimeters long",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the size limit that the agency uses."
+      },
+      {
+        "body": "Plastic pieces thin enough to float on the surface of the sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "The term depends on length, not on thickness or on whether a piece floats."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0070",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "estuary-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What is a watershed?",
+    "stimulus": null,
+    "solution": "A watershed, also called a drainage basin or catchment, is a land area that channels rainfall to creeks, streams and rivers, and in the end to outflow points such as reservoirs, bays and the ocean.",
+    "source": {
+      "title": "What is a watershed? (US National Oceanic and Atmospheric Administration)",
+      "url": "https://oceanservice.noaa.gov/facts/watershed.html",
+      "locator": "Main text, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A land area that drains rain into streams and rivers",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rain that falls on this land flows to creeks, streams and rivers, and then to a larger body of water."
+      },
+      {
+        "body": "A layer of rock underground that holds and yields water",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes an aquifer."
+      },
+      {
+        "body": "A place where water from a river mixes with the salty sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes an estuary."
+      },
+      {
+        "body": "A tank or tower that stores treated water for a community",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a water storage facility. A watershed is a natural land area."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0071",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "neutral-means-plastic-free",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "RA 11898 added the term “plastic neutrality” to RA 9003. What does this term mean for a company that sells goods in plastic packaging?",
+    "stimulus": null,
+    "solution": "Plastic neutrality means that for every amount of plastic product footprint created, an equivalent amount is recovered or removed from the environment by the product producers through an efficient waste management system.",
+    "source": {
+      "title": "Republic Act No. 11898, Extended Producer Responsibility Act of 2022, amending RA 9003 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_18/RA11898.pdf",
+      "locator": "Section 3, inserting Section 3(v-2) in RA 9003"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It replaces all of its plastic packaging with paper or glass.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This would be a full shift away from plastic. Neutrality balances the plastic created with the plastic recovered."
+      },
+      {
+        "body": "It recovers an amount equal to the plastic it creates.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The amount recovered or removed from the environment must be equivalent to the plastic footprint created."
+      },
+      {
+        "body": "It uses only plastic that breaks down quickly in nature.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes biodegradable material. The definition is about recovering an equivalent amount, not about the kind of plastic."
+      },
+      {
+        "body": "It pays a fee for its plastic, even if none is ever collected.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The definition calls for an equivalent amount to be actually recovered or removed. A payment alone is not enough."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0072",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "lead-agency-does-everything",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A cooperative makes compost from market waste and wants to sell it. Under Section 35 of RA 9003, the Ecological Solid Waste Management Act, which department sets the quality standards that this compost must meet?",
+    "stimulus": null,
+    "solution": "Section 35 says that compost products intended to be distributed commercially must conform with the standards for organic fertilizers set by the Department of Agriculture (DA). The DA must also help compost producers meet them.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 35; compare Section 27"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Department of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "It has many duties under RA 9003, but Section 35 gives the standards for compost to another department."
+      },
+      {
+        "body": "Department of Trade and Industry",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 27, it handles the coding system for packaging materials and products, not compost standards."
+      },
+      {
+        "body": "Department of Health",
+        "visual": null,
+        "correct": false,
+        "rationale": "It works on the health side of waste management, but it does not set the standards in Section 35."
+      },
+      {
+        "body": "Department of Agriculture",
+        "visual": null,
+        "correct": true,
+        "rationale": "Compost for sale must meet this department’s standards for organic fertilizers."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0073",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "landfill-part-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 41 of RA 9003 requires a sanitary landfill to have liners, which are layers of clay, special sheets or both. What are the liners for?",
+    "stimulus": null,
+    "solution": "Section 41(a) describes liners as a system of clay layers and/or geosynthetic membranes used to contain leachate and to reduce or prevent the flow of contaminants to groundwater.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 41(a); compare Section 41(c), (d) and (e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To keep dirty liquid from reaching the groundwater",
+        "visual": null,
+        "correct": true,
+        "rationale": "Liners contain leachate and reduce or prevent the flow of contaminants to groundwater."
+      },
+      {
+        "body": "To collect gas so that it can be treated or used for energy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the work of the gas control and recovery system."
+      },
+      {
+        "body": "To supply samples that show how clean the groundwater is",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the work of the groundwater monitoring wells."
+      },
+      {
+        "body": "To shield the top of a completed landfill from rain and erosion",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the work of the final cover, or cap."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0074",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "review-period-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 16 of RA 9003 requires provinces, cities and municipalities to prepare solid waste management plans. How many years must each of these plans cover?",
+    "stimulus": null,
+    "solution": "Section 16 requires local governments to prepare 10-year solid waste management plans that are consistent with the national framework.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 16; compare Sections 12 and 20"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "2 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 12, this is how often a city or municipal board reviews its plan, or as the need arises. It is not the period that the plan covers."
+      },
+      {
+        "body": "5 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 20, this was the time given to reach the first waste diversion goal."
+      },
+      {
+        "body": "10 years",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 16 calls for 10-year plans."
+      },
+      {
+        "body": "25 years",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number 25 in Section 20 is a percentage: the first goal for diverting waste from disposal facilities."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0075",
+    "topic": "environment",
+    "skill": "environment-waste",
+    "trap": "only-household-trash-counts",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 3 of RA 9003 defines “solid waste” and also lists what the term leaves out. Which of these is **not** solid waste under this definition?",
+    "stimulus": null,
+    "solution": "Section 3(kk) says that, unless specifically noted otherwise, solid waste does not include waste resulting from mining activities, including contaminated soil and debris. Construction debris, street sweepings and agricultural waste are included.",
+    "source": {
+      "title": "Republic Act No. 9003, Ecological Solid Waste Management Act of 2000 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09003.pdf",
+      "locator": "Section 3(kk), including item (3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Broken concrete from a house being rebuilt",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is construction debris, which the definition includes."
+      },
+      {
+        "body": "Soil and debris from a mining operation",
+        "visual": null,
+        "correct": true,
+        "rationale": "Waste resulting from mining activities is left out of the definition."
+      },
+      {
+        "body": "Dust and leaves swept from a city street",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are street sweepings, which the definition includes."
+      },
+      {
+        "body": "Corn stalks thrown away after a harvest",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are agricultural waste, which the definition includes."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0076",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "political-borders-decide",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Two neighboring cities belong to different provinces in the same region. They have a similar climate and landscape, so smoke from one easily drifts to the other. May the two be placed in one airshed under Section 9 of the Philippine Clean Air Act (RA 8749)?",
+    "stimulus": null,
+    "solution": "Section 9 bases airsheds on, among others, areas with similar climate, meteorology and topology that affect how pollutants mix and spread in the atmosphere. The board of an airshed includes the governors and mayors of the areas in it, so an airshed may cover more than one province.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 9, first paragraph (basis for airsheds), the list of board members, and the paragraph on revising airsheds"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because an airshed has to stay inside a single province",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 has no such limit. Its board includes the governors of all the areas in the airshed."
+      },
+      {
+        "body": "Yes, but only after both have gone over an air quality limit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Going over a standard is the test for a nonattainment area in Section 10, not for an airshed."
+      },
+      {
+        "body": "Yes, because both share conditions that spread pollutants",
+        "visual": null,
+        "correct": true,
+        "rationale": "Similar climate, meteorology and topology that affect the spread of pollutants are a basis for an airshed."
+      },
+      {
+        "body": "No, unless Congress first passes a law that joins the two",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 needs no separate law. The DENR may also revise airsheds after consulting local authorities."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0077",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "limit-is-a-ban",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Section 29 of the Philippine Clean Air Act (RA 8749) bans one kind of fuel. No one may make, import or sell it. Which fuel is this?",
+    "stimulus": null,
+    "solution": "Section 29 prohibits the manufacture, import and sale of leaded gasoline, and of engines and components that require it.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 29, first paragraph; compare Section 26"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Leaded gasoline",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 29 bans it, together with engines and components that require it."
+      },
+      {
+        "body": "Automotive diesel",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 26 limits the sulfur in diesel, but the law does not ban this fuel."
+      },
+      {
+        "body": "Unleaded gasoline",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 26 sets specifications for this fuel, which replaced the banned one."
+      },
+      {
+        "body": "Ethanol-blended gasoline",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 29 does not ban gasoline mixed with ethanol."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0078",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "smoke-is-enough-proof",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An enforcer stops a jeepney because thick black smoke is coming out of it. Under Section 46 of the Philippine Clean Air Act (RA 8749), what must happen next, before any penalty?",
+    "stimulus": null,
+    "solution": "Section 46 says that a vehicle suspected of violating the emission standards through visual signs, such as smoke-belching, must be subjected to an emission test. If the test shows no violation, the vehicle must be released immediately.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 46, second and third paragraphs"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The registration of the jeepney must be suspended.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A one-year suspension is part of the penalty for a third offense, not the next step after seeing smoke."
+      },
+      {
+        "body": "The driver must attend a pollution control seminar.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The seminar goes with the penalties. It does not come before the violation is shown."
+      },
+      {
+        "body": "The owner must have the engine of the jeepney repaired.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Repairs are required after a test shows that the vehicle goes over the standards."
+      },
+      {
+        "body": "The jeepney must go through an emission test.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Smoke is only a sign of a possible violation. The test shows whether there is one."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0079",
+    "topic": "environment",
+    "skill": "environment-air",
+    "trap": "closure-is-always-temporary",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The Pollution Adjudication Board finds a factory liable for a **third** offense of going over the air pollution standards. Aside from the fines, what does Section 45 of the Philippine Clean Air Act (RA 8749) impose on the factory?",
+    "stimulus": null,
+    "solution": "Section 45 orders closure or suspension until proper environmental safeguards are put in place, but an establishment found liable for a third offense must suffer permanent closure immediately.",
+    "source": {
+      "title": "Republic Act No. 8749, Philippine Clean Air Act of 1999 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA08749.pdf",
+      "locator": "Section 45, fourth paragraph; compare Section 46"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Closure until safeguards are in place",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the general rule. The law is stricter with a third offense."
+      },
+      {
+        "body": "Permanent closure",
+        "visual": null,
+        "correct": true,
+        "rationale": "An establishment found liable for a third offense is closed permanently and immediately."
+      },
+      {
+        "body": "Suspension of its permits for one year",
+        "visual": null,
+        "correct": false,
+        "rationale": "The one-year suspension in Section 46 is for the registration of motor vehicles."
+      },
+      {
+        "body": "Transfer of its ownership to the State",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 45 does not give the factory to the government."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0080",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "reward-fund-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under Section 15 of RA 9275, the Philippine Clean Water Act, the DENR requires project proponents to put up an environmental guarantee fund. What is this fund meant to pay for?",
+    "stimulus": null,
+    "solution": "The fund finances the health of the ecosystems, especially the conservation of watersheds and aquifers affected by the development, and the needs of emergency response, clean-up or rehabilitation of areas that may be damaged during the project.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 15; compare Sections 13 and 25"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Rewarding groups with outstanding work on water quality",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 25, rewards come from the Water Quality Management Fund."
+      },
+      {
+        "body": "Paying the regular charges for releasing wastewater",
+        "visual": null,
+        "correct": false,
+        "rationale": "These are collected under the wastewater charge system in Section 13."
+      },
+      {
+        "body": "Caring for and restoring areas that the project affects",
+        "visual": null,
+        "correct": true,
+        "rationale": "The fund covers conservation, emergency response, clean-up and rehabilitation."
+      },
+      {
+        "body": "Covering the losses of investors if the project fails",
+        "visual": null,
+        "correct": false,
+        "rationale": "The fund protects the environment, not the money of investors."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0081",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "only-factories-are-covered",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "To get stronger water pressure, a family connects a booster pump directly to the distribution line of the water district. This lowers the quality of the water. What does Section 27 of RA 9275, the Philippine Clean Water Act, say about this?",
+    "stimulus": null,
+    "solution": "Section 27(o) prohibits directly using booster pumps in the distribution system, or tampering with the water supply, in such a way as to alter or impair the water quality. It has no exception for households.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 27(o)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is prohibited, even when a household does it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 27(o) lists this act and has no exception for households."
+      },
+      {
+        "body": "It is prohibited, but only when a factory does it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 27(o) is not limited to factories or other businesses."
+      },
+      {
+        "body": "It is allowed, as long as the family pays its bills.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Paying for the water does not make a prohibited act lawful."
+      },
+      {
+        "body": "It is allowed, because the law covers only rivers and seas.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The prohibited acts in Section 27 also include acts that harm the water supply."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0082",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "surface-water-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A repair shop pours used solvent into a pit in its own yard. No river or lake is near, but the solvent would sink through the soil and pollute the groundwater. How does Section 27 of RA 9275, the Philippine Clean Water Act, treat this?",
+    "stimulus": null,
+    "solution": "Section 27(b) prohibits discharging, injecting or allowing to seep into the soil or sub-soil any substance in any form that would pollute groundwater. The law makes no exception for land that the polluter owns.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 27(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is allowed, because the shop used its own yard.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 27(b) makes no exception for a person’s own land."
+      },
+      {
+        "body": "It is allowed, because no river or lake is touched.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law also protects water found under the ground."
+      },
+      {
+        "body": "It is prohibited only if people nearby become sick.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is enough that the substance would pollute the groundwater."
+      },
+      {
+        "body": "It is prohibited, no matter who owns the land.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Letting a substance seep into the soil is prohibited if it would pollute groundwater."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0083",
+    "topic": "environment",
+    "skill": "environment-water",
+    "trap": "sewage-roles-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "RA 9275, the Philippine Clean Water Act, divides the work on sewage among several offices. What must each local government unit provide under Section 7?",
+    "stimulus": null,
+    "solution": "Section 7 says that each local government unit must appropriate the necessary land, including the required rights-of-way or road access, for the construction of sewage and/or septage treatment facilities.",
+    "source": {
+      "title": "Republic Act No. 9275, Philippine Clean Water Act of 2004 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_12/RA09275.pdf",
+      "locator": "Section 7, first and third paragraphs; compare Section 8"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The national program on sewerage and septage",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Department of Public Works and Highways prepares this program, in coordination with other offices."
+      },
+      {
+        "body": "The land where treatment facilities will be built",
+        "visual": null,
+        "correct": true,
+        "rationale": "Each local government unit must set aside this land, with the needed road access."
+      },
+      {
+        "body": "The standards for collecting and treating sewage",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 8, the Department of Health formulates these guidelines and standards."
+      },
+      {
+        "body": "The connection of all homes in highly urbanized cities",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 gives this work to the water and sewerage agency or its concessionaires, in coordination with local governments."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0084",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": "council-decides",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "RA 6969 created an Inter-Agency Technical Advisory Council. Which task belongs to this council under Section 7?",
+    "stimulus": null,
+    "solution": "The council conducts a preliminary evaluation of the characteristics of chemicals to determine their toxicity and effects, and makes the necessary recommendations to the DENR. The power to decide and to impose fines belongs to the Secretary of the DENR.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 7(a) to (d); compare Sections 6(g), 10 and 15"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Deciding whether a chemical’s importation will be prohibited",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 10, the Secretary of the DENR or an authorized representative decides this."
+      },
+      {
+        "body": "Imposing administrative fines on firms that break the law",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 15 gives this power to the Secretary of the DENR."
+      },
+      {
+        "body": "Giving the DENR a first evaluation of a chemical’s toxicity",
+        "visual": null,
+        "correct": true,
+        "rationale": "The council makes a preliminary evaluation and gives its recommendations to the DENR."
+      },
+      {
+        "body": "Seizing chemicals that a warehouse is keeping illegally",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 6 gives the power to confiscate or impound chemicals to the DENR."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0085",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": "any-medical-body-is-enough",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The DENR keeps part of a chemical maker’s report confidential, because it contains a trade secret. Under Section 12 of RA 6969, to which of these may the DENR still release the information?",
+    "stimulus": null,
+    "solution": "Section 12 lets the DENR release confidential information to a medical research or scientific institution that needs it for the medical diagnosis or treatment of a person exposed to the chemical. Being a medical body is not enough: the purpose matters too.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 12, last sentence"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A rival company that needs it to improve its own product",
+        "visual": null,
+        "correct": false,
+        "rationale": "Protecting a maker from its competitors is a main reason for confidentiality."
+      },
+      {
+        "body": "A medical school that needs it to prepare a lesson about chemicals",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 allows release only for the diagnosis or treatment of an exposed person. Teaching is a different purpose."
+      },
+      {
+        "body": "A hospital that needs it to decide which brand of cleaning product to buy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Choosing a product to buy is not the diagnosis or treatment of an exposed person."
+      },
+      {
+        "body": "A medical research institution that needs it to treat an exposed worker",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 allows release when the information is needed for the diagnosis or treatment of an exposed person."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0086",
+    "topic": "environment",
+    "skill": "environment-toxic",
+    "trap": "appointive-posts-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A government employee is convicted of helping to bring hazardous waste into the Philippines in violation of RA 6969. Aside from imprisonment, what does Section 14 provide about this person’s government career?",
+    "stimulus": null,
+    "solution": "Section 14(b) says that an offender who is a government official or employee is deemed automatically dismissed from office and permanently disqualified from holding any elective or appointive position.",
+    "source": {
+      "title": "Republic Act No. 6969, Toxic Substances and Hazardous and Nuclear Wastes Control Act of 1990 (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/ra6969.pdf",
+      "locator": "Section 14(b)(iii); compare Section 14(b)(i)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dismissal, and a lifetime ban from any public office",
+        "visual": null,
+        "correct": true,
+        "rationale": "The offender is automatically dismissed and permanently disqualified from elective and appointive positions."
+      },
+      {
+        "body": "Dismissal, and a ban from appointive positions only",
+        "visual": null,
+        "correct": false,
+        "rationale": "The disqualification covers elective positions too."
+      },
+      {
+        "body": "Dismissal, and a ban that ends with the prison term",
+        "visual": null,
+        "correct": false,
+        "rationale": "The disqualification is permanent. It does not end when the sentence is served."
+      },
+      {
+        "body": "Suspension, until the prison term has been completed",
+        "visual": null,
+        "correct": false,
+        "rationale": "The law provides automatic dismissal, not suspension."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0087",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "breeder-permit-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 8 of RA 9147, the Wildlife Resources Conservation and Protection Act, does not allow a person to possess wildlife that was obtained illegally. What else must a person prove in order to possess wildlife?",
+    "stimulus": null,
+    "solution": "Section 8 allows possession only if the person can prove the financial and technical capability and the facility to maintain the wildlife, and only if the source was not obtained in violation of the law.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 8; compare Section 17"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The ownership of a licensed farm that breeds wildlife",
+        "visual": null,
+        "correct": false,
+        "rationale": "A farm permit is for breeding or propagation. Section 8 does not require everyone to own such a farm."
+      },
+      {
+        "body": "The money, skill and place to take care of it",
+        "visual": null,
+        "correct": true,
+        "rationale": "The person must prove financial and technical capability and a facility to maintain the wildlife."
+      },
+      {
+        "body": "A college degree in biology or in veterinary medicine",
+        "visual": null,
+        "correct": false,
+        "rationale": "Technical capability is required, but Section 8 does not name any degree."
+      },
+      {
+        "body": "A written promise to release it into the wild in a year",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8 has no such promise. Releasing wildlife is covered by separate rules."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0088",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "ownership-rule-mix-up",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A foreign company applies to do bioprospecting in the Philippines. In addition to the requirements for all applicants, what does the last paragraph of Section 14 of RA 9147 call for when the applicant is foreign?",
+    "stimulus": null,
+    "solution": "If the applicant is a foreign entity or individual, a local institution should be actively involved in the research and collection and, whenever applicable and appropriate, in the technological development of the products.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 14, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A Filipino partner that owns more than half of the company",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is like the ownership rules for some businesses. Section 14 does not set a share of ownership."
+      },
+      {
+        "body": "A permit from the President, instead of the Secretary",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 14 leaves action on the proposal to the Secretary, with no special approval by the President."
+      },
+      {
+        "body": "A local institution that is active in the research",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 14 says that a local institution should be actively involved."
+      },
+      {
+        "body": "A cash bond equal to the expected sales of the products",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 14 does not ask foreign applicants for a bond of this kind."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0089",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "traditional-use-exception",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The law is stricter about collecting **threatened** wildlife than other wildlife. Which purpose may justify the collection of a threatened species under Section 23 of RA 9147?",
+    "stimulus": null,
+    "solution": "Section 23 allows the collection of threatened wildlife only for scientific, or breeding or propagation, purposes. Section 7 says that collection by indigenous people for traditional use does not cover threatened species.",
+    "source": {
+      "title": "Republic Act No. 9147, Wildlife Resources Conservation and Protection Act (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_11/RA09147.pdf",
+      "locator": "Section 23; compare Section 7"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Traditional use",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 7 allows this to indigenous people for other wildlife, but not for threatened species."
+      },
+      {
+        "body": "Sale to pet shops",
+        "visual": null,
+        "correct": false,
+        "rationale": "Selling the collected animals to shops is not among the purposes in Section 23."
+      },
+      {
+        "body": "Private display",
+        "visual": null,
+        "correct": false,
+        "rationale": "Displaying the animals for one’s own enjoyment is not among the purposes in Section 23."
+      },
+      {
+        "body": "Scientific study",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 23 allows collection for scientific, or breeding or propagation, purposes."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0090",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "national-share-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A protected area earns income from entrance fees. Under Section 16 of RA 7586, as amended by RA 11038, what share of this income does its Protected Area Management Board retain for the area?",
+    "stimulus": null,
+    "solution": "The board retains 75 percent of the revenues for the protection, maintenance, administration and management of the area and for its approved projects. The remaining 25 percent goes to a special account in the National Treasury for projects of the whole system.",
+    "source": {
+      "title": "Republic Act No. 11038, Expanded National Integrated Protected Areas System Act of 2018, amending RA 7586 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_17/RA11038.pdf",
+      "locator": "Section 15, amending Section 16 of RA 7586, second and fifth paragraphs"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "25 percent",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the share that goes to the National Treasury for projects of the whole system."
+      },
+      {
+        "body": "40 percent",
+        "visual": null,
+        "correct": false,
+        "rationale": "In Section 11, this is the minimum share of women among the members of the board, not a share of income."
+      },
+      {
+        "body": "75 percent",
+        "visual": null,
+        "correct": true,
+        "rationale": "The board keeps this share in the retained income account of the protected area."
+      },
+      {
+        "body": "100 percent",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fines and payments for damage go fully to the area’s account, but income from entrance fees is divided."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0091",
+    "topic": "environment",
+    "skill": "environment-wildlife",
+    "trap": "present-stay-is-enough",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A forest was first proclaimed a protected area in 2019. Four families live there today. Under Section 4 of RA 7586, as amended by RA 11038, which family is made up of tenured migrants?",
+    "stimulus": null,
+    "solution": "Tenured migrants are occupants who have actually, continuously and presently occupied a portion of the protected area for five years before the proclamation or law establishing it, and who depend solely on it for subsistence.",
+    "source": {
+      "title": "Republic Act No. 11038, Expanded National Integrated Protected Areas System Act of 2018, amending RA 7586 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_17/RA11038.pdf",
+      "locator": "Section 3, amending Section 4(kk) of RA 7586"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "One that has farmed there without a break since 2012, as its only livelihood",
+        "visual": null,
+        "correct": true,
+        "rationale": "It had more than five years of continuous stay before 2019 and depends only on the area."
+      },
+      {
+        "body": "One that has farmed there without a break since 2017, as its only livelihood",
+        "visual": null,
+        "correct": false,
+        "rationale": "It had only about two years of stay before the proclamation in 2019."
+      },
+      {
+        "body": "One that has lived there without a break since 2005, on income from a city shop",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its stay is long enough, but it does not depend solely on the area for subsistence."
+      },
+      {
+        "body": "One that farmed there from 2008 to 2015, left, and returned to farm in 2020",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its stay was not continuous up to the proclamation."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0092",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "information-role-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 15 of the Climate Change Act (RA 9729), as amended by RA 10174, gives different roles to government agencies. Which agency has the role of making projections and analyses of future climate scenarios?",
+    "stimulus": null,
+    "solution": "Section 15(h) gives this role to the Department of Science and Technology (DOST), through PAGASA. The work includes collecting and assessing data on rainfall, sea level rise, extreme climate events and temperature.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 10, amending Section 15(h) of RA 9729; compare Section 15(c) to (e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Philippine Information Agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its role is to spread information on climate change, risks and laws."
+      },
+      {
+        "body": "PAGASA, under the DOST",
+        "visual": null,
+        "correct": true,
+        "rationale": "It does research, projections and analysis of future climate scenarios."
+      },
+      {
+        "body": "The Department of Foreign Affairs",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its role is to review international agreements related to climate change."
+      },
+      {
+        "body": "The Department of Environment and Natural Resources",
+        "visual": null,
+        "correct": false,
+        "rationale": "Its role is to oversee a climate change information management system and network."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0093",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "approval-power-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Cities and municipalities make climate change action plans. What does Section 14 of the Climate Change Act (RA 9729) tell **provincial** governments to do about these plans?",
+    "stimulus": null,
+    "solution": "Section 14 says that provincial governments must provide technical assistance, enforcement and information management in support of municipal and city climate change action plans.",
+    "source": {
+      "title": "Republic Act No. 9729, Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09729.pdf",
+      "locator": "Section 14, second to fourth paragraphs"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Approve them before they take effect",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 14 does not give provinces this power. Local governments send copies of their plans to the Climate Change Commission."
+      },
+      {
+        "body": "Replace them with one provincial plan",
+        "visual": null,
+        "correct": false,
+        "rationale": "Provincial governments support the city and municipal plans. They do not take their place."
+      },
+      {
+        "body": "Name the person who will manage each",
+        "visual": null,
+        "correct": false,
+        "rationale": "The local chief executive appoints the person responsible for the local action plan."
+      },
+      {
+        "body": "Support them with technical help",
+        "visual": null,
+        "correct": true,
+        "rationale": "Provincial governments provide technical assistance, enforcement and information management."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0094",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "adaptive-capacity-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Storms often hit a coastal village. Its houses are weak, and its people have little money to recover. Which term in the Climate Change Act (RA 9729), as amended by RA 10174, refers to how easily the village is harmed by climate change and how unable it is to cope?",
+    "stimulus": null,
+    "solution": "Vulnerability is the degree to which a system is susceptible to, or unable to cope with, the adverse effects of climate change, including climate variability and extreme climate events.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 2, amending Section 3(r) of RA 9729; compare Section 3(b), (f) and (p)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Adaptive capacity",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is almost the opposite: the ability of a system to adjust to climate change and cope with its consequences."
+      },
+      {
+        "body": "Climate variability",
+        "visual": null,
+        "correct": false,
+        "rationale": "This refers to variations in the climate itself, not to the condition of a community."
+      },
+      {
+        "body": "Vulnerability",
+        "visual": null,
+        "correct": true,
+        "rationale": "It is the degree to which a system is susceptible to, or unable to cope with, these effects."
+      },
+      {
+        "body": "Mitigation potential",
+        "visual": null,
+        "correct": false,
+        "rationale": "This refers to how much greenhouse gas emissions could be reduced."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0095",
+    "topic": "environment",
+    "skill": "environment-climate",
+    "trap": "ozone-hole-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The Climate Change Act (RA 9729), as amended by RA 10174, defines the greenhouse effect. According to this definition, what process warms the Earth?",
+    "stimulus": null,
+    "solution": "Section 3(l) defines the greenhouse effect as the process by which the absorption of infrared radiation by the atmosphere warms the Earth.",
+    "source": {
+      "title": "Republic Act No. 10174, amending the Climate Change Act of 2009 (House of Representatives copy)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10174.pdf",
+      "locator": "Section 2, amending Section 3(l) of RA 9729"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The air absorbs infrared radiation.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Gases in the atmosphere, such as carbon dioxide and methane, contribute to this absorption."
+      },
+      {
+        "body": "The ozone hole lets in ultraviolet light.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This confuses the greenhouse effect with the thinning of the ozone layer, which is a separate problem."
+      },
+      {
+        "body": "The deep ocean gives off its stored heat.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The definition is about the atmosphere, not about heat rising from the ocean."
+      },
+      {
+        "body": "The clouds reflect sunlight into space.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Sending sunlight back into space cools the Earth. It does not warm it."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0096",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": "private-firms-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The President has declared a planned dam environmentally critical, because it will greatly affect the environment. The builder is a government-owned corporation. Its manager says that only private firms prepare the environmental statement in Section 4 of PD 1151. Is the manager correct?",
+    "stimulus": null,
+    "solution": "Section 4 of PD 1151 applies to all agencies and instrumentalities of the national government, including government-owned or controlled corporations, as well as to private corporations, firms and entities.",
+    "source": {
+      "title": "Presidential Decree No. 1151, Philippine Environmental Policy (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1151.pdf",
+      "locator": "Section 4, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, because the State already protects the environment.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The duty of the State to protect the environment does not exempt its own projects."
+      },
+      {
+        "body": "Yes, because dams are built for the benefit of the public.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A public purpose is not an exemption in Section 4."
+      },
+      {
+        "body": "No, but it can wait until after the dam has been finished.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The statement is about a proposed project, so it has to be prepared before the work."
+      },
+      {
+        "body": "No, because public bodies are under the same duty.",
+        "visual": null,
+        "correct": true,
+        "rationale": "National agencies and government-owned or controlled corporations are named together with private firms."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0097",
+    "topic": "environment",
+    "skill": "environment-policy",
+    "trap": "fine-is-the-only-penalty",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A company has an Environmental Compliance Certificate for a critical project, but it breaks the conditions stated there. What may happen to the company under Section 9 of PD 1586?",
+    "stimulus": null,
+    "solution": "Section 9 punishes a violation of the terms and conditions of the certificate with the suspension or cancellation of the certificate, a fine for every violation, or both.",
+    "source": {
+      "title": "Presidential Decree No. 1586, Environmental Impact Statement System (DENR copy)",
+      "url": "https://apidb.denr.gov.ph/infores/uploads/policy/basicpol/envcode/pd1586.pdf",
+      "locator": "Section 9"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It may be fined, but the certificate has to stay valid.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A fine is possible, but the certificate itself may also be suspended or cancelled."
+      },
+      {
+        "body": "It may lose the certificate, for a time or for good.",
+        "visual": null,
+        "correct": true,
+        "rationale": "The certificate may be suspended or cancelled, with or without a fine."
+      },
+      {
+        "body": "It may be warned, but it cannot be punished otherwise.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 provides real penalties and does not limit them to a warning."
+      },
+      {
+        "body": "It may be told to sell the project to the government.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not provide for a forced sale."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0098",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "acid-rain-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The pH of the world’s oceans has been dropping for many years, a change called ocean acidification. What is its primary cause?",
+    "stimulus": null,
+    "solution": "Ocean acidification is a reduction in the pH of the ocean over an extended period, caused primarily by the uptake of carbon dioxide from the atmosphere.",
+    "source": {
+      "title": "What is Ocean Acidification? (US National Oceanic and Atmospheric Administration)",
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "locator": "Main text, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sulfur and nitrogen pollution falling into the sea as rain",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes acid rain. It is not the primary cause of the change across the oceans."
+      },
+      {
+        "body": "Fertilizer from farms being washed into coastal waters",
+        "visual": null,
+        "correct": false,
+        "rationale": "Too many nutrients mainly cause eutrophication near the coast."
+      },
+      {
+        "body": "Carbon dioxide from the air being absorbed by seawater",
+        "visual": null,
+        "correct": true,
+        "rationale": "This starts chemical reactions that increase the hydrogen ions in the water and make it more acidic."
+      },
+      {
+        "body": "Plastic waste breaking into tiny pieces in the open sea",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes how some microplastics form, not why the pH of the ocean drops."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0099",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "nearer-to-the-sun",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A crowded city is often hotter than the farms and forests around it. This is called the heat island effect. What is a main reason for it?",
+    "stimulus": null,
+    "solution": "Buildings, roads and other structures absorb and re-emit the sun’s heat more than natural landscapes do. Cities have many of these structures and few plants, so they become islands of higher temperature.",
+    "source": {
+      "title": "Learn About Heat Islands (US Environmental Protection Agency)",
+      "url": "https://www.epa.gov/heatislands/learn-about-heat-islands",
+      "locator": "Opening text on heat islands; Causes of Heat Islands"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Tall city buildings stand much closer to the sun than farms do.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The height of a building is tiny compared with the distance to the sun."
+      },
+      {
+        "body": "Parks and ponds in the city trap more heat than bare concrete does.",
+        "visual": null,
+        "correct": false,
+        "rationale": "It is the other way around: trees and water help to cool the air."
+      },
+      {
+        "body": "The ozone layer above a city is thinner than it is above the farms.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The heat island effect comes from the surfaces and activities in the city, not from the ozone layer."
+      },
+      {
+        "body": "Roads and buildings take in and give off more heat than plants do.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Structures absorb and re-emit more of the sun’s heat than natural landscapes such as forests and water bodies."
+      }
+    ]
+  },
+  {
+    "slug": "environment-0100",
+    "topic": "environment",
+    "skill": "environment-concepts",
+    "trap": "endemic-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "How does the US National Oceanic and Atmospheric Administration describe an invasive species?",
+    "stimulus": null,
+    "solution": "An invasive species is an organism that causes ecological or economic harm in a new environment where it is not native.",
+    "source": {
+      "title": "What is an invasive species? (US National Oceanic and Atmospheric Administration)",
+      "url": "https://oceanservice.noaa.gov/facts/invasive.html",
+      "locator": "Main text, first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "One that causes harm in a new place where it is not native",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both parts matter: the organism is not native to the place, and it causes ecological or economic harm there."
+      },
+      {
+        "body": "One that is found naturally in only one place in the world",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes an endemic species."
+      },
+      {
+        "body": "One that moves to another place and back again each season",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes a migratory species."
+      },
+      {
+        "body": "One that is in danger of dying out in the place where it lives",
+        "visual": null,
+        "correct": false,
+        "rationale": "This describes an endangered species."
+      }
+    ]
   }
 ]

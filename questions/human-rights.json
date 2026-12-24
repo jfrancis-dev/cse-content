@@ -1718,5 +1718,2585 @@
         "rationale": "This special intent is what defines genocide in Section 5(a)."
       }
     ]
+  },
+  {
+    "slug": "human-rights-0041",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "legal-person-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A government cancels the citizenship of hundreds of its own citizens at random, with no legal reason. Which right in the Universal Declaration of Human Rights does this deny most directly?",
+    "stimulus": null,
+    "solution": "Article 15 says that everyone has the right to a nationality and that no one shall be “arbitrarily deprived of his nationality.” Citizenship taken away at random is an arbitrary loss of nationality.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations edition, UN in India copy, PDF)",
+      "url": "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf",
+      "locator": "Article 15(1) and (2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The right to be recognized as a person before the law",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 6 protects legal personality, which even a person with no citizenship keeps. The loss here is citizenship itself, which Article 15 covers."
+      },
+      {
+        "body": "The right to seek asylum from persecution",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14 is about looking for safety in other countries. No one here has asked for that."
+      },
+      {
+        "body": "The right to a nationality",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 15(2) forbids taking a person’s nationality away arbitrarily."
+      },
+      {
+        "body": "The right to move freely within the borders of a State",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13 is about movement and residence. The government’s act here is about citizenship."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0042",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "community-duties-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "What does Article 16 of the Universal Declaration of Human Rights call “the natural and fundamental group unit of society”?",
+    "stimulus": null,
+    "solution": "Article 16(3) says that the family is the natural and fundamental group unit of society and “is entitled to protection by society and the State.”",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations edition, UN in India copy, PDF)",
+      "url": "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf",
+      "locator": "Article 16(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The community",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 29 says that everyone has duties to the community, but Article 16 does not use the phrase for it."
+      },
+      {
+        "body": "The family",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 16(3) uses these words for the family."
+      },
+      {
+        "body": "The nation",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 26 mentions friendship among nations. Article 16 does not call the nation a group unit of society."
+      },
+      {
+        "body": "The State",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 16(3) names the State as one that must protect this group unit, not as the unit itself."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0043",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "child-views-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An official says, “Only the government should choose the kind of education that children receive.” Under Article 26 of the Universal Declaration of Human Rights, who has a **prior right** to make this choice?",
+    "stimulus": null,
+    "solution": "Article 26(3) says, “Parents have a prior right to choose the kind of education that shall be given to their children.”",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations edition, UN in India copy, PDF)",
+      "url": "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf",
+      "locator": "Article 26(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The children",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Convention on the Rights of the Child protects a child’s right to express views, but Article 26(3) of the Declaration gives this prior right to parents."
+      },
+      {
+        "body": "The teachers",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 26 does not give teachers a right to choose the kind of education."
+      },
+      {
+        "body": "The United Nations",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 26(2) says that education shall further the activities of the United Nations for peace. It does not let the United Nations choose."
+      },
+      {
+        "body": "The parents",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 26(3) gives them the prior right in these terms."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0044",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "sharing-culture-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A company prints and sells a poet’s book without asking her. It removes her name and keeps all the income. Which part of the Universal Declaration of Human Rights deals most directly with what the company did?",
+    "stimulus": null,
+    "solution": "Article 27(2) gives everyone the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he or she is the author. Her name is a moral interest, and her income is a material one.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations edition, UN in India copy, PDF)",
+      "url": "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf",
+      "locator": "Article 27(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The protection of the moral and material interests of an author",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 27(2) covers literary works such as her book."
+      },
+      {
+        "body": "The right to enjoy the arts and share in scientific advancement",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 27(1) is about taking part in culture and enjoying it. It does not deal with a creator’s claim over her own book."
+      },
+      {
+        "body": "The right to equal pay for equal work without discrimination",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 23(2) compares the pay of people who do equal work. No such comparison is made here."
+      },
+      {
+        "body": "The freedom to hold opinions without interference from anyone",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 19 protects opinion and expression. The company took her book and income, but it did not stop her from holding an opinion."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0045",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "sovereign-equality-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "By virtue of one right, all peoples choose their own political status and “freely pursue their economic, social and cultural development.” What does Article 1 of the International Covenant on Civil and Political Rights call this right?",
+    "stimulus": null,
+    "solution": "Article 1(1) says, “All peoples have the right of self-determination. By virtue of that right they freely determine their political status and freely pursue their economic, social and cultural development.”",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 1(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Sovereign equality",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is a principle about Members of the United Nations, in Article 2(1) of the UN Charter. Article 1 of the Covenant speaks of peoples."
+      },
+      {
+        "body": "Collective self-defence",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 51 of the UN Charter uses this for a response to an armed attack."
+      },
+      {
+        "body": "Equal protection of the law",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 26 of the Covenant gives this to persons. It is not the right of peoples in Article 1."
+      },
+      {
+        "body": "Self-determination",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 1(1) gives this name to the right."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0046",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "citizens-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A tourist is detained in a foreign country that has joined the International Covenant on Civil and Political Rights. An officer says, “The Covenant is not for you.” Under Article 2(1), for whom must that country respect and ensure the rights in the Covenant?",
+    "stimulus": null,
+    "solution": "Under Article 2(1), each State Party must respect and ensure the rights “to all individuals within its territory and subject to its jurisdiction,” without distinction of any kind. A few rights, such as voting in Article 25, are worded for citizens, but the Covenant as a whole is not limited to them.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 2(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "All of its own citizens, but no one who holds a foreign passport",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(1) speaks of all individuals, not of citizens, and it bars distinctions such as national origin."
+      },
+      {
+        "body": "All individuals who are in its territory and subject to its jurisdiction",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the scope stated in Article 2(1), and it includes a tourist who is detained there."
+      },
+      {
+        "body": "All of its citizens and the foreigners who live there permanently",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(1) does not require permanent residence."
+      },
+      {
+        "body": "All persons whose own countries have also joined the same Covenant",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(1) does not depend on whether the person’s own country has joined."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0047",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "expression-ranks-first",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A group plans to stop people of another faith from ever worshipping again. It says that its own freedoms of expression and association in the Universal Declaration of Human Rights allow the plan. Which reply follows Article 30?",
+    "stimulus": null,
+    "solution": "Article 30 says that nothing in the Declaration may be interpreted as implying for any State, group or person any right to engage in an activity or act “aimed at the destruction of any of the rights and freedoms set forth herein.” The plan aims to destroy the freedom of religion in Article 18.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations edition, UN in India copy, PDF)",
+      "url": "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf",
+      "locator": "Article 30"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Freedom of expression ranks higher than freedom of religion in the Declaration",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 30 sets no such ranking. It protects any of the rights and freedoms in the Declaration."
+      },
+      {
+        "body": "Only a State can go against the Declaration, so the group may carry out its plan",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 30 names any State, group or person, so a group is covered too."
+      },
+      {
+        "body": "Nothing in the Declaration gives anyone a right to destroy the freedoms in it",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 30 rules out this use of the Declaration by any State, group or person."
+      },
+      {
+        "body": "The group may carry out its plan if most of the people in the country support it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 30 has no exception for a plan that the majority supports."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0048",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "same-as-citizens",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A **developing** country has joined the International Covenant on Economic, Social and Cultural Rights. It asks how far it must guarantee the economic rights in the Covenant to people who are not its nationals. What does Article 2(3) say?",
+    "stimulus": null,
+    "solution": "Article 2(3) says that developing countries, “with due regard to human rights and their national economy,” may determine to what extent they would guarantee the economic rights recognized in the Covenant to non-nationals. This special rule is only for developing countries and only for economic rights.",
+    "source": {
+      "title": "International Covenant on Economic, Social and Cultural Rights (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "locator": "Article 2(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It may decide the extent, with due regard to human rights and its economy",
+        "visual": null,
+        "correct": true,
+        "rationale": "This follows Article 2(3), which applies to developing countries and to economic rights."
+      },
+      {
+        "body": "It must guarantee them to the same extent as for its nationals, with no exception",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(2) bars discrimination, but Article 2(3) adds a special rule for developing countries on economic rights."
+      },
+      {
+        "body": "It may refuse non-nationals every right in the Covenant, including cultural rights",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(3) covers only economic rights, and the country must still have due regard to human rights."
+      },
+      {
+        "body": "It may limit them only after the other States in the Covenant have given their consent",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(3) leaves the decision to the developing country. It does not ask for the consent of other States."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0049",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "charges-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Officers take a man into custody but do not tell him why. Under Article 9(2) of the International Covenant on Civil and Political Rights, when must he be told the reasons?",
+    "stimulus": null,
+    "solution": "Article 9(2) says that anyone who is arrested “shall be informed, at the time of arrest, of the reasons for his arrest and shall be promptly informed of any charges against him.” The reasons come at once, and any charges come promptly.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 9(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Once charges are filed against him",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(2) treats charges separately: he must be promptly told of any charges, but the reasons for the arrest cannot wait for them."
+      },
+      {
+        "body": "When he is first brought before a judge",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(3) requires that he be brought promptly before a judge, but Article 9(2) requires the reasons earlier."
+      },
+      {
+        "body": "After he has answered their questions",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(2) does not make the reasons depend on his answers."
+      },
+      {
+        "body": "At the time of his arrest",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 9(2) sets this time for the reasons."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0050",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "debt-labour-allowed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Each group below is made to work without having agreed to it. Which case does Article 8 of the International Covenant on Civil and Political Rights leave out of the term “forced or compulsory labour”?",
+    "stimulus": null,
+    "solution": "Article 8(3)(c)(iii) says that the term does not include “any service exacted in cases of emergency or calamity threatening the life or well-being of the community.” The other three cases serve private interests and fit none of the exceptions in Article 8(3).",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 8(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Farm workers must harvest a landowner’s crops until they have paid their debts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 8(3) has no exception for work that is forced on people to pay a private debt."
+      },
+      {
+        "body": "Residents must pile sandbags as a flood is about to destroy their town",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is service in a calamity that threatens the community, which Article 8(3)(c)(iii) leaves out of the term."
+      },
+      {
+        "body": "Factory workers must stay behind locked gates until a large order is finished",
+        "visual": null,
+        "correct": false,
+        "rationale": "A private business deadline is not an emergency that threatens the life or well-being of the community."
+      },
+      {
+        "body": "Villagers must build a mayor’s private house because he holds a public office",
+        "visual": null,
+        "correct": false,
+        "rationale": "Building an official’s private house is not a normal civil obligation or an emergency service."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0051",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "pardon-excluded",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A man serves years in prison under a final conviction. A new fact then shows conclusively that there was a miscarriage of justice, and he is cleared for that reason. Under Article 14(6) of the International Covenant on Civil and Political Rights, what would take away his right to compensation?",
+    "stimulus": null,
+    "solution": "Under Article 14(6), a person punished in this way shall be compensated according to law “unless it is proved that the non-disclosure of the unknown fact in time is wholly or partly attributable to him.” The right applies whether the conviction was reversed or the person was pardoned on that ground.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 14(6)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Proof that he was cleared through a pardon and not by a court’s reversal",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(6) covers both a reversal and a pardon given because of the new fact."
+      },
+      {
+        "body": "Proof that the judges who convicted him had acted honestly and with care",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(6) does not require bad faith or carelessness by the judges."
+      },
+      {
+        "body": "Proof that he was partly to blame that the fact was not disclosed in time",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 14(6) makes this exception, even if he was only partly responsible."
+      },
+      {
+        "body": "Proof that he had already served the whole sentence before the fact came out",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(6) is for a person who has suffered punishment. Serving the sentence supports his claim."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0052",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "belief-itself-limited",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Under Article 18 of the International Covenant on Civil and Political Rights, which of these may be limited by law when this is necessary to protect public health?",
+    "stimulus": null,
+    "solution": "Article 18(3) lets only the freedom “to manifest one’s religion or beliefs” be limited, and only by limitations that are prescribed by law and necessary to protect public safety, order, health, or morals or the fundamental rights and freedoms of others. Article 18(1) and (2) protect having or adopting a belief.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 18(1) to (3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Taking part in worship with others",
+        "visual": null,
+        "correct": true,
+        "rationale": "Worship is a way to manifest a religion, and Article 18(3) allows necessary limits on that."
+      },
+      {
+        "body": "Holding a belief in one’s own mind",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 18(3) allows limits only on manifesting a belief, not on having one."
+      },
+      {
+        "body": "Adopting a religion of one’s choice",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 18(1) protects this choice, and Article 18(3) does not list it as something that may be limited."
+      },
+      {
+        "body": "Being free from forced conversion",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 18(2) forbids coercion that would impair the freedom to have or adopt a religion, and it states no exception."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0053",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "one-factor-right",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A manager is choosing which employee to promote to a higher level. Under Article 7(c) of the International Covenant on Economic, Social and Cultural Rights, which two considerations may decide the promotion?",
+    "stimulus": null,
+    "solution": "Article 7(c) recognizes equal opportunity for everyone to be promoted in his or her employment to an appropriate higher level, “subject to no considerations other than those of seniority and competence.”",
+    "source": {
+      "title": "International Covenant on Economic, Social and Cultural Rights (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "locator": "Article 7(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Seniority and family needs",
+        "visual": null,
+        "correct": false,
+        "rationale": "Seniority is allowed, but Article 7(c) does not include family needs in promotions."
+      },
+      {
+        "body": "Competence and civil status",
+        "visual": null,
+        "correct": false,
+        "rationale": "Competence is allowed, but Article 7(c) does not include civil status."
+      },
+      {
+        "body": "Seniority and competence",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 7(c) allows these two considerations and no others."
+      },
+      {
+        "body": "Loyalty and good health",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 7(c) names neither of these for promotions."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0054",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "unpaid-leave-is-enough",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What does Article 10(2) of the International Covenant on Economic, Social and Cultural Rights say should be given to working mothers during a reasonable period before and after childbirth?",
+    "stimulus": null,
+    "solution": "Article 10(2) says that during this period “working mothers should be accorded paid leave or leave with adequate social security benefits.”",
+    "source": {
+      "title": "International Covenant on Economic, Social and Cultural Rights (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "locator": "Article 10(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Unpaid leave, with a promise that the job will still be there",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 10(2) asks for paid leave or leave with social security benefits, so leave with no income is not enough."
+      },
+      {
+        "body": "Paid leave, or leave with adequate social security benefits",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 10(2) names these two forms of leave."
+      },
+      {
+        "body": "Lighter tasks at work, with the same pay but no time off",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 10(2) speaks of leave, not of lighter tasks in place of leave."
+      },
+      {
+        "body": "Paid leave, but only for mothers who are legally married",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 10(2) speaks of working mothers and does not require marriage."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0055",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "health-article-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Article 11(2) of the International Covenant on Economic, Social and Cultural Rights recognizes the “fundamental right of everyone to be free from **___**.” Which word completes the phrase?",
+    "stimulus": null,
+    "solution": "Article 11(2) recognizes “the fundamental right of everyone to be free from hunger.” It then lists measures on producing, conserving and distributing food.",
+    "source": {
+      "title": "International Covenant on Economic, Social and Cultural Rights (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "locator": "Article 11(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "hunger",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the word in Article 11(2), which goes on to deal with food."
+      },
+      {
+        "body": "disease",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 12 deals with preventing and treating diseases. Article 11(2) is about food."
+      },
+      {
+        "body": "illiteracy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13 deals with education. Article 11(2) is about food."
+      },
+      {
+        "body": "unemployment",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 6 deals with work and employment. Article 11(2) is about food."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0056",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "government-must-hire",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mang Ruel says, “I have a right to work, so the government must hire me.” How does Article 6(1) of the International Covenant on Economic, Social and Cultural Rights describe what the right to work includes?",
+    "stimulus": null,
+    "solution": "Article 6(1) says that the right to work “includes the right of everyone to the opportunity to gain his living by work which he freely chooses or accepts.” The State must take appropriate steps to safeguard this right, but the Article does not promise each person a government job.",
+    "source": {
+      "title": "International Covenant on Economic, Social and Cultural Rights (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "locator": "Article 6(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The guarantee of a government position for each person who asks to be given one",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 6(1) speaks of an opportunity and of steps by the State, not of a government job for everyone."
+      },
+      {
+        "body": "The assurance that no employer may ever end the contract of a regular worker",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 6(1) does not say that employment can never end."
+      },
+      {
+        "body": "The payment of a monthly allowance by the State until one finds suitable work",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 6(1) does not mention an allowance. Article 9 deals with social security."
+      },
+      {
+        "body": "The opportunity to earn a living by work that one freely chooses or accepts",
+        "visual": null,
+        "correct": true,
+        "rationale": "This follows the words of Article 6(1)."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0057",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "naming-rite-first",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "According to Article 7 of the Convention on the Rights of the Child, when shall a child be registered?",
+    "stimulus": null,
+    "solution": "Article 7(1) says, “The child shall be registered immediately after birth and shall have the right from birth to a name, the right to acquire a nationality and, as far as possible, the right to know and be cared for by his or her parents.”",
+    "source": {
+      "title": "Convention on the Rights of the Child (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf",
+      "locator": "Article 7(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "After a baptism or naming rite",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 7(1) gives the child a right to a name from birth and does not make registration wait for a ceremony."
+      },
+      {
+        "body": "Immediately after birth",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 7(1) sets this time."
+      },
+      {
+        "body": "Before the first day of school",
+        "visual": null,
+        "correct": false,
+        "rationale": "School may ask for a birth certificate, but Article 7(1) requires registration much earlier."
+      },
+      {
+        "body": "When the parents get married",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 7(1) does not make registration depend on the marriage of the parents."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0058",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "child-detention-banned",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A 16-year-old is accused of theft. Under Article 37(b) of the Convention on the Rights of the Child, how may detention be used for a child like him?",
+    "stimulus": null,
+    "solution": "Article 37(b) says that the arrest, detention or imprisonment of a child shall be in conformity with the law and “shall be used only as a measure of last resort and for the shortest appropriate period of time.”",
+    "source": {
+      "title": "Convention on the Rights of the Child (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf",
+      "locator": "Article 37(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "In no case at all, because the Convention bans detaining children",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 37(b) bans unlawful or arbitrary detention. It limits lawful detention but does not ban it completely."
+      },
+      {
+        "body": "As the usual first step, until a parent asks for his release",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 37(b) makes detention a last resort, so it cannot be the usual first step."
+      },
+      {
+        "body": "In the same way as for an adult, and for the same length of time",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 37 requires treatment that takes the needs of the child’s age into account and the shortest appropriate time."
+      },
+      {
+        "body": "Only as a last resort, and for the shortest appropriate time",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 37(b) sets both of these limits, and the detention must also follow the law."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0059",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "separation-pay-cures-it",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A company dismisses a clerk because she is pregnant. Under Article 11(2)(a) of the Convention on the Elimination of All Forms of Discrimination against Women, what must States Parties do about dismissals like this?",
+    "stimulus": null,
+    "solution": "Under Article 11(2)(a), States Parties shall take appropriate measures “to prohibit, subject to the imposition of sanctions, dismissal on the grounds of pregnancy or of maternity leave.”",
+    "source": {
+      "title": "Convention on the Elimination of All Forms of Discrimination against Women (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%201249/volume-1249-i-20378-english.pdf",
+      "locator": "Article 11(2)(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Prohibit them, and impose sanctions for them",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 11(2)(a) calls for a ban that is backed by sanctions."
+      },
+      {
+        "body": "Permit them, if the woman receives separation pay",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 11(2)(a) makes no exception for an employer who pays the woman."
+      },
+      {
+        "body": "Permit them, if her work contract mentions pregnancy",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 11(2)(a) makes no exception for a contract that allows such a dismissal."
+      },
+      {
+        "body": "Discourage them, but leave employers free to decide",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 11(2)(a) requires a prohibition with sanctions, not only advice to employers."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0060",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "present-members-decide",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "All the present members of an indigenous community agree to sell part of their ancestral domain to an outsider. Under the indigenous concept of ownership in Section 5 of RA 8371, how is this sale generally viewed?",
+    "stimulus": null,
+    "solution": "Section 5 says that the indigenous concept of ownership “generally holds that ancestral domains are the ICCs/IPs private but community property which belongs to all generations and therefore cannot be sold, disposed or destroyed.” The agreement of the present members does not change this, because later generations also own the domain.",
+    "source": {
+      "title": "Republic Act No. 8371, Indigenous Peoples’ Rights Act of 1997 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_10/RA08371.pdf",
+      "locator": "Section 5"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It can be made, because all the present members have agreed to it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Section 5, the domain belongs to all generations, not only to the members who are alive now."
+      },
+      {
+        "body": "It can be made, because the domain is the community’s private property",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 5 does call the domain private, but adds that it is community property that cannot be sold."
+      },
+      {
+        "body": "It cannot be made, because the domain belongs to all generations",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 5 gives this reason why ancestral domains cannot be sold."
+      },
+      {
+        "body": "It cannot be made, because the domain is public land that the State owns",
+        "visual": null,
+        "correct": false,
+        "rationale": "The result is the same, but the reason is wrong. Section 5 treats ancestral domains as private but community property."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0061",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "treaty-concurrence-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "The Philippines has joined several international treaties on human rights. What task does Article XIII, Section 18 of the 1987 Constitution give the Commission on Human Rights about the obligations in these treaties?",
+    "stimulus": null,
+    "solution": "Section 18(7) gives the Commission the power to “monitor the Philippine Government’s compliance with international treaty obligations on human rights.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 18(7)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Giving the concurrence that makes the treaties valid",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Article VII, Section 21, this belongs to the Senate, by at least two-thirds of all its Members."
+      },
+      {
+        "body": "Negotiating changes in them with the other countries",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 does not give the Commission the power to negotiate treaties."
+      },
+      {
+        "body": "Monitoring whether the Government complies with them",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the task in Section 18(7)."
+      },
+      {
+        "body": "Sentencing the officials who fail to carry them out",
+        "visual": null,
+        "correct": false,
+        "rationale": "Only courts sentence people for crimes. Section 18 does not make the Commission a court."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0062",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "pardon-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A clerk has documents that the Commission on Human Rights needs to find out the truth in its investigation. She is afraid that she will be charged with a crime if she hands them over. Under Article XIII, Section 18 of the 1987 Constitution, what may the Commission grant her?",
+    "stimulus": null,
+    "solution": "Section 18(8) lets the Commission “grant immunity from prosecution to any person whose testimony or whose possession of documents or other evidence is necessary or convenient to determine the truth in any investigation conducted by it or under its authority.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 18(8)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A pardon for any offense",
+        "visual": null,
+        "correct": false,
+        "rationale": "Under Article VII, Section 19, pardons are for the President to grant, and only after conviction by final judgment."
+      },
+      {
+        "body": "Immunity from prosecution",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 18(8) covers a person who has documents needed to determine the truth."
+      },
+      {
+        "body": "A share in the fines collected",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 does not offer witnesses a reward from fines."
+      },
+      {
+        "body": "A permanent government post",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(10) lets the Commission appoint its employees in accordance with law. It is not a benefit for witnesses."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0063",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "women-commission-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Under the Magna Carta of Women (RA 9710), which body acts as the **Gender and Development Ombud**?",
+    "stimulus": null,
+    "solution": "Section 39 speaks of the Commission on Human Rights “acting as the Gender and Development Ombud, consistent with its mandate.” Its measures include assisting in the filing of cases against those who violate the law.",
+    "source": {
+      "title": "Republic Act No. 9710, Magna Carta of Women (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09710.pdf",
+      "locator": "Section 39, compared with Section 38"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Philippine Commission on Women",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 38 makes this body the primary policy-making and coordinating body on women and gender equality concerns, and the overall monitor of the law. The Ombud role is in Section 39."
+      },
+      {
+        "body": "The Office of the Ombudsman",
+        "visual": null,
+        "correct": false,
+        "rationale": "The names are alike, but Section 39 gives this role to another body."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 39 says that administrative action may be recommended to this body. It does not make it the Ombud."
+      },
+      {
+        "body": "The Commission on Human Rights",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 39 gives it this role."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0064",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "police-doctor-is-enough",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Before he is interrogated, a man under custodial investigation demands a physical examination. He cannot afford a doctor of his own choice. What does Section 12 of RA 9745, the Anti-Torture Act, require?",
+    "stimulus": null,
+    "solution": "Section 12 gives a person under custodial investigation the right to demand a physical examination by an independent and competent doctor of his or her own choice. One who cannot afford this “shall be provided by the State with a competent and independent doctor.”",
+    "source": {
+      "title": "Republic Act No. 9745, Anti-Torture Act of 2009 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf",
+      "locator": "Section 12"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The State must provide a competent and independent doctor",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 puts this duty on the State when the person cannot afford a doctor."
+      },
+      {
+        "body": "The unit that arrested him must have its own doctor examine him",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 requires a doctor who is independent as well as competent."
+      },
+      {
+        "body": "The examination must wait until his family can pay for a doctor",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 gives the right before and after interrogation and does not make a poor person wait for money."
+      },
+      {
+        "body": "The examination may take place only after the interrogation ends",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 covers the time both before and after interrogation."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0065",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "silence-is-accessory",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A police chief knows that officers directly under him are torturing a detainee. He has the authority to stop it, but he deliberately does nothing. He gave no order and was never in the room. How is he liable under Section 13 of RA 9745?",
+    "stimulus": null,
+    "solution": "Under Section 13, the immediate superior who knows that subordinates are committing torture, has the authority to prevent or investigate it, and fails to do so, “whether deliberately or due to negligence,” is also liable as a principal.",
+    "source": {
+      "title": "Republic Act No. 9745, Anti-Torture Act of 2009 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf",
+      "locator": "Section 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "As an accessory, because he did not join in the acts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13 uses this for a public officer who takes part after the torture, such as by concealing it. A superior who fails to prevent it is a principal."
+      },
+      {
+        "body": "As a principal, because he failed to prevent the acts",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 13 treats a superior who knows, has authority and fails to act as a principal."
+      },
+      {
+        "body": "As a witness, because he only knew about the acts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Knowledge together with authority to act makes him criminally liable under Section 13."
+      },
+      {
+        "body": "Not at all, because he gave no order to do the acts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13 covers a superior who gives an order, but it also covers one who knows and fails to act."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0066",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "grave-crime-exception",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Another country asks the Philippines to extradite a man. There are substantial grounds to believe that he would be in danger of torture there. What does Section 17 of RA 9745 say?",
+    "stimulus": null,
+    "solution": "Section 17 says, “No person shall be expelled, returned or extradited to another State where there are substantial grounds to believe that such person shall be in danger of being subjected to torture.” It makes no exception based on the crime charged or on the person’s citizenship.",
+    "source": {
+      "title": "Republic Act No. 9745, Anti-Torture Act of 2009 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf",
+      "locator": "Section 17"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He may be extradited if his crime is grave",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 protects every person and makes no exception for grave crimes."
+      },
+      {
+        "body": "He may be extradited if he is a foreigner",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 says “no person,” so it is not limited to Filipinos."
+      },
+      {
+        "body": "He shall not be extradited to that country",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 17 bars extradition when there are substantial grounds to believe that he would be in danger of torture."
+      },
+      {
+        "body": "He shall be tried by a Philippine court instead",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 17 bars sending him to a place where he would be in danger of torture. It does not order a trial here."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0067",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "never-prescribes",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "State agents made a man disappear in 2014. In 2022, he surfaced alive. If the act was an enforced disappearance under RA 10353, how long does Section 22 give for prosecuting those responsible?",
+    "stimulus": null,
+    "solution": "Section 22 says that the prosecution “shall not prescribe unless the victim surfaces alive.” In that case, the prescriptive period is 25 years “from the date of such reappearance.” Here, the period is counted from 2022.",
+    "source": {
+      "title": "Republic Act No. 10353, Anti-Enforced or Involuntary Disappearance Act of 2012 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10353.pdf",
+      "locator": "Section 22"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Any length of time, with no limit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the rule only when the victim has not surfaced alive. This victim has."
+      },
+      {
+        "body": "25 years, counted from 2014",
+        "visual": null,
+        "correct": false,
+        "rationale": "The number of years is right, but Section 22 counts from the reappearance, not from the disappearance."
+      },
+      {
+        "body": "8 years, counted from 2022",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the time during which he was missing, from 2014 to 2022. Section 22 fixes the period at 25 years."
+      },
+      {
+        "body": "25 years, counted from 2022",
+        "visual": null,
+        "correct": true,
+        "rationale": "The victim surfaced alive, so the period runs from the date of his reappearance."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0068",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "other-member-duty",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A Member of the United Nations sends its army to take over part of a neighboring country and settle an old border claim. The neighbor has attacked no one. Which duty in the Charter of the United Nations does this break most directly?",
+    "stimulus": null,
+    "solution": "Article 2(4) says that all Members shall refrain in their international relations “from the threat or use of force against the territorial integrity or political independence of any state.” Taking part of a neighbor’s land by army does exactly this.",
+    "source": {
+      "title": "Charter of the United Nations (United Nations)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "locator": "Article 2(4)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To refrain from the use of force against another State",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 2(4) sets this duty and names the territorial integrity of any State."
+      },
+      {
+        "body": "To assist the United Nations in the actions that it takes",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 2(5) sets this duty, but no United Nations action is described here."
+      },
+      {
+        "body": "To pay a share of the expenses of the United Nations",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 17(2) sets this duty, which is about the budget of the Organization."
+      },
+      {
+        "body": "To register treaties with the United Nations Secretariat",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 102 sets this duty. No treaty is described here."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0069",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "permission-first",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A Member of the United Nations suffers an armed attack. The Security Council has not yet acted. What does Article 51 of the Charter of the United Nations say about self-defence?",
+    "stimulus": null,
+    "solution": "Article 51 says that nothing in the Charter impairs “the inherent right of individual or collective self-defence if an armed attack occurs,” until the Security Council has taken the measures necessary to maintain peace and security. Measures taken in self-defence must be reported immediately to the Council.",
+    "source": {
+      "title": "Charter of the United Nations (United Nations)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "locator": "Article 51"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The State may defend itself only after the Council has given its permission",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 51 requires an immediate report of the measures taken, not permission before them."
+      },
+      {
+        "body": "The State may defend itself only until the Council takes the necessary measures",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 51 keeps this right in place until the Security Council has taken those measures."
+      },
+      {
+        "body": "The State may defend itself only if it does so without help from other States",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 51 covers collective as well as individual self-defence."
+      },
+      {
+        "body": "The State may defend itself only after an international court has heard its complaint",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 51 does not ask for a court case first."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0070",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "orders-never-excuse",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A soldier is tried for **genocide** under RA 9851. He proves that he was legally bound to obey his superior and says that he did not know the order was against the law. Why does his defense fail under Section 12?",
+    "stimulus": null,
+    "solution": "Section 12 relieves a person who followed an order only if all three elements concur: a legal obligation to obey, no knowledge that the order was unlawful, and an order that was not manifestly unlawful. It then says that orders to commit genocide or other crimes against humanity “are manifestly unlawful,” so the third element is missing.",
+    "source": {
+      "title": "Republic Act No. 9851 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09851.pdf",
+      "locator": "Section 12"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "An order from a superior can never excuse any crime that is under this law",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 does allow the defense when all three of its elements are present, so this goes too far."
+      },
+      {
+        "body": "An order excuses only a civilian, and a soldier is always liable for his acts",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 covers an order of a superior “whether military or civilian” and does not leave soldiers out."
+      },
+      {
+        "body": "An order to commit this crime is always treated as manifestly unlawful",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 says this directly, so one of the three required elements can never be met."
+      },
+      {
+        "body": "An order excuses only a person who had no legal obligation to obey his superior",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the first element around. Section 12 requires that the person was legally obliged to obey."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0071",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "enter-any-country",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which statement about travel between countries follows Article 13(2) of the Universal Declaration of Human Rights?",
+    "stimulus": null,
+    "solution": "Article 13(2) says, “Everyone has the right to leave any country, including his own, and to return to his country.” It does not give a right to enter every other country.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 13(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Everyone may enter any country and choose to live in it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13(2) covers leaving any country and returning to one’s own. It gives no right to enter all other countries."
+      },
+      {
+        "body": "Everyone may leave any country except their own.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13(2) says the opposite: the right to leave includes one’s own country."
+      },
+      {
+        "body": "Everyone may leave any country and go back to their own.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This matches both parts of Article 13(2)."
+      },
+      {
+        "body": "Everyone may go back to their own country only once.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13(2) sets no limit on the number of times a person may return."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0072",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "asylum-covers-every-case",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A man robs a bank for personal gain. The charge against him is real and has nothing to do with his beliefs. He flees abroad and claims a right to asylum so that he will not be tried. What does Article 14 of the Universal Declaration of Human Rights say about his claim?",
+    "stimulus": null,
+    "solution": "Article 14(2) says that the right to asylum “may not be invoked in the case of prosecutions genuinely arising from non-political crimes.” A real charge for a robbery done for personal gain is such a case.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 14(1) and (2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He may not invoke this right, because his case arises from a non-political crime.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 14(2) takes prosecutions that genuinely arise from non-political crimes out of this right."
+      },
+      {
+        "body": "He may invoke this right, because it protects everyone who is facing a trial.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The right is to asylum from persecution. Article 14(2) leaves out genuine prosecutions for non-political crimes."
+      },
+      {
+        "body": "He may not invoke this right, because he left his country without first asking for permission.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14 does not ask for permission to leave. Many people who flee persecution do not have it."
+      },
+      {
+        "body": "He may invoke this right, because no court has found him guilty of the crime.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(2) speaks of prosecutions, so it applies even before there is a conviction."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0073",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "property-article-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Complete this statement from Article 12 of the Universal Declaration of Human Rights: “No one shall be subjected to arbitrary interference with his privacy, family, home or **___**.”",
+    "stimulus": null,
+    "solution": "Article 12 protects a person’s privacy, family, home and correspondence, such as letters and messages, from arbitrary interference. It also protects honour and reputation from attacks.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 12"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "property",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 17(2) protects property. It says that no one shall be arbitrarily deprived of it."
+      },
+      {
+        "body": "religion",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 18 protects freedom of religion. It is not in the list in Article 12."
+      },
+      {
+        "body": "employment",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 23(1) covers free choice of employment. It is not in the list in Article 12."
+      },
+      {
+        "body": "correspondence",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the word used in Article 12."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0074",
+    "topic": "human-rights",
+    "skill": "rights-udhr",
+    "trap": "cultural-life-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A town orders all residents to become members of a private civic club, even those who do not want to. Which rule in the Universal Declaration of Human Rights does the order go against?",
+    "stimulus": null,
+    "solution": "Article 20(2) says, “No one may be compelled to belong to an association.” The freedom to join a group includes the freedom to stay out of it.",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 20(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Everyone has the right to take part freely in cultural life.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 27(1) protects taking part in cultural life. It does not deal with being forced to join a group."
+      },
+      {
+        "body": "No one may be compelled to belong to an association.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is Article 20(2), and the order forces people to join a group."
+      },
+      {
+        "body": "Everyone has the right of equal access to public service.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 21(2) is about public service in one’s country, not about membership in a private group."
+      },
+      {
+        "body": "No one shall be subjected to arbitrary arrest or detention.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9 sets this rule, but no one is arrested or detained here."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0075",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "family-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Rights come with responsibilities. According to Article 29 of the Universal Declaration of Human Rights, to what does everyone have **duties**?",
+    "stimulus": null,
+    "solution": "Article 29(1) says, “Everyone has duties to the community in which alone the free and full development of his personality is possible.”",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 29(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The community",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 29(1) names the community."
+      },
+      {
+        "body": "The family",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 16(3) says that the family is entitled to protection. Article 29(1) does not name it as the one to whom duties are owed."
+      },
+      {
+        "body": "The government",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 21 speaks of taking part in government. Article 29(1) does not name the government."
+      },
+      {
+        "body": "The United Nations",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 29(3) says that rights may not be used against the purposes and principles of the United Nations, but the duties in Article 29(1) are owed to another."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0076",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "council-approval-needed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In an officially proclaimed emergency that threatens the life of the nation, a State validly departs from one of its duties under the International Covenant on Civil and Political Rights. What must it do immediately under Article 4(3)?",
+    "stimulus": null,
+    "solution": "Article 4(3) says that a State using this right “shall immediately inform the other States Parties,” through the Secretary-General of the United Nations, of the provisions from which it has derogated and of its reasons.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 4(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Obtain the approval of the Security Council for its measures",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 4(3) requires notice, not approval, and it does not mention the Security Council."
+      },
+      {
+        "body": "Submit its measures to the International Court of Justice",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 4(3) does not send the measures to a court."
+      },
+      {
+        "body": "Inform the other States Parties through the Secretary-General",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 4(3) requires this notice, with the provisions affected and the reasons."
+      },
+      {
+        "body": "Ask the other States Parties to vote on whether its measures may go on",
+        "visual": null,
+        "correct": false,
+        "rationale": "The other States Parties must be told of the measures, but Article 4(3) gives them no vote."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0077",
+    "topic": "human-rights",
+    "skill": "rights-concepts",
+    "trap": "covenant-as-ceiling",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The law of a State Party protects a basic human right more strongly than the International Covenant on Civil and Political Rights does. Officials want to weaken this protection. Their only reason is that the Covenant asks for less. What follows from Article 5(2)?",
+    "stimulus": null,
+    "solution": "Article 5(2) allows no restriction on fundamental human rights that already exist in a State Party “on the pretext that the present Covenant does not recognize such rights or that it recognizes them to a lesser extent.” The Covenant is a floor, not a ceiling.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 5(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Covenant sets the highest level, so the State must lower its protection.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the Covenant as a ceiling. Article 5(2) keeps stronger protection in place."
+      },
+      {
+        "body": "The Covenant may not be used as an excuse to lower the existing protection.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 5(2) rejects this very reason for restricting a right."
+      },
+      {
+        "body": "The Covenant bars any change to this law, whatever the State’s reason is.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes too far. Article 5(2) rejects one kind of reason: that the Covenant does not recognize the right, or recognizes it to a lesser extent."
+      },
+      {
+        "body": "The Covenant allows the lower level, once the State informs the other parties.",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the notice in Article 4(3), which is for measures in a public emergency."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0078",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "conviction-needed-first",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A foreigner is lawfully staying in a State that has joined the International Covenant on Civil and Political Rights. The State wants to expel him. There are no compelling reasons of national security. What does Article 13 require?",
+    "stimulus": null,
+    "solution": "Under Article 13, he may be expelled only under a decision reached in accordance with law. Except where compelling reasons of national security require otherwise, he must also be allowed to submit his reasons against expulsion and to have his case reviewed by the competent authority.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A conviction for a serious crime, and an order signed by a trial judge",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13 does not require a crime or a judge. It speaks of a decision in accordance with law and a competent authority."
+      },
+      {
+        "body": "A decision based on law, which he may oppose after he has gone home",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13 lets him submit his reasons against expulsion. Hearing him after he is gone would defeat this."
+      },
+      {
+        "body": "A formal request from his own country, and its promise to take him back",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 13 does not make expulsion depend on a request or promise from his country."
+      },
+      {
+        "body": "A decision based on law, and a chance to oppose it and have it reviewed",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 13 requires all of these when no compelling reason of national security stands in the way."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0079",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "interpreter-at-own-cost",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Under Article 14(3) of the International Covenant on Civil and Political Rights, what must be given to an accused person who cannot speak the language used in court?",
+    "stimulus": null,
+    "solution": "Article 14(3)(f) guarantees “the free assistance of an interpreter if he cannot understand or speak the language used in court.”",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 14(3)(f)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "An interpreter, at his own expense",
+        "visual": null,
+        "correct": false,
+        "rationale": "The help is right, but Article 14(3)(f) says that it is free."
+      },
+      {
+        "body": "An interpreter, free of charge",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 14(3)(f) guarantees free assistance."
+      },
+      {
+        "body": "A judge who speaks his language",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(3)(f) solves the problem with an interpreter, not with a different judge."
+      },
+      {
+        "body": "A trial in his home country",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 14(3) does not move the trial to another country."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0080",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "old-penalty-stays",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "When Dan committed an offense, the law set a penalty of 10 years in prison. Before his sentencing, a new law lowered the penalty for that offense to 6 years. Under Article 15(1) of the International Covenant on Civil and Political Rights, which penalty applies to him?",
+    "stimulus": null,
+    "solution": "Article 15(1) bars a penalty heavier than the one that applied when the offense was committed. It adds that if a later law provides for a lighter penalty, “the offender shall benefit thereby.” Dan therefore gets the benefit of the 6-year penalty.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 15(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "6 years, because he must benefit from the lighter penalty",
+        "visual": null,
+        "correct": true,
+        "rationale": "This follows the last sentence of Article 15(1)."
+      },
+      {
+        "body": "10 years, because this was the penalty when he acted",
+        "visual": null,
+        "correct": false,
+        "rationale": "The time of the act matters when a later penalty is heavier. When it is lighter, Article 15(1) gives him the benefit."
+      },
+      {
+        "body": "Either one, because the judge is free to choose between them",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 15(1) says that the offender “shall” benefit, so this is not left to the judge’s choice."
+      },
+      {
+        "body": "Neither one, because the law on his offense was replaced",
+        "visual": null,
+        "correct": false,
+        "rationale": "The act is still an offense. Article 15(1) gives him a lighter penalty, not freedom from any penalty."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0081",
+    "topic": "human-rights",
+    "skill": "rights-civil",
+    "trap": "expert-approval-is-enough",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Researchers want to try out a new drug on hospital patients as part of a medical experiment. Under Article 7 of the International Covenant on Civil and Political Rights, what must they have before they include a patient?",
+    "stimulus": null,
+    "solution": "Article 7 says that “no one shall be subjected without his free consent to medical or scientific experimentation.” The consent must come from the person himself or herself.",
+    "source": {
+      "title": "International Covenant on Civil and Political Rights (United Nations Treaty Series, PDF)",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf",
+      "locator": "Article 7"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The written advice of a doctor",
+        "visual": null,
+        "correct": false,
+        "rationale": "A doctor’s advice may be useful, but Article 7 looks to the free consent of the person."
+      },
+      {
+        "body": "The approval of the hospital head",
+        "visual": null,
+        "correct": false,
+        "rationale": "Approval by the hospital cannot replace the consent that Article 7 requires."
+      },
+      {
+        "body": "The free consent of that person",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 7 requires the free consent of the one who is subjected to the experiment."
+      },
+      {
+        "body": "The permission of a government office",
+        "visual": null,
+        "correct": false,
+        "rationale": "A government permit cannot replace the consent that Article 7 requires."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0082",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "paid-holiday-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A long illness that he could not prevent leaves Mang Lito unable to earn. Which of these rights in the Universal Declaration of Human Rights fits his situation most directly?",
+    "stimulus": null,
+    "solution": "Article 25(1) includes “the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control.”",
+    "source": {
+      "title": "Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "locator": "Article 25(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Rest and leisure, including periodic holidays with pay",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 24 protects people who are working from too much work. It is not about losing the means to live."
+      },
+      {
+        "body": "Free choice of employment, and just and favourable conditions of work",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 23(1) covers these, but Mang Lito’s problem is that he cannot work at all."
+      },
+      {
+        "body": "Ownership of property, alone as well as together with others",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 17(1) protects property. No one is taking his property here."
+      },
+      {
+        "body": "Security in the event of sickness or other lack of livelihood",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 25(1) covers this case, because the cause was beyond his control."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0083",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "priority-group-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Article XIII, Section 11 of the 1987 Constitution lists groups whose health needs get priority. It then says that the State shall endeavor to provide **free medical care** to one group. Which group is it?",
+    "stimulus": null,
+    "solution": "Section 11 gives priority to the needs of the underprivileged sick, elderly, disabled, women, and children. Its last sentence says, “The State shall endeavor to provide free medical care to paupers.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 11"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Paupers",
+        "visual": null,
+        "correct": true,
+        "rationale": "The last sentence of Section 11 names this group."
+      },
+      {
+        "body": "Children",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11 lists children in the sentence on priority, not in the sentence on free medical care."
+      },
+      {
+        "body": "Women",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11 lists women in the sentence on priority, not in the sentence on free medical care."
+      },
+      {
+        "body": "The elderly",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 11 lists the elderly in the sentence on priority, not in the sentence on free medical care."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0084",
+    "topic": "human-rights",
+    "skill": "rights-social",
+    "trap": "everyone-must-agree",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The government plans to resettle poor families from a riverbank to a site in another town. Under Article XIII, Section 10 of the 1987 Constitution, what must be done before this happens?",
+    "stimulus": null,
+    "solution": "Section 10 says that no resettlement of urban or rural dwellers shall be undertaken “without adequate consultation with them and the communities where they are to be relocated.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 10, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Signed consent from every family and from the receiving community",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 requires adequate consultation. It does not say that everyone must agree."
+      },
+      {
+        "body": "A plebiscite among the voters of the two towns that are affected",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 does not call for a vote. Under Article X, plebiscites are for changes such as merging towns or moving their boundaries."
+      },
+      {
+        "body": "Adequate consultation with the families and the receiving community",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 10 requires consultation with both groups."
+      },
+      {
+        "body": "Full payment to the families for the land and the homes that they are leaving",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 10 does not mention payment. Just compensation is for private property taken for public use."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0085",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "custodian-decides",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A girl’s parents have separated, and she lives with her mother. What does Article 9(3) of the Convention on the Rights of the Child say about her contact with her father?",
+    "stimulus": null,
+    "solution": "Article 9(3) respects the right of a child separated from one or both parents “to maintain personal relations and direct contact with both parents on a regular basis, except if it is contrary to the child’s best interests.”",
+    "source": {
+      "title": "Convention on the Rights of the Child (United Nations Treaty Collection, PDF)",
+      "url": "https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf",
+      "locator": "Article 9(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She has a right to it, unless her mother, who lives with her, decides against it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(3) looks at the best interests of the child, not at the wishes of the parent she lives with."
+      },
+      {
+        "body": "She has a right to it, unless it is contrary to her best interests.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 9(3) sets this right and this one exception."
+      },
+      {
+        "body": "She has a right to it, once she is old enough to live alone.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(3) gives the right to the child now. It sets no such age."
+      },
+      {
+        "body": "She has a right to it, as long as her father gives support.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Support is a separate duty of parents. Article 9(3) does not make contact depend on it."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0086",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "wife-follows-husband",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "During their marriage, a man gives up his citizenship and becomes a citizen of another country. Under Article 9 of the Convention on the Elimination of All Forms of Discrimination against Women, what must States Parties ensure about his wife’s nationality?",
+    "stimulus": null,
+    "solution": "Article 9(1) says that States Parties shall ensure that neither marriage to an alien nor change of nationality by the husband during marriage “shall automatically change the nationality of the wife, render her stateless or force upon her the nationality of the husband.”",
+    "source": {
+      "title": "Convention on the Elimination of All Forms of Discrimination against Women (United Nations)",
+      "url": "https://www.un.org/womenwatch/daw/cedaw/text/econvention.htm",
+      "locator": "Article 9(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It changes with his, so that they have the same one.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(1) does not allow the husband’s nationality to be forced upon the wife."
+      },
+      {
+        "body": "It is lost, unless she applies to keep it.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Losing it this way would be an automatic effect of his act, and it could leave her stateless."
+      },
+      {
+        "body": "It stays the same, and she may not change it herself.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 9(1) gives women equal rights with men to acquire, change or retain their nationality."
+      },
+      {
+        "body": "It does not change automatically because of his.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 9(1) says this directly."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0087",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "wrong-starting-date",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A member of an indigenous community sold his ancestral land to a non-member. He was not deceived, but the price was unconscionable, or shockingly low. Under Section 8(b) of RA 8371, until when may he redeem the land?",
+    "stimulus": null,
+    "solution": "Section 8(b) covers transfers to a non-member that are tainted by vitiated consent or made for “an unconscionable consideration or price.” The land may be redeemed “within a period not exceeding fifteen (15) years from the date of transfer.”",
+    "source": {
+      "title": "Republic Act No. 8371, Indigenous Peoples’ Rights Act of 1997 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_10/RA08371.pdf",
+      "locator": "Section 8(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Up to 20 years from the date of the transfer",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 12 uses 20 years, but that is for the option to secure a title. Section 8(b) sets a different period."
+      },
+      {
+        "body": "Up to 15 years from the date the buyer resells the land",
+        "visual": null,
+        "correct": false,
+        "rationale": "The length is right, but Section 8(b) counts from his own transfer of the land, not from a later sale."
+      },
+      {
+        "body": "Up to 15 years from the date of the transfer",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(b) sets this length and this starting point."
+      },
+      {
+        "body": "At any time, because the section sets no limit",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 8(b) does set a limit on the period for redemption."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0088",
+    "topic": "human-rights",
+    "skill": "rights-groups",
+    "trap": "handbook-allows-it",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A private college has a student who became pregnant outside of marriage while enrolled. The college wants to expel her solely for this. What does Section 13 of RA 9710, the Magna Carta of Women, say?",
+    "stimulus": null,
+    "solution": "Section 13(c) says, “No school shall turn out or refuse admission to a female student solely on the account of her having contracted pregnancy outside of marriage during her term in school.” It covers every school, public or private.",
+    "source": {
+      "title": "Republic Act No. 9710, Magna Carta of Women (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09710.pdf",
+      "locator": "Section 13(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No school may turn her out on this ground.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 13(c) uses these terms and makes no exception for private schools."
+      },
+      {
+        "body": "A school may turn her out if its handbook says so.",
+        "visual": null,
+        "correct": false,
+        "rationale": "A school rule cannot allow what Section 13(c) prohibits."
+      },
+      {
+        "body": "A private school may turn her out, but a public one may not.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13(c) says “no school,” so it covers private schools too."
+      },
+      {
+        "body": "A school may turn her out, but it must take her back after she gives birth.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 13(c) prohibits both turning her out and refusing to admit her."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0089",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "acts-as-court",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A man attending an investigation by the Commission on Human Rights keeps breaking its rules of procedure. What may the Commission do to him under Article XIII, Section 18(2) of the 1987 Constitution?",
+    "stimulus": null,
+    "solution": "Section 18(2) lets the Commission adopt its operational guidelines and rules of procedure, “and cite for contempt for violations thereof in accordance with the Rules of Court.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 18(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Convict him of a crime, following the Revised Penal Code",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18 does not give the Commission the power to try and convict. That belongs to the courts."
+      },
+      {
+        "body": "Cite him for contempt, following the Rules of Court",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 18(2) gives this power and ties it to the Rules of Court."
+      },
+      {
+        "body": "Cite him for contempt, following rules that only it may set",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Commission sets its own procedure, but Section 18(2) says that contempt must be in accordance with the Rules of Court."
+      },
+      {
+        "body": "Ask the Congress to punish him, following its internal rules",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(2) gives the power to the Commission itself. The Congress has no part in it."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0090",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "territory-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A Filipino who resides in another country says that her human rights are being violated there. Does Article XIII, Section 18(3) of the 1987 Constitution cover people like her when it tells the Commission on Human Rights to provide legal measures for protection?",
+    "stimulus": null,
+    "solution": "Section 18(3) covers “the protection of human rights of all persons within the Philippines, as well as Filipinos residing abroad.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 18(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because it is limited to persons inside the Philippines",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(3) covers all persons within the Philippines “as well as” Filipinos residing abroad."
+      },
+      {
+        "body": "No, because Filipinos abroad rely only on the country they live in",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(3) names Filipinos residing abroad, so it does not leave their protection only to the other country."
+      },
+      {
+        "body": "Yes, because it covers all persons of any nationality anywhere",
+        "visual": null,
+        "correct": false,
+        "rationale": "Outside the country, Section 18(3) covers Filipinos, not people of every nationality."
+      },
+      {
+        "body": "Yes, because it includes Filipinos who live abroad",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 18(3) names Filipinos residing abroad."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0091",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "commission-awards-money",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The Commission on Human Rights wants the families of victims of human rights violations to be paid compensation, but suppose that no law provides for this yet. Under Article XIII, Section 18(6) of the 1987 Constitution, what may the Commission do?",
+    "stimulus": null,
+    "solution": "Section 18(6) lets the Commission “recommend to the Congress effective measures to promote human rights and to provide for compensation to victims of violations of human rights, or their families.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 18(6)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Recommend to the Congress measures that will provide for it",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 18(6) gives the Commission the power to recommend, and the Congress makes the law."
+      },
+      {
+        "body": "Order the Department of Budget and Management to release it",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(6) does not let the Commission order the release of public money."
+      },
+      {
+        "body": "Issue its own regulation that will give the families a right to it",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Commission may adopt rules on its own procedure under Section 18(2), but it cannot make laws that grant benefits."
+      },
+      {
+        "body": "Hear the claim of each family and award the amount that is due",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 18(6) does not make the Commission a court that awards money."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0092",
+    "topic": "human-rights",
+    "skill": "rights-commission",
+    "trap": "commission-expands-itself",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Section 18 of Article XIII sets the kind of human rights violations that the Commission on Human Rights investigates. Under Section 19, who may place **other cases** within its authority?",
+    "stimulus": null,
+    "solution": "Section 19 says that the Congress “may provide for other cases of violations of human rights that should fall within the authority of the Commission, taking into account its recommendations.”",
+    "source": {
+      "title": "1987 Constitution of the Republic of the Philippines (NLRC copy, PDF)",
+      "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+      "locator": "Article XIII, Section 19"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Commission itself",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Commission may make recommendations, but Section 19 leaves the decision to another body."
+      },
+      {
+        "body": "The President",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 19 does not mention the President. This change is made through the lawmaking body."
+      },
+      {
+        "body": "The Congress",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 19 gives this power to the Congress, which takes the Commission’s recommendations into account."
+      },
+      {
+        "body": "The Supreme Court",
+        "visual": null,
+        "correct": false,
+        "rationale": "The Court may interpret Section 19, but the section does not give it the power to add cases."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0093",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "torture-absorbed",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "As a means of torturing a detainee, police officers also commit another crime against him. How does Section 15 of RA 9745, the Anti-Torture Act, treat the torture?",
+    "stimulus": null,
+    "solution": "Section 15 says that torture “shall not absorb or shall not be absorbed by any other crime or felony committed as a consequence, or as a means in the conduct or commission thereof.” It is a separate and independent criminal act.",
+    "source": {
+      "title": "Republic Act No. 9745, Anti-Torture Act of 2009 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf",
+      "locator": "Section 15"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "As a part of the other crime, with one penalty",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 15 says that torture shall not be absorbed by any other crime."
+      },
+      {
+        "body": "As the main crime, which absorbs the other one",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 15 also says that torture shall not absorb the other crime."
+      },
+      {
+        "body": "As a separate crime, with its own penalty",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 15 keeps torture apart from the other crime, and its penalties may be imposed along with any other criminal liability."
+      },
+      {
+        "body": "As a circumstance that makes the other crime worse",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 15 treats torture as a crime of its own. The rule that raises the penalty for certain other crimes is in Section 22, not here."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0094",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "calendar-days",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A torture victim files a criminal complaint. Section 9(a) of RA 9745, the Anti-Torture Act, gives the victim a right to a **prompt** investigation. What is the longest period that this allows for completing the report or resolution?",
+    "stimulus": null,
+    "solution": "Section 9(a) says that a prompt investigation means “a maximum period of sixty (60) working days from the time a complaint for torture is filed,” within which the report and/or resolution shall be completed and made available.",
+    "source": {
+      "title": "Republic Act No. 9745, Anti-Torture Act of 2009 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09745.pdf",
+      "locator": "Section 9(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "60 calendar days from the filing of the complaint",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9(a) counts working days, so weekends and holidays are not included."
+      },
+      {
+        "body": "60 working days from the filing of the complaint",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 9(a) sets this length and this starting point."
+      },
+      {
+        "body": "60 working days from the last act of torture",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9(a) counts from the time the complaint is filed, not from the act."
+      },
+      {
+        "body": "5 working days from the filing of the complaint",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes in the first five days of every month in Section 7, which is for updating the lists of detainees."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0095",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "victim-must-be-found",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Four men took part in four different enforced disappearances. Each volunteers information to the authorities. In their cases, Ben and Carlo do **not** appear to be the most guilty, while Dante and Efren do. Who is exempt from liability under Section 20 of RA 10353?",
+    "stimulus": null,
+    "solution": "Section 20 exempts an offender who volunteers information that leads to the discovery of the victim, or to “the prosecution of the offenders without the victim being found,” if he does not appear to be the most guilty. Ben meets both conditions.",
+    "source": {
+      "title": "Republic Act No. 10353, Anti-Enforced or Involuntary Disappearance Act of 2012 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10353.pdf",
+      "locator": "Section 20"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Ben, whose information led to a prosecution but not to the victim",
+        "visual": null,
+        "correct": true,
+        "rationale": "His information led to the prosecution of the offenders, and he does not appear to be the most guilty."
+      },
+      {
+        "body": "Carlo, whose information led to neither the victim nor a prosecution",
+        "visual": null,
+        "correct": false,
+        "rationale": "He is not the most guilty, but Section 20 requires information that leads to one of these results."
+      },
+      {
+        "body": "Dante, whose information led to the victim but not to a prosecution",
+        "visual": null,
+        "correct": false,
+        "rationale": "Finding the victim is enough as a result, but Section 20 leaves out the one who appears to be the most guilty."
+      },
+      {
+        "body": "Efren, whose information led to both the victim and a prosecution",
+        "visual": null,
+        "correct": false,
+        "rationale": "Even with both results, Section 20 leaves out the one who appears to be the most guilty."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0096",
+    "topic": "human-rights",
+    "skill": "rights-protection",
+    "trap": "completed-on-taking",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "In 2015, State agents secretly took a man in an enforced disappearance. To this day, they conceal his fate and whereabouts, and no one has been able to establish these with certainty. How does Section 21 of RA 10353 treat the offense?",
+    "stimulus": null,
+    "solution": "Section 21 says that the act “shall be considered a continuing offense as long as the perpetrators continue to conceal the fate and whereabouts of the disappeared person and such circumstances have not been determined with certainty.”",
+    "source": {
+      "title": "Republic Act No. 10353, Anti-Enforced or Involuntary Disappearance Act of 2012 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10353.pdf",
+      "locator": "Section 21"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "As an offense that ended on the day of the taking",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 21 looks past the day of the taking for as long as the concealment lasts and the facts are uncertain."
+      },
+      {
+        "body": "As an offense that begins once his body is found",
+        "visual": null,
+        "correct": false,
+        "rationale": "The offense does not wait for a body. Section 21 treats it as continuing while the concealment lasts and his fate and whereabouts are not known with certainty."
+      },
+      {
+        "body": "As an offense that is now a simple kidnapping",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 21 does not turn the offense into another crime because time has passed."
+      },
+      {
+        "body": "As an offense that is still continuing",
+        "visual": null,
+        "correct": true,
+        "rationale": "Both conditions in Section 21 are present: the concealment goes on, and the facts are not certain."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0097",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "office-lowers-sentence",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An elected governor is found guilty of a war crime under RA 9851. His lawyer asks for a shorter sentence, and the only reason given is his high position. What does Section 9 say about official capacity?",
+    "stimulus": null,
+    "solution": "Section 9 says that official capacity “shall in no case exempt a person from criminal responsibility under this Act, nor shall it, in and of itself, constitute a ground for reduction of sentence.”",
+    "source": {
+      "title": "Republic Act No. 9851 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_14/RA09851.pdf",
+      "locator": "Section 9"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It does not remove his liability, but it reduces his sentence.",
+        "visual": null,
+        "correct": false,
+        "rationale": "The first part is right, but Section 9 also says that official capacity is not in itself a ground for a lower sentence."
+      },
+      {
+        "body": "It removes his liability if he was in office when he committed the act.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 says that official capacity shall in no case exempt a person from criminal responsibility."
+      },
+      {
+        "body": "It does not affect his liability, but it adds to his sentence.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 9 does not say that holding office makes the sentence heavier."
+      },
+      {
+        "body": "It neither removes his liability nor reduces his sentence by itself.",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 9 rules out both effects."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0098",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "willing-recruit-allowed",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "During an armed conflict, a 16-year-old boy from an indigenous community wants to join the armed forces. His parents and the elders agree. What does Section 22 of RA 8371 say?",
+    "stimulus": null,
+    "solution": "Section 22 bars recruiting members of indigenous communities into the armed forces “against their will.” For children, the rule is stricter: the State shall not recruit them into the armed forces “under any circumstance.” His wish and the agreement of others do not matter.",
+    "source": {
+      "title": "Republic Act No. 8371, Indigenous Peoples’ Rights Act of 1997 (House of Representatives copy, PDF)",
+      "url": "https://docs.congress.hrep.online/legisdocs/ra_10/RA08371.pdf",
+      "locator": "Section 22"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He may not be recruited, whatever the circumstances are.",
+        "visual": null,
+        "correct": true,
+        "rationale": "For children of indigenous communities, Section 22 bars recruitment under any circumstance."
+      },
+      {
+        "body": "He may be recruited, since he is not being forced.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22 looks at the will of the person for members in general, but it allows no such exception for children."
+      },
+      {
+        "body": "He may not be recruited, unless he is kept out of combat.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22 says “under any circumstance,” so work outside combat is not an exception."
+      },
+      {
+        "body": "He may be recruited, but not for use against his own people.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Section 22 mentions use against other indigenous peoples in its rule on recruiting members against their will. It does not allow children to be recruited for other uses."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0099",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "nine-votes-are-enough",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The United Nations Security Council votes on whether to impose sanctions, which is not a procedural matter. Fourteen members vote yes. One permanent member votes no. What happens under Article 27 of the Charter?",
+    "stimulus": null,
+    "solution": "Under Article 27(3), decisions on matters that are not procedural need “an affirmative vote of nine members including the concurring votes of the permanent members.” A vote against by a permanent member blocks the decision.",
+    "source": {
+      "title": "Charter of the United Nations (United Nations)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "locator": "Article 27(3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It passes, because it has at least nine votes in favor.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Nine votes are enough for procedural matters under Article 27(2). Other matters also need the concurring votes of the permanent members."
+      },
+      {
+        "body": "It fails, because a permanent member voted against it.",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the veto, which comes from the requirement of concurring votes in Article 27(3)."
+      },
+      {
+        "body": "It fails, because all fifteen members must vote in favor.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 27(3) asks for nine votes in favor, not all fifteen. A no vote from a non-permanent member would not block it."
+      },
+      {
+        "body": "It passes, because a permanent member cannot block it alone.",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 27(3) requires the concurring votes of the permanent members, so one of them can block it."
+      }
+    ]
+  },
+  {
+    "slug": "human-rights-0100",
+    "topic": "human-rights",
+    "skill": "rights-peace",
+    "trap": "blockade-mix-up",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "To give effect to its decisions, the United Nations Security Council may use measures that do **not** involve armed force. Which of these does Article 41 of the Charter name as such a measure?",
+    "stimulus": null,
+    "solution": "Article 41 lists the complete or partial interruption of economic relations and of means of communication, “and the severance of diplomatic relations.” Demonstrations, blockade and other operations by air, sea or land forces are in Article 42.",
+    "source": {
+      "title": "Charter of the United Nations (United Nations)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "locator": "Article 41, compared with Articles 6 and 42"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Blockade of the country’s seaports",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 42 names blockade as an action by air, sea or land forces."
+      },
+      {
+        "body": "Demonstrations by military aircraft",
+        "visual": null,
+        "correct": false,
+        "rationale": "Article 42 names demonstrations as an action by air, sea or land forces."
+      },
+      {
+        "body": "Severance of diplomatic relations",
+        "visual": null,
+        "correct": true,
+        "rationale": "Article 41 names this among the measures that do not use armed force."
+      },
+      {
+        "body": "Expulsion from the United Nations",
+        "visual": null,
+        "correct": false,
+        "rationale": "This does not use armed force, but Article 41 does not name it. Under Article 6, the General Assembly may expel a Member upon the recommendation of the Security Council."
+      }
+    ]
   }
 ]

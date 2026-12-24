@@ -956,8 +956,8 @@
     "stimulus": null,
     "solution": "Rule VI, Section 3(b) covers communications outside an office’s jurisdiction. The office must refer the letter to the proper office, and acknowledge it by informing the sender of the action taken and attaching a copy of the referral.",
     "source": {
-      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
-      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
       "locator": "Rule VI, Section 3(b)"
     },
     "status": "checked",
@@ -999,8 +999,8 @@
     "stimulus": null,
     "solution": "Rule VI, Section 2 tells the head of a crowded office to devise a mechanism to avoid long queues, “such as by giving each person a ticket number duly countersigned” that specifies the time and date when the person can be served.",
     "source": {
-      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
-      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
       "locator": "Rule VI, Section 2"
     },
     "status": "checked",
@@ -1128,8 +1128,8 @@
     "stimulus": null,
     "solution": "Rule X, Section 1(f) says that nominal value depends on the circumstances of each case, “taking into account the salary of the official or employee, the frequency or infrequency of the giving, the expectation of benefits, and other similar factors.”",
     "source": {
-      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
-      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
       "locator": "Rule X, Section 1(f), exception (1)"
     },
     "status": "checked",
@@ -1171,8 +1171,8 @@
     "stimulus": null,
     "solution": "Section 3(e) of RA 6713 says that “loan” covers both simple loan and commodatum. Rule X explains commodatum as delivering something not consumable so that another may use it for a certain time and return it. Section 7(d) forbids accepting a loan from a person in connection with official duties.",
     "source": {
-      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (DSWD Field Office I copy, PDF)",
-      "url": "https://fo1.dswd.gov.ph/wp-content/uploads/2013/07/irr-RA-No-6713.pdf",
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
       "locator": "Rule X, Section 1(f), definition of loan and commodatum"
     },
     "status": "checked",
@@ -1716,6 +1716,2586 @@
         "visual": null,
         "correct": false,
         "rationale": "Section 4(A)(a) is about public over personal interest and careful use of resources. It does not contain this line."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0041",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "duty-quality-mix-up",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Three units of a provincial office each rent a printer that is idle most of the day. The office head has them share one, so that less public money is wasted. Which norm of conduct in Section 4 of RA 6713 does this follow most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(a), on commitment to public interest, says that government resources must be used “efficiently, effectively, honestly and economically, particularly to avoid wastage in public funds and revenues.” Sharing one printer avoids that waste.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Commitment to public interest",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(a) requires government resources to be used economically, particularly to avoid wastage in public funds."
+      },
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up saving resources with quality of work. Section 4(A)(b) is about excellence, skill and devotion to duty, not wasted public funds."
+      },
+      {
+        "body": "Simple living",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up office spending with personal spending. Section 4(A)(h) is about the modest lives of officials, employees and their families."
+      },
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up thrift with service. Section 4(A)(e) is about prompt and courteous service, clear information and less red tape."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0042",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "regulated-means-government",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 3(a) of RA 6713 defines “Government.” Which of these bodies falls within that definition?",
+    "stimulus": null,
+    "solution": "Section 3(a) says that “Government” includes the national government, the local governments, and all other instrumentalities, agencies or branches of the Republic, “including government-owned or controlled corporations, and their subsidiaries.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A private bank supervised by a government agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats government supervision as government ownership. A privately owned bank is not an agency or instrumentality of the Republic just because an agency supervises it."
+      },
+      {
+        "body": "A private builder hired for a public road project",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a government contract as government status. A private contractor stays a private business while it does public work."
+      },
+      {
+        "body": "A subsidiary of a government-owned corporation",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(a) expressly includes government-owned or controlled corporations and their subsidiaries."
+      },
+      {
+        "body": "A foreign embassy that has its office in Manila",
+        "visual": null,
+        "correct": false,
+        "rationale": "This goes by location. An embassy represents a foreign state, while Section 3(a) covers the Republic of the Philippines and its parts."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0043",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "paper-sale",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A builder with a pending permit signs a deed “selling” a van to the permit officer for ₱900,000. Both have secretly agreed that the officer will never pay. How does Section 3(c) of RA 6713 treat the van?",
+    "stimulus": null,
+    "solution": "Section 3(c) says that “gift” includes “a simulated sale or an ostensibly onerous disposition.” A sale is simulated when it only looks like a sale. Here no price will ever be paid, so the van is a gift.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "As a purchase, because a signed deed states a price",
+        "visual": null,
+        "correct": false,
+        "rationale": "This trusts the paper over the real agreement. Section 3(c) looks past a sale that is only simulated."
+      },
+      {
+        "body": "As a loan, because the price has not yet been paid",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mistakes a price that will never be paid for a debt. The two agreed that nothing is owed, so nothing was lent."
+      },
+      {
+        "body": "As a gift, but only once the officer resells the van",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition that is not in the law. Section 3(c) does not require the receiver to resell the thing or earn from it."
+      },
+      {
+        "body": "As a gift, because the term includes a simulated sale",
+        "visual": null,
+        "correct": true,
+        "rationale": "The sale exists only on paper, and Section 3(c) expressly counts a simulated sale as a gift."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0044",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "seniority-rule",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The only official authorized to sign a certificate is on leave. Two officials in his unit are next in rank. Under the Implementing Rules of RA 6713, how is it decided which of them signs?",
+    "stimulus": null,
+    "solution": "Rule VI, Section 5 tells the agency head to issue an office order on who signs when the regular signatory is absent. If two or more officials are next in rank, the order “shall prescribe the order of priority among the officials next in rank within the same organizational unit.”",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule VI, Section 5(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "By comparing their years in government service",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes a seniority rule. Rule VI, Section 5(2) relies on the priority stated in an office order, not on length of service."
+      },
+      {
+        "body": "By the order of priority set in an office order",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 5(2) requires an office order that ranks the officials next in rank within the same unit."
+      },
+      {
+        "body": "By having both of them sign the certificate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up choosing a substitute with adding signatures. The Rules call for an order of priority, not for joint signing."
+      },
+      {
+        "body": "By naming an officer-in-charge of lower rank",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the rule for a different case. Under Rule VI, Section 5(3), it applies when no official next in rank is present and available."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0045",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "annual-filing-is-enough",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Mr. Salas, a permanent employee, filed his yearly SALN on April 20, 2026. He retired on June 30, 2026. What does Section 8(A) of RA 6713 require of him after he retires?",
+    "stimulus": null,
+    "solution": "Section 8(A) sets three filing times: within 30 days after assumption of office, on or before April 30 of every year thereafter, and “within thirty (30) days after separation from the service.” Retirement is a separation, so he must file again within 30 days.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(A), item (c) on when the documents must be filed"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "To file another SALN within 30 days",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(A) requires a filing within 30 days after separation from the service, apart from the yearly one."
+      },
+      {
+        "body": "To file nothing more, as he filed in April",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the yearly filing as enough. Section 8(A) sets a separate filing after separation from the service."
+      },
+      {
+        "body": "To file another SALN by April 30, 2027",
+        "visual": null,
+        "correct": false,
+        "rationale": "This applies the yearly deadline to someone who has left. After separation, the period is 30 days."
+      },
+      {
+        "body": "To file another SALN within 60 days",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the 60-day period for divestment in Section 9. The filing period after separation is 30 days."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0046",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "income-size",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Ms. Dizon, a city employee, owns a bakery. Which added fact would create a conflict of interest as defined in Section 3(i) of RA 6713?",
+    "stimulus": null,
+    "solution": "Under Section 3(i), owning a business is only half of the test. The interest of the business, or the owner’s rights or duties in it, must also be ones that “may be opposed to or affected by the faithful performance of official duty.” That is so when she must inspect her own bakery.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(i)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Her bakery earns more than her government salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at the size of the income. Section 3(i) asks whether the business interest may clash with official duty."
+      },
+      {
+        "body": "Her bakery is managed by her sister every day",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at who runs the shop. A relative’s help does not by itself set the business against her official duty."
+      },
+      {
+        "body": "Her bakery has been losing money for two years",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up business trouble with a conflict of interest. Losses alone do not touch her official duty."
+      },
+      {
+        "body": "Her official work includes inspecting that bakery",
+        "visual": null,
+        "correct": true,
+        "rationale": "Her interest as owner may be affected by the faithful performance of her duty to inspect, which completes the test in Section 3(i)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0047",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "conviction-first",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An employee was found to have violated RA 6713 in a proper administrative proceeding. He argues that he cannot be removed because no criminal case was filed. What does Section 11(b) say about this argument?",
+    "stimulus": null,
+    "solution": "Section 11(b) says that a violation proven in a proper administrative proceeding “shall be sufficient cause for removal or dismissal of a public official or employee, even if no criminal prosecution is instituted against him.” The penalty actually imposed still depends on the gravity of the offense.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It succeeds, because a criminal conviction must come first",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up two separate kinds of cases. Section 11(b) does not wait for a criminal case, much less a conviction."
+      },
+      {
+        "body": "It fails, because the proven violation is sufficient cause",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(b) makes a violation proven in a proper administrative proceeding sufficient cause for removal, even with no criminal case."
+      },
+      {
+        "body": "It succeeds, because a fine is the only administrative penalty",
+        "visual": null,
+        "correct": false,
+        "rationale": "This remembers only part of the penalties. Section 11(a) lists a fine, suspension, or removal, depending on the gravity of the offense."
+      },
+      {
+        "body": "It fails, but only if a criminal case is filed later",
+        "visual": null,
+        "correct": false,
+        "rationale": "This keeps a link to criminal cases that the law drops. Section 11(b) applies even if no criminal prosecution is ever started."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0048",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "gain-required",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A clerk learned at work the confidential date of a surprise safety inspection. She posted it online, and unsafe factories hid their violations. She says, “I broke no rule, because I gained nothing.” How does Section 7(c) of RA 6713 answer her?",
+    "stimulus": null,
+    "solution": "Section 7(c) forbids using or divulging confidential information known by reason of one’s office and not made available to the public, either to further private interests or give undue advantage to anyone, or “to prejudice the public interest.” Personal gain is only one of the situations covered.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(c)(1) and (2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She is right, because the information must be used to earn money for oneself",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads private interest as the only case. Section 7(c) also names undue advantage to anyone and prejudice to the public interest."
+      },
+      {
+        "body": "She is right, because posting information is different from misusing it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out half of the ban. Section 7(c) says that officials and employees shall not “use or divulge” such information."
+      },
+      {
+        "body": "She is wrong, because undue advantage to others and public harm are covered too",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(c) covers private interests, undue advantage to anyone, and prejudice to the public interest, so a leak can be prohibited without personal gain."
+      },
+      {
+        "body": "She is wrong, because everything learned at work must be kept from the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the ban. Section 7(c) covers confidential or classified information not made available to the public, not everything learned at work."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0049",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "neutrality-for-justness",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "More than one norm in Section 4 of RA 6713 speaks against discrimination. Which one expressly gives special mention to “the poor and the underprivileged”?",
+    "stimulus": null,
+    "solution": "Section 4(A)(c), on justness and sincerity, says that officials and employees “shall not discriminate against anyone, especially the poor and the underprivileged.” Political neutrality also bars unfair discrimination, but its special mention is of party affiliation or preference.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(c), on discrimination"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks the other norm against discrimination. Section 4(A)(d) speaks of service regardless of party affiliation or preference and does not mention the poor."
+      },
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks a norm with a related idea. Section 4(A)(e) asks for an understanding of conditions in depressed areas, but it does not contain this rule against discrimination."
+      },
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links equality with democracy in general. Section 4(A)(g) is about democratic values, public accountability and civilian authority."
+      },
+      {
+        "body": "Justness and sincerity",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(c) forbids discrimination against anyone, “especially the poor and the underprivileged.”"
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0050",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "persons-are-human",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A land corporation with a pending application pays for a licensing officer’s resort vacation. He says that Section 7(d) of RA 6713 bans gifts from “any person,” and a corporation is not a person. What does Section 3(h) show?",
+    "stimulus": null,
+    "solution": "Section 3(h) says that “person” includes “natural and juridical persons unless the context indicates otherwise.” A natural person is a human being. A juridical person is an entity, such as a corporation, that the law treats as a person. A gift from a corporation can therefore be covered.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(h)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He is right, because the term means human beings only",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the everyday meaning of the word. Section 3(h) includes juridical persons as well as natural persons."
+      },
+      {
+        "body": "He is wrong, because the term includes juridical persons",
+        "visual": null,
+        "correct": true,
+        "rationale": "A corporation is a juridical person, and Section 3(h) includes both natural and juridical persons."
+      },
+      {
+        "body": "He is right, because the term means public officials only",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the giver with the receiver. The ban binds public officials and employees, but “person” in Section 3(h) is not limited to them."
+      },
+      {
+        "body": "He is wrong, but only if one human being owns the corporation",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition about ownership. Section 3(h) includes juridical persons without asking how many owners they have."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0051",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "nothing-received",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "While processing a store’s permit, an officer asks the owner to donate a television for the officer’s home. The owner refuses. The officer says that he did nothing wrong because he received nothing. What does Section 7(d) of RA 6713 show?",
+    "stimulus": null,
+    "solution": "Section 7(d) says that public officials and employees “shall not solicit or accept, directly or indirectly, any gift” from any person in the course of their official duties. To solicit is to ask. The request is prohibited even if it is refused.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(d), first paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Asking for the gift was already prohibited",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(d) uses the words “solicit or accept,” so the request is covered even though no gift was given."
+      },
+      {
+        "body": "Only the actual receipt of a gift is prohibited",
+        "visual": null,
+        "correct": false,
+        "rationale": "This drops one of the two verbs in the law. Section 7(d) bans soliciting as well as accepting."
+      },
+      {
+        "body": "Asking is prohibited only if it is put in writing",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition about form. Section 7(d) covers soliciting “directly or indirectly” and does not require a written request."
+      },
+      {
+        "body": "Asking is allowed until the permit is released",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a pending permit as a safe time to ask. Section 7(d) covers gifts sought in the course of official duties."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0052",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "csc-for-all",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Ms. Ramos is a newly elected municipal councilor. Under Section 8(A) of RA 6713, with which office are the SALNs of local officials like her to be filed?",
+    "stimulus": null,
+    "solution": "Section 8(A) says that regional and local officials and employees file “with the Deputy Ombudsman in their respective regions.” In practice, a SALN is first submitted to the declarant’s own office, which sends it on. The 2025 list of repository agencies of the Civil Service Commission also places municipal elective officials under the Deputy Ombudsman.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(A), item (3) on where the documents must be filed"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The national office of the Ombudsman",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks the right institution but the wrong office. In Section 8(A), the national office is for constitutional and national elective officials."
+      },
+      {
+        "body": "The Office of the President",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the office for national executive officials and for armed forces officers from the rank of colonel or naval captain. A councilor is a local official."
+      },
+      {
+        "body": "The Deputy Ombudsman in the region",
+        "visual": null,
+        "correct": true,
+        "rationale": "Item (3) of the filing list in Section 8(A) gives this office for regional and local officials and employees."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the agency that administers the law with the filing office. In Section 8(A), the Commission receives the statements of those not covered by the other items."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0053",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "open-records-mix-up",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A citizen asks an agency for four documents. Which one is expressly among the exceptions to the duty to provide official documents in Rule IV, Section 3 of the Implementing Rules of RA 6713?",
+    "stimulus": null,
+    "solution": "Rule IV, Section 3(d) excepts information, records or documents that comprise “drafts of decisions, orders, rulings, policy decisions, memoranda, etc.” Rule IV, Section 2, on the other hand, tells agencies to inform the public of their rules and procedures, work programs, projects and performance reports.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule IV, Section 3(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A draft of a decision that is still being written",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule IV, Section 3(d) lists drafts of decisions among the exceptions."
+      },
+      {
+        "body": "A report on how the agency performed last year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats an internal-sounding report as secret. Rule IV, Section 2 lists performance reports among the things the public must be informed of."
+      },
+      {
+        "body": "A guide to the agency’s rules and procedures",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has it backward. Rule IV, Section 2 tells agencies to inform the public of their policies, rules and procedures."
+      },
+      {
+        "body": "A list of the agency’s work programs and projects",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up plans with drafts. Rule IV, Section 2 lists work programs, projects and performance targets among the things the public must be informed of."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0054",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "from-first-day",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Mr. Lim joined the government in 2018. In May 2026 he was moved to a licensing unit, and only then did his shares in a company create a conflict of interest. Under the Implementing Rules of RA 6713, from when is his 60-day period to divest counted?",
+    "stimulus": null,
+    "solution": "Section 9 of the law counts the periods from assumption of office. Rule IX, Section 2(a) of the Implementing Rules adds that, for those already in the service, the periods are “reckoned from the date when the conflict of interest had arisen.” For Mr. Lim, that date is in May 2026.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule IX, Section 2(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "From the date when he joined in 2018",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses the starting point for conflicts that exist on entering office. His conflict arose years later, so Rule IX, Section 2(a) counts from that later date."
+      },
+      {
+        "body": "From the date when he files his next SALN",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up disclosure with divestment. Filing a statement does not start the period in Rule IX."
+      },
+      {
+        "body": "From the date when the conflict arose",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule IX, Section 2(a) uses this date for those who are already in the service when a conflict of interest arises."
+      },
+      {
+        "body": "From the date when a complaint is filed",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that someone must complain first. Under Rule IX, the duty to divest starts from the conflict itself."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0055",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "rank-is-rewarded",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which of these is expressly named in Section 6 of RA 6713 as something to be considered in giving awards to outstanding public officials and employees?",
+    "stimulus": null,
+    "solution": "Section 6 names the years of service, the quality and consistency of performance, “the obscurity of the position,” the level of salary, the unique and exemplary quality of a certain achievement, and the risks or temptations inherent in the work. The list lets little-noticed workers be recognized too.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 6, third paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The number of workers supervised",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that awards favor high rank. Section 6 does not name the size of a person’s staff."
+      },
+      {
+        "body": "The highest school degree earned",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up awards with hiring standards. Section 6 names service and performance factors, not school degrees."
+      },
+      {
+        "body": "The rating in the civil service exam",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up awards with eligibility for a post. Section 6 does not name exam ratings."
+      },
+      {
+        "body": "The obscurity of the position held",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 6 names this factor, so a worker in a little-known post can be recognized."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0056",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "unpaid-means-exempt",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ana gives free voluntary service, without pay, to a government agency. Under Rule XII of the Implementing Rules of RA 6713, which of these does **not** apply to her?",
+    "stimulus": null,
+    "solution": "Rule XII, Section 1(d) says that volunteers are covered by the laws on rewards, the norms of conduct, the duties of public officers, the prohibitions and sanctions, and civil and criminal liability. Section 1(e) exempts them from filing SALNs and financial disclosures, from “the requirement on divestment,” and from the eligibility requirement for their designations.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule XII, Section 1(d) and (e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The norms of ethical conduct",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that ethics rules follow the paycheck. Rule XII, Section 1(d) says that volunteers are covered by the norms of conduct and ethical standards."
+      },
+      {
+        "body": "The requirement on divestment",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule XII, Section 1(e) expressly exempts those who render free voluntary service from this requirement."
+      },
+      {
+        "body": "The duties of public officers",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a volunteer as an outsider. Rule XII, Section 1(d) covers volunteers under the duties and obligations of public officers and employees."
+      },
+      {
+        "body": "The rules on criminal liability",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that unpaid work brings no liability. Rule XII, Section 1(d) lists civil and criminal liability among the things that cover volunteers."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0057",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "either-condition",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A government accountant wants to take private accounting clients while she is still in office. Which conditions does Section 7(b)(2) of RA 6713 set for the private practice of a profession?",
+    "stimulus": null,
+    "solution": "Section 7(b)(2) bars private practice “unless authorized by the Constitution or law, provided, that such practice will not conflict or tend to conflict with their official functions.” Both parts must be met: legal authority, and no conflict or tendency to conflict.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b)(2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is authorized by the Constitution or law, **or** it will not conflict or tend to conflict with her functions",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns two joint conditions into a choice. Under Section 7(b)(2), having no conflict is not enough without legal authority, and authority does not excuse a conflict."
+      },
+      {
+        "body": "It is done outside office hours, **and** it will not use any equipment or supplies of her office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This relies on common workplace rules. Working after hours with her own equipment does not supply the legal authority that Section 7(b)(2) requires."
+      },
+      {
+        "body": "It is reported in her yearly SALN, **and** it will not earn her more than her government salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up disclosure with permission. Section 7(b)(2) says nothing about reporting the income or limiting its amount."
+      },
+      {
+        "body": "It is authorized by the Constitution or law, **and** it will not conflict or tend to conflict with her functions",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(b)(2) requires legal authority and then adds, with the word “provided,” that there be no conflict or tendency to conflict."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0058",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "good-work-in-general",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "An assessor’s office rewrites its technical guide in everyday words so that residents can follow each step. It also puts up a box for their suggestions. Which norm in Section 4 of RA 6713 calls for these acts most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(e), on responsiveness to the public, tells officials and employees to provide information on policies and procedures “in clear and understandable language” and to “encourage suggestions.” The office did both.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(e) expressly calls for information in clear and understandable language and for encouraging suggestions."
+      },
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats any good work as professionalism. Section 4(A)(b) is about excellence, skill and devotion to duty, and it does not mention clear language or suggestions."
+      },
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up serving everyone with explaining clearly. Section 4(A)(d) is about service without unfair discrimination and regardless of party."
+      },
+      {
+        "body": "Commitment to public interest",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks the broadest-sounding norm. Section 4(A)(a) is about public over personal interest and the careful use of government resources and powers."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0059",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "travel-grant-rule",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Visiting officials of a foreign government give a public employee an inexpensive key chain as a souvenir. What does Section 7(d) of RA 6713 allow her to do with it?",
+    "stimulus": null,
+    "solution": "Under Section 7(d)(i), Congress consents to “the acceptance and retention by a public official or employee of a gift of nominal value tendered and received as a souvenir or mark of courtesy.” Retention means keeping it.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(d)(i)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Accept it only if her agency head permits",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the rule on travel grants. Under Section 7(d)(iii), that permission is for foreign travel expenses of more than nominal value."
+      },
+      {
+        "body": "Accept it and keep it as her own",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7(d)(i) allows both acceptance and retention of a gift of nominal value received as a souvenir or mark of courtesy."
+      },
+      {
+        "body": "Accept it but turn it over to her agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misses the word “retention.” Section 7(d)(i) lets the employee keep the souvenir."
+      },
+      {
+        "body": "Decline it, since it is from a foreign state",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes a total ban on foreign gifts. Section 7(d) lists gifts from foreign governments that may be accepted."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0060",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "still-in-office",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The Civil Service Commission received an employee’s SALN eleven years ago and now plans to destroy it. Under Section 8(C) of RA 6713, which fact would be a reason **not** to destroy it?",
+    "stimulus": null,
+    "solution": "Section 8(C)(4) makes a statement available to the public for ten years after it is received. After that, it “may be destroyed unless needed in an ongoing investigation.” Eleven years have passed, so an ongoing investigation that needs the statement is the only reason in Section 8(C) to keep it.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(C)(4)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The employee who filed it is still in the service",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that the period depends on the employee’s service. Section 8(C)(4) counts ten years from receipt of the statement."
+      },
+      {
+        "body": "A news reporter was once given a copy of it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up public access with keeping the record. A past request does not extend the ten years in Section 8(C)(4)."
+      },
+      {
+        "body": "It is needed in an ongoing investigation",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the one exception that Section 8(C)(4) states for statements more than ten years old."
+      },
+      {
+        "body": "It lists land and houses in several provinces",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at what the statement contains. Section 8(C)(4) does not set a longer period for larger or scattered property."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0061",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "resignation-cures-all",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Mr. Tan’s duties conflict with a company where he was manager and holds enough shares to elect a director. He resigned as manager on time, but his duties still affect the company’s interests, and he still owns the shares. Under the Implementing Rules of RA 6713, has he done enough?",
+    "stimulus": null,
+    "solution": "Rule IX, Section 1(b) treats a substantial stockholder whose company interest is opposed to or affected by his official duty as having a conflict of interest. Section 2(b) then says that divestment is mandatory “even if he has resigned from his position in any private business enterprise.” Resigning as manager did not remove the conflict caused by the shares.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule IX, Section 2(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because he must also divest himself of the shares",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule IX, Section 2(b) makes divestment mandatory while the conditions for a conflict are present, even after he resigns from the company."
+      },
+      {
+        "body": "No, because he must also resign from his public office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the remedy around. Rule IX tells him to give up the private position and interest, not the government post."
+      },
+      {
+        "body": "Yes, because resigning on time ends any conflict",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats resignation as a full cure. His shares still make him a substantial stockholder, so Rule IX, Section 2(b) requires divestment."
+      },
+      {
+        "body": "Yes, because stockholders do not manage a company",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at who runs the business. Rule IX, Section 1(b) lists being a substantial stockholder as its own basis for a conflict."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0062",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "keeper-sues",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A lending firm uses a public employee’s SALN to sell him loans, which Section 8(D) of RA 6713 prohibits. Whom does Section 11(d) expressly allow to bring an action against the firm?",
+    "stimulus": null,
+    "solution": "Section 11(d) says that “the official or employee concerned may bring an action against any person who obtains or uses a report for any purpose prohibited by Section 8 (D).” The court may assess a penalty of up to ₱25,000, unless a heavier sanction applies.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The office that keeps the SALN",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up keeping the record with the right given in Section 11(d). That right belongs to the official or employee concerned."
+      },
+      {
+        "body": "Any citizen who learns of the use",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the public’s right to see a SALN with a right to sue over its misuse. Section 11(d) names only the official or employee concerned."
+      },
+      {
+        "body": "Any rival firm that lost customers",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the matter as a business dispute. Section 11(d) protects the official or employee concerned, not competing firms."
+      },
+      {
+        "body": "The employee whose SALN was used",
+        "visual": null,
+        "correct": true,
+        "rationale": "He is “the official or employee concerned,” the person named in Section 11(d)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0063",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "ban-without-exception",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Leo works in a city employment office. His assigned job is to refer job seekers to private companies that regularly list vacancies with the office. Under Rule X of the Implementing Rules of RA 6713, how is his referral of a qualified applicant treated?",
+    "stimulus": null,
+    "solution": "Section 7(b)(3) of the law bars recommending a person to a private enterprise that has a regular or pending official transaction with one’s office. Rule X, Section 1(d) of the Implementing Rules excepts a recommendation or referral that is mandated by law or international agreements, or made “as part of the functions of his office.” Leo’s referrals are his assigned job.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is prohibited, because the companies regularly deal with his office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops at the general rule. Regular transactions trigger the ban, but Rule X, Section 1(d) excepts referrals that are part of the functions of the office."
+      },
+      {
+        "body": "It is allowed, because referral is part of his office’s functions",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule X, Section 1(d) excepts a recommendation or referral made as part of the functions of one’s office."
+      },
+      {
+        "body": "It is allowed, because the ban covers only recommendations for a fee",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition about payment. The ban in Rule X, Section 1(d) applies whether or not the employee is paid for the recommendation."
+      },
+      {
+        "body": "It is prohibited, because a year must pass after he leaves the office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misuses the one-year rule. That rule extends the ban after a person leaves office, and it does not cancel the exception for official functions."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0064",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "family-means-relatives",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "RA 6713 defines both “family” and “relatives.” Which person is a “relative” of a public employee under Section 3(k) but is **not** part of the employee’s “family” under Section 3(g)?",
+    "stimulus": null,
+    "solution": "Section 3(g) limits “family” to the spouse and unmarried children under eighteen. Section 3(k) defines “relatives” as persons related within the fourth civil degree of consanguinity or affinity, including bilas, inso and balae. A sister is related in the second degree, so she is a relative but is outside the “family.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(g) and (k)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The employee’s son, aged 10",
+        "visual": null,
+        "correct": false,
+        "rationale": "This overlooks the overlap of the two terms. An unmarried 10-year-old son is a relative in the first degree, but he is also part of the “family.”"
+      },
+      {
+        "body": "The employee’s godmother",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a close social tie as kinship. A godmother is not a “relative” unless she is also related by blood or marriage within the fourth degree."
+      },
+      {
+        "body": "The employee’s sister",
+        "visual": null,
+        "correct": true,
+        "rationale": "A sister is within the fourth civil degree, but Section 3(g) covers only the spouse and unmarried children under eighteen."
+      },
+      {
+        "body": "The child of a first cousin",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts one degree too few. A first cousin is in the fourth degree, so the cousin’s child is in the fifth, which is outside Section 3(k)."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0065",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "relatives-always-exempt",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "At a permit officer’s birthday party, his aunt gives him a watch. Rule X of the Implementing Rules of RA 6713 has an exception for gifts from relatives. Which fact would take the watch **outside** that exception?",
+    "stimulus": null,
+    "solution": "Exception (2) in Rule X, Section 1(f) covers a gift from a member of the family or a relative, given on the occasion of a family celebration, “and without any expectation of pecuniary gain or benefit.” If the aunt expects a benefit in return, the last condition is not met.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(f), exception (2)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She expects him to approve her pending permit",
+        "visual": null,
+        "correct": true,
+        "rationale": "A gift from a relative must be given without any expectation of pecuniary gain or benefit, so this fact breaks a condition of the exception."
+      },
+      {
+        "body": "She is not his parent, spouse, brother or sister",
+        "visual": null,
+        "correct": false,
+        "rationale": "This limits relatives to the closest kin. An aunt is within the fourth civil degree, so she is a relative as defined in the law."
+      },
+      {
+        "body": "She gave it at a birthday, not at Christmas",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up family celebrations with national holidays. The exception speaks of a family celebration, and a birthday party can be one."
+      },
+      {
+        "body": "She handed it to him without a signed note",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition about form. The exception does not require any paper to go with the gift."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0066",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "non-routine-reply",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An agency receives a written request that is within its jurisdiction and is merely routine. Under Rule VI of the Implementing Rules of RA 6713, what must its letter of acknowledgment specify?",
+    "stimulus": null,
+    "solution": "For routine matters within the agency’s jurisdiction, Rule VI, Section 3(a)(1) calls for a note or letter of acknowledgment “specifying the date when the matter will be disposed of and the name of the official or employee in charge thereof.”",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule VI, Section 3(a)(1)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Which agency has the power to act and who received the referral",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is closer to the rule for requests outside the agency’s jurisdiction, which are referred to the proper agency under Rule VI, Section 3(b)."
+      },
+      {
+        "body": "When the matter will be settled and who is in charge of it",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 3(a)(1) requires the date when the matter will be disposed of and the name of the person in charge."
+      },
+      {
+        "body": "What legal issues are involved and who will study each of them",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats a routine request as a hard one. Rule VI, Section 3(a)(1) asks for a date and a name, not a list of legal issues."
+      },
+      {
+        "body": "How many requests are waiting and who sent the earlier ones",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up a reply to one person with a report on the agency’s workload. Rule VI does not require it, and it would name other people needlessly."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0067",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "country-means-democracy",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A town employee starts a campaign that urges co-workers to choose locally woven cloth and to take pride in Filipino weaving. Which norm of conduct in Section 4 of RA 6713 does this follow most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(f), on nationalism and patriotism, tells officials and employees to “promote the use of locally produced goods, resources and technology and encourage appreciation and pride of country and people.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(f)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks another norm that mentions the country. Section 4(A)(g) is about democratic values, public accountability, the Constitution and loyalty to country above persons or party."
+      },
+      {
+        "body": "Simple living",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links local cloth with a modest life. Section 4(A)(h) is about living within one’s position and income and avoiding a display of wealth."
+      },
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(f) expressly calls for promoting locally produced goods and encouraging pride of country and people."
+      },
+      {
+        "body": "Justness and sincerity",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks a norm about treating people fairly. Section 4(A)(c) does not speak of locally made goods or national pride."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0068",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "source-of-records",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Within 30 days from assuming office, those required to file a SALN must also sign an authority to obtain documents on their assets and liabilities from government agencies. Under Section 8(A) of RA 6713, in whose favor is this authority given?",
+    "stimulus": null,
+    "solution": "Section 8(A) requires “the necessary authority in favor of the Ombudsman to obtain from all appropriate government agencies, including the Bureau of Internal Revenue,” documents that may show the person’s assets, liabilities, net worth, business interests and financial connections in previous years.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 8(A), paragraph on the authority to obtain documents"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Commission on Audit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links financial records with the government’s auditor. Section 8(A) does not name the Commission on Audit for this authority."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks the agency with primary responsibility for enforcing RA 6713. The authority to obtain these documents is in favor of the Ombudsman."
+      },
+      {
+        "body": "The Bureau of Internal Revenue",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the source with the receiver. Section 8(A) names the Bureau as one of the agencies from which documents may be obtained."
+      },
+      {
+        "body": "The Ombudsman",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 8(A) says that the authority is in favor of the Ombudsman."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0069",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "corporations-only",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A new official is a partner in a small firm, and this creates a conflict of interest with his post. He says that Section 9 of RA 6713 is only for those with positions or shares in corporations. What does Section 9 provide for partners?",
+    "stimulus": null,
+    "solution": "After stating the rule on resigning within 30 days and/or divesting within 60 days, Section 9 adds: “The same rule shall apply where the public official or employee is a partner in a partnership.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 9, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "They are bound by the same rule",
+        "visual": null,
+        "correct": true,
+        "rationale": "The second paragraph of Section 9 applies the same rule to a partner in a partnership."
+      },
+      {
+        "body": "They are exempt from the rule",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads the rule as one for corporations only. Section 9 expressly extends it to partners."
+      },
+      {
+        "body": "They are given one year to comply",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the one-year ban that applies after leaving office under Section 7(b). Section 9 gives partners the same 30-day and 60-day periods."
+      },
+      {
+        "body": "They are asked only to disclose it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the SALN with divestment. Disclosing the interest does not replace the duties in Section 9."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0070",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "addressee-only",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Rosa received a properly approved written opinion from her agency on how RA 6713 applies to her SALN. Ben, who had the same question and the same relevant facts, then followed the opinion in good faith. Under Section 10 of RA 6713, is Ben protected from the sanctions in the Act?",
+    "stimulus": null,
+    "solution": "Section 10(b) protects “the individual to whom an opinion is rendered, and any other individual involved in a similar factual situation” who, after the opinion is issued, “acts in good faith in accordance with it.” Section 10(c) extends the opinion process to other offices, subject to the required approval. Ben meets these conditions.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 10(b) and (c)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because the opinion was addressed to Rosa and not to him",
+        "visual": null,
+        "correct": false,
+        "rationale": "This limits the protection to the person who received the opinion. Section 10(b) also covers others in a similar factual situation."
+      },
+      {
+        "body": "Yes, because it also protects others in similar situations",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 10(b) extends the protection to any other individual in a similar factual situation who acts in good faith in accordance with the opinion."
+      },
+      {
+        "body": "Yes, because one opinion protects everyone in the same agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the protection. Section 10(b) requires a similar factual situation and good-faith action in accordance with the opinion."
+      },
+      {
+        "body": "No, because only a court’s ruling can protect him from sanctions",
+        "visual": null,
+        "correct": false,
+        "rationale": "This overlooks the process in the law itself. Section 10 allows approved written opinions and protects those who follow them in good faith."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0071",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "law-sets-the-ceiling",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An agency validly issues a rule that its employees may not accept any gift from clients, not even one of nominal value. An employee says that RA 6713 is less strict about small gifts, so the agency’s rule has no effect. What does Section 13 of RA 6713 show?",
+    "stimulus": null,
+    "solution": "Section 13 says that nothing in the Act shall be construed to derogate from any law or agency regulation “which provides for more stringent standards” for its officials and employees. A stricter agency rule therefore continues to apply beside the Act.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The rule fails, because an agency cannot be stricter than the Act",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the Act as the strictest standard allowed. Section 13 expressly leaves room for agency regulations with more stringent standards."
+      },
+      {
+        "body": "The rule stands, because the Act does not weaken stricter standards",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 13 protects a law or agency regulation that sets more stringent standards for officials and employees."
+      },
+      {
+        "body": "The rule fails, because only the Civil Service Commission can set standards",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up enforcing the Act with setting stricter standards. Section 12 gives the Commission primary responsibility for the Act, but Section 13 recognizes regulations prescribed by “any body or agency.”"
+      },
+      {
+        "body": "The rule stands, because the Act itself bans gifts of every value",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reaches the right result for a wrong reason. Section 3(c) leaves out of the term “gift” an unsolicited gift of nominal value that is not given for a favor."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0072",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "democracy-is-patriotism",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "During a flood, an army officer tells a town’s relief coordinator to take orders from him instead of from the mayor, who lawfully leads the relief work. The coordinator keeps following the mayor, to show that civilian officials are not under the military. Which norm of conduct in Section 4 of RA 6713 does this follow most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(g), on commitment to democracy, tells officials and employees to “manifest by deeds the supremacy of civilian authority over the military.” The coordinator did this by continuing to follow the mayor, the civilian authority in charge.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(g)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up democratic rule with love of country. Section 4(A)(f) is about loyalty to the Republic, local products and defending sovereignty against foreign intrusion."
+      },
+      {
+        "body": "Political neutrality",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up refusing military orders with staying out of party politics. Section 4(A)(d) is about serving everyone regardless of party affiliation or preference."
+      },
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats any proper conduct at work as professionalism. Section 4(A)(b) is about excellence, skill, devotion to duty and discouraging wrong perceptions of undue patronage."
+      },
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(g) expressly calls for deeds that show the supremacy of civilian authority over the military."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0073",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "clock-starts-with-the-writer",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A resident wrote to an agency on June 1 and mailed the letter on June 2. The agency received it on June 8 and gave it to the assigned employee on June 10. Under Rule VI, Section 3 of the Implementing Rules of RA 6713, from which date is the period for acting on the letter counted?",
+    "stimulus": null,
+    "solution": "The last paragraph of Rule VI, Section 3 says that the period “shall be counted from date of receipt of the written or verbal communication by the department, office or agency concerned.” The agency received the letter on June 8.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule VI, Section 3, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "June 1, when the resident wrote it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This starts the period with the writer. Rule VI, Section 3 looks at receipt by the agency, not at the date on the letter."
+      },
+      {
+        "body": "June 2, when the resident mailed it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up sending with receiving. Rule VI, Section 3 counts from the date when the agency receives the communication."
+      },
+      {
+        "body": "June 8, when the agency received it",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 3 counts the period from the date of receipt by the department, office or agency concerned."
+      },
+      {
+        "body": "June 10, when the employee was given it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up receipt by the agency with receipt by one employee. Time spent passing the letter around inside the agency does not move the starting date in Rule VI, Section 3."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0074",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "ban-ends-with-the-job",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Nora resigned from a permits office in March. In July of the same year, she recommends her neighbor for a job in a private company that has a pending permit application with that office. No law or agreement requires the recommendation. How does Section 7(b) of RA 6713 treat it?",
+    "stimulus": null,
+    "solution": "Section 7(b)(3) bars recommending any person to a position in a private enterprise that has a regular or pending official transaction with one’s office. The next paragraph continues this ban for one year after resignation, retirement or separation. Nora made the recommendation only about four months after resigning.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(b)(3) and the paragraph after it"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is prohibited, because the ban lasts for one year after she resigns",
+        "visual": null,
+        "correct": true,
+        "rationale": "The paragraph after Section 7(b)(3) keeps the ban on such recommendations in force for one year after resignation."
+      },
+      {
+        "body": "It is allowed, because the ban covers only those who are still in office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that the ban ends with the job. Section 7(b) continues it for one year after resignation, retirement or separation."
+      },
+      {
+        "body": "It is allowed, because the person she recommends is not her relative",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up this rule with rules on favoring relatives. Section 7(b)(3) covers recommending “any person.”"
+      },
+      {
+        "body": "It is prohibited, because former employees can never recommend applicants",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the ban. After separation it lasts for one year, and it covers only enterprises with a regular or pending official transaction with the office."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0075",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "no-cash-no-loan",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A bank will approve a permit officer’s personal loan only if someone guarantees it. A builder with a pending permit application before the officer signs as guarantor. The officer says that the ban on accepting loans does not apply, because the builder lent him no money. What do Sections 3(e) and 7(d) of RA 6713 show?",
+    "stimulus": null,
+    "solution": "Section 7(d) bars accepting a loan from any person in connection with a transaction that may be affected by the functions of one’s office. Section 3(e) says that “loan” also covers “guarantees, financing arrangements or accommodations intended to ensure its approval.” The builder’s guarantee was meant to ensure the approval of the officer’s loan.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(e), read with Section 7(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He is right, because the money came from the bank and not from the builder",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at who released the money. Section 3(e) also covers a guarantee intended to ensure that the loan is approved."
+      },
+      {
+        "body": "He is right, unless the builder is later made to pay the bank",
+        "visual": null,
+        "correct": false,
+        "rationale": "This waits for the guarantor to lose money. Section 3(e) covers the guarantee itself and does not require that the guarantor be made to pay."
+      },
+      {
+        "body": "He is wrong, because the term “loan” also covers such support",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(e) includes guarantees intended to ensure a loan’s approval, and Section 7(d) bars accepting a loan from a person with such a transaction."
+      },
+      {
+        "body": "He is wrong, because permit officers may not borrow from any bank",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the rule into a ban on all borrowing. Section 7(d) covers loans taken in the course of official duties or in connection with matters that the office regulates or may affect."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0076",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "must-live-under-one-roof",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mr. Abad must file a SALN. His unmarried 16-year-old daughter stays in a dormitory in another city, but she depends on him for support. Under Section 13 of the CSC’s 2025 Omnibus Rules on the SALN, must he give the required information about her?",
+    "stimulus": null,
+    "solution": "Section 13 requires information on the declarant’s unmarried children below eighteen who live in the household. It treats them as living there “regardless of whether the child is physically present in the household or not, as long as said child is dependent on the declarant for support.” The daughter is unmarried, is 16, and depends on Mr. Abad.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule II, Section 13"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because she is not physically living in his house",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats living in the household as a matter of physical presence. Section 13 says that a dependent child counts even if she is not physically present."
+      },
+      {
+        "body": "No, because she has no job and earns no income of her own",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that only children with income matter. Section 13 looks at age, civil status and dependence on the declarant for support, not at the child’s earnings."
+      },
+      {
+        "body": "Yes, because an employee’s children must all be listed, whatever their age",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the rule to every child. Section 13 covers unmarried children below eighteen who live in the household or are treated as living there."
+      },
+      {
+        "body": "Yes, because she still counts as living in his household",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 13 considers a dependent child as living in the declarant’s household even when she is not physically there."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0077",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "own-shares-only",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Mr. Uy owns too few shares to elect a director of a private corporation. However, he is one of the parties to a voting trust over the corporation’s shares. Is he a “substantial stockholder” as Section 3(f) of RA 6713 uses the term?",
+    "stimulus": null,
+    "solution": "Section 3(f) first defines a substantial stockholder as a person who owns, directly or indirectly, enough shares to elect a director. It then adds: “This term shall also apply to the parties to a voting trust.” Mr. Uy is covered by this second sentence.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(f)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "No, because the shares that he owns cannot elect a director",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops at the first sentence of Section 3(f). The second sentence also covers the parties to a voting trust."
+      },
+      {
+        "body": "Yes, because taking part in a voting trust is enough",
+        "visual": null,
+        "correct": true,
+        "rationale": "The second sentence of Section 3(f) extends the term to the parties to a voting trust."
+      },
+      {
+        "body": "Yes, because the term covers everyone who holds shares in a corporation",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes the term too wide. Section 3(f) requires shares sufficient to elect a director, or being a party to a voting trust."
+      },
+      {
+        "body": "No, because a voting trust gives the right to vote to a trustee",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that giving up the vote takes a person out of the definition. Section 3(f) expressly includes the parties to a voting trust."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0078",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "csc-does-everything",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A resident publicly denounces acts of a town employee that violate RA 6713, and she fears that someone will get back at her. Under Section 12 of RA 6713, which office shall take steps to protect citizens like her?",
+    "stimulus": null,
+    "solution": "The second paragraph of Section 12 says that the Ombudsman “shall likewise take steps to protect citizens who denounce acts or omissions of public officials and employees which are in violation of this Act.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 12, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The Ombudsman",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 12 expressly gives the Ombudsman the task of taking steps to protect citizens who denounce violations of the Act."
+      },
+      {
+        "body": "The Civil Service Commission",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives every task in Section 12 to one body. The Commission has primary responsibility for administering and enforcing the Act, but the protection of these citizens is assigned to the Ombudsman."
+      },
+      {
+        "body": "The Department of Justice",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links protection with the department that prosecutes crimes. In RA 6713, the Secretary of Justice appears in Section 10, on approving review procedures and opinions in the Executive Department."
+      },
+      {
+        "body": "The Commission on Human Rights",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links the resident’s fear with human rights work in general. Section 12 of RA 6713 does not mention this commission."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0079",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "good-work-means-responsive",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "A government mapmaker keeps improving her technical skill and checks every map twice, because she wants her work to be excellent. Which norm of conduct in Section 4 of RA 6713 does this follow most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(b), on professionalism, tells officials and employees to perform their duties “with the highest degree of excellence, professionalism, intelligence and skill.” The mapmaker’s care for skill and excellence fits these words.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up the quality of work with dealing with the public. Section 4(A)(e) is about prompt and courteous service, clear information, consultations and less red tape."
+      },
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats good government work as love of country. Section 4(A)(f) is about loyalty to the Republic, local products and national sovereignty."
+      },
+      {
+        "body": "Commitment to democracy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats good public service as democratic conduct. Section 4(A)(g) is about democratic values, public accountability, civilian authority and the Constitution."
+      },
+      {
+        "body": "Professionalism",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(b) asks for the highest degree of excellence, intelligence and skill in performing one’s duties."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0080",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "head-always-sets-the-time",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A law gives a licensing board 30 days to decide each application. The head of the board issues a rule that sets 60 days as the “reasonable time,” because the papers are complex. Under Rule VI, Section 4 of the Implementing Rules of RA 6713, which period must be followed?",
+    "stimulus": null,
+    "solution": "Rule VI, Section 4(a) says that when the law or the rule issued in accordance with it prescribes a period, “the same shall be followed.” Under Section 4(b), the head of the office sets the reasonable time, using factors such as complexity, only when no such period is prescribed. Here the law already gives 30 days.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule VI, Section 4(a) and (b)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "60 days, because complex papers call for a longer period",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses a factor from the wrong rule. Complexity is considered under Section 4(b), which applies only when no period is prescribed."
+      },
+      {
+        "body": "30 days, because the period set by the law has priority",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 4(a) requires the office to follow the period that the law prescribes."
+      },
+      {
+        "body": "60 days, because the head decides what time is reasonable",
+        "visual": null,
+        "correct": false,
+        "rationale": "This overlooks the condition on the head’s power. Under Section 4(b), the head sets the period only when the law or the rule issued under it does not."
+      },
+      {
+        "body": "15 days, because that is the limit for all official papers",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up two rules. Fifteen working days is the period for acting on written requests in Rule VI, Section 3, while Section 4 deals with the time for completing official papers."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0081",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "only-gain-counts",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ms. Go’s office must approve a contract under which a shop that she partly owns will supply chairs. Because of a pricing mistake, the shop will lose money on the contract. She says that she has no “financial and material interest” in it, because she will not profit. How do the Implementing Rules of RA 6713 answer her?",
+    "stimulus": null,
+    "solution": "Rule X, Section 1(a) defines financial and material interest as “a pecuniary or proprietary interest by which a person will gain or lose something.” As part owner of the shop, Ms. Go stands to lose from a contract that needs her own office’s approval, so she has such an interest.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(a), on Section 7(a) of RA 6713"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "She is wrong, because a possible loss counts as much as a gain",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule X, Section 1(a) covers an interest by which a person will “gain or lose something.”"
+      },
+      {
+        "body": "She is right, because the interest must be one that brings a profit",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads only half of the definition. Rule X, Section 1(a) speaks of an interest by which a person will gain or lose something."
+      },
+      {
+        "body": "She is right, because she does not own the whole shop",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that only a full owner has an interest. Rule X, Section 1(a) covers a direct or indirect pecuniary or proprietary interest and does not require full ownership."
+      },
+      {
+        "body": "She is wrong, because public employees may not own any business",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the rule into a ban on all business. Rule X, Section 1(a) is about an interest in a transaction that needs the approval of one’s office."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0082",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "middleman-shield",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A permit applicant hands an expensive phone to a permit officer’s driver, who gives it to the officer as all three had planned. The officer says, “I accepted nothing from the applicant.” What does Section 3(d) of RA 6713 show about his claim?",
+    "stimulus": null,
+    "solution": "Section 3(d) defines “receiving any gift” as including “accepting directly or indirectly, a gift” from a person other than a family member or relative, if its value is neither nominal nor insignificant or it is given for a favor. Taking the phone through the driver is indirect acceptance.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is right, because he and the applicant did not deal in person",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that a go-between breaks the link. Section 3(d) covers indirect acceptance."
+      },
+      {
+        "body": "It is right, because the driver was the one who received the gift",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stops at the first person who held the phone. The driver only passed it on as planned, and Section 3(d) covers a gift accepted indirectly."
+      },
+      {
+        "body": "It is wrong, because accepting a gift indirectly is also covered",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(d) covers accepting a gift “directly or indirectly,” so passing it through another person does not take it outside the rule."
+      },
+      {
+        "body": "It is wrong, because officers may not take gifts even from their family",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches the rule. Section 3(d) speaks of a gift from a person “other than a member of his family or relative.”"
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0083",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "two-filings-in-one-year",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ms. Lao entered government service for the first time on January 12, 2026, and filed her SALN for assumption of office on February 5, 2026. She stays in the service. Under Section 7 of the CSC’s 2025 Omnibus Rules on the SALN, when is her first **annual** SALN due?",
+    "stimulus": null,
+    "solution": "Section 7(b) sets annual filing on or before April 30 “of every year thereafter.” The last paragraph of Section 7 adds that those who assumed office in a given year are not required to make the annual filing in that same year. Ms. Lao assumed office in 2026, so her first annual SALN is due on or before April 30, 2027.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule II, Section 7"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "On or before April 30, 2026",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds an annual filing in the year of entry. The last paragraph of Section 7 says that she need not make it in the year when she assumed office."
+      },
+      {
+        "body": "On or before January 12, 2027",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts one year from the day when she entered. Section 7(b) sets one date for annual filing, April 30, whatever the date of entry."
+      },
+      {
+        "body": "On or before January 30, 2027",
+        "visual": null,
+        "correct": false,
+        "rationale": "This applies the 30-day period to the end of the year. That period is for filing after assumption of office or separation, while annual filing is due on or before April 30."
+      },
+      {
+        "body": "On or before April 30, 2027",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 7 excuses her from the annual filing in 2026, the year when she assumed office, so the 2027 deadline is her first."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0084",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "volunteers-are-staff",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Rico gives free voluntary service to a government agency. The terms of his designation contain no special permission. Under Rule XII of the Implementing Rules of RA 6713, which of these is he **prohibited** from doing?",
+    "stimulus": null,
+    "solution": "Unless the terms of their designations provide otherwise, the paragraph after Rule XII, Section 1(e) prohibits volunteers from “exercising supervisory functions over personnel,” among other acts. Section 1(c) lists what they can do, including advisory services, staff work such as planning or research, and humanitarian services.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule XII, Section 1(c) and the paragraph after (e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Giving advice on the agency’s projects",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that volunteers may not take part in the agency’s thinking. Rule XII, Section 1(c) lists advisory functions among those that they can perform."
+      },
+      {
+        "body": "Doing research for the agency’s plans",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that staff work is only for paid employees. Rule XII, Section 1(c) allows volunteers to do staff work such as planning or research."
+      },
+      {
+        "body": "Supervising the agency’s personnel",
+        "visual": null,
+        "correct": true,
+        "rationale": "The paragraph after Rule XII, Section 1(e) prohibits volunteers from exercising supervisory functions over personnel, unless their designations provide otherwise."
+      },
+      {
+        "body": "Helping in the agency’s humanitarian work",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that only regular staff may serve people in need. Rule XII, Section 1(c) lists humanitarian services among the functions of volunteers."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0085",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "paper-transfer",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "To end a conflict of interest, Mr. Sy signs over his shares in a company to a friend who is not his relative. They secretly agree that Mr. Sy will still receive the dividends and will get the shares back later. Is this “divestment” under Section 3(j) of RA 6713?",
+    "stimulus": null,
+    "solution": "Section 3(j) defines divestment as transferring title or disposing of an interest “by voluntarily, completely and actually depriving or dispossessing oneself of his right or title to it,” in favor of someone other than one’s spouse and relatives. Mr. Sy keeps the benefits of the shares and will get them back, so he has not completely and actually given them up.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(j)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, because the person who received the shares is not his relative",
+        "visual": null,
+        "correct": false,
+        "rationale": "This checks only who received the shares. Section 3(j) also requires that he completely and actually give up his right or title."
+      },
+      {
+        "body": "No, because he has not fully given up his rights to them",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(j) requires a person to give up the right or title completely and actually, and Mr. Sy keeps the dividends and will get the shares back."
+      },
+      {
+        "body": "Yes, because the shares are now in the name of another person",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at the papers. Under Section 3(j) the owner must actually, and not just on paper, give up the interest."
+      },
+      {
+        "body": "No, because shares that cause a conflict must go to the government",
+        "visual": null,
+        "correct": false,
+        "rationale": "This invents a required receiver. Section 3(j) allows a transfer to any person or persons other than the spouse and relatives as the Act defines them."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0086",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "saln-exemption-covers-all",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Dan, a casual worker in a permits office, took money from an applicant in exchange for a favor. He says, “Casual workers do not file SALNs under RA 6713, so its penalties do not reach me either.” What do Sections 8(A) and 11(a) show about his claim?",
+    "stimulus": null,
+    "solution": "Section 8(A) exempts casual workers from filing the SALN, so the first part of his claim is correct. But Section 11(a) applies penalties to any public official or employee who violates the Act, “regardless of whether or not he holds office or employment in a casual, temporary, holdover, permanent or regular capacity.” His exemption from filing does not protect him.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 11(a), read with Section 8(A)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is wrong, because the penalties apply whatever his employment status",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 11(a) applies regardless of whether the employment is casual, temporary, holdover, permanent or regular."
+      },
+      {
+        "body": "It is right, because being exempt from one duty exempts him from the Act",
+        "visual": null,
+        "correct": false,
+        "rationale": "This stretches a narrow exemption. Section 8(A) excuses casual workers from filing the SALN, not from the ban on accepting gifts or from the penalties."
+      },
+      {
+        "body": "It is right, because the penalties are only for those with permanent posts",
+        "visual": null,
+        "correct": false,
+        "rationale": "This limits the penalties to permanent employees. Section 11(a) names casual, temporary and holdover capacities as well."
+      },
+      {
+        "body": "It is wrong, because casual workers must file SALNs like everyone else",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gets the filing rule wrong. Section 8(A) expressly excepts casual workers from filing the SALN."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0087",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "poor-means-justness",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "No resident has been refused help or treated unfairly. Still, the staff of a farm services office visit a depressed rural village to learn how families earn a living and what conditions they face. Which norm of conduct in Section 4 of RA 6713 calls for this most directly?",
+    "stimulus": null,
+    "solution": "Section 4(A)(e), on responsiveness to the public, tells officials and employees to “develop an understanding and appreciation of the socio-economic conditions prevailing in the country, especially in the depressed rural and urban areas.” The visit is meant to build that understanding.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 4(A)(e)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Justness and sincerity",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links the poor with the norm that mentions them. Section 4(A)(c) forbids discrimination, especially against the poor and the underprivileged, but no one was treated unfairly here."
+      },
+      {
+        "body": "Nationalism and patriotism",
+        "visual": null,
+        "correct": false,
+        "rationale": "This links concern for villagers with love of country. Section 4(A)(f) is about loyalty to the Republic and the Filipino people, local products, pride of country and sovereignty."
+      },
+      {
+        "body": "Responsiveness to the public",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 4(A)(e) expressly asks for an understanding of socio-economic conditions, especially in depressed rural and urban areas."
+      },
+      {
+        "body": "Commitment to public interest",
+        "visual": null,
+        "correct": false,
+        "rationale": "This picks the norm with the broadest name. Section 4(A)(a) is about putting public over personal interest and using government resources and powers well."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0088",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "accurate-means-proper",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An agency’s bulletin reports accurate information on its projects. The agency head orders the staff to fill it with his photos and praise for him, so that he will be better known. How does Rule IV, Section 2 of the Implementing Rules of RA 6713 treat this use of the bulletin?",
+    "stimulus": null,
+    "solution": "Rule IV, Section 2 says that such public information shall be used “solely for the purpose of informing the public of such policies, programs and accomplishments, and not to build the public image of any official or employee or to advance his own personal interest.” Making the head better known is not a permitted purpose.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule IV, Section 2, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is proper, as long as the information on the projects is accurate",
+        "visual": null,
+        "correct": false,
+        "rationale": "This checks only whether the facts are true. Rule IV, Section 2 also limits the purpose for which the information is used."
+      },
+      {
+        "body": "It is proper, because agency heads must tell the public about their projects",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses a real duty as an excuse. Heads must set up systems that inform the public, but Rule IV, Section 2 does not let them use the information for their own image."
+      },
+      {
+        "body": "It is improper, because details of projects must be kept from the public",
+        "visual": null,
+        "correct": false,
+        "rationale": "This has the policy backward. Rule IV, Section 2 calls for transparency on matters such as contracts and the status of projects."
+      },
+      {
+        "body": "It is improper, because the information should serve only to inform people",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule IV, Section 2 limits the use of such information to informing the public and bars using it to build an official’s public image."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0089",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "ban-covers-agencies-too",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A provincial government donates an ambulance to a town government for the town’s health office. A town employee worries that this breaks the ban on gifts. How does Rule X, Section 1(f) of the Implementing Rules of RA 6713 treat the donation?",
+    "stimulus": null,
+    "solution": "Rule X, Section 1(f) lists what the prohibition on gifts shall not include. The fifth item is “donations from government to government entities.” The province and the town are both government entities.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(f), exception (5)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "It is within the ban, because an ambulance is worth more than nominal value",
+        "visual": null,
+        "correct": false,
+        "rationale": "This applies the test for a different exception. Exception (5), on donations from government to government entities, does not depend on nominal value."
+      },
+      {
+        "body": "It is outside the ban, because both sides are public entities",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule X, Section 1(f), exception (5) takes donations from government to government entities out of the prohibition."
+      },
+      {
+        "body": "It is within the ban, because the two offices have regular dealings",
+        "visual": null,
+        "correct": false,
+        "rationale": "This applies a condition from exception (3), on nominal donations from persons without transactions. Exception (5) has no such condition."
+      },
+      {
+        "body": "It is outside the ban, because things used for health are not gifts",
+        "visual": null,
+        "correct": false,
+        "rationale": "This invents an exception for health items. The exceptions in Rule X, Section 1(f) do not include one based on the health use of a thing."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0090",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "shares-required",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Mr. Ong acts on license applications in a government office. He is also a board member of a private corporation that has applied to him for a license. He says that he has no conflict of interest, because he owns no shares in it. What does Section 3(i) of RA 6713 show?",
+    "stimulus": null,
+    "solution": "Under Section 3(i), a conflict of interest arises when a public employee is “a member of a board, an officer, or a substantial stockholder of a private corporation,” among other cases, and the corporation’s interest may be opposed to or affected by the faithful performance of official duty. Mr. Ong is a board member, and his official action affects the corporation.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 3(i)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He is right, because only a person with shares can have such a conflict",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats ownership as the only tie that counts. Section 3(i) also names board members and officers of a private corporation."
+      },
+      {
+        "body": "He is right, unless the corporation pays him a salary for his work",
+        "visual": null,
+        "correct": false,
+        "rationale": "This adds a condition about pay. Section 3(i) looks at the position held and at the effect on official duty, not at a salary."
+      },
+      {
+        "body": "He is wrong, because a public employee may not join any private board",
+        "visual": null,
+        "correct": false,
+        "rationale": "This turns the definition into a total ban. Section 3(i) also requires that the interest may be opposed to or affected by the performance of official duty."
+      },
+      {
+        "body": "He is wrong, because a seat on the board is one of the ties covered",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 3(i) names a member of a board separately from a substantial stockholder, and his official duty affects the corporation’s application."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0091",
+    "topic": "ra-6713",
+    "skill": "ethics-prohibited",
+    "trap": "year-ends-liability",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Mr. Roa resigned from a licensing office. Two months later, he became the paid manager of a company licensed by that office, though no law allowed it. Three years later, he joined another government agency. Under Rule X of the Implementing Rules of RA 6713, can he now face administrative discipline for that work?",
+    "stimulus": null,
+    "solution": "Rule X, Section 1(b) bars accepting employment in a private enterprise licensed by one’s office, unless expressly allowed by law. The paragraph after item (d) keeps this ban for one year after resignation and adds that any violation “shall be a ground for administrative disciplinary action upon re-entry to the government service.” Mr. Roa broke the ban two months after resigning, and he has now re-entered the government.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(b) and the paragraph after (d)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Yes, because the past violation counts when he re-enters",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule X, Section 1 expressly makes a violation of the one-year ban a ground for administrative disciplinary action upon re-entry to the service."
+      },
+      {
+        "body": "No, because the one-year ban was already over when he returned",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up how long the ban lasts with whether a past violation still matters. He broke the ban within the year, and Rule X makes that a ground for discipline on re-entry."
+      },
+      {
+        "body": "No, because he was a private citizen when he worked for the company",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that leaving the service ends all duties. Rule X, Section 1 continues the ban for one year after resignation and allows discipline on re-entry."
+      },
+      {
+        "body": "Yes, because the ban lasts as long as the company has a license",
+        "visual": null,
+        "correct": false,
+        "rationale": "This gives the ban the wrong length. Under Rule X, Section 1 it continues for one year after separation, whatever happens to the company’s license."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0092",
+    "topic": "ra-6713",
+    "skill": "ethics-saln",
+    "trap": "untitled-means-undeclared",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In 2024, Ms. Ilao and her two brothers inherited a piece of land from their mother. On December 31, 2025, the land was still registered in the mother’s name. Under the CSC’s 2025 Omnibus Rules on the SALN, how should Ms. Ilao treat the land in her SALN as of that date?",
+    "stimulus": null,
+    "solution": "Section 26 says that inherited real property shall be declared “although not yet registered under his/her name,” and that a declarant who inherited with co-heirs shall declare “his/her proportionate share.” Section 44 adds that no acquisition cost is declared for property received by inheritance, but its fair market value and assessed value must be declared.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule III, Sections 26 and 44"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Leave it out for now, because it is not yet registered in her name",
+        "visual": null,
+        "correct": false,
+        "rationale": "This makes registration a condition. Section 26 requires inherited real property to be declared although it is not yet registered under the declarant’s name."
+      },
+      {
+        "body": "Leave it out, because she paid nothing to acquire it",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up having no cost with having no property. Section 44 says that no acquisition cost is declared, but the property’s fair market value and assessed value must be."
+      },
+      {
+        "body": "Declare her share of it, even without a title in her name",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 26 requires a co-heir to declare her proportionate share of inherited real property even before it is registered under her name."
+      },
+      {
+        "body": "Declare the whole property, because all heirs own it together",
+        "visual": null,
+        "correct": false,
+        "rationale": "This overstates what is hers. Section 26 tells a declarant who inherited with co-heirs to declare the proportionate share."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0093",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "promotion-or-nothing",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "An employee wins an award under the incentives system of RA 6713 and should be promoted to the next higher position. However, no such position is immediately available. According to Rule V, Section 3(f) of the Implementing Rules, what shall be given to the employee?",
+    "stimulus": null,
+    "solution": "Rule V, Section 3(f) says that where there is no next higher position immediately available, “a salary increase equivalent to the next higher position shall be given and incorporated in the base pay.”",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule V, Section 3(f)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A one-time bonus in place of the promotion",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up two kinds of reward. Bonuses are listed in Rule V, Section 3(a), but Section 3(f) gives a salary increase that becomes part of the base pay."
+      },
+      {
+        "body": "A transfer to an agency with a vacant higher post",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that a promotion must be found somewhere else. Rule V, Section 3(f) does not provide for a transfer to another agency."
+      },
+      {
+        "body": "A place at the top of the list for the next vacancy",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that the employee must simply wait. Rule V, Section 3(f) gives a salary increase when no next higher position is immediately available."
+      },
+      {
+        "body": "A raise that matches the pay of that higher post",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule V, Section 3(f) gives a salary increase equivalent to the next higher position and makes it part of the base pay."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0094",
+    "topic": "ra-6713",
+    "skill": "ethics-terms",
+    "trap": "fourth-degree-miscount",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Ms. Vega is filling out her SALN. She knows that four people connected to her family work in the government. Under the CSC’s 2025 Omnibus Rules on the SALN, which of them is **outside** the term “relatives in the government,” so that she need not disclose that person?",
+    "stimulus": null,
+    "solution": "Section 64 covers relatives up to the fourth civil degree of consanguinity or affinity, including bilas, inso and balae. An older brother’s wife is a sister-in-law and an inso. An aunt’s son is a first cousin, in the fourth degree. A sister-in-law’s husband is a bilas. To count the degrees to her father’s first cousin, go up three generations to their shared ancestors and down two. That makes five degrees, so this person is outside the term.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule V, Sections 63, 64, 66 and 68; Rule I, Section 5(g) and (x) (degrees counted under Article 966 of the Civil Code)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A son of her mother’s sister",
+        "visual": null,
+        "correct": false,
+        "rationale": "This miscounts a first cousin as too distant. Section 68 places a first cousin in the fourth degree of consanguinity, which Section 64 covers."
+      },
+      {
+        "body": "A first cousin of her father",
+        "visual": null,
+        "correct": true,
+        "rationale": "Go up three generations to Ms. Vega’s great-grandparents, who are the cousin’s grandparents, then down two to the cousin. That makes five degrees, which is beyond the limit in Section 64."
+      },
+      {
+        "body": "The wife of her older brother",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that only blood relatives count. She is a sister-in-law, in the second degree of affinity under Section 66. She is also an inso as Section 5(x) defines the word, and Section 64 expressly includes inso."
+      },
+      {
+        "body": "The husband of her sister-in-law",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that a bilas is not a relative. Section 5(g) defines bilas to include a sister-in-law’s husband, and Section 64 expressly includes bilas."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0095",
+    "topic": "ra-6713",
+    "skill": "ethics-duties",
+    "trap": "post-everything",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "People often come to an agency without knowing where their papers should go next. Under Rule III, Section 4 of the Implementing Rules of RA 6713, what must the agency post in conspicuous places to guide them?",
+    "stimulus": null,
+    "solution": "Rule III, Section 4 requires that “a workflow chart showing procedures or flow of documents” be posted in conspicuous places in the department, office or agency for the information and guidance of all concerned.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule III, Section 4, second paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A workflow chart of its procedures",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule III, Section 4 requires a workflow chart showing procedures or the flow of documents to be posted in conspicuous places."
+      },
+      {
+        "body": "A list of its pending requests",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up explaining the process with showing other people’s requests. Rule III, Section 4 asks for a chart of procedures or the flow of documents."
+      },
+      {
+        "body": "A copy of its performance report",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up two duties. Section 5(b) of RA 6713 requires the annual performance report to be open to the public, but Rule III, Section 4 does not name it for posting."
+      },
+      {
+        "body": "A summary of its officials’ SALNs",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up guiding clients with public access to SALNs. SALNs are open to inspection under Section 8(C) of RA 6713, but Rule III, Section 4 does not require posting them."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0096",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "no-current-dealings-is-enough",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A shop owner gives a small box of snacks to a city office and says that he wants nothing in return. Exception (3) in Rule X, Section 1(f) of the Implementing Rules of RA 6713 covers certain nominal donations. Which added fact would take the snacks **outside** exception (3)?",
+    "stimulus": null,
+    "solution": "Exception (3) covers “nominal donations from persons with no regular, pending, or expected transactions” with the office of the official or employee, and without any expectation of pecuniary gain or benefit. An owner who will soon apply for a permit from the office has an expected transaction, even if nothing is pending yet.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule X, Section 1(f), exception (3)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "He has a pending permit application with a different agency",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at dealings with any agency. Exception (3) asks about transactions with the office with which the official or employee is connected."
+      },
+      {
+        "body": "He is not related to anyone who works in that office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the condition of exception (2), on gifts from family members and relatives. Exception (3) does not require any relationship."
+      },
+      {
+        "body": "He will apply for a permit from that office next month",
+        "visual": null,
+        "correct": true,
+        "rationale": "Exception (3) requires that the donor have no regular, pending or expected transactions with the office, and this application is an expected one."
+      },
+      {
+        "body": "He gave the snacks on an ordinary day and not on a holiday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that a special occasion is needed. The family celebration belongs to exception (2), and exception (3) names no occasion."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0097",
+    "topic": "ra-6713",
+    "skill": "ethics-conflict",
+    "trap": "new-means-exempt",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Section 9 of RA 6713 requires divestment in cases of conflict of interest, but it exempts some people who serve the government. Which of these people is exempt?",
+    "stimulus": null,
+    "solution": "The last paragraph of Section 9 says that the requirement of divestment “shall not apply to those who serve the Government in an honorary capacity nor to laborers and casual or temporary workers.” Only the casual worker belongs to one of these groups.",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 9, last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "A mayor in the first year of a first term",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that new officials are excused. Section 9 counts its periods from assumption of office, so it covers those who have just started."
+      },
+      {
+        "body": "A career employee who works in the field",
+        "visual": null,
+        "correct": false,
+        "rationale": "This mixes up outdoor or field work with being a laborer. A career employee is not exempt just because of the place of work."
+      },
+      {
+        "body": "A division chief who will soon retire",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that a short remaining service excuses a person. Section 9 has no exemption for those who are about to retire."
+      },
+      {
+        "body": "A casual worker in a city parks office",
+        "visual": null,
+        "correct": true,
+        "rationale": "The last paragraph of Section 9 names casual workers among those to whom the requirement does not apply."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0098",
+    "topic": "ra-6713",
+    "skill": "ethics-norms",
+    "trap": "same-pay-same-lifestyle",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Rule VI, Section 8 of the Implementing Rules of RA 6713 explains what modest and simple living basically means for a public employee. According to that rule, the employee’s standard of living must stay within what limit?",
+    "stimulus": null,
+    "solution": "Rule VI, Section 8 says that modest and simple living basically means “maintaining a standard of living within the public official or employee’s visible means of income as correctly disclosed” in income tax returns, the annual SALN and other documents on financial and business interests.",
+    "source": {
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees (National Council on Disability Affairs copy)",
+      "url": "https://ncda.gov.ph/rules-implementing-the-code-of-conduct-and-ethical-standards-for-public-officials-and-employees-republic-act-no-6713/",
+      "locator": "Rule VI, Section 8"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The usual lifestyle of co-workers with the same salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares the employee with others of equal pay. Rule VI, Section 8 looks at the employee’s own correctly disclosed means of income."
+      },
+      {
+        "body": "The visible income that he or she has correctly disclosed",
+        "visual": null,
+        "correct": true,
+        "rationale": "Rule VI, Section 8 uses the employee’s own visible means of income, as correctly disclosed in tax returns, SALNs and related documents."
+      },
+      {
+        "body": "The average income of families in the same region",
+        "visual": null,
+        "correct": false,
+        "rationale": "This uses a general statistic. Rule VI, Section 8 ties the standard to the income of the employee concerned, not to that of other families."
+      },
+      {
+        "body": "The basic pay from the government, without other income",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out lawful income from other sources. Rule VI, Section 8 refers to visible means of income in tax returns, SALNs and documents on business interests, not to government pay alone."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0099",
+    "topic": "ra-6713",
+    "skill": "ethics-gifts",
+    "trap": "foreign-grant-rules",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The last paragraph of Section 7(d) of RA 6713 says that the Act does not restrict or prohibit educational, scientific or cultural exchange programs. To what does that paragraph make these programs subject?",
+    "stimulus": null,
+    "solution": "The last paragraph of Section 7(d) says: “Nothing in this Act shall be construed to restrict or prohibit any educational, scientific or cultural exchange programs subject to national security requirements.”",
+    "source": {
+      "title": "Republic Act No. 6713 (Office of the Ombudsman copy, PDF)",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Republic_Act_No_6713.pdf",
+      "locator": "Section 7(d), last paragraph"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "The limit of nominal value",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows a rule on souvenirs. Section 7(d)(i) uses nominal value for gifts from foreign governments kept as souvenirs or marks of courtesy, not for exchange programs."
+      },
+      {
+        "body": "The approval of Congress",
+        "visual": null,
+        "correct": false,
+        "rationale": "This misreads the consent of Congress. Section 7(d) itself records that consent for certain gifts and grants from foreign governments, and the paragraph on exchange programs does not require approval."
+      },
+      {
+        "body": "National security requirements",
+        "visual": null,
+        "correct": true,
+        "rationale": "This is the only limit that the last paragraph of Section 7(d) states for these exchange programs."
+      },
+      {
+        "body": "The permission of the head of office",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the condition for travel grants. Section 7(d)(iii) requires that permission for certain travel paid for by foreign governments, not for exchange programs."
+      }
+    ]
+  },
+  {
+    "slug": "ra-6713-0100",
+    "topic": "ra-6713",
+    "skill": "ethics-penalties",
+    "trap": "first-offense-penalty",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "An employee was once suspended for failing to submit a SALN. The employee is later found to have failed again to submit one, as a second offense. What penalty does Section 117 of the CSC’s 2025 Omnibus Rules on the SALN set for the second offense?",
+    "stimulus": null,
+    "solution": "Section 117 punishes failure to submit the SALN with suspension of one month and one day to six months for the first offense, “and dismissal from the service for the second offense,” without prejudice to other administrative offenses that may be filed.",
+    "source": {
+      "title": "CSC Memorandum Circular No. 14, s. 2025: Omnibus Rules on the SALN, CSC Resolution No. 2500632 (UP Manila copy, PDF)",
+      "url": "https://hrdo.upm.edu.ph/sites/default/files/2026-01/2025%20SALN%20Guidelines-MC%20and%20Resolution.pdf",
+      "locator": "Rule XI, Section 117(a)"
+    },
+    "status": "checked",
+    "options": [
+      {
+        "body": "Dismissal from the service",
+        "visual": null,
+        "correct": true,
+        "rationale": "Section 117 sets this penalty for the second offense."
+      },
+      {
+        "body": "Suspension of up to six months",
+        "visual": null,
+        "correct": false,
+        "rationale": "This repeats the penalty for the first offense, which is one month and one day to six months. Section 117 sets dismissal from the service for the second."
+      },
+      {
+        "body": "Suspension of up to one year",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the longest suspension in Section 11(a) of RA 6713. Section 117 of the Omnibus Rules sets dismissal for a second offense."
+      },
+      {
+        "body": "A fine of up to six months’ salary",
+        "visual": null,
+        "correct": false,
+        "rationale": "This borrows the fine in Section 11(a) of RA 6713. Section 117 of the Omnibus Rules sets dismissal, not a fine, for a second offense."
       }
     ]
   }

@@ -879,5 +879,763 @@
         }
       ]
     }
+  },
+  {
+    "id": "dot-and-bars-left-side",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at bottom left, 4 bars. Second figure: dot at top left, 4 bars. Third figure: dot at bottom left, 3 bars. Fourth figure: dot at top left, 3 bars.",
+      "figures": [
+        {
+          "dot": "bottom-left",
+          "bars": 4
+        },
+        {
+          "dot": "top-left",
+          "bars": 4
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 3
+        },
+        {
+          "dot": "top-left",
+          "bars": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-reading-order",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at top left, 3 bars. Second figure: dot at top right, 2 bars. Third figure: dot at bottom left, 1 bar. Fourth figure: dot at bottom right, 3 bars. Fifth figure: dot at top left, 2 bars.",
+      "figures": [
+        {
+          "dot": "top-left",
+          "bars": 3
+        },
+        {
+          "dot": "top-right",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 1
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 3
+        },
+        {
+          "dot": "top-left",
+          "bars": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-two-steps",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at bottom right, 2 bars. Second figure: dot at bottom left, 1 bar. Third figure: dot at top right, 3 bars. Fourth figure: dot at bottom right, 2 bars. Fifth figure: dot at top left, 4 bars.",
+      "figures": [
+        {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 1
+        },
+        {
+          "dot": "top-right",
+          "bars": 3
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 2
+        },
+        {
+          "dot": "top-left",
+          "bars": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-two-pairs",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at top left, 1 bar. Second figure: dot at top right, 4 bars. Third figure: dot at bottom left, 2 bars. Fourth figure: dot at bottom right, 3 bars. Fifth figure: dot at top right, 3 bars.",
+      "figures": [
+        {
+          "dot": "top-left",
+          "bars": 1
+        },
+        {
+          "dot": "top-right",
+          "bars": 4
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 3
+        },
+        {
+          "dot": "top-right",
+          "bars": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "dot-and-bars-odd-even",
+    "kind": "figure_series",
+    "data": {
+      "renderer": "dot-and-bars",
+      "alt": "First figure: dot at top left, 2 bars. Second figure: dot at bottom right, 1 bar. Third figure: dot at top right, 4 bars. Fourth figure: dot at bottom left, 3 bars. Fifth figure: dot at top right, 2 bars.",
+      "figures": [
+        {
+          "dot": "top-left",
+          "bars": 2
+        },
+        {
+          "dot": "bottom-right",
+          "bars": 1
+        },
+        {
+          "dot": "top-right",
+          "bars": 4
+        },
+        {
+          "dot": "bottom-left",
+          "bars": 3
+        },
+        {
+          "dot": "top-right",
+          "bars": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "stockroom-boxes",
+    "kind": "table",
+    "data": {
+      "caption": "Boxes of supplies in one office stockroom in June 2025. Practice data, not real figures.",
+      "columns": [
+        "Item",
+        "In stock at the start of June",
+        "Received in June",
+        "Given out in June"
+      ],
+      "rows": [
+        [
+          "Bond paper",
+          40,
+          60,
+          72
+        ],
+        [
+          "Folders",
+          25,
+          15,
+          30
+        ],
+        [
+          "Printer ink",
+          36,
+          24,
+          45
+        ],
+        [
+          "Envelopes",
+          30,
+          20,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "market-fees-target-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Target and actual collection of stall fees in five sections of a public market in March 2025, in thousand pesos. Practice data, not real figures.",
+      "xLabel": "Market section",
+      "yLabel": "Stall fees (thousand pesos)",
+      "unit": "thousand pesos",
+      "labels": [
+        "Dry goods",
+        "Fish",
+        "Meat",
+        "Fruits",
+        "Vegetables"
+      ],
+      "series": [
+        {
+          "name": "Target",
+          "values": [
+            80,
+            120,
+            100,
+            60,
+            40
+          ]
+        },
+        {
+          "name": "Actual",
+          "values": [
+            100,
+            108,
+            110,
+            48,
+            54
+          ]
+        }
+      ],
+      "alt": "Bar chart with two bars for each market section, in thousand pesos. Dry goods: target 80, actual 100. Fish: target 120, actual 108. Meat: target 100, actual 110. Fruits: target 60, actual 48. Vegetables: target 40, actual 54."
+    }
+  },
+  {
+    "id": "parking-lot-line",
+    "kind": "chart",
+    "data": {
+      "type": "line",
+      "caption": "Vehicles parked in a 120-space parking lot, counted every two hours on one Monday in September 2025. Each vehicle takes one space. Practice data, not real figures.",
+      "xLabel": "Time of count",
+      "yLabel": "Number of vehicles parked",
+      "unit": "vehicles",
+      "labels": [
+        "6 AM",
+        "8 AM",
+        "10 AM",
+        "12 noon",
+        "2 PM",
+        "4 PM",
+        "6 PM"
+      ],
+      "series": [
+        {
+          "name": "Vehicles parked",
+          "values": [
+            20,
+            65,
+            90,
+            84,
+            72,
+            96,
+            40
+          ]
+        }
+      ],
+      "alt": "Line chart of vehicles parked at each count. 6 AM: 20. 8 AM: 65. 10 AM: 90. 12 noon: 84. 2 PM: 72. 4 PM: 96. 6 PM: 40."
+    }
+  },
+  {
+    "id": "bus-trip-log",
+    "kind": "table",
+    "data": {
+      "caption": "Log of one morning bus trip in May 2025. Distances are measured along the road from the terminal. Practice data, not real figures.",
+      "columns": [
+        "Stop",
+        "Distance from the terminal (km)",
+        "Time of arrival",
+        "Time of departure"
+      ],
+      "rows": [
+        [
+          "Terminal",
+          0,
+          "Trip starts",
+          "6:00 AM"
+        ],
+        [
+          "Riverside",
+          20,
+          "6:30 AM",
+          "6:40 AM"
+        ],
+        [
+          "Market",
+          50,
+          "7:20 AM",
+          "7:35 AM"
+        ],
+        [
+          "Hillside",
+          65,
+          "8:00 AM",
+          "8:05 AM"
+        ],
+        [
+          "Lakeview",
+          100,
+          "8:40 AM",
+          "Trip ends"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cooking-fuel-pie",
+    "kind": "chart",
+    "data": {
+      "type": "pie",
+      "caption": "Main cooking fuel of 180 households in a survey of one village in 2025. Each household gave one answer. Practice data, not real figures.",
+      "xLabel": "Main cooking fuel",
+      "yLabel": "Number of households",
+      "unit": "households",
+      "labels": [
+        "LPG",
+        "Wood",
+        "Charcoal",
+        "Electricity"
+      ],
+      "series": [
+        {
+          "name": "Number of households",
+          "values": [
+            81,
+            45,
+            36,
+            18
+          ]
+        }
+      ],
+      "alt": "Pie chart of 180 households by main cooking fuel. LPG: 81 households. Wood: 45. Charcoal: 36. Electricity: 18."
+    }
+  },
+  {
+    "id": "courier-fees",
+    "kind": "table",
+    "data": {
+      "caption": "Delivery fee for one parcel at one courier company in 2025, in pesos, by weight and destination. Practice data, not real figures.",
+      "columns": [
+        "Weight of the parcel",
+        "Within the same city",
+        "Another city in the same region",
+        "Another region"
+      ],
+      "rows": [
+        [
+          "Up to 1 kg",
+          60,
+          85,
+          110
+        ],
+        [
+          "More than 1 kg, up to 3 kg",
+          95,
+          130,
+          170
+        ],
+        [
+          "More than 3 kg, up to 5 kg",
+          140,
+          185,
+          240
+        ],
+        [
+          "More than 5 kg, up to 10 kg",
+          210,
+          280,
+          360
+        ]
+      ]
+    }
+  },
+  {
+    "id": "print-shop-profit-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Monthly profit or loss of a small print shop from July to December 2025, in thousand pesos. Profit is sales minus costs. A negative number is a loss. Practice data, not real figures.",
+      "xLabel": "Month",
+      "yLabel": "Profit or loss (thousand pesos)",
+      "unit": "thousand pesos",
+      "labels": [
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "series": [
+        {
+          "name": "Profit or loss",
+          "values": [
+            12,
+            -8,
+            5,
+            15,
+            -7,
+            19
+          ]
+        }
+      ],
+      "alt": "Bar chart of monthly profit or loss, in thousand pesos. July: profit of 12. August: loss of 8. September: profit of 5. October: profit of 15. November: loss of 7. December: profit of 19. The bars for August and November point down, below zero."
+    }
+  },
+  {
+    "id": "applicant-ratings",
+    "kind": "table",
+    "data": {
+      "caption": "Scores of four applicants for one job opening in 2025. Each score is out of 100. The final rating is found by multiplying each score by its weight and adding the results. Practice data, not real figures.",
+      "columns": [
+        "Criterion",
+        "Weight",
+        "Ana",
+        "Ben",
+        "Carla",
+        "Dan"
+      ],
+      "rows": [
+        [
+          "Written exam",
+          "40%",
+          95,
+          80,
+          85,
+          75
+        ],
+        [
+          "Interview",
+          "30%",
+          80,
+          85,
+          90,
+          95
+        ],
+        [
+          "Experience",
+          "20%",
+          85,
+          90,
+          80,
+          80
+        ],
+        [
+          "Training",
+          "10%",
+          70,
+          95,
+          75,
+          85
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cleanup-volunteers",
+    "kind": "table",
+    "data": {
+      "caption": "Volunteers at one coastal cleanup in September 2025, by age group and sex. The four numbers marked “?” are missing from the record. Practice data, not real figures.",
+      "columns": [
+        "Age group",
+        "Women",
+        "Men",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Under 18",
+          24,
+          16,
+          40
+        ],
+        [
+          "18 to 39",
+          50,
+          "?",
+          95
+        ],
+        [
+          "40 to 59",
+          "?",
+          23,
+          "?"
+        ],
+        [
+          "60 and over",
+          10,
+          6,
+          16
+        ],
+        [
+          "Total",
+          126,
+          90,
+          "?"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "vegetable-prices-line",
+    "kind": "chart",
+    "data": {
+      "type": "line",
+      "caption": "Price of one kilogram of tomatoes and of onions at one market stall from January to June 2025, in pesos. Each price stayed the same for the whole month. Practice data, not real figures.",
+      "xLabel": "Month",
+      "yLabel": "Price (pesos per kilogram)",
+      "unit": "pesos per kilogram",
+      "labels": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June"
+      ],
+      "series": [
+        {
+          "name": "Tomatoes",
+          "values": [
+            80,
+            90,
+            50,
+            40,
+            70,
+            110
+          ]
+        },
+        {
+          "name": "Onions",
+          "values": [
+            120,
+            140,
+            130,
+            80,
+            90,
+            100
+          ]
+        }
+      ],
+      "alt": "Line chart with two lines, in pesos per kilogram. January: tomatoes 80, onions 120. February: tomatoes 90, onions 140. March: tomatoes 50, onions 130. April: tomatoes 40, onions 80. May: tomatoes 70, onions 90. June: tomatoes 110, onions 100."
+    }
+  },
+  {
+    "id": "blood-types-pie",
+    "kind": "chart",
+    "data": {
+      "type": "pie",
+      "caption": "Blood types of the donors at one blood drive in July 2025, as a percent of all the donors. Practice data, not real figures.",
+      "xLabel": "Blood type",
+      "yLabel": "Share of the donors",
+      "unit": "%",
+      "labels": [
+        "O",
+        "B",
+        "A",
+        "AB"
+      ],
+      "series": [
+        {
+          "name": "Share of the donors",
+          "values": [
+            45,
+            25,
+            24,
+            6
+          ]
+        }
+      ],
+      "alt": "Pie chart of the donors by blood type. Type O: 45%. Type B: 25%. Type A: 24%. Type AB: 6%."
+    }
+  },
+  {
+    "id": "egg-collection-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Eggs collected each day at a small poultry farm in one week of August 2025. Practice data, not real figures.",
+      "xLabel": "Day",
+      "yLabel": "Number of eggs",
+      "unit": "eggs",
+      "labels": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "series": [
+        {
+          "name": "Eggs collected",
+          "values": [
+            320,
+            270,
+            340,
+            345,
+            295,
+            330,
+            200
+          ]
+        }
+      ],
+      "alt": "Bar chart of eggs collected each day. Monday: 320. Tuesday: 270. Wednesday: 340. Thursday: 345. Friday: 295. Saturday: 330. Sunday: 200."
+    }
+  },
+  {
+    "id": "office-vehicles",
+    "kind": "table",
+    "data": {
+      "caption": "Use of four vehicles of one municipal office in October 2025. Practice data, not real figures.",
+      "columns": [
+        "Vehicle",
+        "Number of trips",
+        "Total distance (km)",
+        "Fuel used (liters)"
+      ],
+      "rows": [
+        [
+          "Van",
+          24,
+          720,
+          90
+        ],
+        [
+          "Pickup",
+          12,
+          600,
+          60
+        ],
+        [
+          "Truck",
+          5,
+          200,
+          40
+        ],
+        [
+          "Sedan",
+          27,
+          540,
+          45
+        ]
+      ]
+    }
+  },
+  {
+    "id": "eye-checkup-ages",
+    "kind": "table",
+    "data": {
+      "caption": "Ages, in completed years, of the 50 people who came to a free eye check-up in November 2025. Practice data, not real figures.",
+      "columns": [
+        "Age group",
+        "Number of people"
+      ],
+      "rows": [
+        [
+          "20 to 29",
+          6
+        ],
+        [
+          "30 to 39",
+          10
+        ],
+        [
+          "40 to 49",
+          8
+        ],
+        [
+          "50 to 59",
+          12
+        ],
+        [
+          "60 to 69",
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "home-internet-bars",
+    "kind": "chart",
+    "data": {
+      "type": "bar",
+      "caption": "Households with internet at home in four barangays in 2020 and 2025, as a percent of all the households in that barangay in that year. Practice data, not real figures.",
+      "xLabel": "Barangay",
+      "yLabel": "Households with internet (%)",
+      "unit": "%",
+      "labels": [
+        "San Isidro",
+        "San Jose",
+        "Santa Ana",
+        "Santo Niño"
+      ],
+      "series": [
+        {
+          "name": "2020",
+          "values": [
+            40,
+            50,
+            20,
+            60
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            70,
+            75,
+            45,
+            80
+          ]
+        }
+      ],
+      "alt": "Bar chart with two bars for each barangay, showing the percent of households with internet. San Isidro: 40% in 2020, 70% in 2025. San Jose: 50% in 2020, 75% in 2025. Santa Ana: 20% in 2020, 45% in 2025. Santo Niño: 60% in 2020, 80% in 2025."
+    }
+  },
+  {
+    "id": "appliance-energy",
+    "kind": "table",
+    "data": {
+      "caption": "Electrical appliances of one household in 2025 and their use on every day of the year. Energy used in watt-hours is the average power in watts multiplied by the hours of use. 1,000 watt-hours make 1 kilowatt-hour (kWh). Practice data, not real figures.",
+      "columns": [
+        "Appliance",
+        "Average power while in use (watts)",
+        "Hours of use per day"
+      ],
+      "rows": [
+        [
+          "Refrigerator",
+          150,
+          24
+        ],
+        [
+          "Electric fan",
+          50,
+          12
+        ],
+        [
+          "Television",
+          100,
+          6
+        ],
+        [
+          "Rice cooker",
+          800,
+          1
+        ],
+        [
+          "Lights",
+          40,
+          10
+        ]
+      ]
+    }
   }
 ]

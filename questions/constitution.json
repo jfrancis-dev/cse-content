@@ -1718,5 +1718,2585 @@
         "rationale": "Section 4 calls for a vote of the people, not of provincial boards."
       }
     ]
-  }
+  },
+ {
+  "slug": "constitution-0041",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "treaty-rule-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "How does Article II of the 1987 Constitution treat the generally accepted principles of international law?",
+  "stimulus": null,
+  "solution": "Article II, Section 2 says that the Philippines “adopts the generally accepted principles of international law as part of the law of the land.” The Constitution itself makes them part of Philippine law, so Section 2 does not ask for a separate law or a Senate vote.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article II, Section 2"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "They bind only after the Senate concurs",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the rule for treaties. Article VII, Section 21 requires the concurrence of the Senate for a treaty or international agreement, while Article II, Section 2 adopts the generally accepted principles directly."
+   },
+   {
+    "body": "They need a law passed by Congress",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats the principles like an ordinary bill. Article II, Section 2 already adopts them as part of the law of the land and does not ask for a separate law."
+   },
+   {
+    "body": "They are part of the law of the land",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2 adopts these principles directly as part of the law of the land."
+   },
+   {
+    "body": "They prevail over the Constitution when the two conflict",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses being part of the law with being above the Constitution. Section 2 makes the principles part of the law of the land. It does not place them above the Constitution."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0042",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": null,
+  "difficulty": 1,
+  "language": "en",
+  "stem": "Under Article XII of the 1987 Constitution, which lands of the public domain may be alienated, or transferred to private ownership?",
+  "stimulus": null,
+  "solution": "Article XII, Section 3 says: “Alienable lands of the public domain shall be limited to agricultural lands.” Section 2 also says that, with the exception of agricultural lands, all other natural resources shall not be alienated.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XII, Sections 2 and 3"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Agricultural lands",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 3 limits the alienable lands of the public domain to agricultural lands."
+   },
+   {
+    "body": "Mineral lands",
+    "visual": null,
+    "correct": false,
+    "rationale": "Mineral lands are a separate class of public land in Section 3. The State may allow minerals to be developed under Section 2, but the land itself may not be alienated."
+   },
+   {
+    "body": "Timber lands",
+    "visual": null,
+    "correct": false,
+    "rationale": "Forest or timber lands are a separate class of public land in Section 3. They are not agricultural lands, so they may not be alienated."
+   },
+   {
+    "body": "National parks",
+    "visual": null,
+    "correct": false,
+    "rationale": "National parks are a separate class of public land in Section 3. Section 4 says that they shall be conserved, and they may not be alienated."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0043",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "national-official-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Ilocano and Cebuano are regional languages. Under Article XIV of the 1987 Constitution, what is the status of such languages in their regions?",
+  "stimulus": null,
+  "solution": "Article XIV, Section 7 says: “The regional languages are the auxiliary official languages in the regions and shall serve as auxiliary media of instruction therein.” Auxiliary means that they give additional support to the main official languages.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XIV, Section 7, second paragraph"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "National languages",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses the regional languages with the national language. Section 6 names only one national language, which is Filipino."
+   },
+   {
+    "body": "Main official languages",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses the regional languages with Filipino and English. Section 7 names Filipino and, until otherwise provided by law, English as the official languages of the country."
+   },
+   {
+    "body": "Voluntary and optional languages",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the rule for Spanish and Arabic, which Section 7 says shall be promoted on a voluntary and optional basis. The regional languages have an official status in their regions."
+   },
+   {
+    "body": "Auxiliary official languages",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 7 gives the regional languages this status in the regions."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0044",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "signing-is-enough",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The Congress passes a law that adopts a new national anthem, and the President signs it. Under Article XVI, when does this law take effect?",
+  "stimulus": null,
+  "solution": "Article XVI, Section 2 lets the Congress adopt a new name for the country, a national anthem or a national seal by law. It adds: “Such law shall take effect only upon its ratification by the people in a national referendum.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XVI, Section 2"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "As soon as the President signs the approved bill",
+    "visual": null,
+    "correct": false,
+    "rationale": "This follows the usual step for making a bill a law under Article VI, Section 27. Article XVI, Section 2 adds a special condition for a national anthem, which is ratification in a national referendum."
+   },
+   {
+    "body": "When the people ratify it in a national referendum",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2 makes this vote of the people necessary before the law takes effect."
+   },
+   {
+    "body": "When two-thirds of all the Senators concur in it",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the vote that Article VII, Section 21 requires for a treaty. A law on a national anthem needs ratification by the people in a national referendum."
+   },
+   {
+    "body": "When a majority of local councils approve the law",
+    "visual": null,
+    "correct": false,
+    "rationale": "This replaces the people with their local councils. Article XVI, Section 2 requires ratification by the people themselves in a national referendum."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0045",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "advertising-share",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A corporation plans to publish a daily newspaper. Under Article XVI of the 1987 Constitution, how much of the corporation must be owned by Filipino citizens?",
+  "stimulus": null,
+  "solution": "Article XVI, Section 11(1) limits the ownership and management of mass media to citizens, or to corporations, cooperatives or associations “wholly-owned and managed by such citizens.” A newspaper is mass media, so the share must be 100%.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XVI, Section 11(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "60%",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the minimum share in Article XII, Section 2 for corporations that make agreements with the State on natural resources. A mass media corporation must be wholly owned by citizens."
+   },
+   {
+    "body": "70%",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the minimum share for the advertising industry in Article XVI, Section 11(2). Mass media falls under Section 11(1), which requires full Filipino ownership."
+   },
+   {
+    "body": "100%",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 11(1) requires a mass media corporation to be wholly owned and managed by Filipino citizens."
+   },
+   {
+    "body": "51%",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that a simple controlling share is enough. Article XVI, Section 11(1) requires a mass media corporation to be wholly owned by citizens."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0046",
+  "topic": "constitution",
+  "skill": "constitution-rights",
+  "trap": "travel-not-abode",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A mayor orders a family to leave their home and live in another town. The family has broken no law and does not want to move. Under Article III, Section 6, what is needed before their liberty of abode may be impaired?",
+  "stimulus": null,
+  "solution": "Article III, Section 6 says that the liberty of abode, and of changing it within the limits prescribed by law, “shall not be impaired except upon lawful order of the court.” An order from a mayor is not a court order.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article III, Section 6"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A lawful order of a court",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 6 names this as the only exception to the rule that the liberty of abode shall not be impaired."
+   },
+   {
+    "body": "A finding of a risk to public health",
+    "visual": null,
+    "correct": false,
+    "rationale": "Public health is a ground for limiting the right to travel, as may be provided by law. For the liberty of abode, Section 6 requires a lawful order of the court."
+   },
+   {
+    "body": "A resolution of the town council",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gives a local lawmaking body a power that belongs to a court. Section 6 allows the liberty of abode to be impaired only upon lawful order of the court."
+   },
+   {
+    "body": "A written request from the police",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses law enforcers with the courts. Section 6 requires a lawful order of the court, and a request from the police is not one."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0047",
+  "topic": "constitution",
+  "skill": "constitution-rights",
+  "trap": "absence-is-enough",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Four accused persons are absent on the day of their separate criminal trials. Under the Bill of Rights, whose trial may proceed without the accused?",
+  "stimulus": null,
+  "solution": "Article III, Section 14(2) says that “after arraignment, trial may proceed notwithstanding the absence of the accused provided that he has been duly notified and his failure to appear is unjustifiable.” All three conditions must be present, and only Ben’s case has all of them.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article III, Section 14(2)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Carla, who was arraigned and duly notified, but is in emergency surgery",
+    "visual": null,
+    "correct": false,
+    "rationale": "Arraignment and notice are not enough. Section 14(2) also requires that the failure to appear be unjustifiable, and emergency surgery is a good reason."
+   },
+   {
+    "body": "Dario, who was arraigned, but was never notified of the trial date",
+    "visual": null,
+    "correct": false,
+    "rationale": "Arraignment is not enough. Section 14(2) also requires that the accused be duly notified, and Dario was not."
+   },
+   {
+    "body": "Elsa, who was duly notified and has no excuse, but was not yet arraigned",
+    "visual": null,
+    "correct": false,
+    "rationale": "Notice and the lack of an excuse are not enough. Section 14(2) allows a trial in the absence of the accused only after arraignment."
+   },
+   {
+    "body": "Ben, who was arraigned and duly notified, but went to a fiesta instead",
+    "visual": null,
+    "correct": true,
+    "rationale": "He was arraigned and duly notified, and going to a fiesta does not justify missing the trial. All three conditions in Section 14(2) are met."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0048",
+  "topic": "constitution",
+  "skill": "constitution-rights",
+  "trap": "acquittal-does-not-count",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "A city ordinance and a national law both punish the same act. A court acquits Nestor of violating the ordinance. He is then charged under the national law for that same act. May the second case go on under the Bill of Rights?",
+  "stimulus": null,
+  "solution": "Article III, Section 21 says: “If an act is punished by a law and an ordinance, conviction or acquittal under either shall constitute a bar to another prosecution for the same act.” Nestor was acquitted under the ordinance, so the case under the law is barred.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article III, Section 21"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because the second case is a kind of ex post facto law",
+    "visual": null,
+    "correct": false,
+    "rationale": "The result is right but the reason is wrong. Section 22 bans ex post facto laws, but a court case is not a law. The second case is barred by the rule on double jeopardy in Section 21."
+   },
+   {
+    "body": "No, because his acquittal under the ordinance bars a case under the law",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 21 says that conviction or acquittal under either the law or the ordinance bars another prosecution for the same act."
+   },
+   {
+    "body": "Yes, because he was acquitted, and only a conviction bars a second case",
+    "visual": null,
+    "correct": false,
+    "rationale": "This leaves out half of the rule. Section 21 says that either conviction or acquittal bars another prosecution for the same act."
+   },
+   {
+    "body": "Yes, because an ordinance and a national law create separate offenses",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats the two as unrelated. Section 21 speaks directly of an act punished by both a law and an ordinance, and bars a second prosecution for the same act."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0049",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": "election-as-an-act",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Ramon was born in 1970 to a Filipino mother and a foreign father. When he reached the age of majority, he validly elected Philippine citizenship. What is his status under the 1987 Constitution?",
+  "stimulus": null,
+  "solution": "Article IV, Section 1(3) covers persons born before January 17, 1973, of Filipino mothers, who elect Philippine citizenship upon reaching the age of majority. Section 2 says that they “shall be deemed natural-born citizens.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IV, Section 1(3) and Section 2"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A citizen but not natural-born, because he had to do something to be one",
+    "visual": null,
+    "correct": false,
+    "rationale": "This applies only the general rule in Section 2, that a natural-born citizen need not perform any act. The same section also counts as natural-born those who elect citizenship under Section 1(3)."
+   },
+   {
+    "body": "A naturalized citizen, because his father was a foreigner when he was born",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses electing citizenship with naturalization. Section 1 lists them separately, and Ramon falls under Section 1(3), on children of Filipino mothers."
+   },
+   {
+    "body": "A natural-born citizen, because Article IV expressly treats him as one",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2 says that those who elect Philippine citizenship under Section 1(3) shall be deemed natural-born citizens."
+   },
+   {
+    "body": "Not a citizen, because only the citizenship of the father counted in 1970",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks Section 1(3), which covers persons born before January 17, 1973, of Filipino mothers, if they elect Philippine citizenship upon reaching the age of majority."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0050",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": null,
+  "difficulty": 1,
+  "language": "en",
+  "stem": "What does Article IV of the 1987 Constitution say about the dual allegiance of citizens?",
+  "stimulus": null,
+  "solution": "Article IV, Section 5 says: “Dual allegiance of citizens is inimical to the national interest and shall be dealt with by law.” Inimical means harmful.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IV, Section 5"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "It harms the national interest",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 5 calls dual allegiance “inimical to the national interest.” Inimical means harmful."
+   },
+   {
+    "body": "It ends citizenship at once",
+    "visual": null,
+    "correct": false,
+    "rationale": "This adds a penalty that is not in the text. Section 5 says only that dual allegiance shall be dealt with by law, and Section 3 says that citizenship may be lost in the manner provided by law."
+   },
+   {
+    "body": "It is a right of all citizens",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the opposite of the text. Section 5 describes dual allegiance as inimical, or harmful, to the national interest."
+   },
+   {
+    "body": "It is allowed only by marriage",
+    "visual": null,
+    "correct": false,
+    "rationale": "This mixes in Section 4, which lets citizens who marry foreigners keep their Philippine citizenship. Section 5 on dual allegiance gives no exception for marriage."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0051",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": "absentee-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Article V tells the Congress to design a voting procedure for persons with disabilities and for citizens who cannot read or write. What should this procedure allow them to do?",
+  "stimulus": null,
+  "solution": "Article V, Section 2 says that the Congress shall “design a procedure for the disabled and the illiterates to vote without the assistance of other persons.” The goal is to let these voters cast their ballots on their own. Until there is such a procedure, Section 2 lets them vote under existing laws, which allow a qualified helper, such as a close relative.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article V, Section 2, second paragraph"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Vote through a chosen relative",
+    "visual": null,
+    "correct": false,
+    "rationale": "Current election laws allow a relative to help, but that is not the goal set in Section 2. It asks for a procedure that lets these voters vote without the assistance of other persons."
+   },
+   {
+    "body": "Vote by absentee ballot from their homes",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses two parts of Section 2. The system for absentee voting that it requires is for qualified Filipinos abroad."
+   },
+   {
+    "body": "Vote after passing a short reading lesson",
+    "visual": null,
+    "correct": false,
+    "rationale": "This would work like a literacy requirement, which Article V, Section 1 forbids. Section 2 asks for a procedure that lets them vote without the assistance of other persons."
+   },
+   {
+    "body": "Vote without help from other persons",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2 says that the procedure should let them vote without the assistance of other persons."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0052",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "martial-law-vote",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Under the 1987 Constitution, who has the sole power to declare the existence of a state of war, and how?",
+  "stimulus": null,
+  "solution": "Article VI, Section 23(1) gives this power to the Congress, “by a vote of two-thirds of both Houses in joint session assembled, voting separately.” The two Houses meet together, but each must reach two-thirds on its own.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 23(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Congress in joint session, by a majority of all its Members voting jointly",
+    "visual": null,
+    "correct": false,
+    "rationale": "A vote of at least a majority of all the Members, voting jointly, is the rule in Article VII, Section 18 for revoking martial law. A state of war needs two-thirds of both Houses, voting separately."
+   },
+   {
+    "body": "The Congress in joint session, by two-thirds of both Houses voting separately",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 23(1) requires a joint session, a two-thirds vote of both Houses, and separate voting."
+   },
+   {
+    "body": "The President, with the concurrence of two-thirds of all the Senators",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the rule for treaties in Article VII, Section 21. The sole power to declare the existence of a state of war belongs to the Congress."
+   },
+   {
+    "body": "The President alone, acting as Commander-in-Chief of the armed forces",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article VII, Section 18 lets the President call out the armed forces, but Article VI, Section 23(1) gives the Congress the sole power to declare the existence of a state of war."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0053",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "public-school-teacher",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Under Article VI, which of these religious leaders may be paid with public money for serving as a religious minister?",
+  "stimulus": null,
+  "solution": "Article VI, Section 29(2) bars the use of public money for any priest, preacher, minister or other religious teacher as such. The exception is one who “is assigned to the armed forces, or to any penal institution, or government orphanage or leprosarium.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 29(2)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A pastor who teaches religion in a public school",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article XIV, Section 3(3) allows religion to be taught in public elementary and high schools, but without additional cost to the Government. Public schools are not in the exception in Article VI, Section 29(2)."
+   },
+   {
+    "body": "An imam who heads a mosque that pays no tax",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses a tax exemption with public support. Article VI, Section 28(3) exempts mosques from taxation, but Section 29(2) still bars public money for the religious leader."
+   },
+   {
+    "body": "A priest assigned to a government orphanage",
+    "visual": null,
+    "correct": true,
+    "rationale": "A government orphanage is one of the places named in the exception in Section 29(2)."
+   },
+   {
+    "body": "A minister who runs a private home for the aged",
+    "visual": null,
+    "correct": false,
+    "rationale": "Charity work does not create an exception. Article VI, Section 29(2) names the armed forces, penal institutions, and government orphanages or leprosariums, not private homes."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0054",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "majority-is-enough",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The Senate wants to suspend a Senator for disorderly behavior. Under Article VI, what is the longest suspension it may impose, and what vote does it need?",
+  "stimulus": null,
+  "solution": "Article VI, Section 16(3) lets each House suspend or expel a Member “with the concurrence of two-thirds of all its Members.” It adds that a penalty of suspension “shall not exceed sixty days.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 16(3)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "60 days, by two-thirds of all its Members",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 16(3) sets both the limit of sixty days and the vote of two-thirds of all the Members."
+   },
+   {
+    "body": "60 days, by a majority of all its Members",
+    "visual": null,
+    "correct": false,
+    "rationale": "The number of days is right, but the vote is not. A majority of all the Members elects the Senate President under Section 16(1). Suspension needs two-thirds of all the Members."
+   },
+   {
+    "body": "30 days, by two-thirds of all its Members",
+    "visual": null,
+    "correct": false,
+    "rationale": "The vote is right, but the number of days is not. Thirty days is the time that Section 27(1) gives the President to act on a bill. A suspension may last up to sixty days."
+   },
+   {
+    "body": "30 days, by a majority of all its Members",
+    "visual": null,
+    "correct": false,
+    "rationale": "Both parts are wrong. Thirty days is the time for the President to act on a bill, and a majority of all the Members elects the Senate President. Section 16(3) allows a suspension of up to sixty days and requires two-thirds of all the Members."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0055",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "urgent-bill-exception",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A bill is on its last reading in the House of Representatives. A Member asks to change one date in the bill before the vote. Is this allowed under Article VI?",
+  "stimulus": null,
+  "solution": "Article VI, Section 26(2) says: “Upon the last reading of a bill, no amendment thereto shall be allowed, and the vote thereon shall be taken immediately thereafter.” Changing a date is an amendment, so it is too late.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 26(2)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because only the Senate may amend a bill from the House",
+    "visual": null,
+    "correct": false,
+    "rationale": "The result is right but the reason is wrong. Section 24 lets the Senate propose amendments to certain House bills, but it does not stop the House from amending its own bills before the last reading."
+   },
+   {
+    "body": "Yes, if most of the Members who are present agree to the change",
+    "visual": null,
+    "correct": false,
+    "rationale": "This uses the ordinary way of deciding a motion. Section 26(2) allows no amendment upon the last reading, and it gives no exception for a vote of the Members."
+   },
+   {
+    "body": "Yes, if the President has certified the bill as an urgent measure",
+    "visual": null,
+    "correct": false,
+    "rationale": "The certification in Section 26(2) is an exception to the rule on three readings on separate days and printed copies. It does not allow an amendment upon the last reading."
+   },
+   {
+    "body": "No, because a bill may not be amended on its last reading",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 26(2) forbids any amendment upon the last reading and requires the vote to be taken immediately after it."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0056",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "comelec-for-all",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Celia has taken her seat as a Senator. A losing candidate claims that the votes were counted wrongly and contests her election. Under the 1987 Constitution, which body is the sole judge of this contest?",
+  "stimulus": null,
+  "solution": "Article VI, Section 17 says that the Senate and the House of Representatives shall each have an Electoral Tribunal, “which shall be the sole judge of all contests relating to the election, returns, and qualifications of their respective Members.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 17"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Commission on Elections",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article IX-C, Section 2(2) gives this body the contests over elective regional, provincial and city officials. A contest against a Senator belongs to the Senate Electoral Tribunal."
+   },
+   {
+    "body": "The Senate Electoral Tribunal",
+    "visual": null,
+    "correct": true,
+    "rationale": "Celia is a Member of the Senate, so Section 17 makes the Electoral Tribunal of the Senate the sole judge."
+   },
+   {
+    "body": "The Supreme Court sitting en banc",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article VII, Section 4 makes the Supreme Court en banc the sole judge of contests over the President or Vice-President. A contest against a Senator belongs to the Senate Electoral Tribunal."
+   },
+   {
+    "body": "The Commission on Appointments",
+    "visual": null,
+    "correct": false,
+    "rationale": "This body acts on appointments submitted to it under Article VI, Section 18. It does not decide election contests, which Section 17 gives to the Electoral Tribunals."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0057",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "special-election-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The Vice-President dies three years before the term ends, while the President remains in office. How is the vacancy filled under Article VII?",
+  "stimulus": null,
+  "solution": "Article VII, Section 9 says that the President shall nominate a Vice-President from among the Members of the Senate and the House of Representatives. The nominee assumes office “upon confirmation by a majority vote of all the Members of both Houses of the Congress, voting separately.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 9"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The President nominates anyone qualified, and the Commission on Appointments confirms",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is close to the rule for heads of executive departments in Section 16, who need the consent of the Commission on Appointments. For a Vice-President, Section 9 requires a nominee from the Senate or the House of Representatives, and both Houses must confirm."
+   },
+   {
+    "body": "The voters choose a new Vice-President in a special national election",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 10 calls for a special election when the offices of both the President and the Vice-President are vacant. Here, the President is still in office, so Section 9 applies."
+   },
+   {
+    "body": "The President nominates a Member of Congress, and both Houses confirm",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 9 limits the choice to Members of the Senate and the House, and requires confirmation by both Houses voting separately."
+   },
+   {
+    "body": "The Senate President becomes the Vice-President for the rest of the term",
+    "visual": null,
+    "correct": false,
+    "rationale": "Under Section 8, the Senate President acts as President when both top offices are vacant. No one succeeds automatically to the office of Vice-President. Section 9 requires a nomination and confirmation."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0058",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "successor-never-elected",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Vice-President Alma Ruiz becomes President after the elected President dies. She serves the remaining five years of the term. May she then run for President under Article VII?",
+  "stimulus": null,
+  "solution": "Article VII, Section 4 says: “No person who has succeeded as President and has served as such for more than four years shall be qualified for election to the same office at any time.” She succeeded as President and served for five years, so she may not run.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 4, second paragraph"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because anyone who has ever served as President is barred from running",
+    "visual": null,
+    "correct": false,
+    "rationale": "The result is right but the reason is too broad. Section 4 bars a successor only if he or she has served as President for more than four years."
+   },
+   {
+    "body": "Yes, because she was never elected President and so is not seeking reelection",
+    "visual": null,
+    "correct": false,
+    "rationale": "This looks only at the ban on the reelection of a President. Section 4 has a separate rule for a person who succeeded as President and served for more than four years."
+   },
+   {
+    "body": "Yes, because the limit is two consecutive terms in office",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the limit for a Vice-President in Section 4. A person who succeeded as President and served for more than four years may not be elected President at any time."
+   },
+   {
+    "body": "No, because she succeeded to the office and served more than four years",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 4 disqualifies a person who succeeded as President and served as such for more than four years. She served five."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0059",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "total-ban",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "It is one month before the next presidential election. An executive position is vacant, and leaving it empty will endanger public safety. What kind of appointment, if any, does Article VII allow the President to make?",
+  "stimulus": null,
+  "solution": "Article VII, Section 15 bars appointments from two months immediately before the next presidential elections up to the end of the President’s term. The exception is “temporary appointments to executive positions when continued vacancies therein will prejudice public service or endanger public safety.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 15"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A temporary appointment",
+    "visual": null,
+    "correct": true,
+    "rationale": "The position is executive and the vacancy will endanger public safety, so the exception in Section 15 allows a temporary appointment."
+   },
+   {
+    "body": "A permanent appointment",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks the word “temporary.” During the period in Section 15, the exception covers only temporary appointments to executive positions."
+   },
+   {
+    "body": "No appointment of any kind",
+    "visual": null,
+    "correct": false,
+    "rationale": "This applies the ban without its exception. Section 15 allows temporary appointments to executive positions when continued vacancies will endanger public safety."
+   },
+   {
+    "body": "Any appointment that Congress approves",
+    "visual": null,
+    "correct": false,
+    "rationale": "This adds an approval that is not in the text. Section 15 lets the President make a temporary appointment in this case and gives the Congress no role in lifting the ban."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0060",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "pardon-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Under Article VII, which of these may the President grant only with the concurrence of a majority of all the Members of the Congress?",
+  "stimulus": null,
+  "solution": "Article VII, Section 19 gives the President “the power to grant amnesty with the concurrence of a majority of all the Members of the Congress.” It does not require this concurrence for reprieves, commutations and pardons.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 19, second paragraph"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Pardon",
+    "visual": null,
+    "correct": false,
+    "rationale": "A pardon is in the first part of Section 19. It is granted after conviction by final judgment and does not need the concurrence of the Congress. Amnesty does."
+   },
+   {
+    "body": "Amnesty",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 19 requires the concurrence of a majority of all the Members of the Congress for amnesty."
+   },
+   {
+    "body": "Reprieve",
+    "visual": null,
+    "correct": false,
+    "rationale": "A reprieve, which delays a sentence, is in the first part of Section 19. It does not need the concurrence of the Congress. Amnesty does."
+   },
+   {
+    "body": "Commutation",
+    "visual": null,
+    "correct": false,
+    "rationale": "A commutation, which reduces a sentence, is in the first part of Section 19. It does not need the concurrence of the Congress. Amnesty does."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0061",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "council-approval",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Public interest requires a temporary judge in a distant court. The Supreme Court plans to assign Judge Lino Abad, a lower court judge, to that station for ten months. Under Article VIII, whose consent is needed?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 5(3) lets the Supreme Court assign judges of lower courts temporarily to other stations. It adds: “Such temporary assignment shall not exceed six months without the consent of the judge concerned.” Ten months is longer than six, so Judge Abad must consent.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 5(3)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The President",
+    "visual": null,
+    "correct": false,
+    "rationale": "The President appoints judges under Section 9, but a temporary assignment belongs to the Supreme Court. Beyond six months, Section 5(3) requires the consent of the judge concerned."
+   },
+   {
+    "body": "The Secretary of Justice",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Secretary of Justice is an ex officio Member of the Judicial and Bar Council under Section 8(1) and has no part in this decision. Section 5(3) requires the consent of the judge concerned."
+   },
+   {
+    "body": "The Judicial and Bar Council",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Council recommends appointees to the Judiciary under Section 8(5). It does not approve temporary assignments. Section 5(3) requires the consent of the judge concerned."
+   },
+   {
+    "body": "Judge Abad",
+    "visual": null,
+    "correct": true,
+    "rationale": "He is the judge concerned. Section 5(3) requires his consent because the assignment is longer than six months."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0062",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "practice-years-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Four lawyers of proven competence, integrity, probity and independence want to join the Supreme Court. Each one’s full legal experience is given, and all of it was in the Philippines. Who meets the citizenship, age and experience requirements in Article VIII?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 7(1) requires a natural-born citizen who is “at least forty years of age” and who has been “for fifteen years or more a judge of a lower court or engaged in the practice of law in the Philippines.” Only Joel meets all three.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 7(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Karen, 52, a natural-born citizen with 12 years of law practice",
+    "visual": null,
+    "correct": false,
+    "rationale": "Ten years as a judge or in law practice is enough for some other offices, such as Ombudsman under Article XI, Section 8. Article VIII, Section 7(1) requires fifteen years or more for the Supreme Court, and Karen has only 12."
+   },
+   {
+    "body": "Joel, 41, a natural-born citizen with 15 years of law practice",
+    "visual": null,
+    "correct": true,
+    "rationale": "He is natural-born, is over 40, and has exactly the fifteen years that Section 7(1) requires."
+   },
+   {
+    "body": "Marco, 60, a naturalized citizen with 25 years of law practice",
+    "visual": null,
+    "correct": false,
+    "rationale": "His age and experience are enough, but his citizenship is not. Section 7(1) requires a Member of the Supreme Court to be a natural-born citizen, and a naturalized citizen is not one."
+   },
+   {
+    "body": "Tessa, 38, a natural-born citizen with 15 years of law practice",
+    "visual": null,
+    "correct": false,
+    "rationale": "Age 35 is enough for a Senator under Article VI, Section 3. A Member of the Supreme Court must be at least 40 under Article VIII, Section 7(1)."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0063",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "supreme-court-rule",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A trial court judge ends a case with a decision that says only, “The complaint is dismissed.” Which requirement in Article VIII does this decision fail to meet?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 14 says: “No decision shall be rendered by any court without expressing therein clearly and distinctly the facts and the law on which it is based.” The decision gives only the result.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 14"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "It must carry a certification by the Chief Justice",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 13 requires this certification for conclusions of the Supreme Court reached in consultation. What this trial court decision lacks is the statement of facts and law under Section 14."
+   },
+   {
+    "body": "It must be supported by at least three judges",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 4(3) requires the concurrence of at least three Members when a division of the Supreme Court decides a case. It does not apply to a trial court with one judge."
+   },
+   {
+    "body": "It must state the facts and the law behind it",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 14 requires every court to state clearly and distinctly the facts and the law on which its decision is based."
+   },
+   {
+    "body": "It must be reviewed first by the Supreme Court",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 5(2) lets the Supreme Court review final judgments of lower courts, but only after they are made. Article VIII does not require review before a trial court issues its decision."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0064",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "own-budget",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "To save money, the Congress plans to give the Judiciary a smaller amount next year than it appropriated this year. Is this allowed under Article VIII?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 3 says: “Appropriations for the Judiciary may not be reduced by the legislature below the amount appropriated for the previous year.” The Congress may keep the same amount or raise it within the limits of the Constitution, but may not go lower.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 3"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because the amount may not go below that of the previous year",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 3 sets the previous year’s appropriation as the lowest amount that the Congress may give the Judiciary."
+   },
+   {
+    "body": "No, because the Judiciary sets the amount of its own yearly budget",
+    "visual": null,
+    "correct": false,
+    "rationale": "The result is right but the reason is wrong. Fiscal autonomy does not give the Judiciary the power to appropriate money. The Congress still does that, but not below the amount for the previous year."
+   },
+   {
+    "body": "Yes, if the President has recommended the smaller amount to the Congress",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article VI, Section 25(1) says that the Congress may not increase the appropriations recommended by the President. That rule does not allow a cut for the Judiciary below the previous year’s amount."
+   },
+   {
+    "body": "Yes, if every department of the Government receives the same cut",
+    "visual": null,
+    "correct": false,
+    "rationale": "Equal treatment is not an exception. Section 3 gives the Judiciary its own protection against an appropriation below the amount for the previous year."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0065",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "agency-approval",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A foreign government offers an honorary title to Mr. Dizon, a career employee of a Philippine agency. Under Article IX-B, whose consent does he need before he may accept it?",
+  "stimulus": null,
+  "solution": "Article IX-B, Section 8 says that no elective or appointive public officer or employee shall “accept without the consent of the Congress, any present, emolument, office, or title of any kind from any foreign government.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-B, Section 8"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The President",
+    "visual": null,
+    "correct": false,
+    "rationale": "The President negotiates with other countries, but Section 8 gives the power to consent to the Congress."
+   },
+   {
+    "body": "The Congress",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 8 requires the consent of the Congress before a public officer or employee accepts a title of any kind from a foreign government."
+   },
+   {
+    "body": "The Civil Service Commission",
+    "visual": null,
+    "correct": false,
+    "rationale": "This body is the central personnel agency under Section 3, but it is not the one that consents to foreign titles. Section 8 names the Congress."
+   },
+   {
+    "body": "The head of his agency",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats the title as an internal office matter. Section 8 requires the consent of the Congress, not of the employee’s own agency."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0066",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "amnesty-vote-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A person was finally convicted of violating an election law. The President wants to grant a pardon. What does Article IX-C require for this pardon?",
+  "stimulus": null,
+  "solution": "Article IX-C, Section 5 says that no pardon, amnesty, parole, or suspension of sentence for violation of election laws, rules, and regulations shall be granted by the President “without the favorable recommendation of the Commission.” This refers to the Commission on Elections.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-C, Section 5"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The concurrence of a majority of all the Members of the Congress",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is what Article VII, Section 19 requires for amnesty. For a pardon in an election case, Article IX-C, Section 5 requires the favorable recommendation of the Commission on Elections."
+   },
+   {
+    "body": "A favorable recommendation of the court that convicted the person",
+    "visual": null,
+    "correct": false,
+    "rationale": "This looks to the court that tried the case. Article IX-C, Section 5 gives the role to the Commission on Elections."
+   },
+   {
+    "body": "Nothing more, as the power to pardon has no limits",
+    "visual": null,
+    "correct": false,
+    "rationale": "The power to pardon has limits. Article VII, Section 19 recognizes exceptions, and Article IX-C, Section 5 requires a favorable recommendation of the Commission on Elections in election cases."
+   },
+   {
+    "body": "A favorable recommendation of the Commission on Elections",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 5 requires this recommendation before the President may grant a pardon for a violation of election laws."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0067",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "either-profession",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "The Commission on Audit has one vacancy. Its other two Members are both certified public accountants, and neither is a lawyer. Aside from the other qualifications, what must the new Member be under Article IX-D?",
+  "stimulus": null,
+  "solution": "Article IX-D, Section 1(1) says that Members must be certified public accountants with not less than ten years of auditing experience, or members of the Philippine Bar with at least ten years of law practice. It adds: “At no time shall all Members of the Commission belong to the same profession.” With two accountants already there, the third must come from the Bar.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-D, Section 1(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "An accountant who has audited for at least ten years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This person would normally qualify, but all three Members would then be accountants. Section 1(1) says that the Members may never all belong to the same profession."
+   },
+   {
+    "body": "Either a lawyer or an accountant with ten years of experience",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the general rule, but it leaves out the limit in the same paragraph. The Members may never all belong to the same profession, so a third accountant is not allowed."
+   },
+   {
+    "body": "A lawyer who has practiced law for at least ten years",
+    "visual": null,
+    "correct": true,
+    "rationale": "A third accountant would put all three Members in the same profession, which Section 1(1) forbids. The new Member must come from the Bar and have at least ten years of law practice."
+   },
+   {
+    "body": "An economist who has managed public funds for ten years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses general experience in finance with the required professions. Section 1(1) allows only certified public accountants and members of the Philippine Bar."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0068",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "control-vs-supervision",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "What power does Article X of the 1987 Constitution give the President over local governments?",
+  "stimulus": null,
+  "solution": "Article X, Section 4 says: “The President of the Philippines shall exercise general supervision over local governments.” This is different from control, which the President has over the executive departments, bureaus and offices under Article VII, Section 17.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article X, Section 4"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "General supervision",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 4 gives the President general supervision over local governments."
+   },
+   {
+    "body": "Direct control",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article VII, Section 17 gives the President control of the executive departments, bureaus and offices. Over local governments, Article X, Section 4 gives only general supervision."
+   },
+   {
+    "body": "Administrative supervision",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article VIII, Section 6 gives the Supreme Court administrative supervision over all courts. The President’s power over local governments in Article X, Section 4 is general supervision."
+   },
+   {
+    "body": "Full control and supervision",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article XII, Section 2 uses this phrase for the State’s power over natural resources. Article X, Section 4 gives the President only general supervision over local governments."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0069",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "ordinary-time-limit",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A public official unlawfully acquired a farm and placed it in the name of his nephew, who only acts as his nominee. Forty years later, the State files a civil case to recover it. Under Article XI, does filing the case so late bar the State from recovering the farm?",
+  "stimulus": null,
+  "solution": "Article XI, Section 15 says that the right of the State to recover properties unlawfully acquired by public officials or employees, “from them or from their nominees or transferees, shall not be barred by prescription, laches, or estoppel.” Prescription and laches are defenses based on the passing of time. This rule is about filing late. It does not excuse long delays in the court proceedings after a case is filed.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XI, Section 15"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, but the State may recover it only if the official still holds the title",
+    "visual": null,
+    "correct": false,
+    "rationale": "This leaves out part of the rule. Section 15 lets the State recover such property from the official or from his nominees or transferees, so the nephew’s title does not protect the farm."
+   },
+   {
+    "body": "No, because the State’s right to recover it does not expire with time",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 15 says that prescription and laches, which are based on the passing of time, do not bar this right."
+   },
+   {
+    "body": "Yes, because such cases must be filed within ten years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This applies a time limit like those for ordinary cases. Section 15 says that this right of the State is not barred by prescription."
+   },
+   {
+    "body": "Yes, because the rule covers only officials removed through impeachment",
+    "visual": null,
+    "correct": false,
+    "rationale": "This mixes in Section 2, which lists the officials who may be impeached. Section 15 covers property unlawfully acquired by public officials or employees in general."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0070",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "question-to-voters-vote",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "The Congress wants to call a constitutional convention itself, without first asking the voters whether to hold one. What vote does Article XVII require?",
+  "stimulus": null,
+  "solution": "Article XVII, Section 3 gives two ways. The Congress may call a constitutional convention “by a vote of two-thirds of all its Members.” Or, “by a majority vote of all its Members,” it may submit to the voters the question of calling one. A direct call needs the two-thirds vote.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XVII, Section 3"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A majority of all its Members",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the vote for the other way in Section 3, which is submitting to the voters the question of calling a convention. A direct call needs two-thirds of all the Members."
+   },
+   {
+    "body": "Three-fourths of all its Members",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the vote in Section 1(1) for the Congress to propose the amendment or revision itself. To call a constitutional convention, Section 3 requires two-thirds of all its Members."
+   },
+   {
+    "body": "Two-thirds of all its Members",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 3 requires this vote when the Congress itself calls a constitutional convention."
+   },
+   {
+    "body": "Two-thirds of the Members present",
+    "visual": null,
+    "correct": false,
+    "rationale": "The fraction is right, but the base is wrong. Section 3 counts all the Members of the Congress, not only those who are present."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0071",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "marriage-to-a-filipino",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Four foreigners, none of whom has ever been a Filipino citizen, each hope to own a private house lot in the Philippines. Under Article XII of the 1987 Constitution, who may become the owner?",
+  "stimulus": null,
+  "solution": "Article XII, Section 7 says: “Save in cases of hereditary succession, no private lands shall be transferred or conveyed except to individuals, corporations, or associations qualified to acquire or hold lands of the public domain.” Under Section 3, it is citizens who may acquire such lands, so foreigners generally cannot receive private land. Erik falls under the exception, because he inherits the lot by law as an heir of his wife, who left no will.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XII, Sections 7 and 3"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Paul, whose Filipino wife is alive and wants to sell him a lot that she inherited",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that marriage to a Filipino gives a foreigner the right to own land. Section 7 makes an exception only for hereditary succession, and Paul would get the lot by sale, not by inheritance."
+   },
+   {
+    "body": "Marta, who has lived in the country for 20 years and wants to buy a lot",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that long residence is enough. Section 7 looks at whether the person is qualified to acquire public land, and a foreigner is not. A purchase is not hereditary succession either."
+   },
+   {
+    "body": "Erik, a legal heir of his Filipino wife, who owned the lot and died without a will",
+    "visual": null,
+    "correct": true,
+    "rationale": "He receives the lot by hereditary succession, which is the exception in Section 7. The Supreme Court has read this exception as covering inheritance by operation of law, without a will."
+   },
+   {
+    "body": "Ivan, whose Filipino friend is alive and wants to donate a lot to him",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that the ban covers only sales. Section 7 bars any transfer or conveyance to a person who is not qualified, and a gift from a living friend is not hereditary succession."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0072",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": null,
+  "difficulty": 1,
+  "language": "en",
+  "stem": "Under Article XIV of the 1987 Constitution, to which of these must the State assign the highest budgetary priority?",
+  "stimulus": null,
+  "solution": "Article XIV, Section 5(5) says: “The State shall assign the highest budgetary priority to education and ensure that teaching will attract and retain its rightful share of the best available talents through adequate remuneration and other means of job satisfaction and fulfillment.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XIV, Section 5(5)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Public health",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article II, Section 15 protects the right to health, but it does not rank health first in the budget. Article XIV gives that place to education."
+   },
+   {
+    "body": "Education",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 5(5) of Article XIV expressly gives education the highest budgetary priority."
+   },
+   {
+    "body": "Foreign affairs",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article II, Section 7 calls for an independent foreign policy, but it sets no budget ranking. Article XIV gives the highest budgetary priority to education."
+   },
+   {
+    "body": "National defense",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article II, Section 4 speaks of defending the State, but it sets no budget ranking. Article XIV gives the highest budgetary priority to education."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0073",
+  "topic": "constitution",
+  "skill": "constitution-principles",
+  "trap": "outside-class-hours",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A religious group wants to teach its religion to children in a public elementary school. Which condition does Article XIV of the 1987 Constitution set?",
+  "stimulus": null,
+  "solution": "Article XIV, Section 3(3) allows religion to be taught in public elementary and high schools “at the option expressed in writing by the parents or guardians.” It is taught within the regular class hours, by instructors whom the authorities of that religion designate or approve, and without additional cost to the Government.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XIV, Section 3(3)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The school principal must choose the religion",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gives the choice to the wrong person. Under Section 3(3), the parents or guardians choose, and the religious authorities designate or approve the instructors."
+   },
+   {
+    "body": "The classes must be held outside regular class hours",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that religion must be kept out of the school day. Section 3(3) says that it is taught within the regular class hours."
+   },
+   {
+    "body": "The Government must pay the religion teachers",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gets the cost rule backward. Section 3(3) allows the teaching only without additional cost to the Government."
+   },
+   {
+    "body": "The parents or guardians must choose it in writing",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 3(3) allows the teaching only at the option that the parents or guardians express in writing."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0074",
+  "topic": "constitution",
+  "skill": "constitution-rights",
+  "trap": "attainder-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "In March, Nilo sold a product that was legal to sell. In July, a new law makes selling it a crime and punishes even sales made earlier that year. Nilo is charged for his March sale. Which kind of law, banned by the Bill of Rights, is this as applied to him?",
+  "stimulus": null,
+  "solution": "Article III, Section 22 says: “No ex post facto law or bill of attainder shall be enacted.” A law that makes an act a crime and punishes it, although the act was lawful when it was done, is an ex post facto law. Nilo’s sale was lawful in March.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article III, Section 22"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "An ex post facto law",
+    "visual": null,
+    "correct": true,
+    "rationale": "The law reaches back to punish an act that was lawful when Nilo did it. Section 22 bans such a law."
+   },
+   {
+    "body": "A bill of attainder",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 22 also bans a bill of attainder, but that is a law that punishes a named person or an identifiable group without a trial in court. This law covers all sellers, and Nilo is being charged in court. The problem is that it reaches back in time."
+   },
+   {
+    "body": "A law impairing contracts",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 10 bans laws that impair the obligation of contracts. Nilo’s problem is different: he faces criminal punishment for an act that was lawful when he did it."
+   },
+   {
+    "body": "A law imposing double jeopardy",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 21 bars putting a person twice in jeopardy for the same offense. Nilo is being charged only once, for an act that was lawful when he did it."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0075",
+  "topic": "constitution",
+  "skill": "constitution-rights",
+  "trap": "local-majority",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A town adopts a rule that only members of a certain religion may run for the town council. What does the Bill of Rights say about this rule?",
+  "stimulus": null,
+  "solution": "Article III, Section 5 ends with this rule: “No religious test shall be required for the exercise of civil or political rights.” Running for public office is a political right, so a person’s religion cannot be made a requirement.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article III, Section 5"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "It is allowed, because local governments enjoy autonomy under Article X",
+    "visual": null,
+    "correct": false,
+    "rationale": "Article X gives local governments autonomy, but they must still follow the Bill of Rights. Section 5 bans religious tests for political rights."
+   },
+   {
+    "body": "It is not allowed, because political rights may not depend on a religious test",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 5 says that no religious test shall be required for the exercise of civil or political rights. Running for office is a political right."
+   },
+   {
+    "body": "It is not allowed, unless the Congress passes a law that approves the rule",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that a law can permit the test. Section 5 bans religious tests for political rights and gives the Congress no power to allow them."
+   },
+   {
+    "body": "It is allowed, as long as most of the voters in the town belong to that religion",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that a local majority can set aside the rule. Section 5 bans religious tests for political rights and makes no exception for a majority religion."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0076",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "calling-out-mix-up",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "Criminal gangs have been burning shops in a city for a week, and the police can no longer stop them. There is no invasion or rebellion. Which step may the President take under the 1987 Constitution?",
+  "stimulus": null,
+  "solution": "Article III, Section 15 allows the privilege of the writ of habeas corpus to be suspended only “in cases of invasion or rebellion when the public safety requires it.” Article VII, Section 18 sets the same grounds for martial law. The same section lets the President call out the armed forces, whenever it becomes necessary, “to prevent or suppress lawless violence, invasion or rebellion.” Gang violence is lawless violence, so of these steps only calling out the armed forces is open.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 18; Article III, Section 15"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Give military courts power over the gang members",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that disorder puts civilians under military courts. Under Article VII, Section 18, even martial law does not authorize that where civil courts are able to function, and there is no ground for martial law here."
+   },
+   {
+    "body": "Suspend the privilege of the writ of habeas corpus",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats lawless violence as a ground for suspension. Article III, Section 15 allows suspension only in cases of invasion or rebellion, when the public safety requires it."
+   },
+   {
+    "body": "Call out the armed forces to suppress the violence",
+    "visual": null,
+    "correct": true,
+    "rationale": "Article VII, Section 18 allows this for lawless violence, not only for invasion or rebellion."
+   },
+   {
+    "body": "Place the city under martial law for sixty days",
+    "visual": null,
+    "correct": false,
+    "rationale": "Sixty days is the limit on the first period, but the grounds are missing. Article VII, Section 18 allows martial law only in case of invasion or rebellion, when the public safety requires it."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0077",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": null,
+  "difficulty": 1,
+  "language": "en",
+  "stem": "Under Article V of the 1987 Constitution, what is the minimum age for voting?",
+  "stimulus": null,
+  "solution": "Article V, Section 1 gives suffrage to citizens not otherwise disqualified by law “who are at least eighteen years of age” and who meet the residence requirements.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article V, Section 1"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "18 years",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 1 of Article V requires a voter to be at least eighteen years of age."
+   },
+   {
+    "body": "21 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This was the voting age in the original 1935 Constitution. Article V of the 1987 Constitution sets it at eighteen."
+   },
+   {
+    "body": "25 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the minimum age for a Member of the House of Representatives under Article VI, Section 6. The minimum age for voting is eighteen."
+   },
+   {
+    "body": "35 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the minimum age for a Senator under Article VI, Section 3. The minimum age for voting is eighteen."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0078",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": "election-for-all",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Lorna was born in 1965 to a Filipino father and a foreign mother who were married to each other. She was a Filipino citizen from birth and never lost that citizenship. She also never made any formal election of citizenship. What is her status under Article IV of the 1987 Constitution?",
+  "stimulus": null,
+  "solution": "Article IV, Section 1(1) covers those who were already citizens when the Constitution was adopted. Section 2 says that natural-born citizens are “citizens of the Philippines from birth without having to perform any act to acquire or perfect their Philippine citizenship.” The election in Section 1(3) is for those born before January 17, 1973, of Filipino mothers. Lorna was a citizen from birth through her Filipino father, so she did not need it.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IV, Section 1(1) and (3) and Section 2"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "She is not yet a citizen, because she has not elected Philippine citizenship",
+    "visual": null,
+    "correct": false,
+    "rationale": "This applies the election rule to the wrong case. Section 1(3) is for those born before January 17, 1973, of Filipino mothers. Lorna was already a citizen through her father."
+   },
+   {
+    "body": "She is a naturalized citizen, because she was born before January 17, 1973",
+    "visual": null,
+    "correct": false,
+    "rationale": "This misreads the date in Section 1(3), which concerns election by children of Filipino mothers. A naturalized citizen is a foreigner who was granted citizenship under the law, and Lorna was a citizen from birth."
+   },
+   {
+    "body": "She is a citizen, but not natural-born, because her mother was a foreigner",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that both parents must be Filipino. Section 2 asks whether a person was a citizen from birth without having to perform any act, and Lorna was."
+   },
+   {
+    "body": "She is a natural-born citizen, and she had no need to elect citizenship",
+    "visual": null,
+    "correct": true,
+    "rationale": "She was a citizen from birth through her Filipino father and did not have to do anything to become one. That is how Section 2 defines a natural-born citizen."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0079",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": "naturalized-as-natural-born",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Mr. Tan was a foreigner when he was born and became a Filipino through naturalization. He is now 45 and has lived in Manila for 30 years. Aside from any rule on citizenship, he meets all the requirements for each choice below. Which of these may he do under the 1987 Constitution?",
+  "stimulus": null,
+  "solution": "Article V, Section 1 gives suffrage to “all citizens of the Philippines not otherwise disqualified by law” who meet the age and residence requirements. It does not require them to be natural-born. The offices of Senator, Vice-President and Member of the Commission on Audit are only for natural-born citizens. Mr. Tan is not one under Article IV, Section 2, because he was not a citizen from birth.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IV, Sections 1(4) and 2; Article V, Section 1"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Be appointed a Member of the Commission on Audit",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that the rule covers only elective posts. Article IX-D, Section 1(1) also requires the Members of the Commission on Audit to be natural-born citizens."
+   },
+   {
+    "body": "Vote for President and for Senators",
+    "visual": null,
+    "correct": true,
+    "rationale": "Naturalized persons are citizens under Article IV, Section 1(4), and Article V, Section 1 lets all qualified citizens vote."
+   },
+   {
+    "body": "Run for the office of Senator",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats a naturalized citizen as natural-born. Article VI, Section 3 requires a Senator to be a natural-born citizen."
+   },
+   {
+    "body": "Run for the office of Vice-President",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks the citizenship rule. Under Article VII, Sections 2 and 3, the Vice-President has the same qualifications as the President, who must be a natural-born citizen."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0080",
+  "topic": "constitution",
+  "skill": "constitution-citizenship",
+  "trap": "assistance-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "Article V of the 1987 Constitution tells the Congress to provide a system for absentee voting. Which group does it name for this system?",
+  "stimulus": null,
+  "solution": "Article V, Section 2 says that the Congress shall provide “a system for absentee voting by qualified Filipinos abroad.” The next paragraph deals with a different matter: a procedure for the disabled and the illiterates to vote without the assistance of other persons.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article V, Section 2"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Voters with disabilities",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 2 provides for a separate procedure that lets them vote without the assistance of other persons. It names qualified Filipinos abroad for absentee voting."
+   },
+   {
+    "body": "Voters who cannot read or write",
+    "visual": null,
+    "correct": false,
+    "rationale": "For this group, Section 2 calls for a way to vote without the assistance of other persons, which is a separate matter. It names qualified Filipinos abroad for absentee voting."
+   },
+   {
+    "body": "Foreigners living in the country",
+    "visual": null,
+    "correct": false,
+    "rationale": "Suffrage under Article V, Section 1 belongs only to citizens. Living in the country does not give a foreigner the right to vote, and Section 2 names qualified Filipinos abroad."
+   },
+   {
+    "body": "Qualified Filipinos abroad",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2 names this group expressly for the absentee voting system."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0081",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "comelec-decides-all",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Article IX-C gives the Commission on Elections the power to decide questions affecting elections, but it makes one exception. Which question falls under that exception?",
+  "stimulus": null,
+  "solution": "Article IX-C, Section 2(3) lets the Commission “decide, except those involving the right to vote, all questions affecting elections.” Disputes over whether a person has the right to vote are therefore for the courts. Under Section 2(6), the Commission may file petitions in court to include or exclude voters.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-C, Section 2(3)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Whether a certain person has the right to vote",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 2(3) expressly takes questions involving the right to vote out of the Commission’s power to decide. They are for the courts."
+   },
+   {
+    "body": "Who will be appointed as election inspectors",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks the list in Section 2(3). It expressly includes the appointment of election officials and inspectors among the matters that the Commission decides."
+   },
+   {
+    "body": "Whether a political party may be registered",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses registering a party with the right of a person to vote. Section 2(5) gives the Commission the power to register political parties."
+   },
+   {
+    "body": "How many polling places a certain city will have",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks the list in Section 2(3). It expressly lets the Commission determine the number and location of polling places."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0082",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "house-terms-only",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "A law increasing the salaries of Senators and Representatives is approved with the votes of all the Members of both Houses. The terms of all the Representatives and half of the Senators end in 2028. The terms of the other Senators end in 2031. Under Article VI, when may the increase first take effect?",
+  "stimulus": null,
+  "solution": "Article VI, Section 10 says that no increase “shall take effect until after the expiration of the full term of all the Members of the Senate and the House of Representatives approving such increase.” Some of the Senators who approved it have terms that end in 2031, so everyone must wait until those terms expire.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 10"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "As soon as the President signs the law",
+    "visual": null,
+    "correct": false,
+    "rationale": "Signing makes the bill a law, but Section 10 delays the raise itself until the full terms of all the approving Members have expired."
+   },
+   {
+    "body": "After the terms that end in 2028 expire",
+    "visual": null,
+    "correct": false,
+    "rationale": "This counts only the Members whose terms end first. Section 10 speaks of all the Members who approved the increase, and that includes the Senators whose terms end in 2031."
+   },
+   {
+    "body": "After the terms that end in 2031 expire",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 10 waits for the full term of all the approving Members of both Houses. The last of those terms ends in 2031."
+   },
+   {
+    "body": "At the start of the next fiscal year",
+    "visual": null,
+    "correct": false,
+    "rationale": "This treats the raise as an ordinary budget item. Section 10 delays it until the full terms of all the approving Members have expired."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0083",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "session-overlooked",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Four officials are each charged with one offense. Under Article VI of the 1987 Constitution, who is privileged from arrest?",
+  "stimulus": null,
+  "solution": "Article VI, Section 11 says that a Senator or Member of the House shall, “in all offenses punishable by not more than six years imprisonment, be privileged from arrest while the Congress is in session.” Both conditions must be met: the penalty for the offense and the session of the Congress.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 11"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A Senator, for an offense punishable by up to 4 years, while the Congress is not in session",
+    "visual": null,
+    "correct": false,
+    "rationale": "This looks only at the penalty. Section 11 gives the privilege only while the Congress is in session."
+   },
+   {
+    "body": "A Representative, for an offense punishable by up to 12 years, while the Congress is in session",
+    "visual": null,
+    "correct": false,
+    "rationale": "This looks only at the session. Section 11 covers only offenses punishable by not more than six years of imprisonment."
+   },
+   {
+    "body": "A Cabinet Secretary, for an offense punishable by up to 4 years, while the Congress is in session",
+    "visual": null,
+    "correct": false,
+    "rationale": "This extends the privilege to the wrong branch. Section 11 gives it only to Senators and Members of the House of Representatives."
+   },
+   {
+    "body": "A Senator, for an offense punishable by up to 4 years, while the Congress is in session",
+    "visual": null,
+    "correct": true,
+    "rationale": "The offense is punishable by not more than six years, and the Congress is in session. Both conditions in Section 11 are met."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0084",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "share-of-district-seats",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "Suppose that, under the law, the House of Representatives has 240 district representatives, and all its other Members are party-list representatives. If the party-list seats equal the full share stated in Article VI, how many party-list seats are there?",
+  "stimulus": null,
+  "solution": "Article VI, Section 5(2) sets the party-list share at “twenty per centum of the total number of representatives including those under the party list.” The 240 district seats are therefore 80% of the total. The total is 240 ÷ 0.80 = 300, and 20% of 300 is 60.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 5(2)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "50",
+    "visual": null,
+    "correct": false,
+    "rationale": "This takes 20% of 250, the basic limit on the size of the House in Section 5(1). That limit applies “unless otherwise fixed by law,” and the total here is 300, which gives 60."
+   },
+   {
+    "body": "60",
+    "visual": null,
+    "correct": true,
+    "rationale": "The 240 district seats are 80% of the House, so the House has 300 seats. Twenty percent of 300 is 60."
+   },
+   {
+    "body": "120",
+    "visual": null,
+    "correct": false,
+    "rationale": "This takes one-half of the 240 district seats. The “one-half” in Section 5(2) was a rule on how some party-list seats were filled in the first three terms. The party-list share is 20% of the total, which gives 60."
+   },
+   {
+    "body": "48",
+    "visual": null,
+    "correct": false,
+    "rationale": "This takes 20% of the 240 district seats. Section 5(2) takes 20% of the total, including the party-list seats, which gives 60."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0085",
+  "topic": "constitution",
+  "skill": "constitution-congress",
+  "trap": "three-readings-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A bill is called “An Act Improving Road Safety.” One part of it raises the pensions of retired teachers. Which rule in Article VI does the bill break?",
+  "stimulus": null,
+  "solution": "Article VI, Section 26(1) says: “Every bill passed by the Congress shall embrace only one subject which shall be expressed in the title thereof.” Pensions of retired teachers are a separate subject from road safety, and the title does not mention them.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VI, Section 26(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A bill must have one subject, stated in its title",
+    "visual": null,
+    "correct": true,
+    "rationale": "The bill covers two unrelated subjects, and its title states only one. This breaks Section 26(1)."
+   },
+   {
+    "body": "A vetoed bill must be returned with the objections",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 27(1) does set this rule for bills that the President vetoes, but nothing here says that this bill was vetoed. The problem is the second subject, which the title does not mention."
+   },
+   {
+    "body": "A bill must pass three readings on separate days",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 26(2) does set this rule, subject to an exception, but nothing here says that a reading was skipped. The problem is the second subject, which the title does not mention."
+   },
+   {
+    "body": "A private bill must originate in the House",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 24 does set this rule, but road safety and the pensions of teachers are public matters. The problem is the second subject, which the title does not mention."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0086",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "tie-goes-to-court",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Two candidates for President get exactly the same number of votes, and no one gets more. Under Article VII of the 1987 Constitution, how is the winner chosen?",
+  "stimulus": null,
+  "solution": "Article VII, Section 4 says that if two or more candidates have an equal and highest number of votes, one of them shall be chosen “by the vote of a majority of all the Members of both Houses of the Congress, voting separately.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 4"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "By a majority of all the Members of both Houses, voting jointly",
+    "visual": null,
+    "correct": false,
+    "rationale": "Voting jointly is the rule when the Congress revokes martial law under Section 18. For a tie in the presidential election, Section 4 requires the two Houses to vote separately."
+   },
+   {
+    "body": "By the Supreme Court, sitting en banc as the judge of the election",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Supreme Court en banc is the sole judge of contests on the election of the President, but it does not break a tie. Section 4 gives that choice to the Congress."
+   },
+   {
+    "body": "By the voters, in a special election between the two candidates",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 10 calls for a special election when both the presidency and the vice-presidency become vacant, with an exception close to the next election. For a tie, Section 4 lets the Congress choose."
+   },
+   {
+    "body": "By a majority of all the Members of both Houses, voting separately",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 4 gives this choice to the Congress and requires a majority of all the Members of both Houses, voting separately."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0087",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "treaty-rule-mix-up",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "The President plans to contract a foreign loan on behalf of the Republic. Whose prior concurrence does Article VII require?",
+  "stimulus": null,
+  "solution": "Article VII, Section 20 says that the President may contract or guarantee foreign loans on behalf of the Republic “with the prior concurrence of the Monetary Board, and subject to such limitations as may be provided by law.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 20"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Commission on Audit",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Commission on Audit examines government accounts under Article IX-D. For foreign loans, Section 20 of Article VII names the Monetary Board."
+   },
+   {
+    "body": "The House of Representatives",
+    "visual": null,
+    "correct": false,
+    "rationale": "Under Article VI, Section 24, bills that authorize an increase of the public debt must originate in the House. The concurrence that Article VII, Section 20 requires for a foreign loan is that of the Monetary Board."
+   },
+   {
+    "body": "The Monetary Board",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 20 names the Monetary Board as the body that must concur before the loan is contracted."
+   },
+   {
+    "body": "The Senate",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 21 requires the concurrence of the Senate for treaties and international agreements. For foreign loans, Section 20 names the Monetary Board."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0088",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "congress-votes-first",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "A President has a stroke and makes no declaration about it. A majority of all the Cabinet Members send the Senate President and the Speaker a written declaration that the President is unable to discharge the duties of the office. What happens next under Article VII?",
+  "stimulus": null,
+  "solution": "Article VII, Section 11 says that when a majority of all the Members of the Cabinet transmit this written declaration to the two leaders of the Congress, the Vice-President “shall immediately assume the powers and duties of the office as Acting President.” The Congress decides the issue only if the President later declares that no inability exists and a majority of the Cabinet again declares the contrary within five days.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 11"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Vice-President immediately takes over as Acting President",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 11 makes the Vice-President assume the powers and duties of the office immediately, as Acting President."
+   },
+   {
+    "body": "The Senate President acts as President until the President recovers",
+    "visual": null,
+    "correct": false,
+    "rationale": "This skips the Vice-President. The Senate President may act as President under Sections 7 and 8 when neither a President nor a Vice-President is available. Under Section 11, the Vice-President takes over as Acting President."
+   },
+   {
+    "body": "The Vice-President becomes President for the rest of the term",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the rule in Section 8 when the President dies, resigns, is removed or is permanently disabled. After a Cabinet declaration under Section 11, the Vice-President only acts as President, and the President can return."
+   },
+   {
+    "body": "The Congress first votes on whether the President is unable to serve",
+    "visual": null,
+    "correct": false,
+    "rationale": "This vote comes only later, if the President and the Cabinet disagree about the inability. Under Section 11, the Vice-President takes over at once when the Cabinet sends its declaration."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0089",
+  "topic": "constitution",
+  "skill": "constitution-president",
+  "trap": "degree-count",
+  "difficulty": 5,
+  "language": "en",
+  "stem": "The President wants to appoint a relative as head of a government bureau. All four relatives below are qualified for the post. Who is outside the ban on appointing relatives in Article VII?",
+  "stimulus": null,
+  "solution": "Article VII, Section 13 bars the President from appointing his or her spouse and “relatives by consanguinity or affinity within the fourth civil degree” as heads of bureaus. To count the degrees, go up to the common ancestor and then down to the relative. A first cousin is in the fourth degree, so a first cousin’s child is in the fifth, just outside the ban.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VII, Section 13, second paragraph (degrees counted under Article 966 of the Civil Code)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "A first cousin of the President",
+    "visual": null,
+    "correct": false,
+    "rationale": "This stops the count too early. Go up two generations to the shared grandparents and down two to the cousin. That makes four degrees, and Section 13 covers relatives within the fourth."
+   },
+   {
+    "body": "A son of the President’s first cousin",
+    "visual": null,
+    "correct": true,
+    "rationale": "A first cousin is a relative in the fourth civil degree. The cousin’s son is one generation further, in the fifth degree, so the ban does not reach him."
+   },
+   {
+    "body": "A daughter of the President’s brother",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that only the closest family is covered. A niece is in the third civil degree: one generation up to the parents and two down to her. Section 13 covers relatives within the fourth."
+   },
+   {
+    "body": "A sister of the President’s spouse",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that only blood relatives are covered. Section 13 also covers relatives by affinity, or by marriage, and a spouse’s sister is in the second degree."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0090",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": null,
+  "difficulty": 1,
+  "language": "en",
+  "stem": "Under Article VIII of the 1987 Constitution, who is the ex officio Chairman of the Judicial and Bar Council?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 8(1) creates the Judicial and Bar Council, “composed of the Chief Justice as ex officio Chairman, the Secretary of Justice, and a representative of the Congress as ex officio Members,” and four other members.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 8(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Senate President",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Senate President is the ex officio Chairman of the Commission on Appointments under Article VI, Section 18. The Chief Justice chairs the Judicial and Bar Council."
+   },
+   {
+    "body": "The Solicitor General",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Solicitor General is not listed in Section 8(1). The Chief Justice is the ex officio Chairman of the Council."
+   },
+   {
+    "body": "The Chief Justice",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 8(1) names the Chief Justice as ex officio Chairman of the Council."
+   },
+   {
+    "body": "The Secretary of Justice",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Secretary of Justice sits in the Council as an ex officio Member. The Chairman is the Chief Justice."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0091",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "appeals-court-period",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A case has been submitted to the Supreme Court for decision. Under Article VIII, within how many months from the date of submission must it be decided?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 15(1) says that cases must be decided or resolved “within twenty-four months from date of submission for the Supreme Court, and, unless reduced by the Supreme Court, twelve months for all lower collegiate courts, and three months for all other lower courts.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 15(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "2 months",
+    "visual": null,
+    "correct": false,
+    "rationale": "Sixty days, or about two months, is the period for the Constitutional Commissions under Article IX-A, Section 7. The Supreme Court has twenty-four months."
+   },
+   {
+    "body": "12 months",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the period for lower collegiate courts, such as the Court of Appeals, unless the Supreme Court reduces it. The Supreme Court itself has twenty-four months."
+   },
+   {
+    "body": "3 months",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the period for lower courts that are not collegiate, such as regional trial courts, unless the Supreme Court reduces it. The Supreme Court itself has twenty-four months."
+   },
+   {
+    "body": "24 months",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 15(1) gives the Supreme Court twenty-four months from the date of submission."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0092",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "temporary-assignment-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A governor wants to designate Judge Nida Cruz, a trial court judge, as a member of a provincial committee that performs administrative functions. She would remain a judge. Is this allowed under Article VIII?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 12 says that the Members of the Supreme Court and of other courts established by law “shall not be designated to any agency performing quasi-judicial or administrative functions.” Judge Cruz belongs to a court established by law, and the committee performs administrative functions.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 12"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because a judge may not be designated to an administrative body",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 12 bars the designation of members of courts to any agency that performs quasi-judicial or administrative functions."
+   },
+   {
+    "body": "No, unless the Judicial and Bar Council recommends her to the governor",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Council recommends appointees to the Judiciary under Section 8(5). Its recommendation cannot lift the ban in Section 12 on designating judges to administrative bodies."
+   },
+   {
+    "body": "Yes, as long as the designation lasts for no longer than six months",
+    "visual": null,
+    "correct": false,
+    "rationale": "Six months is the limit in Section 5(3) on assigning a judge to another court station without the judge’s consent. Section 12 bars designation to an administrative body for any length of time."
+   },
+   {
+    "body": "Yes, as long as she receives no additional pay for the committee work",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses the ban with the rule on additional compensation in Article IX-B, Section 8. Section 12 of Article VIII bars the designation itself, with or without pay."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0093",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "three-votes-enough",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Years ago, a division of the Supreme Court laid down a doctrine in a decision. A new case asks the Court to reverse that doctrine. Under Article VIII, who in the Court may do so?",
+  "stimulus": null,
+  "solution": "Article VIII, Section 4(3) says that no doctrine or principle of law laid down by the Court “in a decision rendered en banc or in division may be modified or reversed except by the court sitting en banc.” This applies even though only a division laid down the doctrine.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 4(3)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Any division, with at least three votes",
+    "visual": null,
+    "correct": false,
+    "rationale": "Three votes is the least that a division needs to decide a case under Section 4(3). The same provision lets only the Court sitting en banc reverse a doctrine."
+   },
+   {
+    "body": "The Chief Justice, by a written order",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gives one Member the power of the whole Court. Section 4(3) lets only the Court sitting en banc modify or reverse a doctrine."
+   },
+   {
+    "body": "Only the division that laid it down",
+    "visual": null,
+    "correct": false,
+    "rationale": "This assumes that a division controls its own doctrines. Under Section 4(3), only the Court sitting en banc may modify or reverse them."
+   },
+   {
+    "body": "Only the Court sitting en banc",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 4(3) allows a doctrine to be modified or reversed only by the Court sitting en banc, even when a division laid it down."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0094",
+  "topic": "constitution",
+  "skill": "constitution-courts",
+  "trap": "executive-review-only",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "In an actual controversy, residents whose rights are affected claim that a national agency acted with grave abuse of discretion amounting to lack of jurisdiction. The agency replies that its choices are beyond the power of any court. Which statement is correct under Article VIII?",
+  "stimulus": null,
+  "solution": "Under Article VIII, Section 1, judicial power includes the duty “to determine whether or not there has been a grave abuse of discretion amounting to lack or excess of jurisdiction on the part of any branch or instrumentality of the Government.” A national agency is part of the Government, so its claim that it is beyond the courts is wrong.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article VIII, Section 1, second paragraph"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The courts may review the acts of lower courts, but not those of agencies",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses appeals from lower courts with the whole of judicial power. Section 1 covers grave abuse of discretion by any branch or instrumentality of the Government."
+   },
+   {
+    "body": "The courts have the duty to decide whether the agency acted in that way",
+    "visual": null,
+    "correct": true,
+    "rationale": "The residents claim grave abuse of discretion. Section 1 makes it part of judicial power to determine whether there was such abuse, and it covers any branch or instrumentality of the Government."
+   },
+   {
+    "body": "The courts may only recommend that the President correct the agency",
+    "visual": null,
+    "correct": false,
+    "rationale": "The President does control executive offices under Article VII, Section 17, but that does not remove the power of the courts. Section 1 of Article VIII gives them the duty to determine grave abuse of discretion."
+   },
+   {
+    "body": "The courts may act only if the Ombudsman first finds the agency at fault",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Ombudsman may investigate agencies under Article XI, Section 13, but Section 1 of Article VIII does not make this a condition. The duty to determine grave abuse of discretion belongs to the courts."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0095",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "fresh-full-term",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A Commissioner of the Civil Service Commission, appointed for a full term, resigns after exactly three years of it. A successor takes over the next day. Under Article IX-B, for how long at most may the successor serve in that position?",
+  "stimulus": null,
+  "solution": "Article IX-B, Section 1(2) sets a term of seven years and says: “Appointment to any vacancy shall be only for the unexpired term of the predecessor.” Three of the seven years have passed, so four years are left.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-B, Section 1(2)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "4 years",
+    "visual": null,
+    "correct": true,
+    "rationale": "The full term is seven years, and three have passed. The successor serves only the unexpired term, which is four years."
+   },
+   {
+    "body": "7 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This gives the successor a new full term. Section 1(2) limits an appointment to a vacancy to the unexpired term, which is four years here."
+   },
+   {
+    "body": "5 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "Five years was the term of one of the Commissioners first appointed under the 1987 Constitution. A successor serves only the unexpired term, which is four years here."
+   },
+   {
+    "body": "3 years",
+    "visual": null,
+    "correct": false,
+    "rationale": "This is the time that the first Commissioner already served. The successor serves what is left of the seven years, which is four years."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0096",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "majority-miscount",
+  "difficulty": 4,
+  "language": "en",
+  "stem": "All seven seats of the Commission on Elections are filled, counting the Chairman. Under Article IX-C, at least how many of its Members must be lawyers who have practiced law for at least ten years, and must the Chairman be one of them?",
+  "stimulus": null,
+  "solution": "Article IX-C, Section 1(1) creates a Chairman and six Commissioners. It adds that “a majority thereof, including the Chairman, shall be Members of the Philippine Bar who have been engaged in the practice of law for at least ten years.” A majority of seven is four.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-C, Section 1(1)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Four, but the Chairman need not be one of them",
+    "visual": null,
+    "correct": false,
+    "rationale": "The number is right, but this overlooks the words “including the Chairman” in Section 1(1). The Chairman must be one of these lawyers."
+   },
+   {
+    "body": "Seven, because every Member must be such a lawyer",
+    "visual": null,
+    "correct": false,
+    "rationale": "This applies the rule to everyone. Section 1(1) requires every Member to hold a college degree, but only a majority, including the Chairman, must be such lawyers."
+   },
+   {
+    "body": "Four, and the Chairman must be one of them",
+    "visual": null,
+    "correct": true,
+    "rationale": "A majority of the seven Members is four, and Section 1(1) says that this majority includes the Chairman."
+   },
+   {
+    "body": "Three, and the Chairman must be one of them",
+    "visual": null,
+    "correct": false,
+    "rationale": "This counts half of the six Commissioners. Section 1(1) requires a majority of the whole Commission of seven, which is four."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0097",
+  "topic": "constitution",
+  "skill": "constitution-commissions",
+  "trap": "appointive-rule-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "A city mayor who has two years left in office is offered an appointment as head of a national bureau. He plans to remain mayor while he serves in the new post. Is he eligible for the appointment under Article IX-B?",
+  "stimulus": null,
+  "solution": "Article IX-B, Section 7 says: “No elective official shall be eligible for appointment or designation in any capacity to any public office or position during his tenure.” A mayor is an elective official. He remains ineligible for as long as he holds the elective post.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article IX-B, Section 7"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "Yes, as long as he gives up the salary of the second post",
+    "visual": null,
+    "correct": false,
+    "rationale": "This confuses the ban with the rule on double compensation in Section 8. Section 7 bars the appointment itself, whether or not he is paid."
+   },
+   {
+    "body": "No, because one year must first pass after his last election",
+    "visual": null,
+    "correct": false,
+    "rationale": "The one-year ban in Section 6 is for candidates who lost in an election, and he won. He is ineligible because Section 7 bars the appointment of elective officials during their tenure."
+   },
+   {
+    "body": "Yes, as long as a law allows him to hold both positions",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 7 makes this exception for appointive officials. For elective officials like a mayor, it states no such exception."
+   },
+   {
+    "body": "No, because he is an elective official who is still in office",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 7 makes an elective official ineligible for appointment to any public office during his tenure."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0098",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "usual-presiding-officer",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "The President of the Philippines is on trial in an impeachment case. Under Article XI, who presides over the trial?",
+  "stimulus": null,
+  "solution": "Article XI, Section 3(6) gives the Senate the sole power to try and decide all cases of impeachment. It adds: “When the President of the Philippines is on trial, the Chief Justice of the Supreme Court shall preside, but shall not vote.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XI, Section 3(6)"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "The Senate President",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Senate President leads the Senate, which tries the case. When the President of the Philippines is on trial, however, Section 3(6) makes the Chief Justice preside."
+   },
+   {
+    "body": "The Chief Justice",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 3(6) makes the Chief Justice preside when the President is on trial, but without a vote."
+   },
+   {
+    "body": "The Speaker of the House",
+    "visual": null,
+    "correct": false,
+    "rationale": "The House of Representatives has the exclusive power to initiate impeachment cases, but the Senate tries them. When the President is on trial, the Chief Justice presides."
+   },
+   {
+    "body": "The Ombudsman",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Ombudsman investigates public officials under Section 13, but does not preside over impeachment trials. When the President is on trial, the Chief Justice presides."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0099",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "one-year-ban-mix-up",
+  "difficulty": 3,
+  "language": "en",
+  "stem": "Ombudsman Ruben Salas finishes his full term 14 months before the next election. He wants to run for Senator in that election. Is he qualified to run under Article XI?",
+  "stimulus": null,
+  "solution": "Article XI, Section 11 says that the Ombudsman and his Deputies “shall not be qualified to run for any office in the election immediately succeeding their cessation from office.” The next election is the one that immediately follows the end of his term, so he must sit it out, even though 14 months have passed.",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article XI, Section 11"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "No, because he must sit out the first election after he leaves office",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 11 disqualifies him from running for any office in the election immediately after he leaves the post."
+   },
+   {
+    "body": "Yes, because more than one year will have passed since he left office",
+    "visual": null,
+    "correct": false,
+    "rationale": "This borrows the one-year period that Article IX-B, Section 6 sets for appointing losing candidates. Section 11 of Article XI counts by election, not by months."
+   },
+   {
+    "body": "Yes, because the ban covers only an Ombudsman who is still serving",
+    "visual": null,
+    "correct": false,
+    "rationale": "This overlooks the rule for those who have left the post. Section 11 bars them from the election immediately after they leave office."
+   },
+   {
+    "body": "No, because a former Ombudsman may never run for an elective office",
+    "visual": null,
+    "correct": false,
+    "rationale": "This makes the ban permanent. Section 11 disqualifies him only from the election immediately after he leaves the post."
+   }
+  ]
+ },
+ {
+  "slug": "constitution-0100",
+  "topic": "constitution",
+  "skill": "constitution-accountability",
+  "trap": "approval-first",
+  "difficulty": 2,
+  "language": "en",
+  "stem": "A law has set the share of local governments in the national taxes. Under Article X of the 1987 Constitution, how must this share be released to them?",
+  "stimulus": null,
+  "solution": "Article X, Section 6 says: “Local government units shall have a just share, as determined by law, in the national taxes which shall be automatically released to them.”",
+  "source": {
+   "title": "The 1987 Constitution of the Republic of the Philippines (NLRC eLibrary, PDF)",
+   "url": "https://nlrc.dole.gov.ph/uploads/contents/eLibrary/1987-Constitution.pdf",
+   "locator": "Article X, Section 6"
+  },
+  "status": "checked",
+  "options": [
+   {
+    "body": "After a vote in a plebiscite",
+    "visual": null,
+    "correct": false,
+    "rationale": "Section 10 requires a plebiscite for changes such as creating or dividing local units. The share in national taxes is released automatically under Section 6."
+   },
+   {
+    "body": "Upon approval by the President",
+    "visual": null,
+    "correct": false,
+    "rationale": "The President has general supervision over local governments under Section 4, but Section 6 does not make the release depend on the President’s approval. The share is released automatically."
+   },
+   {
+    "body": "Automatically",
+    "visual": null,
+    "correct": true,
+    "rationale": "Section 6 says that the share shall be automatically released to the local government units."
+   },
+   {
+    "body": "After an audit of their accounts",
+    "visual": null,
+    "correct": false,
+    "rationale": "The Commission on Audit examines government accounts under Article IX-D, but Section 6 of Article X does not make an audit a condition. The share is released automatically."
+   }
+  ]
+ }
 ]

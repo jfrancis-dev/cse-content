@@ -1880,9 +1880,9 @@
   "language": "en",
   "stem": "Which statement best expresses the main idea of the passage?",
   "stimulus": "reading-maria-orosa",
-  "solution": "The canneries, the flour, the clay oven and the wartime foods all show Orosa using what she knew about food to help people, mostly with materials close at hand.",
+  "solution": "The first paragraph tells how Orosa trained in science and learned to preserve food. The next two show how she used that knowledge: flour, a clay oven and teachers for families, then nourishing food for prisoners in wartime. The last paragraph praises her inventions for being used. Together, they show food science serving ordinary people.",
   "source": null,
-  "status": "draft",
+  "status": "checked",
   "options": [
    {
     "body": "Orosa learned the most important part of her work in Alaska.",
@@ -1894,7 +1894,7 @@
     "body": "Orosa used food science to meet the needs of ordinary people.",
     "visual": null,
     "correct": true,
-    "rationale": "This covers the whole passage: local flour, the clay oven, the teachers and the food for prisoners."
+    "rationale": "This ties the main details together: the flour, the clay oven, the teachers and the food for prisoners."
    },
    {
     "body": "Orosa gave up a career abroad because she missed her family.",

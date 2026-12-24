@@ -1558,5 +1558,2345 @@
         "rationale": "300 + 50 = 350 uses 50, the average yearly gain from 2023 to 2025, instead of the percent growth from 2024 to 2025."
       }
     ]
+  },
+  {
+    "slug": "data-interpretation-0041",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "forgot-the-start-stock",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "At the **end of June**, how many boxes were left in the stockroom, all four items taken together?",
+    "stimulus": "stockroom-boxes",
+    "solution": "Stock at the end = stock at the start + boxes received − boxes given out. At the start: 40 + 25 + 36 + 30 = 131. Received: 60 + 15 + 24 + 20 = 119. Given out: 72 + 30 + 45 + 14 = 161. So 131 + 119 − 161 = 89 boxes were left.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "42",
+        "visual": null,
+        "correct": false,
+        "rationale": "161 − 119 = 42 leaves out the starting stock. It is how much the stock went down, not how much was left."
+      },
+      {
+        "body": "131",
+        "visual": null,
+        "correct": false,
+        "rationale": "40 + 25 + 36 + 30 = 131 is the stock at the start of June, before any boxes came in or went out."
+      },
+      {
+        "body": "89",
+        "visual": null,
+        "correct": true,
+        "rationale": "131 + 119 − 161 = 89: the starting stock plus what came in, minus what went out."
+      },
+      {
+        "body": "250",
+        "visual": null,
+        "correct": false,
+        "rationale": "131 + 119 = 250 is all the boxes available in June. It does not subtract the 161 boxes given out."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0042",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "used-only-the-boxes-given-out",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "For which item did the **number of boxes in stock fall the most** from the start to the end of June?",
+    "stimulus": "stockroom-boxes",
+    "solution": "The change in stock is boxes received − boxes given out. Bond paper: 60 − 72 = −12. Folders: 15 − 30 = −15. Printer ink: 24 − 45 = −21. Envelopes: 20 − 14 = 6, a rise. The biggest fall is 21 boxes, for printer ink.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Printer ink",
+        "visual": null,
+        "correct": true,
+        "rationale": "Printer ink had 45 boxes given out and only 24 received, so its stock fell by 45 − 24 = 21 boxes, the biggest fall."
+      },
+      {
+        "body": "Folders",
+        "visual": null,
+        "correct": false,
+        "rationale": "Folders had the biggest fall as a percent of the starting stock: 15 ÷ 25 = 60%. In number of boxes, they fell by only 30 − 15 = 15."
+      },
+      {
+        "body": "Bond paper",
+        "visual": null,
+        "correct": false,
+        "rationale": "Bond paper had the most boxes given out, 72, but 60 boxes also came in. Its stock fell by only 72 − 60 = 12."
+      },
+      {
+        "body": "Envelopes",
+        "visual": null,
+        "correct": false,
+        "rationale": "Envelopes had the most boxes left, but their stock did not fall. It rose by 20 − 14 = 6 boxes."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0043",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "used-the-start-stock",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose the office receives no more printer ink after June and keeps giving it out at June’s average daily rate. June has 30 days. For how many days will the printer ink **left at the end of June** last?",
+    "stimulus": "stockroom-boxes",
+    "solution": "Left at the end of June: 36 + 24 − 45 = 15 boxes. Average daily rate in June: 45 ÷ 30 = 1.5 boxes a day. The stock will last 15 ÷ 1.5 = 10 days.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "24",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 ÷ 1.5 = 24 uses the stock at the start of June instead of the 15 boxes left at the end."
+      },
+      {
+        "body": "40",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 + 24 = 60 and 60 ÷ 1.5 = 40. This uses all the ink available in June and does not subtract the 45 boxes already given out."
+      },
+      {
+        "body": "16",
+        "visual": null,
+        "correct": false,
+        "rationale": "24 ÷ 1.5 = 16 uses the boxes received in June instead of the 15 boxes left at the end."
+      },
+      {
+        "body": "10",
+        "visual": null,
+        "correct": true,
+        "rationale": "There were 36 + 24 − 45 = 15 boxes left, and 45 ÷ 30 = 1.5 boxes go out each day, so 15 ÷ 1.5 = 10 days."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0044",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "share-left-instead-of-share-given-out",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "The folders available in June were those in stock at the start plus those received during the month. What **percent** of the available folders was **given out**?",
+    "stimulus": "stockroom-boxes",
+    "solution": "Available folders: 25 + 15 = 40 boxes. Given out: 30 boxes. 30 ÷ 40 = 75%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "37.5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "15 ÷ 40 = 37.5% is the part of the available folders that was received in June."
+      },
+      {
+        "body": "75%",
+        "visual": null,
+        "correct": true,
+        "rationale": "25 + 15 = 40 boxes were available and 30 were given out: 30 ÷ 40 = 75%."
+      },
+      {
+        "body": "62.5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "25 ÷ 40 = 62.5% is the part of the available folders that was already in stock at the start."
+      },
+      {
+        "body": "25%",
+        "visual": null,
+        "correct": false,
+        "rationale": "40 − 30 = 10 and 10 ÷ 40 = 25%. This is the percent left, not the percent given out."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0045",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "amount-vs-percent",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which section’s actual collection was above its target by the **greatest percent of the target**?",
+    "stimulus": "market-fees-target-bars",
+    "solution": "Divide the amount above target by the target. Dry goods: 20 ÷ 80 = 25%. Meat: 10 ÷ 100 = 10%. Vegetables: 14 ÷ 40 = 35%. Fish and fruits were below their targets. Vegetables had the greatest percent.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Meat",
+        "visual": null,
+        "correct": false,
+        "rationale": "Meat had the highest actual collection, 110 thousand pesos, but that was only 10 ÷ 100 = 10% above its target."
+      },
+      {
+        "body": "Vegetables",
+        "visual": null,
+        "correct": true,
+        "rationale": "Vegetables collected 54 − 40 = 14 thousand pesos above target, and 14 ÷ 40 = 35%, the greatest percent."
+      },
+      {
+        "body": "Fish",
+        "visual": null,
+        "correct": false,
+        "rationale": "Fish had the highest target, 120 thousand pesos, but it collected only 108 thousand pesos, which is below the target."
+      },
+      {
+        "body": "Dry goods",
+        "visual": null,
+        "correct": false,
+        "rationale": "Dry goods had the greatest amount above target, 100 − 80 = 20 thousand pesos, but that is only 20 ÷ 80 = 25% of its target."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0046",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "added-only-the-extra-amounts",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "How did the **total actual collection** of the five sections compare with their **total target**?",
+    "stimulus": "market-fees-target-bars",
+    "solution": "Total target: 80 + 120 + 100 + 60 + 40 = 400 thousand pesos. Total actual: 100 + 108 + 110 + 48 + 54 = 420 thousand pesos. 420 − 400 = 20, so the total was ₱20,000 above the target.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱20,000 below the target",
+        "visual": null,
+        "correct": false,
+        "rationale": "The difference of 420 − 400 = 20 thousand pesos is right, but the direction is reversed. The actual total is the bigger one."
+      },
+      {
+        "body": "₱24,000 below the target",
+        "visual": null,
+        "correct": false,
+        "rationale": "12 + 12 = 24 adds only the shortages in fish and fruits. The three sections above target must also be counted."
+      },
+      {
+        "body": "₱44,000 above the target",
+        "visual": null,
+        "correct": false,
+        "rationale": "20 + 10 + 14 = 44 adds only the three sections above target. The shortages in fish and fruits must also be counted."
+      },
+      {
+        "body": "₱20,000 above the target",
+        "visual": null,
+        "correct": true,
+        "rationale": "The actual total was 420 thousand pesos and the target total was 400 thousand pesos: 420 − 400 = 20."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0047",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "target-total-as-base",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What percent of the **total actual collection** of the five sections came from **dry goods and meat together**?",
+    "stimulus": "market-fees-target-bars",
+    "solution": "Dry goods and meat collected 100 + 110 = 210 thousand pesos. All five sections collected 100 + 108 + 110 + 48 + 54 = 420 thousand pesos. 210 ÷ 420 = 50%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": true,
+        "rationale": "100 + 110 = 210 thousand pesos out of 420 thousand pesos collected: 210 ÷ 420 = 50%."
+      },
+      {
+        "body": "45%",
+        "visual": null,
+        "correct": false,
+        "rationale": "80 + 100 = 180 and 180 ÷ 400 = 45%. This is their share of the target, not of the actual collection."
+      },
+      {
+        "body": "52.5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "210 ÷ 400 = 52.5% divides the actual collection of the two sections by the total target instead of the total actual collection."
+      },
+      {
+        "body": "40%",
+        "visual": null,
+        "correct": false,
+        "rationale": "2 ÷ 5 = 40% counts sections, two out of five, instead of the pesos they collected."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0048",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "same-amount-vs-same-percent",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which statement is **supported** by the chart?",
+    "stimulus": "market-fees-target-bars",
+    "solution": "Check each statement with the numbers. Fish fell short by 120 − 108 = 12 thousand pesos, and fruits fell short by 60 − 48 = 12 thousand pesos, so the two shortages were the same amount.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The section with the highest target also had the highest actual collection",
+        "visual": null,
+        "correct": false,
+        "rationale": "This assumes that the biggest target brings the biggest collection. Fish had the highest target, but meat collected 110 thousand pesos and fish only 108 thousand pesos."
+      },
+      {
+        "body": "Fish and fruits fell short of their targets by the same percent",
+        "visual": null,
+        "correct": false,
+        "rationale": "This treats the same amount as the same percent. Fish fell short by 12 ÷ 120 = 10%, but fruits fell short by 12 ÷ 60 = 20%."
+      },
+      {
+        "body": "Fish and fruits fell short of their targets by the same number of pesos",
+        "visual": null,
+        "correct": true,
+        "rationale": "Fish: 120 − 108 = 12. Fruits: 60 − 48 = 12. Both fell short by 12 thousand pesos."
+      },
+      {
+        "body": "Every section that reached its target collected at least ₱100,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is true of dry goods and meat but overlooks vegetables, which passed its target of 40 thousand pesos with only 54 thousand pesos."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0049",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "looked-only-at-increases",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Between which two counts in a row did the number of parked vehicles **change the most**, whether up or down?",
+    "stimulus": "parking-lot-line",
+    "solution": "Find the difference between each count and the next: 65 − 20 = 45, 90 − 65 = 25, 90 − 84 = 6, 84 − 72 = 12, 96 − 72 = 24 and 96 − 40 = 56. The biggest change is the drop of 56 from 4 PM to 6 PM.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "6 AM to 8 AM",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the biggest increase, 65 − 20 = 45, but the question also counts decreases, and one of them is bigger."
+      },
+      {
+        "body": "8 AM to 10 AM",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at where the line reaches its morning high instead of the size of the change, which is only 90 − 65 = 25."
+      },
+      {
+        "body": "2 PM to 4 PM",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at where the line reaches its highest point instead of the size of the change, which is only 96 − 72 = 24."
+      },
+      {
+        "body": "4 PM to 6 PM",
+        "visual": null,
+        "correct": true,
+        "rationale": "The number went down by 96 − 40 = 56, more than any other change."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0050",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "taken-spaces-instead-of-empty",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "At the count when the **most vehicles** were parked, what percent of the lot’s spaces were **empty**?",
+    "stimulus": "parking-lot-line",
+    "solution": "The highest count was 96 vehicles, at 4 PM. Empty spaces: 120 − 96 = 24. 24 ÷ 120 = 20%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": true,
+        "rationale": "At 4 PM there were 120 − 96 = 24 empty spaces, and 24 ÷ 120 = 20%."
+      },
+      {
+        "body": "24%",
+        "visual": null,
+        "correct": false,
+        "rationale": "120 − 96 = 24 is the number of empty spaces, not the percent."
+      },
+      {
+        "body": "25%",
+        "visual": null,
+        "correct": false,
+        "rationale": "24 ÷ 96 = 25% divides the empty spaces by the taken spaces instead of by all 120 spaces."
+      },
+      {
+        "body": "80%",
+        "visual": null,
+        "correct": false,
+        "rationale": "96 ÷ 120 = 80% is the percent of spaces that were taken, not empty."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0051",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "percent-read-as-a-count",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Suppose the lot is called **nearly full** when **at least 70% of its spaces** are taken. At how many of the seven counts was the lot nearly full?",
+    "stimulus": "parking-lot-line",
+    "solution": "The lot has 120 spaces, and 70% of 120 is 84. So the lot was nearly full at every count of 84 or more vehicles: 10 AM (90), 12 noon (84) and 4 PM (96). That makes 3 counts.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This counts every time with 70 or more vehicles, which adds 2 PM (72). The rule is 70 percent of the 120 spaces, not 70 vehicles."
+      },
+      {
+        "body": "3",
+        "visual": null,
+        "correct": true,
+        "rationale": "70% of 120 is 84. The counts at 10 AM (90), 12 noon (84) and 4 PM (96) are 84 or more."
+      },
+      {
+        "body": "5",
+        "visual": null,
+        "correct": false,
+        "rationale": "120 − 70 = 50 subtracts 70 instead of finding 70 percent. Five counts are 50 or more, but the lot needs 84 vehicles to be nearly full."
+      },
+      {
+        "body": "2",
+        "visual": null,
+        "correct": false,
+        "rationale": "This leaves out 12 noon. The count then was 84, exactly 70% of 120, and “at least 70%” includes exactly 70%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0052",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "net-change-taken-as-exact-count",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Some vehicles may enter or leave between counts. Which statement **must be true**, based on the chart?",
+    "stimulus": "parking-lot-line",
+    "solution": "The chart shows only how many vehicles were parked at each count. From 6 AM to 8 AM the number rose by 65 − 20 = 45. If no vehicle left, exactly 45 entered. If some left, even more had to enter to reach 65. So at least 45 vehicles entered.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "No vehicle left the lot between 8 AM and 10 AM",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes a rise to mean that nobody left. The number rose by 90 − 65 = 25, but some could have left while more entered."
+      },
+      {
+        "body": "The lot never held more than 96 vehicles at any time that Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the highest count as the highest number of the day. The lot could have held more than 96 between two counts."
+      },
+      {
+        "body": "At least 45 vehicles entered the lot between 6 AM and 8 AM",
+        "visual": null,
+        "correct": true,
+        "rationale": "The number rose by 65 − 20 = 45. If no vehicle left, exactly 45 entered. If some left, more than 45 entered."
+      },
+      {
+        "body": "Exactly 6 vehicles left the lot between 10 AM and 12 noon",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the net change as the exact number that left. The number fell by 90 − 84 = 6, but 10 could have left while 4 entered."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0053",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "distance-from-the-terminal-used",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "How many kilometers is it by road **from Market to Hillside**?",
+    "stimulus": "bus-trip-log",
+    "solution": "The table gives each stop’s distance from the terminal, so subtract: 65 − 50 = 15 km.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15 km",
+        "visual": null,
+        "correct": true,
+        "rationale": "Hillside is 65 km from the terminal and Market is 50 km from it: 65 − 50 = 15 km."
+      },
+      {
+        "body": "65 km",
+        "visual": null,
+        "correct": false,
+        "rationale": "65 km is the distance from the terminal to Hillside, not from Market to Hillside."
+      },
+      {
+        "body": "50 km",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 km is the distance from the terminal to Market, not from Market to Hillside."
+      },
+      {
+        "body": "115 km",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 + 65 = 115 adds the two distances from the terminal instead of subtracting them."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0054",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "counted-moving-time",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "For how many minutes in all was the bus **standing at the three stops** between the terminal and Lakeview?",
+    "stimulus": "bus-trip-log",
+    "solution": "At each stop, subtract the arrival time from the departure time. Riverside: 6:30 to 6:40 is 10 minutes. Market: 7:20 to 7:35 is 15 minutes. Hillside: 8:00 to 8:05 is 5 minutes. 10 + 15 + 5 = 30 minutes.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "25",
+        "visual": null,
+        "correct": false,
+        "rationale": "10 + 15 = 25 leaves out the 5 minutes at Hillside."
+      },
+      {
+        "body": "130",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 + 40 + 25 + 35 = 130 is the number of minutes the bus was moving, not standing."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": true,
+        "rationale": "10 minutes at Riverside, 15 at Market and 5 at Hillside: 10 + 15 + 5 = 30."
+      },
+      {
+        "body": "160",
+        "visual": null,
+        "correct": false,
+        "rationale": "From 6:00 to 8:40 is 160 minutes. That is the whole trip, both moving and standing."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0055",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "included-the-wait-at-the-stop",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "What was the bus’s average speed **from its departure from Riverside to its arrival at Market**?",
+    "stimulus": "bus-trip-log",
+    "solution": "Distance: 50 − 20 = 30 km. Time: from 6:40 to 7:20 is 40 minutes. In 60 minutes, the bus would go 30 × 60 ÷ 40 = 45 km, so its average speed was 45 km per hour.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "36 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 × 60 ÷ 50 = 36 counts 50 minutes, from the arrival at Riverside at 6:30. The 10 minutes standing there are not part of the time asked about."
+      },
+      {
+        "body": "75 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 × 60 ÷ 40 = 75 uses Market’s distance from the terminal, 50 km, instead of the 30 km from Riverside to Market."
+      },
+      {
+        "body": "30 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "20 × 60 ÷ 40 = 30 uses Riverside’s distance from the terminal, 20 km, instead of the 30 km from Riverside to Market."
+      },
+      {
+        "body": "45 km per hour",
+        "visual": null,
+        "correct": true,
+        "rationale": "50 − 20 = 30 km in 40 minutes, and 30 × 60 ÷ 40 = 45."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0056",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "averaged-the-speeds",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "What was the bus’s average speed for the **whole trip**, from 6:00 AM to 8:40 AM, **including the time it stood at the stops**? Round to the nearest tenth.",
+    "stimulus": "bus-trip-log",
+    "solution": "Average speed is total distance divided by total time. The distance is 100 km. The time from 6:00 to 8:40 is 2 hours and 40 minutes, or 160 minutes. 100 × 60 ÷ 160 = 37.5 km per hour.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "62.5 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "100 ÷ 1.6 = 62.5 reads 160 minutes as 1.6 hours. There are 60 minutes in an hour, not 100."
+      },
+      {
+        "body": "37.5 km per hour",
+        "visual": null,
+        "correct": true,
+        "rationale": "100 km in 160 minutes: 100 × 60 ÷ 160 = 37.5."
+      },
+      {
+        "body": "45.3 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "The speeds between stops were 40, 45, 36 and 60 km per hour, and (40 + 45 + 36 + 60) ÷ 4 ≈ 45.3. This simple average ignores the different travel times and the time at the stops."
+      },
+      {
+        "body": "46.2 km per hour",
+        "visual": null,
+        "correct": false,
+        "rationale": "100 × 60 ÷ 130 ≈ 46.2 uses only the 130 minutes when the bus was moving. The question includes the time at the stops."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0057",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "part-to-rest-instead-of-part-to-whole",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "Which is the main cooking fuel of **1 in every 4** of the households surveyed?",
+    "stimulus": "cooking-fuel-pie",
+    "solution": "One in every 4 of the 180 households is 180 ÷ 4 = 45 households. The fuel with 45 households is wood.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "LPG",
+        "visual": null,
+        "correct": false,
+        "rationale": "LPG has the largest slice, 81 households. That is nearly half of the 180 households, far more than 1 in every 4."
+      },
+      {
+        "body": "Electricity",
+        "visual": null,
+        "correct": false,
+        "rationale": "Electricity is 1 of the 4 fuels listed, but it is the main fuel of only 18 of the 180 households, or 1 in every 10."
+      },
+      {
+        "body": "Wood",
+        "visual": null,
+        "correct": true,
+        "rationale": "180 ÷ 4 = 45, and wood is the main fuel of 45 households."
+      },
+      {
+        "body": "Charcoal",
+        "visual": null,
+        "correct": false,
+        "rationale": "Charcoal has 1 household for every 4 that use other fuels: 36 against 180 − 36 = 144. Of all the households, it has 36 out of 180, or 1 in every 5."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0058",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "reversed-ratio",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "What is the ratio of households that mainly use **LPG** to households that mainly use **charcoal**, in lowest terms?",
+    "stimulus": "cooking-fuel-pie",
+    "solution": "LPG has 81 households and charcoal has 36. Divide both by 9: 81 ÷ 9 = 9 and 36 ÷ 9 = 4. The ratio is 9:4.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "5:4",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares wood, not LPG, with charcoal: 45:36 becomes 5:4."
+      },
+      {
+        "body": "9:4",
+        "visual": null,
+        "correct": true,
+        "rationale": "The ratio 81:36 becomes 9:4 when both numbers are divided by 9."
+      },
+      {
+        "body": "9:5",
+        "visual": null,
+        "correct": false,
+        "rationale": "This compares LPG with wood instead of charcoal: 81:45 becomes 9:5."
+      },
+      {
+        "body": "4:9",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the reversed ratio, charcoal to LPG: 36:81 becomes 4:9."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0059",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "old-total-as-base",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose 20 more households join the survey, and all 20 mainly use LPG. What percent of **all the households surveyed** would then mainly use LPG? Round to the nearest tenth of a percent.",
+    "stimulus": "cooking-fuel-pie",
+    "solution": "Both the part and the whole grow by 20. LPG: 81 + 20 = 101 households. All households: 180 + 20 = 200. 101 ÷ 200 = 50.5%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "50.5%",
+        "visual": null,
+        "correct": true,
+        "rationale": "81 + 20 = 101 out of 180 + 20 = 200 households: 101 ÷ 200 = 50.5%."
+      },
+      {
+        "body": "56.1%",
+        "visual": null,
+        "correct": false,
+        "rationale": "101 ÷ 180 ≈ 56.1% keeps the old total of 180. The 20 new households must be added to the total too."
+      },
+      {
+        "body": "40.5%",
+        "visual": null,
+        "correct": false,
+        "rationale": "81 ÷ 200 = 40.5% adds the 20 households to the total but not to the LPG group."
+      },
+      {
+        "body": "65.0%",
+        "visual": null,
+        "correct": false,
+        "rationale": "81 ÷ 180 = 45%, and 45 + 20 = 65 adds the 20 households as if they were 20 percentage points."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0060",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "percent-read-as-count",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which statement is **supported** by the chart?",
+    "stimulus": "cooking-fuel-pie",
+    "solution": "Check each statement with the numbers. Charcoal has 36 households and electricity has 18. 36 ÷ 18 = 2, so there are 2 charcoal households for every electricity household.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "More households mainly use LPG than all the other fuels combined",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the largest slice to be more than half. The other fuels have 45 + 36 + 18 = 99 households, more than the 81 that use LPG."
+      },
+      {
+        "body": "Exactly 20 households mainly use charcoal",
+        "visual": null,
+        "correct": false,
+        "rationale": "This reads a percent as a number of households. Charcoal has 36 ÷ 180 = 20% of the households, which is 36 households."
+      },
+      {
+        "body": "More than half of the households that do not mainly use LPG mainly use wood",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes the largest of the other groups to be more than half of them. Households that do not mainly use LPG number 180 − 81 = 99, and 45 is less than half of 99."
+      },
+      {
+        "body": "For every household that mainly uses electricity, 2 households mainly use charcoal",
+        "visual": null,
+        "correct": true,
+        "rationale": "Charcoal has 36 households and electricity has 18: 36 ÷ 18 = 2."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0061",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "wrong-weight-class",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A sender ships two separate parcels: one weighing **exactly 3 kg** within the same city, and one weighing **4 kg** to another region. What is the total fee?",
+    "stimulus": "courier-fees",
+    "solution": "The 3-kg parcel is in the class “More than 1 kg, up to 3 kg”, so it costs ₱95 within the same city. The 4-kg parcel is in the class “More than 3 kg, up to 5 kg”, so it costs ₱240 to another region. 95 + 240 = 335, so the total is ₱335.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱380",
+        "visual": null,
+        "correct": false,
+        "rationale": "140 + 240 = 380 puts the 3-kg parcel in the class for more than 3 kg. A parcel of exactly 3 kg is still in “up to 3 kg”."
+      },
+      {
+        "body": "₱335",
+        "visual": null,
+        "correct": true,
+        "rationale": "₱95 for the 3-kg parcel within the city and ₱240 for the 4-kg parcel to another region: 95 + 240 = 335."
+      },
+      {
+        "body": "₱265",
+        "visual": null,
+        "correct": false,
+        "rationale": "95 + 170 = 265 puts the 4-kg parcel in the class for up to 3 kg."
+      },
+      {
+        "body": "₱280",
+        "visual": null,
+        "correct": false,
+        "rationale": "95 + 185 = 280 uses the fee to another city in the same region for the 4-kg parcel, which goes to another region."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0062",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "compared-with-only-one-parcel",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "A sender has two parcels for the same address in **another city in the same region**. One weighs 2 kg and the other weighs 2.5 kg. How much would the sender **save** by packing them as one 4.5-kg parcel instead of sending them separately?",
+    "stimulus": "courier-fees",
+    "solution": "Each parcel sent separately is in the class “More than 1 kg, up to 3 kg” and costs ₱130: 130 + 130 = 260. One 4.5-kg parcel costs ₱185. The sender saves 260 − 185 = 75, or ₱75.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱100",
+        "visual": null,
+        "correct": false,
+        "rationale": "170 + 170 − 240 = 100 uses the fees to another region, but the address is in the same region."
+      },
+      {
+        "body": "₱50",
+        "visual": null,
+        "correct": false,
+        "rationale": "95 + 95 − 140 = 50 uses the fees within the same city, but the address is in another city."
+      },
+      {
+        "body": "₱55",
+        "visual": null,
+        "correct": false,
+        "rationale": "185 − 130 = 55 compares the 4.5-kg parcel with only one of the two smaller parcels."
+      },
+      {
+        "body": "₱75",
+        "visual": null,
+        "correct": true,
+        "rationale": "Two separate parcels cost 130 + 130 = 260 and one 4.5-kg parcel costs ₱185: 260 − 185 = 75."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0063",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "higher-fee-as-base",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "For a **4-kg parcel**, the fee to another region is about what **percent higher** than the fee within the same city? Round to the nearest whole percent.",
+    "stimulus": "courier-fees",
+    "solution": "A 4-kg parcel costs ₱240 to another region and ₱140 within the same city. The base is the fee within the city. 240 − 140 = 100, and 100 ÷ 140 ≈ 71%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "171%",
+        "visual": null,
+        "correct": false,
+        "rationale": "240 ÷ 140 ≈ 171% is the higher fee as a percent of the lower fee, not how much higher it is."
+      },
+      {
+        "body": "30%",
+        "visual": null,
+        "correct": false,
+        "rationale": "240 − 185 = 55 and 55 ÷ 185 ≈ 30%. This compares with the fee to another city in the same region, not the fee within the same city."
+      },
+      {
+        "body": "71%",
+        "visual": null,
+        "correct": true,
+        "rationale": "240 − 140 = 100, and 100 ÷ 140 ≈ 71%."
+      },
+      {
+        "body": "42%",
+        "visual": null,
+        "correct": false,
+        "rationale": "100 ÷ 240 ≈ 42% uses the higher fee as the base instead of the fee within the same city."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0064",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "added-and-subtracted-the-percents",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose the courier raises all its fees by 25%. Later, a sender with an **8-kg parcel to another region** gets a 10% discount **on the new fee**. How much does the sender pay?",
+    "stimulus": "courier-fees",
+    "solution": "The fee in the table is ₱360. After the 25% increase: 360 × 1.25 = 450. The 10% discount is taken from the new fee: 450 × 0.1 = 45. The sender pays 450 − 45 = 405, or ₱405.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱405",
+        "visual": null,
+        "correct": true,
+        "rationale": "360 × 1.25 = 450 is the new fee, and 450 × 0.9 = 405 is the amount after the 10% discount."
+      },
+      {
+        "body": "₱324",
+        "visual": null,
+        "correct": false,
+        "rationale": "360 × 0.9 = 324 takes the discount from the old fee and leaves out the 25% increase."
+      },
+      {
+        "body": "₱450",
+        "visual": null,
+        "correct": false,
+        "rationale": "360 × 1.25 = 450 is the new fee before the discount."
+      },
+      {
+        "body": "₱414",
+        "visual": null,
+        "correct": false,
+        "rationale": "360 × 1.15 = 414 treats the two changes as a single 15% increase, from 25 − 10 = 15. The 10% discount is taken from the bigger new fee, so it is more than 10% of ₱360."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0065",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "ignored-negative-signs",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What was the shop’s **average monthly profit** for the six months, counting losses as negative?",
+    "stimulus": "print-shop-profit-bars",
+    "solution": "Add the profits: 12 + 5 + 15 + 19 = 51. Subtract the losses: 51 − 8 − 7 = 36 thousand pesos. Divide by all six months: 36 ÷ 6 = 6 thousand pesos, or ₱6,000.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱6,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "12 − 8 + 5 + 15 − 7 + 19 = 36 thousand pesos in all, and 36 ÷ 6 = 6."
+      },
+      {
+        "body": "₱11,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "12 + 8 + 5 + 15 + 7 + 19 = 66 and 66 ÷ 6 = 11. This adds the two losses as if they were profits."
+      },
+      {
+        "body": "₱12,750",
+        "visual": null,
+        "correct": false,
+        "rationale": "51 ÷ 4 = 12.75 averages only the four months with a profit and leaves out the two months with a loss."
+      },
+      {
+        "body": "₱9,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "36 ÷ 4 = 9 has the right total but divides by the four months with a profit instead of all six months."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0066",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "ignored-the-minus-sign",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "By how much did the shop’s monthly result **improve from August to October**?",
+    "stimulus": "print-shop-profit-bars",
+    "solution": "August was a loss of 8 thousand pesos and October was a profit of 15 thousand pesos. Going from −8 to 0 is 8, and from 0 to 15 is 15. 8 + 15 = 23 thousand pesos, or ₱23,000.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱10,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "15 − 5 = 10 starts from September instead of August."
+      },
+      {
+        "body": "₱7,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "15 − 8 = 7 treats August’s loss as a profit of 8 thousand pesos."
+      },
+      {
+        "body": "₱23,000",
+        "visual": null,
+        "correct": true,
+        "rationale": "From a loss of 8 to a profit of 15 is 8 + 15 = 23 thousand pesos."
+      },
+      {
+        "body": "₱22,000",
+        "visual": null,
+        "correct": false,
+        "rationale": "15 + 7 = 22 uses the loss in November instead of the loss in August."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0067",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "profit-taken-as-sales",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which statement is **supported** by the chart?",
+    "stimulus": "print-shop-profit-bars",
+    "solution": "Check each statement with the numbers. The losses were 8 thousand pesos in August and 7 thousand pesos in November: 8 + 7 = 15 thousand pesos. This is more than July’s profit of 12 thousand pesos.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The shop’s sales were higher in December than in October",
+        "visual": null,
+        "correct": false,
+        "rationale": "This takes profit to be the same as sales. December had the higher profit, but the chart does not show sales. Profit can also rise because costs went down."
+      },
+      {
+        "body": "The two monthly losses added together were greater than the profit in July",
+        "visual": null,
+        "correct": true,
+        "rationale": "The losses add up to 8 + 7 = 15 thousand pesos, and the profit in July was 12 thousand pesos."
+      },
+      {
+        "body": "The shop’s monthly result improved every month from August to December",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks only at the start and end of the period. The result went from a profit of 15 thousand pesos in October to a loss of 7 thousand pesos in November."
+      },
+      {
+        "body": "By the end of August, the shop’s losses since the start of July were greater than its profits",
+        "visual": null,
+        "correct": false,
+        "rationale": "This looks at August alone and forgets July. July’s profit of 12 thousand pesos was more than August’s loss of 8 thousand pesos."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0068",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "simple-instead-of-weighted",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What is Ben’s **final rating**?",
+    "stimulus": "applicant-ratings",
+    "solution": "Multiply each score by its weight, then add. Written exam: 80 × 0.4 = 32. Interview: 85 × 0.3 = 25.5. Experience: 90 × 0.2 = 18. Training: 95 × 0.1 = 9.5. 32 + 25.5 + 18 + 9.5 = 85.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "75.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "32 + 25.5 + 18 = 75.5 leaves out the 9.5 points from training."
+      },
+      {
+        "body": "85.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "80 × 0.3 + 85 × 0.4 + 90 × 0.2 + 95 × 0.1 = 85.5 switches the weights of the written exam and the interview."
+      },
+      {
+        "body": "87.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "(80 + 85 + 90 + 95) ÷ 4 = 87.5 is the simple average. It gives all four criteria the same weight."
+      },
+      {
+        "body": "85",
+        "visual": null,
+        "correct": true,
+        "rationale": "80 × 0.4 + 85 × 0.3 + 90 × 0.2 + 95 × 0.1 = 85."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0069",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "score-instead-of-weighted-points",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "How many points of Carla’s **final rating** come from her **interview**?",
+    "stimulus": "applicant-ratings",
+    "solution": "Multiply her interview score by the weight of the interview: 90 × 0.3 = 27 points.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "100 × 0.3 = 30 is the most points that anyone can get from the interview. Carla’s score was 90, not 100."
+      },
+      {
+        "body": "27",
+        "visual": null,
+        "correct": true,
+        "rationale": "Her interview score is 90 and the weight is 30%: 90 × 0.3 = 27."
+      },
+      {
+        "body": "22.5",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 ÷ 4 = 22.5 gives the four criteria equal weights instead of using the 30% weight of the interview."
+      },
+      {
+        "body": "90",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 is her interview score before it is multiplied by the weight of 30%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0070",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "ignored-the-weight",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Dan’s other scores stay the same. How many points **higher** would his **written exam score** have to be for his final rating to **equal Ana’s**?",
+    "stimulus": "applicant-ratings",
+    "solution": "Ana’s final rating: 95 × 0.4 + 80 × 0.3 + 85 × 0.2 + 70 × 0.1 = 86. Dan’s final rating: 75 × 0.4 + 95 × 0.3 + 80 × 0.2 + 85 × 0.1 = 83. The gap is 86 − 83 = 3 points. Each extra point in the written exam adds only 0.4 to the final rating, so he needs 3 ÷ 0.4 = 7.5 more points.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "7.5",
+        "visual": null,
+        "correct": true,
+        "rationale": "The final ratings differ by 86 − 83 = 3 points, and each written exam point is worth 0.4 of a point: 3 ÷ 0.4 = 7.5."
+      },
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "3 × 4 = 12 treats the four criteria as having equal weights of 25%. The written exam has a weight of 40%."
+      },
+      {
+        "body": "1.2",
+        "visual": null,
+        "correct": false,
+        "rationale": "3 × 0.4 = 1.2 multiplies the gap by the weight instead of dividing by it."
+      },
+      {
+        "body": "3",
+        "visual": null,
+        "correct": false,
+        "rationale": "86 − 83 = 3 is the gap in the final ratings. An exam score 3 points higher would add only 3 × 0.4 = 1.2 to Dan’s final rating."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0071",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "forgot-one-age-group",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "How many volunteers were **aged 40 to 59**, women and men together?",
+    "stimulus": "cleanup-volunteers",
+    "solution": "There were 126 women in all, so the women aged 40 to 59 numbered 126 − 24 − 50 − 10 = 42. Adding the 23 men of the same age group gives 42 + 23 = 65.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "75",
+        "visual": null,
+        "correct": false,
+        "rationale": "126 − 24 − 50 = 52 does not take away the 10 women aged 60 and over. Adding the 23 men to 52 gives 75, which is 10 too many."
+      },
+      {
+        "body": "42",
+        "visual": null,
+        "correct": false,
+        "rationale": "126 − 24 − 50 − 10 = 42 counts only the women aged 40 to 59. The 23 men must be added."
+      },
+      {
+        "body": "65",
+        "visual": null,
+        "correct": true,
+        "rationale": "The women aged 40 to 59 numbered 126 − 24 − 50 − 10 = 42, and 42 + 23 men = 65."
+      },
+      {
+        "body": "23",
+        "visual": null,
+        "correct": false,
+        "rationale": "23 is the number of men aged 40 to 59. The women of that age group are missing from this count."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0072",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "total-instead-of-additional",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Suppose more men had joined the cleanup, while the number of women stayed the same. How many **more men** would have been needed to make the ratio of all the women to all the men **6:5**?",
+    "stimulus": "cleanup-volunteers",
+    "solution": "The Total row shows 126 women and 90 men. In the ratio 6:5, the 126 women are 6 parts, so one part is 126 ÷ 6 = 21. The men must be 5 × 21 = 105. That is 105 − 90 = 15 more men.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "15",
+        "visual": null,
+        "correct": true,
+        "rationale": "126 ÷ 6 = 21, so 5 parts are 5 × 21 = 105 men. There were 90 men, and 105 − 90 = 15."
+      },
+      {
+        "body": "36",
+        "visual": null,
+        "correct": false,
+        "rationale": "126 − 90 = 36 more men would make the numbers of men and women equal, which is a ratio of 1:1, not 6:5."
+      },
+      {
+        "body": "105",
+        "visual": null,
+        "correct": false,
+        "rationale": "105 is the total number of men needed. There were already 90 men, so only 15 more were needed."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": false,
+        "rationale": "This keeps the 90 men and changes the women instead: 90 ÷ 5 = 18, 6 × 18 = 108, and 126 − 108 = 18 fewer women. But the number of women stayed at 126."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0073",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "row-total-as-whole",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What percent of **all the men** at the cleanup were aged 18 to 39? Round to the nearest whole percent.",
+    "stimulus": "cleanup-volunteers",
+    "solution": "The number of men aged 18 to 39 was 95 − 50 = 45. There were 90 men in all, so the share is 45 ÷ 90 = 50%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "40%",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 ÷ 126 is about 40%. This is the share of the women, not of the men, who were aged 18 to 39."
+      },
+      {
+        "body": "47%",
+        "visual": null,
+        "correct": false,
+        "rationale": "45 ÷ 95 is about 47%. This divides by all the volunteers aged 18 to 39, but the question asks about all the men."
+      },
+      {
+        "body": "21%",
+        "visual": null,
+        "correct": false,
+        "rationale": "45 ÷ 216 is about 21%. This divides by all the volunteers, women and men, instead of by the 90 men."
+      },
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": true,
+        "rationale": "95 − 50 = 45 men were aged 18 to 39, and 45 ÷ 90 = 50%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0074",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "missing-numbers-left-out",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which statement about the cleanup is **supported** by the table?",
+    "stimulus": "cleanup-volunteers",
+    "solution": "The missing numbers can be worked out: 95 − 50 = 45 men aged 18 to 39, and 126 − 24 − 50 − 10 = 42 women aged 40 to 59. Women then outnumber men in every age group: 24 to 16, 50 to 45, 42 to 23, and 10 to 6. The other statements disagree with the numbers.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Fewer than 200 volunteers joined in all",
+        "visual": null,
+        "correct": false,
+        "rationale": "There were 126 + 90 = 216 volunteers. Adding only the age-group totals that are printed, 40 + 95 + 16 = 151, leaves out those aged 40 to 59."
+      },
+      {
+        "body": "There were more women than men in every age group",
+        "visual": null,
+        "correct": true,
+        "rationale": "The numbers of women and men were 24 and 16, 50 and 45, 42 and 23, and 10 and 6, so there were more women each time."
+      },
+      {
+        "body": "Among the women, the largest age group was 40 to 59",
+        "visual": null,
+        "correct": false,
+        "rationale": "There were 126 − 24 − 50 − 10 = 42 women aged 40 to 59, but 50 women aged 18 to 39."
+      },
+      {
+        "body": "There were more men under 18 than men aged 40 to 59",
+        "visual": null,
+        "correct": false,
+        "rationale": "There were 16 men under 18 and 23 men aged 40 to 59, so the reverse is true."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0075",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "highest-price-instead-of-widest-gap",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "In which month was the **difference between the two prices** the greatest?",
+    "stimulus": "vegetable-prices-line",
+    "solution": "The differences, in pesos, were 40 in January, 50 in February, 80 in March, 40 in April, 20 in May and 10 in June. The greatest was in March: 130 − 50 = 80.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "April",
+        "visual": null,
+        "correct": false,
+        "rationale": "Both prices were at their lowest in April, but the difference was only 80 − 40 = ₱40."
+      },
+      {
+        "body": "June",
+        "visual": null,
+        "correct": false,
+        "rationale": "June had the highest price of tomatoes, ₱110, but the difference was only 110 − 100 = ₱10."
+      },
+      {
+        "body": "February",
+        "visual": null,
+        "correct": false,
+        "rationale": "February had the highest price of onions, ₱140, but tomatoes cost ₱90, so the difference was only ₱50."
+      },
+      {
+        "body": "March",
+        "visual": null,
+        "correct": true,
+        "rationale": "The difference in March was 130 − 50 = ₱80, more than in any other month."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0076",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "swapped-quantities",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "A cook buys **3 kg of tomatoes and 2 kg of onions** at this stall every month. How much **more** did she pay in May than in April?",
+    "stimulus": "vegetable-prices-line",
+    "solution": "In May she paid 3 × 70 + 2 × 90 = 210 + 180 = ₱390. In April she paid 3 × 40 + 2 × 80 = 120 + 160 = ₱280. The increase was 390 − 280 = ₱110.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "₱150",
+        "visual": null,
+        "correct": false,
+        "rationale": "5 × 30 = ₱150 uses the rise in the price of tomatoes for all 5 kg. Onions rose by only ₱10 per kg."
+      },
+      {
+        "body": "₱110",
+        "visual": null,
+        "correct": true,
+        "rationale": "Tomatoes rose by ₱30 per kg and onions by ₱10 per kg, so she paid 3 × 30 + 2 × 10 = ₱110 more."
+      },
+      {
+        "body": "₱90",
+        "visual": null,
+        "correct": false,
+        "rationale": "2 × 30 + 3 × 10 = ₱90 switches the quantities. She buys 3 kg of tomatoes and 2 kg of onions."
+      },
+      {
+        "body": "₱40",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 + 10 = ₱40 is the increase for only 1 kg of each vegetable."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0077",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "price-drop-as-quantity-gain",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "A buyer spent the **same amount of money** on onions in January and in April. By what percent was the **number of kilograms** she got in April greater than the number she got in January? Round to the nearest whole percent.",
+    "stimulus": "vegetable-prices-line",
+    "solution": "Suppose she spent ₱240 each time. In January she got 240 ÷ 120 = 2 kg, and in April she got 240 ÷ 80 = 3 kg. The increase is 1 kg on 2 kg, or 50%. The result is the same for any amount, because 120 ÷ 80 = 1.5.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "33%",
+        "visual": null,
+        "correct": false,
+        "rationale": "40 ÷ 120 is about 33%. This is the percent drop in the price, not the percent gain in kilograms."
+      },
+      {
+        "body": "40%",
+        "visual": null,
+        "correct": false,
+        "rationale": "120 − 80 = 40 is the drop in the price in pesos, not a percent."
+      },
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The same money buys 120 ÷ 80 = 1.5 times as many kilograms, which is 50% more."
+      },
+      {
+        "body": "67%",
+        "visual": null,
+        "correct": false,
+        "rationale": "80 ÷ 120 is about 67%. This is the April price as a percent of the January price."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0078",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "same-difference-instead-of-ratio",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In which month did one kilogram of onions cost **exactly twice** as much as one kilogram of tomatoes?",
+    "stimulus": "vegetable-prices-line",
+    "solution": "Twice the price of tomatoes in April is 2 × 40 = ₱80, which was the price of onions that month. In the other months, twice the price of tomatoes was 160, 180, 100, 140 and 220 pesos, and none of these matches the price of onions.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "April",
+        "visual": null,
+        "correct": true,
+        "rationale": "In April, onions cost ₱80 and tomatoes cost ₱40, and 80 ÷ 40 = 2."
+      },
+      {
+        "body": "March",
+        "visual": null,
+        "correct": false,
+        "rationale": "In March, onions cost 130 ÷ 50 = 2.6 times as much as tomatoes, which is more than twice."
+      },
+      {
+        "body": "February",
+        "visual": null,
+        "correct": false,
+        "rationale": "Onions had their highest price in February, but 140 ÷ 90 is only about 1.6."
+      },
+      {
+        "body": "January",
+        "visual": null,
+        "correct": false,
+        "rationale": "The price difference in January was ₱40, the same as in April, but 120 ÷ 80 = 1.5, not 2."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0079",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "added-percentage-points",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Suppose **18 donors** had type AB blood. How many donors had **type O** blood?",
+    "stimulus": "blood-types-pie",
+    "solution": "Type AB is 6% of the donors, so 1% is 18 ÷ 6 = 3 donors. Type O is 45%, or 45 × 3 = 135 donors.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "126",
+        "visual": null,
+        "correct": false,
+        "rationale": "18 × 7 = 126 drops the half in 45 ÷ 6 = 7.5. The correct product is 18 × 7.5 = 135."
+      },
+      {
+        "body": "57",
+        "visual": null,
+        "correct": false,
+        "rationale": "18 + (45 − 6) = 57 adds the gap in percent as if each 1% were one donor. Here each 1% is 3 donors."
+      },
+      {
+        "body": "300",
+        "visual": null,
+        "correct": false,
+        "rationale": "18 ÷ 0.06 = 300 is the number of all the donors, not only those with type O."
+      },
+      {
+        "body": "135",
+        "visual": null,
+        "correct": true,
+        "rationale": "If 6% is 18 donors, then 1% is 3 donors and 45% is 45 × 3 = 135 donors."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0080",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "kept-the-old-whole",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Of the donors who did **not** have type B blood, what percent had **type A**?",
+    "stimulus": "blood-types-pie",
+    "solution": "Donors without type B make up 100% − 25% = 75% of all the donors. Type A is 24% of all the donors, so its share of this smaller group is 24 ÷ 75 = 32%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "32%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The group without type B is 75% of the donors, and 24 ÷ 75 = 32%."
+      },
+      {
+        "body": "24%",
+        "visual": null,
+        "correct": false,
+        "rationale": "24% is the share of type A among all the donors. The question leaves out those with type B, so the whole is smaller."
+      },
+      {
+        "body": "30%",
+        "visual": null,
+        "correct": false,
+        "rationale": "24% × 1.25 = 30% raises the share by 25%. Taking away 25% of the whole means dividing by 0.75, not multiplying by 1.25."
+      },
+      {
+        "body": "49%",
+        "visual": null,
+        "correct": false,
+        "rationale": "24% + 25% = 49% is the share of types A and B together among all the donors."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0081",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "percent-read-as-degrees",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "A full circle has 360°. If the pie chart is drawn to scale, what is the **angle at the center** of the slice for type O?",
+    "stimulus": "blood-types-pie",
+    "solution": "The slice for type O takes up 45% of the circle, so its angle is 0.45 × 360° = 162°.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "81°",
+        "visual": null,
+        "correct": false,
+        "rationale": "0.45 × 180° = 81° uses half a circle. A full circle has 360°."
+      },
+      {
+        "body": "162°",
+        "visual": null,
+        "correct": true,
+        "rationale": "45% of 360° is 0.45 × 360° = 162°."
+      },
+      {
+        "body": "198°",
+        "visual": null,
+        "correct": false,
+        "rationale": "360° − 162° = 198° is the angle for all the other blood types together."
+      },
+      {
+        "body": "45°",
+        "visual": null,
+        "correct": false,
+        "rationale": "45 is the percent for type O, not its angle. A slice of 45° would be only 45 ÷ 360 = 12.5% of the circle."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0082",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "percents-taken-as-counts",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which question can be answered **from the chart alone**?",
+    "stimulus": "blood-types-pie",
+    "solution": "The chart gives only the percent of donors with each blood type. Types A and AB together make up 24% + 6% = 30%, which is less than one third, so the question about them can be answered: no. The chart gives no number of donors, no information on men and women, and no results from another blood drive.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Did the share of type O donors rise from the blood drive before this one?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The chart covers only one blood drive, so it cannot show a change from an earlier one."
+      },
+      {
+        "body": "Did more than 50 donors have type B blood?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The chart gives 25% for type B but not the number of donors. 25% could be more or fewer than 50 people."
+      },
+      {
+        "body": "Did types A and AB together make up at least one third of the donors?",
+        "visual": null,
+        "correct": true,
+        "rationale": "24% + 6% = 30%, which is less than one third, so the chart alone gives the answer: no."
+      },
+      {
+        "body": "Did more men than women have type O blood?",
+        "visual": null,
+        "correct": false,
+        "rationale": "The chart does not separate the donors into men and women."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0083",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "median-instead-of-mean",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "On which day was the number of eggs collected **closest to the average (mean) per day** for the whole week?",
+    "stimulus": "egg-collection-bars",
+    "solution": "The total is 320 + 270 + 340 + 345 + 295 + 330 + 200 = 2,100 eggs, so the average is 2,100 ÷ 7 = 300 eggs per day. Friday’s 295 is only 5 away. The next closest is Monday’s 320, which is 20 away.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Monday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Monday’s 320 is the median, the middle number when the seven are put in order. The mean is 300, and 320 is 20 away from it."
+      },
+      {
+        "body": "Tuesday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Tuesday’s 270 is closest to 272.5, the point halfway between the highest and lowest days. The mean of all seven days is 300."
+      },
+      {
+        "body": "Friday",
+        "visual": null,
+        "correct": true,
+        "rationale": "The average is 2,100 ÷ 7 = 300 eggs, and Friday’s 295 is only 5 below it."
+      },
+      {
+        "body": "Thursday",
+        "visual": null,
+        "correct": false,
+        "rationale": "Thursday is the middle day of the chart, but its 345 eggs are the most of any day and 45 above the mean of 300."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0084",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "combined-the-leftovers",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Each day’s eggs were packed into trays of **30**, and only **full trays** were counted. Eggs left over were **not** added to the next day’s eggs. How many full trays were counted in the whole week?",
+    "stimulus": "egg-collection-bars",
+    "solution": "Divide each day’s eggs by 30 and keep only the whole number: Monday 10, Tuesday 9, Wednesday 11, Thursday 11, Friday 9, Saturday 11, Sunday 6. The total is 10 + 9 + 11 + 11 + 9 + 11 + 6 = 67 full trays.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "71",
+        "visual": null,
+        "correct": false,
+        "rationale": "11 + 9 + 11 + 12 + 10 + 11 + 7 = 71 rounds each day to the nearest whole tray, so it counts some trays that were not full."
+      },
+      {
+        "body": "67",
+        "visual": null,
+        "correct": true,
+        "rationale": "The full trays per day were 10, 9, 11, 11, 9, 11 and 6, which add up to 67."
+      },
+      {
+        "body": "72",
+        "visual": null,
+        "correct": false,
+        "rationale": "11 + 9 + 12 + 12 + 10 + 11 + 7 = 72 also counts the partly filled tray on each day that had leftover eggs."
+      },
+      {
+        "body": "70",
+        "visual": null,
+        "correct": false,
+        "rationale": "2,100 ÷ 30 = 70 puts leftover eggs from different days into the same tray, which was not done."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0085",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "percent-of-one-day-only",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "The farm wants its total for the **next** week to be **10% more** than its total for this week. If the numbers from Monday to Saturday stay the same as this week, how many eggs must be collected on **Sunday** of the next week?",
+    "stimulus": "egg-collection-bars",
+    "solution": "This week’s total is 320 + 270 + 340 + 345 + 295 + 330 + 200 = 2,100 eggs. The target is 2,100 × 1.10 = 2,310 eggs. Monday to Saturday give 2,100 − 200 = 1,900 eggs, so Sunday must give 2,310 − 1,900 = 410 eggs.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "390",
+        "visual": null,
+        "correct": false,
+        "rationale": "200 + 190 = 390 takes 10% of only the 1,900 eggs from Monday to Saturday. The 10% applies to the whole total of 2,100."
+      },
+      {
+        "body": "220",
+        "visual": null,
+        "correct": false,
+        "rationale": "200 × 1.10 = 220 raises only Sunday’s number by 10%. The weekly total would rise by just 20 eggs."
+      },
+      {
+        "body": "210",
+        "visual": null,
+        "correct": false,
+        "rationale": "2,100 × 0.10 = 210 is the number of extra eggs needed. They must be added to the 200 eggs that a Sunday already gives."
+      },
+      {
+        "body": "410",
+        "visual": null,
+        "correct": true,
+        "rationale": "The target is 2,100 + 210 = 2,310 eggs, and 2,310 − 1,900 from the other six days = 410."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0086",
+    "topic": "data-interpretation",
+    "skill": "data-ratio",
+    "trap": "total-distance-instead-of-rate",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "Which vehicle went the **greatest distance per liter** of fuel?",
+    "stimulus": "office-vehicles",
+    "solution": "Divide the distance by the fuel used. Van: 720 ÷ 90 = 8 km per liter. Pickup: 600 ÷ 60 = 10. Truck: 200 ÷ 40 = 5. Sedan: 540 ÷ 45 = 12. The sedan has the greatest.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Van",
+        "visual": null,
+        "correct": false,
+        "rationale": "The van went the greatest total distance, but it used 90 liters, so it went only 720 ÷ 90 = 8 km per liter."
+      },
+      {
+        "body": "Sedan",
+        "visual": null,
+        "correct": true,
+        "rationale": "540 ÷ 45 = 12 km per liter, more than any other vehicle."
+      },
+      {
+        "body": "Truck",
+        "visual": null,
+        "correct": false,
+        "rationale": "The truck used the least fuel, but it also went only 200 km, or 200 ÷ 40 = 5 km per liter."
+      },
+      {
+        "body": "Pickup",
+        "visual": null,
+        "correct": false,
+        "rationale": "The pickup went the greatest distance per trip, 600 ÷ 12 = 50 km. Per liter it went 600 ÷ 60 = 10 km, less than the sedan’s 12."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0087",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "counted-exactly-ten-as-less",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "How many liters of fuel in all were used by the vehicles that went **less than 10 km per liter**?",
+    "stimulus": "office-vehicles",
+    "solution": "The distances per liter were 720 ÷ 90 = 8 km for the van, 600 ÷ 60 = 10 km for the pickup, 200 ÷ 40 = 5 km for the truck and 540 ÷ 45 = 12 km for the sedan. Only the van and the truck are below 10, and they used 90 + 40 = 130 liters.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "105",
+        "visual": null,
+        "correct": false,
+        "rationale": "60 + 45 = 105 is the fuel used by the pickup and the sedan, which went 10 km or more per liter."
+      },
+      {
+        "body": "40",
+        "visual": null,
+        "correct": false,
+        "rationale": "40 liters is the fuel used by the truck alone. The van, at 720 ÷ 90 = 8 km per liter, must be included too."
+      },
+      {
+        "body": "130",
+        "visual": null,
+        "correct": true,
+        "rationale": "Only the van (8 km per liter) and the truck (5 km per liter) are below 10, and 90 + 40 = 130 liters."
+      },
+      {
+        "body": "190",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 + 60 + 40 = 190 includes the pickup, which went exactly 10 km per liter, not less than 10."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0088",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "compared-the-fuel-totals",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Suppose the van had covered its **same total distance** but had gone **as many kilometers per liter as the pickup**. How many **fewer** liters of fuel would the van have used?",
+    "stimulus": "office-vehicles",
+    "solution": "The pickup went 600 ÷ 60 = 10 km per liter. At that rate, the van’s 720 km would need 720 ÷ 10 = 72 liters. The van used 90 liters, so it would have used 90 − 72 = 18 liters fewer.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "(720 − 600) ÷ 10 = 12 is the fuel the pickup would need for the extra 120 km. It is not the van’s saving."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": false,
+        "rationale": "90 − 60 = 30 compares the fuel the two vehicles used, but the pickup went only 600 km, not 720 km."
+      },
+      {
+        "body": "72",
+        "visual": null,
+        "correct": false,
+        "rationale": "720 ÷ 10 = 72 is the fuel the van would have used, not how much less that is than 90 liters."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": true,
+        "rationale": "At 10 km per liter, 720 km needs 72 liters, and 90 − 72 = 18."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0089",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "total-fuel-instead-of-fuel-per-trip",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "Which statement about October 2025 is **supported** by the table?",
+    "stimulus": "office-vehicles",
+    "solution": "Fuel per trip was 40 ÷ 5 = 8 liters for the truck, 60 ÷ 12 = 5 for the pickup, 90 ÷ 24 = 3.75 for the van and about 1.7 for the sedan (45 liters over 27 trips), so the truck used the most per trip. The other statements disagree with the table.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "The truck used more fuel per trip, on average, than any other vehicle",
+        "visual": null,
+        "correct": true,
+        "rationale": "The truck used 40 ÷ 5 = 8 liters per trip. The pickup used 5, the van 3.75 and the sedan about 1.7."
+      },
+      {
+        "body": "The van used more fuel per trip, on average, than the pickup",
+        "visual": null,
+        "correct": false,
+        "rationale": "The van used more fuel in all, but per trip it used 90 ÷ 24 = 3.75 liters, and the pickup used 60 ÷ 12 = 5."
+      },
+      {
+        "body": "The vehicle with the most trips also had the greatest total distance",
+        "visual": null,
+        "correct": false,
+        "rationale": "The sedan made the most trips, 27, but the van had the greatest total distance, 720 km against the sedan’s 540 km."
+      },
+      {
+        "body": "The truck’s trips were longer, on average, than the pickup’s trips",
+        "visual": null,
+        "correct": false,
+        "rationale": "The truck averaged 200 ÷ 5 = 40 km per trip, and the pickup averaged 600 ÷ 12 = 50 km."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0090",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "left-out-the-last-group",
+    "difficulty": 1,
+    "language": "en",
+    "stem": "How many of the people were **from 30 to 59 years old**?",
+    "stimulus": "eye-checkup-ages",
+    "solution": "Three age groups cover ages 30 to 59: 30 to 39, 40 to 49 and 50 to 59. Their total is 10 + 8 + 12 = 30 people.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "44",
+        "visual": null,
+        "correct": false,
+        "rationale": "10 + 8 + 12 + 14 = 44 also counts the 14 people aged 60 to 69."
+      },
+      {
+        "body": "22",
+        "visual": null,
+        "correct": false,
+        "rationale": "10 + 12 = 22 adds only the first and last of the three age groups and leaves out the 8 people aged 40 to 49."
+      },
+      {
+        "body": "18",
+        "visual": null,
+        "correct": false,
+        "rationale": "10 + 8 = 18 leaves out the 12 people aged 50 to 59."
+      },
+      {
+        "body": "30",
+        "visual": null,
+        "correct": true,
+        "rationale": "The groups 30 to 39, 40 to 49 and 50 to 59 have 10 + 8 + 12 = 30 people."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0091",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "middle-row-as-median",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "If the 50 people are listed from youngest to oldest, the **median age** is halfway between the ages of the 25th and 26th people. In which age group is the median age?",
+    "stimulus": "eye-checkup-ages",
+    "solution": "Add the groups from the youngest: 6 people are under 30, 6 + 10 = 16 are under 40, and 16 + 8 = 24 are under 50. The next 12 people, the 25th to the 36th, are aged 50 to 59. Both the 25th and the 26th are in that group, so the median age is too.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "30 to 39",
+        "visual": null,
+        "correct": false,
+        "rationale": "10 is the median of the five counts 6, 8, 10, 12 and 14, but the question asks for the median age. This group holds only the 7th to the 16th people."
+      },
+      {
+        "body": "50 to 59",
+        "visual": null,
+        "correct": true,
+        "rationale": "The first three groups have 6 + 10 + 8 = 24 people, so the 25th and 26th people are both in the 50 to 59 group."
+      },
+      {
+        "body": "40 to 49",
+        "visual": null,
+        "correct": false,
+        "rationale": "This is the middle row of the table, but only 6 + 10 + 8 = 24 people are under 50, so the 25th person is older."
+      },
+      {
+        "body": "60 to 69",
+        "visual": null,
+        "correct": false,
+        "rationale": "This group has the most people, 14, but it holds only the 37th to the 50th people in the list."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0092",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "greatest-instead-of-smallest",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "The table does not show each person’s exact age. Based on the table, what is the **smallest possible** number of people who were **55 years old or older**?",
+    "stimulus": "eye-checkup-ages",
+    "solution": "All 14 people aged 60 to 69 were certainly 55 or older. The 12 people aged 50 to 59 could all have been from 50 to 54 years old, so none of them has to be counted. The smallest possible number is 14.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "14",
+        "visual": null,
+        "correct": true,
+        "rationale": "Only the 14 people aged 60 to 69 were certainly 55 or older. All 12 in the 50 to 59 group could have been younger than 55."
+      },
+      {
+        "body": "20",
+        "visual": null,
+        "correct": false,
+        "rationale": "14 + 6 = 20 assumes that half of the people aged 50 to 59 were 55 or older. The table does not say how the ages are spread within a group."
+      },
+      {
+        "body": "26",
+        "visual": null,
+        "correct": false,
+        "rationale": "14 + 12 = 26 is the greatest possible number. It is reached only if everyone in the 50 to 59 group was 55 or older."
+      },
+      {
+        "body": "12",
+        "visual": null,
+        "correct": false,
+        "rationale": "12 is the number of people aged 50 to 59. It leaves out the 14 people in the oldest group, who were all over 55."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0093",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "percent-growth-instead-of-points",
+    "difficulty": 2,
+    "language": "en",
+    "stem": "In which barangay did the percent of households with internet rise by the **most percentage points** from 2020 to 2025?",
+    "stimulus": "home-internet-bars",
+    "solution": "Subtract the 2020 percent from the 2025 percent. San Isidro: 70 − 40 = 30 points. San Jose: 75 − 50 = 25. Santa Ana: 45 − 20 = 25. Santo Niño: 80 − 60 = 20. San Isidro had the greatest rise.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "Santo Niño",
+        "visual": null,
+        "correct": false,
+        "rationale": "Santo Niño had the highest percent in 2025, but its rise was only 80 − 60 = 20 points."
+      },
+      {
+        "body": "San Jose",
+        "visual": null,
+        "correct": false,
+        "rationale": "San Jose’s 2025 percent, 75%, is higher than San Isidro’s 70%, but San Jose started at 50%, so it rose by only 75 − 50 = 25 points."
+      },
+      {
+        "body": "San Isidro",
+        "visual": null,
+        "correct": true,
+        "rationale": "The rise was 70 − 40 = 30 percentage points, the greatest of the four."
+      },
+      {
+        "body": "Santa Ana",
+        "visual": null,
+        "correct": false,
+        "rationale": "Santa Ana’s percent became 45 ÷ 20 = 2.25 times as large, the fastest growth compared with its start. In percentage points, it rose by only 45 − 20 = 25."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0094",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "points-read-as-percent",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "In San Isidro, the share of households **without** internet was smaller in 2025 than in 2020. By what **percent of its 2020 value** did that share fall? Round to the nearest whole percent.",
+    "stimulus": "home-internet-bars",
+    "solution": "The share without internet was 100% − 40% = 60% in 2020 and 100% − 70% = 30% in 2025. It fell by 30 percentage points, and 30 ÷ 60 = 50% of its 2020 value.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "50%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The share without internet went from 60% to 30%, and 30 ÷ 60 = 50%."
+      },
+      {
+        "body": "43%",
+        "visual": null,
+        "correct": false,
+        "rationale": "30 ÷ 70 is about 43%. This divides by the 2025 share of households with internet instead of the 2020 share without it."
+      },
+      {
+        "body": "30%",
+        "visual": null,
+        "correct": false,
+        "rationale": "60 − 30 = 30 is the fall in percentage points. As a percent of the 2020 share, it is 30 ÷ 60 = 50%."
+      },
+      {
+        "body": "75%",
+        "visual": null,
+        "correct": false,
+        "rationale": "(70 − 40) ÷ 40 = 75% is the percent increase in the share of households with internet."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0095",
+    "topic": "data-interpretation",
+    "skill": "data-claims",
+    "trap": "higher-percent-taken-as-more-households",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Which statement is **supported** by the chart?",
+    "stimulus": "home-internet-bars",
+    "solution": "In 2025 the percents were 70, 75, 45 and 80, so only Santa Ana was at less than half. In 2020, only San Jose and Santo Niño had reached at least half. The chart gives percents, not numbers of households, so it cannot show which barangay had more households with internet or whether a barangay grew.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "In 2025, more households had internet in Santo Niño than in San Jose",
+        "visual": null,
+        "correct": false,
+        "rationale": "Santo Niño had the higher percent, 80% against 75%, but the chart does not give the number of households. If San Jose had many more households, it could have more with internet."
+      },
+      {
+        "body": "San Isidro had more households in 2025 than in 2020",
+        "visual": null,
+        "correct": false,
+        "rationale": "The percent with internet rose from 40% to 70%, but this says nothing about the total number of households in San Isidro."
+      },
+      {
+        "body": "In 2020, at least half of the households had internet in three of the barangays",
+        "visual": null,
+        "correct": false,
+        "rationale": "The 2020 percents were 40, 50, 20 and 60, so only two barangays, San Jose and Santo Niño, had at least half."
+      },
+      {
+        "body": "In 2025, more than half of the households had internet in all but one of the barangays",
+        "visual": null,
+        "correct": true,
+        "rationale": "The 2025 percents were 70, 75, 45 and 80. Only Santa Ana, at 45%, was not above half."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0096",
+    "topic": "data-interpretation",
+    "skill": "data-change",
+    "trap": "one-total-for-both-years",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "Suppose San Jose had **240 households in 2020** and **300 households in 2025**. How many **more** households had internet in 2025 than in 2020?",
+    "stimulus": "home-internet-bars",
+    "solution": "In 2020, 50% of 240 households, or 120, had internet. In 2025, 75% of 300 households, or 225, had internet. The increase was 225 − 120 = 105 households.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "60",
+        "visual": null,
+        "correct": false,
+        "rationale": "(75% − 50%) × 240 = 60 uses 240 households for both years. In 2025 there were 300."
+      },
+      {
+        "body": "105",
+        "visual": null,
+        "correct": true,
+        "rationale": "75% of 300 is 225, 50% of 240 is 120, and 225 − 120 = 105."
+      },
+      {
+        "body": "45",
+        "visual": null,
+        "correct": false,
+        "rationale": "75% of the 60 added households is 45. This ignores the rise from 50% to 75% among the first 240 households."
+      },
+      {
+        "body": "75",
+        "visual": null,
+        "correct": false,
+        "rationale": "(75% − 50%) × 300 = 75 uses 300 households for both years. In 2020 there were only 240."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0097",
+    "topic": "data-interpretation",
+    "skill": "data-total",
+    "trap": "wrong-unit-conversion",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "How many **kilowatt-hours (kWh)** do the five appliances use in all in **30 days**?",
+    "stimulus": "appliance-energy",
+    "solution": "Multiply power by hours for each appliance: 150 × 24 = 3,600; 50 × 12 = 600; 100 × 6 = 600; 800 × 1 = 800; 40 × 10 = 400. The total is 6,000 watt-hours, or 6 kWh, per day. In 30 days, that is 6 × 30 = 180 kWh.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "72",
+        "visual": null,
+        "correct": false,
+        "rationale": "2.4 × 30 = 72 leaves out the refrigerator, which uses 3.6 kWh a day."
+      },
+      {
+        "body": "1,800",
+        "visual": null,
+        "correct": false,
+        "rationale": "6,000 ÷ 100 × 30 = 1,800 divides by 100 to change watt-hours to kilowatt-hours. The correct divisor is 1,000."
+      },
+      {
+        "body": "180",
+        "visual": null,
+        "correct": true,
+        "rationale": "The daily total is 3,600 + 600 + 600 + 800 + 400 = 6,000 watt-hours, or 6 kWh, and 6 × 30 = 180."
+      },
+      {
+        "body": "108",
+        "visual": null,
+        "correct": false,
+        "rationale": "3.6 × 30 = 108 counts only the refrigerator."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0098",
+    "topic": "data-interpretation",
+    "skill": "data-share",
+    "trap": "share-of-watts-instead-of-energy",
+    "difficulty": 3,
+    "language": "en",
+    "stem": "What percent of the **energy** used by the five appliances in one day is used by the **refrigerator**? Round to the nearest whole percent.",
+    "stimulus": "appliance-energy",
+    "solution": "The refrigerator uses 150 × 24 = 3,600 watt-hours a day. The others use 50 × 12 + 100 × 6 + 800 × 1 + 40 × 10 = 2,400 watt-hours. The total is 6,000, and 3,600 ÷ 6,000 = 60%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "13%",
+        "visual": null,
+        "correct": false,
+        "rationale": "150 ÷ 1,140 is about 13%. This compares only the watts and ignores how long each appliance is used."
+      },
+      {
+        "body": "45%",
+        "visual": null,
+        "correct": false,
+        "rationale": "24 ÷ 53 is about 45%. This compares only the hours of use and ignores the power of each appliance."
+      },
+      {
+        "body": "40%",
+        "visual": null,
+        "correct": false,
+        "rationale": "2,400 ÷ 6,000 = 40% is the share of the other four appliances together."
+      },
+      {
+        "body": "60%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The refrigerator uses 3,600 of the 6,000 watt-hours used each day, and 3,600 ÷ 6,000 = 60%."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0099",
+    "topic": "data-interpretation",
+    "skill": "data-average",
+    "trap": "averaged-over-appliances",
+    "difficulty": 4,
+    "language": "en",
+    "stem": "On average over the **24 hours of a day**, how many watt-hours do the five appliances together use **per hour**?",
+    "stimulus": "appliance-energy",
+    "solution": "The daily energy is 150 × 24 + 50 × 12 + 100 × 6 + 800 × 1 + 40 × 10 = 6,000 watt-hours. Spread over 24 hours, that is 6,000 ÷ 24 = 250 watt-hours per hour.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "228",
+        "visual": null,
+        "correct": false,
+        "rationale": "1,140 ÷ 5 = 228 is the average power of the five appliances. It ignores the hours of use."
+      },
+      {
+        "body": "1,200",
+        "visual": null,
+        "correct": false,
+        "rationale": "6,000 ÷ 5 = 1,200 is the average daily energy per appliance, not the energy used per hour."
+      },
+      {
+        "body": "250",
+        "visual": null,
+        "correct": true,
+        "rationale": "The appliances use 6,000 watt-hours in a day, and 6,000 ÷ 24 = 250."
+      },
+      {
+        "body": "1,140",
+        "visual": null,
+        "correct": false,
+        "rationale": "150 + 50 + 100 + 800 + 40 = 1,140 would be the use in an hour when all five are on. Most of them are on for only part of the day."
+      }
+    ]
+  },
+  {
+    "slug": "data-interpretation-0100",
+    "topic": "data-interpretation",
+    "skill": "data-percent",
+    "trap": "percent-of-one-appliance-only",
+    "difficulty": 5,
+    "language": "en",
+    "stem": "Suppose the refrigerator is replaced by one with an average power of **100 watts**, and all the hours of use stay the same. By what percent does the **total energy used per day by the five appliances** fall? Round to the nearest whole percent.",
+    "stimulus": "appliance-energy",
+    "solution": "The old total is 150 × 24 + 50 × 12 + 100 × 6 + 800 × 1 + 40 × 10 = 6,000 watt-hours a day. The new refrigerator saves (150 − 100) × 24 = 1,200 watt-hours a day. The fall is 1,200 ÷ 6,000 = 20%.",
+    "source": null,
+    "status": "checked",
+    "options": [
+      {
+        "body": "20%",
+        "visual": null,
+        "correct": true,
+        "rationale": "The saving is 50 × 24 = 1,200 watt-hours out of the old total of 6,000, and 1,200 ÷ 6,000 = 20%."
+      },
+      {
+        "body": "4%",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 ÷ 1,140 is about 4%. This compares only the watts and ignores the hours of use."
+      },
+      {
+        "body": "33%",
+        "visual": null,
+        "correct": false,
+        "rationale": "50 ÷ 150 is about 33%. This is the fall in the refrigerator’s own energy, not in the total."
+      },
+      {
+        "body": "25%",
+        "visual": null,
+        "correct": false,
+        "rationale": "1,200 ÷ 4,800 = 25% divides by the new total. A percent fall is based on the old total of 6,000."
+      }
+    ]
   }
 ]

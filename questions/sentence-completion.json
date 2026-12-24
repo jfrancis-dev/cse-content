@@ -3516,35 +3516,35 @@
     "trap": "wrong-preposition",
     "difficulty": 3,
     "language": "en",
-    "stem": "Even in summer, Lolo prefers hot coffee ___ cold soda. Which word best fills the blank?",
+    "stem": "The long drought deprived many farmers ___ their only source of income. Which word best fills the blank?",
     "stimulus": null,
-    "solution": "When “prefer” compares two nouns, the thing that is liked less comes after a preposition, not after “than.” Among these choices, only “to” fits this pattern: “prefer one thing to another.”",
+    "solution": "The pattern is “deprive someone of something.” The drought took away the farmers’ only source of income, so it deprived them of it.",
     "source": null,
-    "status": "draft",
+    "status": "checked",
     "options": [
-      {
-        "body": "than",
-        "visual": null,
-        "correct": false,
-        "rationale": "“Than” follows a comparative, as in “likes coffee better than soda.” It is not standard directly after “prefers hot coffee.”"
-      },
-      {
-        "body": "to",
-        "visual": null,
-        "correct": true,
-        "rationale": "“Prefer one thing to another” is a standard pattern. Lolo likes hot coffee more than cold soda."
-      },
       {
         "body": "from",
         "visual": null,
         "correct": false,
-        "rationale": "“From” is used with “different,” not to compare two nouns after “prefer.”"
+        "rationale": "“From” fits a different pattern: “take something from someone.” With “deprive,” the person comes first, and the thing lost follows “of.”"
+      },
+      {
+        "body": "of",
+        "visual": null,
+        "correct": true,
+        "rationale": "“Deprive someone of something” is the standard pattern. It means to take something away from someone or keep someone from having it."
+      },
+      {
+        "body": "with",
+        "visual": null,
+        "correct": false,
+        "rationale": "“With” follows some verbs of giving, as in “provide someone with something.” “Deprive” has the opposite meaning and takes “of.”"
       },
       {
         "body": "by",
         "visual": null,
         "correct": false,
-        "rationale": "“By” does not introduce the thing that is liked less."
+        "rationale": "“By” can name the cause, as in “ruined by the drought.” Here the drought is already the subject, and the blank comes before the thing that was lost."
       }
     ]
   },
